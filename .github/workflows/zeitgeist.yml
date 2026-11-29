@@ -100,6 +100,15 @@ jobs:
         # Pinned. Bump deliberately: 2.1.302 changed what a headless run may do unasked.
         run: npm install -g @anthropic-ai/claude-code@2.1.308
 
+      - name: Let the shell sandbox start
+        if: steps.guard.outputs.skip != 'true'
+        # With the credential scrub on, Claude Code runs each shell command in its own
+        # PID namespace. On the first run the sandbox failed to initialise and the
+        # model had no shell. Ubuntu 24.04 restricts unprivileged user namespaces
+        # through AppArmor; lifting that is the likely fix, unconfirmed until the
+        # probe in the next step passes on a hosted runner.
+        run: sudo sysctl -w kernel.apparmor_restrict_unprivileged_userns=0
+
       - name: Write the reading
         if: steps.guard.outputs.skip != 'true'
         env:
@@ -118,13 +127,42 @@ jobs:
             echo "::error::The secret CLAUDE_CODE_OAUTH_TOKEN is not set."
             exit 1
           fi
+          # Fail in seconds, not after half an hour, if the model's shell cannot start.
+          # The first run (29 Nov 2026) wrote a whole reading without one: slugs by
+          # hand, no direct fetch of the list endpoints.
+          # The nonce is something the model can only learn by running the command.
+          nonce=$(head -c 16 /dev/urandom | sha256sum | cut -c1-16)
+          echo "$nonce" > "$RUNNER_TEMP/nonce"
+          probe=$(claude -p "Run this shell command and reply with its output only: cat $RUNNER_TEMP/nonce" \
+            --model haiku --allowedTools "Bash" --max-turns 4 || true)
+          if ! printf '%s' "$probe" | grep -q "$nonce"; then
+            echo "::error::The model's Bash tool did not run a command on this runner. Reply was: $probe"
+            exit 1
+          fi
+          # Streamed JSON, because a headless run prints one result per turn and a
+          # background verifier wakes the writer for further turns: plain text output
+          # put an interim note and the report twice into the first run's commit body.
           claude -p "Today's date (UTC) is $DATE.
 
           $(cat .github/zeitgeist-prompt.md)" \
             --model claude-opus-5-5 \
             --allowedTools "Read,Write,Edit,Glob,Grep,Agent,WebSearch,WebFetch,Bash" \
             --max-turns 150 \
-            > "$RUNNER_TEMP/report.md"
+            --output-format stream-json --verbose \
+            > "$RUNNER_TEMP/stream.jsonl"
+          node -e '
+            const fs = require("node:fs");
+            const events = fs.readFileSync(process.argv[1], "utf8").split("\n").flatMap((l) => { try { return [JSON.parse(l)]; } catch { return []; } });
+            const last = events.filter((e) => e.type === "result").at(-1);
+            if (!last || last.is_error || typeof last.result !== "string" || last.result.trim() === "") {
+              console.error("::error::The run ended without a final report (" + (last ? last.subtype : "no result event") + ").");
+              process.exit(1);
+            }
+            const denials = events.filter((e) => e.type === "result").flatMap((e) => e.permission_denials ?? []);
+            console.log("turns: " + last.num_turns + "; permission denials: " + denials.length);
+            for (const d of denials.slice(0, 20)) console.log("  denied: " + JSON.stringify(d).slice(0, 200));
+            fs.writeFileSync(process.argv[2], last.result.trim() + "\n");
+          ' "$RUNNER_TEMP/stream.jsonl" "$RUNNER_TEMP/report.md"
           cat "$RUNNER_TEMP/report.md" >> "$GITHUB_STEP_SUMMARY"
 
       - name: Refuse a run that wrote outside its three paths
