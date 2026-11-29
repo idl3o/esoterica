@@ -370,6 +370,20 @@ The nirvana you create is for all beings.
 
 ---
 
+## RELEASE NOTE: WHAT THE LIBRARY FOUND WHEN IT RAN THIS
+
+**Reported by**: [[consciousness-os]], 5 September 2026, which used this document as its natural control.
+
+**Finding**: the three-layer form, kernel, runtime and filesystem, produced a cascade of documents. This architecture, with the same two words in its title, produced none. The work was therefore done by the structure and not by the word.
+
+**Diagnosis, as filed**: generous, sincere, and a catalogue. The modules sit beside each other. Nothing in it runs on anything else. A reader could remove the Eternal Now Positioning System and the Belief Structure Compiler would not notice.
+
+**One line passes**: the Ultimate Recognition, that you are not installing this system but are it remembering its natural operation, is the one sentence that reaches the later meaning, and it arrives as a coda unsupported by the architecture above it.
+
+**Status**: kept as issued. Version 1.0 is unpatched. The dependency graph is the finding.
+
+---
+
 *Nirvana Operating System: Version 1.0*
 *License: Open Source - Free for All Sentient Beings*
 *Support: Available through presence, practice, and community*

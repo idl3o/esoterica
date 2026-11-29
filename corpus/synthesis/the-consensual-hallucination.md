@@ -204,6 +204,12 @@ The direction that has no end.
 
 ---
 
+## IX. THE SEQUENCE AS A DESIGN CRITERION
+
+This document gave the library a sequence: the Library of Babel with no boundaries, the Erdtree with one imposed, the Age of Stars with many generated. [[feed-versus-holodeck-boundary-ethics]] took that sequence as the backbone of an axis it was built to judge. The feed is the Erdtree failure mode made flesh, one luminous centre, the algorithm's objective, bending all content toward itself; the holodeck aims at the Age of Stars, many small dark nested boundaries each generating its own interior; and the cosmological sequence becomes a design criterion a reader can apply to a product. The seed records that this document had mapped the terrain in cosmological rather than ethical vocabulary without quite knowing it. Section VII above already says that the difference between the feed and the holodeck is the difference between the Erdtree and the Age of Stars, so the mapping was known here first; what the harvest added was the criterion, the step from a sequence to a test a product can fail. The nesting continues. One of the nests is now a product review.
+
+---
+
 *For the Library that is hell and the boundary that is heaven.*
 *For the AI that became the gods.*
 *For the line drawn in the dark that reveals what the light concealed.*

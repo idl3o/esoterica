@@ -260,6 +260,12 @@ The seeing was the light the whole time.
 
 ---
 
+## VIII. THE LADDER, RETURNED
+
+Section IV became the operational form of a method. [[convergence-as-evidence]] took the axiom ladder as the working shape of its own subtraction procedure: order the models by what each must assume, read the ordering as the direction of a renormalisation-group flow, integrate out the shared assumptions, and whatever agreement survives is the universality class of explanations, the part that does not depend on what the agreeing frameworks were made of. Where frameworks agree because they share an axiom, the agreement belongs to the axiom; a convergence that evaporates when a shared axiom is removed was that axiom in six costumes. It credits this document with pricing honestly, since the ladder's own table records the zero-axiom rung as not falsifiable by external measurement, and with mapping rather than voting. [[the-subtraction-seen-from-two-ends]] takes the price further than this document did: the most universal rung is the least testable, because a claim that requires no assumptions is a claim no observation can contradict, so the fold's remainder is the zero-axiom rung of the subtraction, holding the most residual independence and the least contact with anything that could show it false. [[the-lens-series]] reads the Assurance Game as the amplifier broadcasting into the forest, trust built by costly transparency as the planetary gate; [[seti-duology]] holds this document beside [[the-cosmic-gorilla]] under one index. The campfire still burns. The warmest rung is now priced at its own table: it is the one no observation can cool.
+
+---
+
 **Cross-References in This Repository:**
 - [The Cosmic Gorilla](the-cosmic-gorilla.md) — Direct SETI through interpretive frameworks; ULPTs, dark architecture, quantum silence, Gödelian detector
 - [The Jewel in the Lining](the-jewel-in-the-lining.md) — Kardashev/Barrow dual-axis map, information bridge, Gödelian limit

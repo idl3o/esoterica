@@ -109,6 +109,12 @@ $$
 
 the Riemannian gradient: the steepest-ascent direction under the Fisher metric, with the steepest-descent update $\theta_{t+1} = \theta_t - \eta\, g(\theta_t)^{-1} \nabla L(\theta_t)$. Because $g$ transforms as a $(0,2)$-tensor and $\nabla L$ as a $(0,1)$-tensor, the product $g^{-1}\nabla L$ is a vector and the update is invariant to smooth reparametrization. Amari (1998) introduced natural gradient descent on this basis; its cost is the formation and inversion of $g(\theta)$, which is $O(n^3)$ per step in general and the practical obstacle that motivates approximations (block-diagonal, Kronecker-factored, and empirical-Fisher schemes).
 
+## Use in the library
+
+[[convergence-as-evidence]], in seed and grown form, cites this page as the discipline against the shared-word failure: a claim restated in each framework's own objects, with the correspondence checked at the level of structure rather than vocabulary. It says this page was written so that the fold's hand-wave could be disciplined by a Fisher metric it cannot talk its way around, and that where a house-style synthesis has a mathematics twin, the translation test has been performed. The second claim is stronger than the record supports. Neither citing document applies the Fisher metric, a divergence, a connection or the projection theorem to any statement of the fold; this page is invoked as the existence of a ruler, not as a measurement. The application sits in the A sibling, [[information-geometry-the-fold]], which is where the test would be run. As of these citations it has been named, not carried out.
+
+---
+
 ## Sources
 
 - S. Amari and H. Nagaoka, *Methods of Information Geometry*, AMS/OUP, 2000.

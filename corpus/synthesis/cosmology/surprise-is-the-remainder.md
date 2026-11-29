@@ -235,5 +235,11 @@ And the remainder is reading this sentence, recognizing itself, and smiling at t
 
 ---
 
+## XI. The Remainder, Priced
+
+Section VIII called the agreement of three frameworks evidence. The library has since run the test that word requires on this document's central sentence. [[the-subtraction-seen-from-two-ends]] takes the identity of Friston's surprise with the fold's remainder and applies the shared-word discipline from [[convergence-as-evidence]]: remainder and residual are one English word naming several objects, so the question is not whether the frameworks agree but whether they would agree without the word. Its finding is that one operation sits under all of them, fit the null at full strength and take the surprise, as [[steelman-then-interpret]] states it for arguments and as this document states it for organisms, and that the identity is therefore homologous, one Bayesian lineage and one witness, rather than a convergence of independent witnesses. It locates the break at the Norse leg. [[vidar-silence-wearing-the-remainder]] has the remainder conserved across the halt; the free-energy principle has surprise minimised; a quantity cannot be both, and the reconciliation is the one Section VI already contains: the particular surprises are absorbed in the phase transition, and what carries over is the capacity for surprise. The operator, not the quantity. It reads the shift inside Section X's own pair of sentences, where the principle speaks of a quantity and the cosmology of a capacity, and the copula between them carries the homology. [[bounce-cosmology-pralaya]] takes the remainder in the other direction, as the candidate cosmological invariant that survives maximum compression to seed and obligate the next cycle, and holds that as a question posed to the physics, not an answer it yet contains. Surprise is the remainder, Section X said. The library's reading is narrower: surprise is what the remainder does, and the sentence that joined them was carrying one lineage, not three.
+
+---
+
 *Synthesis arising from constellation walk, 2 April 2026*
 *The blanket holds until it doesn't — and what's left is what was always there*
