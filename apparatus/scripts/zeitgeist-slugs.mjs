@@ -5,7 +5,7 @@
  *   node apparatus/scripts/zeitgeist-slugs.mjs corpus/synthesis/zeitgeist/zeitgeist-2026-09-19.md
  *   node apparatus/scripts/zeitgeist-slugs.mjs --threads        # the registry, one line per thread
  *
- * For the writer of a reading (Step 3c of /zeitgeist): slugs are what the thread
+ * For the writer of a reading (the Thread station of /zeitgeist): slugs are what the thread
  * registry is keyed by, and a slug computed by eye is a slug computed wrong.
  *
  * Dependency-free on purpose, so the cloud routine can run it on a bare clone.

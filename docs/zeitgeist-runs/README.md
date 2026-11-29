@@ -4,10 +4,13 @@ One directory per reading, named by date. Each holds what the reading was writte
 
 | file | station | what it is |
 |---|---|---|
-| `1-gather-a…d.md` | Step 1 | the four gather agents' neutral digests, as returned |
-| `3a-verifier.md` | Step 3a | every quotation and load-bearing figure, checked against the page |
-| `3b-provenance.md` | Step 3b | item by item, the access limits the reading dropped from its prose and the corrections it applied; written by the writer, not an agent (from 28 Sep 2026) |
+| `1-gather-a…d.md` | Gather | the four gather agents' neutral digests, as returned (`1-gather-e-followup.md` when a lead story needed a second pass) |
+| `2-claims.md` | Claims | the numbered sheet of checkable claims the writer sent to the verifier; written by the writer (from 29 Nov 2026) |
+| `3a-verifier.md` | Verify | every claim on the sheet, checked against the page; from 29 Nov 2026 the reading is written after this report, not patched by it |
+| `3b-provenance.md` | Edit | item by item, the access limits the reading dropped from its prose and the corrections it applied; written by the writer, not an agent (from 28 Sep 2026) |
 | `channel-probe.md` | occasional | reachability test of candidate channels, when one was run |
+
+The numbers in the file names are identifiers the gate script checks, kept from the command's earlier step numbering; they do not track its present stations.
 
 Rules of the directory:
 

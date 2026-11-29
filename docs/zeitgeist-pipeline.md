@@ -62,6 +62,21 @@ Consequence: the meta index's whole premise, persistence across scales, is inope
 - [ ] `/zeitgeist-probe` as its own command: the 27-endpoint probe prompt, so replacing a dead channel is one invocation.
 - [ ] Opportunistic, only in files touched: remove the `!` and `as string` in `zeitgeist.ts` / `zeitgeist-index.ts`.
 
+## Why each station exists
+
+Moved here from the command when it was rebuilt on 29 Nov 2026 (method in `.claude/commands/zeitgeist.md`, parts in `.claude/zeitgeist/`). The command says what to do; this says what it cost to learn.
+
+- **Gather in isolation.** Raw world-signal held in the main context and narrated in one long generation trips the cyber-content classifier and kills the response mid-run, though the reading is contemplative journalism. Isolated agents returning neutral digests survive a heavy week, and a blocked agent costs one channel.
+- **Continuity and threads (19–20 Sep).** Over 35 readings, 402 of 426 items stood alone, the war among them: titles are fresh sentences, so without a registry the archive cannot see that March's war is September's.
+- **Verify (19 Sep).** First run corrected about twenty of twenty-five items in digests that read as clean: a quotation given the wrong venue, a joint statement credited to one leader, "estimate" added to a figure the source stated flat, a state's school closures reported as a country's, two outlets' claims fused, a 2025 paper presented as that week's. On 29 Nov it changed sixteen of thirty-three. Half is the standing rate, not an accident of one week.
+- **Claims sheet, and verify before write (29 Nov).** Until the rebuild the verifier ran in the background while the draft was written, and the draft was patched when it reported. Two costs: the draft was built on wording half of which would change, and on the first Actions run the background agent woke the writer for extra turns, so an interim note ("the verifier is still running") reached the pull-request body. Now the sheet is a file, the verifier runs in the foreground, and the reading is written from its report. The price is ten to fifteen minutes of wall time in which the writer waits.
+- **Editorial pass (19–21 Sep).** Each line is a fault from a reading: an EDGE contradicting DEEP, superlatives one week cannot carry, a turn dated to the wrong week, imputed motive, an event bent to the correspondence, a recuperative close.
+- **Budget and provenance file (28 Sep).** The archive grew from 2,100 words (7 July) to 8,600 (21 Sep) as each fidelity station deposited its working into the prose; the 21 Sep reading carried 30 inline notes about how a page was reached and disclosed its author's position seven times. Access limits now go to `3b-provenance.md`.
+- **The verdict is not the writer's (29 Nov).** The first cloud run (21 Sep) had no page access, gathered no processing channel and verified 0 of 38 items; a writer that judges its own run and then publishes is one hand doing both jobs. The gate script and the push live in jobs the writer cannot reach. Publishing a healthy run unreviewed is Sam's decision of 21 Sep, reversing the PR gate of 10 Sep.
+- **Channels as data (29 Nov).** Reddit sat blocked for four readings before it was replaced; trends24 returned 403 from the hosted runner on its first Actions run. The endpoint list now lives in `.claude/zeitgeist/channels.md` with a status table, so a dead channel is an edit that cannot disturb the method.
+
+Declined in the rebuild: changing the reading's form (the parser, the gate and 400-odd public item URLs depend on it); renaming `3a-verifier.md` and `3b-provenance.md` to match the new stations (the gate and five past run directories use the names); a second verifier in parallel (the gate counts one report's numbered lines).
+
 ## Gotchas already resolved — do not regress
 
 - Item titles are public URLs. `zeitgeist-parse.test.ts` pins every title the shipped regex found.

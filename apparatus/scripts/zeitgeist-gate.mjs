@@ -30,7 +30,7 @@ const REPO = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..', '.
 const REGISTRY = 'apparatus/site/src/data/zeitgeist-threads.json';
 const MONTHS = ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'];
 
-/** The run files the command requires of every reading (Steps 1, 3a, 3b). */
+/** The run files the gate requires of every reading (the command's Gather, Verify and Edit stations). */
 export const RUN_FILES = [
   '1-gather-a-world-material.md',
   '1-gather-b-world-frontier.md',
