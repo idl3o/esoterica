@@ -1,0 +1,271 @@
+# Writes a zeitgeist reading unattended, gates it, and publishes it.
+#
+# Three jobs, and the split is the design (decisions, not accidents; do not merge them):
+#
+#   write    Claude Code, headless, follows .claude/commands/zeitgeist.md. Its token
+#            is read-only and the checkout keeps no credential: the model cannot push.
+#   gate     A fresh checkout with the model's three paths laid over it. The verdict
+#            is apparatus/scripts/zeitgeist-gate.mjs plus the site's tests, both taken
+#            from main, neither of which the model ran or could edit.
+#   publish  The only job that can write. Healthy goes to main (Vercel deploys);
+#            degraded, or forced with mode=gated, goes to zeitgeist/<date> and a PR.
+#
+# This replaces the cloud routine, which failed four ways on state held outside the
+# repository (model credits, network level, a silent disable, lapsed GitHub access).
+#
+# Needs: the secret CLAUDE_CODE_OAUTH_TOKEN (run `claude setup-token` locally; valid
+# one year; bills to the subscription, not the API). The gated path also needs the
+# repository setting "Allow GitHub Actions to create and approve pull requests";
+# without it the branch is still pushed and the job fails loudly at the PR step.
+#
+# Known: a push made with GITHUB_TOKEN starts no other workflow, so `site tests` and
+# `zeitgeist PR notify` do not fire on these pushes. The gate job runs the tests and
+# the PR body carries the mention instead.
+name: zeitgeist
+
+on:
+  schedule:
+    # Mon and Thu, 07:13 UTC. Best-effort: GitHub may start it late.
+    - cron: '13 7 * * 1,4'
+  workflow_dispatch:
+    inputs:
+      mode:
+        description: 'auto publishes a healthy run to main; gated always opens a pull request'
+        type: choice
+        options: [auto, gated]
+        default: auto
+
+permissions:
+  contents: read
+
+concurrency:
+  group: zeitgeist
+  cancel-in-progress: false
+
+env:
+  REGISTRY: apparatus/site/src/data/zeitgeist-threads.json
+
+jobs:
+  write:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    outputs:
+      date: ${{ steps.date.outputs.date }}
+      skip: ${{ steps.guard.outputs.skip }}
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+
+      - name: Fix the reading's date
+        id: date
+        run: echo "date=$(date -u +%Y-%m-%d)" >> "$GITHUB_OUTPUT"
+
+      - name: Stop if today's reading already exists
+        id: guard
+        env:
+          DATE: ${{ steps.date.outputs.date }}
+        run: |
+          if [ -e "corpus/synthesis/zeitgeist/zeitgeist-$DATE.md" ]; then
+            echo "A reading for $DATE is already on main." >> "$GITHUB_STEP_SUMMARY"
+            echo "skip=true" >> "$GITHUB_OUTPUT"
+          elif [ -n "$(git ls-remote --heads origin "zeitgeist/$DATE")" ]; then
+            echo "A branch zeitgeist/$DATE already awaits review." >> "$GITHUB_STEP_SUMMARY"
+            echo "skip=true" >> "$GITHUB_OUTPUT"
+          else
+            echo "skip=false" >> "$GITHUB_OUTPUT"
+          fi
+
+      - name: Network preflight
+        if: steps.guard.outputs.skip != 'true'
+        run: |
+          reachable=0
+          for u in https://trends24.in/united-states/ https://news.ycombinator.com/ https://www.bbc.com/ https://en.wikipedia.org/wiki/Main_Page; do
+            code=$(curl -sS -o /dev/null -w '%{http_code}' --max-time 20 -A 'Mozilla/5.0' "$u" || true)
+            echo "$u $code"
+            case "$code" in 2??|3??) reachable=$((reachable + 1)) ;; esac
+          done
+          if [ "$reachable" -lt 3 ]; then
+            echo "::error::Preflight failed: only $reachable of 4 pages reachable. A blind run writes no reading."
+            exit 1
+          fi
+
+      - uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1 # v7.1.0
+        if: steps.guard.outputs.skip != 'true'
+        with:
+          node-version: 22
+
+      - name: Install Claude Code
+        if: steps.guard.outputs.skip != 'true'
+        # Pinned. Bump deliberately: 2.1.302 changed what a headless run may do unasked.
+        run: npm install -g @anthropic-ai/claude-code@2.1.308
+
+      - name: Write the reading
+        if: steps.guard.outputs.skip != 'true'
+        env:
+          CLAUDE_CODE_OAUTH_TOKEN: ${{ secrets.CLAUDE_CODE_OAUTH_TOKEN }}
+          DATE: ${{ steps.date.outputs.date }}
+          # The verifier runs in the background for about a quarter of an hour; the
+          # default ceiling on waiting for background work at exit is ten minutes.
+          CLAUDE_CODE_PRINT_BG_WAIT_CEILING_MS: '1800000'
+          # Strips credentials from the shells the model starts, so a page that talks
+          # the model into `env | curl` gets nothing. The docs list API keys and
+          # credential-named variables; that this token is among them is inferred,
+          # not stated, so the read-only job token remains the real boundary.
+          CLAUDE_CODE_SUBPROCESS_ENV_SCRUB: '1'
+        run: |
+          if [ -z "$CLAUDE_CODE_OAUTH_TOKEN" ]; then
+            echo "::error::The secret CLAUDE_CODE_OAUTH_TOKEN is not set."
+            exit 1
+          fi
+          claude -p "Today's date (UTC) is $DATE.
+
+          $(cat .github/zeitgeist-prompt.md)" \
+            --model claude-opus-5-5 \
+            --allowedTools "Read,Write,Edit,Glob,Grep,Agent,WebSearch,WebFetch,Bash" \
+            --max-turns 150 \
+            > "$RUNNER_TEMP/report.md"
+          cat "$RUNNER_TEMP/report.md" >> "$GITHUB_STEP_SUMMARY"
+
+      - name: Refuse a run that wrote outside its three paths
+        if: steps.guard.outputs.skip != 'true'
+        env:
+          DATE: ${{ steps.date.outputs.date }}
+        # Plain shell, from this file: the model could have edited any script in the
+        # workspace, so nothing from the workspace is trusted to judge it.
+        run: |
+          reading="corpus/synthesis/zeitgeist/zeitgeist-$DATE.md"
+          if [ ! -s "$reading" ]; then
+            echo "::error::The run wrote no reading at $reading."
+            exit 1
+          fi
+          stray=$(git -c core.quotePath=false status --porcelain --untracked-files=all \
+            | cut -c4- \
+            | grep -v -x -F -e "$reading" -e "$REGISTRY" \
+            | grep -v "^docs/zeitgeist-runs/$DATE/" || true)
+          if [ -n "$stray" ]; then
+            echo "::error::The run changed paths it may not touch. Nothing is published."
+            echo "$stray"
+            exit 1
+          fi
+          mkdir "$RUNNER_TEMP/out"
+          tar -cf "$RUNNER_TEMP/out/payload.tar" "$reading" "$REGISTRY" "docs/zeitgeist-runs/$DATE"
+          cp "$RUNNER_TEMP/report.md" "$RUNNER_TEMP/out/report.md"
+
+      - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        if: steps.guard.outputs.skip != 'true'
+        with:
+          name: reading
+          path: ${{ runner.temp }}/out
+          retention-days: 14
+          if-no-files-found: error
+
+  gate:
+    needs: write
+    if: needs.write.outputs.skip != 'true'
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    outputs:
+      outcome: ${{ steps.decide.outputs.outcome }}
+      reasons: ${{ steps.decide.outputs.reasons }}
+      subject: ${{ steps.gate.outputs.subject }}
+      tally: ${{ steps.gate.outputs.tally }}
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333 # v8.0.2
+        with:
+          name: reading
+          path: ${{ runner.temp }}/in
+      - name: Lay the run over a clean checkout
+        run: tar -xf "$RUNNER_TEMP/in/payload.tar"
+      - uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1 # v7.1.0
+        with:
+          node-version: 22
+          cache: npm
+          cache-dependency-path: apparatus/site/package-lock.json
+
+      - name: Gate
+        id: gate
+        env:
+          DATE: ${{ needs.write.outputs.date }}
+        # Exits 1, failing the job and skipping publish, when the run broke its contract.
+        run: node apparatus/scripts/zeitgeist-gate.mjs "$DATE"
+
+      - name: Site tests
+        id: tests
+        continue-on-error: true
+        working-directory: apparatus/site
+        run: npm ci && npm test
+
+      - name: Decide
+        id: decide
+        env:
+          GATE: ${{ steps.gate.outputs.outcome }}
+          REASONS: ${{ steps.gate.outputs.reasons }}
+          TESTS: ${{ steps.tests.outcome }}
+          MODE: ${{ inputs.mode || 'auto' }}
+        run: |
+          outcome="$GATE"
+          reasons="$REASONS"
+          if [ "$TESTS" != success ]; then outcome=gate; reasons="site tests failed${reasons:+; $reasons}"; fi
+          if [ "$MODE" = gated ] && [ "$outcome" = publish ]; then outcome=gate; reasons="run was dispatched with mode=gated"; fi
+          echo "outcome=$outcome" >> "$GITHUB_OUTPUT"
+          echo "reasons=$reasons" >> "$GITHUB_OUTPUT"
+          echo "Gate: $outcome${reasons:+ ($reasons)}" >> "$GITHUB_STEP_SUMMARY"
+
+  publish:
+    needs: [write, gate]
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    permissions:
+      contents: write
+      pull-requests: write
+    env:
+      DATE: ${{ needs.write.outputs.date }}
+      OUTCOME: ${{ needs.gate.outputs.outcome }}
+      REASONS: ${{ needs.gate.outputs.reasons }}
+      SUBJECT: ${{ needs.gate.outputs.subject }}
+      TALLY: ${{ needs.gate.outputs.tally }}
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      - uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333 # v8.0.2
+        with:
+          name: reading
+          path: ${{ runner.temp }}/in
+
+      - name: Commit
+        run: |
+          tar -xf "$RUNNER_TEMP/in/payload.tar"
+          # Sam's decision, 27 Sep 2026: readings go out under his commit identity.
+          git config user.name idl3o
+          git config user.email sjlavieth@gmail.com
+          {
+            printf '%s\n\n' "$SUBJECT"
+            cat "$RUNNER_TEMP/in/report.md"
+            printf '\nGate: %s\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>\n' "$TALLY"
+          } > "$RUNNER_TEMP/message.txt"
+          git add "corpus/synthesis/zeitgeist/zeitgeist-$DATE.md" "$REGISTRY" "docs/zeitgeist-runs/$DATE"
+          git commit -q -F "$RUNNER_TEMP/message.txt"
+
+      - name: Publish to main, or open a pull request
+        run: |
+          if [ "$OUTCOME" = publish ]; then
+            # Never forced. A rejected push is the gated path, with the reason said.
+            if git pull -q --rebase origin main && git push origin HEAD:main; then
+              echo "Published to main: $(git rev-parse --short HEAD)" >> "$GITHUB_STEP_SUMMARY"
+              exit 0
+            fi
+            REASONS="the push to main was rejected"
+          fi
+          git push origin "HEAD:refs/heads/zeitgeist/$DATE"
+          {
+            printf '%s\n\n' "Gated: $REASONS."
+            cat "$RUNNER_TEMP/in/report.md"
+            printf '\nGate: %s\n\n' "$TALLY"
+            printf '%s\n' "@idl3o a zeitgeist reading is awaiting your authorisation. Merge to publish it to esoterica.vercel.app; close to decline."
+          } > "$RUNNER_TEMP/pr.md"
+          gh pr create --base main --head "zeitgeist/$DATE" \
+            --title "zeitgeist: $DATE" --body-file "$RUNNER_TEMP/pr.md" >> "$GITHUB_STEP_SUMMARY"
