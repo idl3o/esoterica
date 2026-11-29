@@ -201,13 +201,13 @@ Then edit `apparatus/site/src/data/zeitgeist-threads.json`:
 - **Closing a thread:** only when the reading itself says the thing has ended. Set `closed` to the reading's date.
 - Never rename or remove an existing `id`, and never delete a member: both are public URLs.
 
-The registry is checked by the site's tests (no slug in two threads, no member that matches no item, every once-live URL still a page or a redirect). Attended, run them; gated, the `site tests` workflow runs them on the PR and a wrong slug fails there.
+The registry is checked by the site's tests (no slug in two threads, no member that matches no item, every once-live URL still a page or a redirect). Attended, run them; gated, the `site tests` workflow runs them on the PR and a wrong slug fails there; unattended, the workflow's gate job runs them.
 
 ## Step 4: Commit and Deploy
 
 No index rebuild is needed; the Astro site reads the directory at build time.
 
-Attended, if `apparatus/site/node_modules` exists, run `npm test --prefix apparatus/site` first: the archive suite parses the new reading, and a failure means the format drifted. Gated, the `site tests` workflow runs the same suite on the pull request. Unattended, there is no pull request and so no workflow behind you: install (`npm ci --prefix apparatus/site`) and run the suite yourself before anything goes to `main`.
+Attended, if `apparatus/site/node_modules` exists, run `npm test --prefix apparatus/site` first: the archive suite parses the new reading, and a failure means the format drifted. Gated, the `site tests` workflow runs the same suite on the pull request. Unattended, the workflow's gate job runs the suite on a clean checkout after you have finished; do not install or run it yourself.
 
 **Attended (default):** commit to `main` and push. Vercel deploys on push.
 
@@ -217,7 +217,7 @@ git commit -m "feat(zeitgeist): DD Mon YYYY reading: [headline from DEEP section
 git push
 ```
 
-**Unattended (the cloud routine):** publishes as an attended run does, commit to `main` and push, with the Step 5 report as the commit body (Sam's decision, 21 Sep 2026, reversing the PR gate of 10 Sep). Nobody reads it first, so the run has to vouch for itself. It goes to `main` only if all three hold: the processing-discourse agent (C) returned lists and not a wall of blocks; the verifier opened pages (if it opened none, or more than half its lines came back UNREACHABLE, nothing was checked); and the site tests pass. If any fails the run is degraded: take the gated path below and put the failed condition on the first line of the PR body. Never force a rejected push to `main`; a rejection is also the gated path. The floor is not hypothetical: the first cloud run, on 21 Sep 2026, had no page access, gathered no processing channel and verified 0 of 38 items.
+**Unattended (the `zeitgeist` workflow, `.github/workflows/zeitgeist.yml`):** the writer stops after Step 3c. It writes the reading, the registry and the run directory, touches nothing else, runs no `git` write and no `gh`, and ends with the Step 5 report as its final message, which becomes the commit body. Publishing is not the writer's: a later job lays those three paths over a clean checkout and runs `apparatus/scripts/zeitgeist-gate.mjs` and the site tests. The reading goes to `main` unreviewed (Sam's decision, 21 Sep 2026, reversing the PR gate of 10 Sep) only if all three hold: the processing-discourse digest (C) carries lists and not a wall of blocks; the verifier opened pages (if it confirmed nothing, or more than half its lines came back UNREACHABLE, nothing was checked); and the site tests pass. If any fails the run is degraded and the workflow takes the gated path below with the failed condition on the first line of the PR body; a rejected push to `main` is never forced and is also the gated path. A run that wrote outside its three paths is discarded. The verdict moved out of the writer's hands on 29 Nov 2026: a model deciding whether its own reading is fit to publish, then publishing it, is one hand doing both jobs. The floor is not hypothetical: the first cloud run, on 21 Sep 2026, had no page access, gathered no processing channel and verified 0 of 38 items.
 
 **Gated (`/zeitgeist gated`, and any degraded unattended run):** do NOT push to `main`. Push to a branch and open a pull request. The `zeitgeist PR notify` workflow mentions Sam on the PR, GitHub emails him, and he authorises by merging (or declines by closing):
 
