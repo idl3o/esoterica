@@ -103,11 +103,16 @@ jobs:
       - name: Let the shell sandbox start
         if: steps.guard.outputs.skip != 'true'
         # With the credential scrub on, Claude Code runs each shell command in its own
-        # PID namespace. On the first run the sandbox failed to initialise and the
-        # model had no shell. Ubuntu 24.04 restricts unprivileged user namespaces
-        # through AppArmor; lifting that is the likely fix, unconfirmed until the
-        # probe in the next step passes on a hosted runner.
-        run: sudo sysctl -w kernel.apparmor_restrict_unprivileged_userns=0
+        # PID namespace, and refuses to run any command if that sandbox cannot start.
+        # The hosted image lacks socat, which the sandbox needs beside bubblewrap:
+        # three scheduled runs (30 Nov to 7 Dec 2026) died at the probe below with
+        # "Sandbox dependencies not available: socat not installed".
+        # Ubuntu 24.04 also restricts unprivileged user namespaces through AppArmor,
+        # which bubblewrap needs; that the sysctl is required is likely, not shown.
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq --no-install-recommends socat bubblewrap
+          sudo sysctl -w kernel.apparmor_restrict_unprivileged_userns=0
 
       - name: Write the reading
         if: steps.guard.outputs.skip != 'true'
