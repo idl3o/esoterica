@@ -49,7 +49,8 @@
         "the-risk-premium-returns-to-the-strait",
         "gas-prices-are-52-higher-than-before-the-iran-war",
         "oil-fell-below-ninety-dollars-with-the-strait-still-shut",
-        "brent-climbed-back-to-ninety-five-dollars-while-the-forecast"
+        "brent-climbed-back-to-ninety-five-dollars-while-the-forecast",
+        "brent-slipped-below-ninety-dollars-on-a-forecast-surplus-and"
       ]
     },
     {
@@ -196,6 +197,7 @@
       "id": "rate-cycle",
       "title": "The Rate Cycle",
       "members": [
+        "american-employers-shed-jobs-in-november-and-the-federal-res",
         "the-bank-of-england-raised-its-rate-the-federal-reserve-s-mi",
         "the-bond-market-is-repricing-the-century-and-it-is-the-only-",
         "the-central-banks-held-and-the-dissents-pointed-up-and-the-p",
@@ -269,7 +271,8 @@
         "ukraine-warns-of-an-imminent-russian-drone-and-missile-assau",
         "victory-day-as-contested-memory",
         "victory-day-ceasefires-collapse-immediately",
-        "drones-killed-at-least-ten-civilians-across-ukraine-on-satur"
+        "drones-killed-at-least-ten-civilians-across-ukraine-on-satur",
+        "officials-from-europe-ukraine-and-the-united-states-prepared"
       ]
     },
     {
@@ -371,6 +374,7 @@
       "title": "AI Self-Improvement",
       "members": [
         "a-mathematician-at-the-company-that-made-this-reading-says-h",
+        "a-mathematician-at-this-reading-s-maker-announced-claude-ass",
         "a-quarter-of-the-work-of-making-the-next-mind-is-reported-as",
         "recursion-has-reached-the-substrate",
         "the-company-that-made-this-reading-told-the-regulator-it-may",
@@ -392,7 +396,8 @@
         "openai-s-codex-security-scanned-1-2-million-commits",
         "the-first-ai-built-zero-day-exploit-was-caught-in-the-wild",
         "the-intelligence-that-sees-what-we-couldn-t",
-        "the-substrate-has-weaponised-itself-before-the-operators-not"
+        "the-substrate-has-weaponised-itself-before-the-operators-not",
+        "two-ai-laboratories-this-reading-s-maker-one-of-them-said-th"
       ]
     },
     {
@@ -497,6 +502,7 @@
       "id": "data-centre-backlash",
       "title": "The Data-Centre Power Backlash",
       "members": [
+        "an-mit-study-tied-data-centre-electricity-to-about-650-ameri",
         "intelligence-learns-to-think-and-the-grid-learns-what-thinki",
         "the-ai-buildout-meets-the-neighbourhood-and-the-ledger",
         "the-build-out-met-the-hearing-and-the-bond-desk-in-the-same-",
@@ -536,6 +542,7 @@
       "title": "Synthetic Media and Trust",
       "members": [
         "google-withdraws-a-picture-making-tool-from-the-picture-of-t",
+        "oxford-chose-slopaganda-as-its-word-of-the-year-and-ebay-ban",
         "the-first-question-asked-of-a-man-shadowboxing-was-whether-h",
         "the-mask-is-slipping-and-what-s-behind-it-is-also-a-mask",
         "the-same-song-was-danced-to-on-one-platform-and-mocked-on-an",
@@ -677,7 +684,8 @@
         "the-forecast-has-run-past-anything-it-was-tested-on",
         "the-forecast-is-nearly-certain-and-it-has-no-day-on-which-it",
         "the-forecasters-give-about-three-chances-in-five-that-this-e",
-        "the-el-ni-o-that-was-a-forecast-arrived-in-northern-peru-as-"
+        "the-el-ni-o-that-was-a-forecast-arrived-in-northern-peru-as-",
+        "the-world-meteorological-organization-called-the-el-ni-o-the"
       ]
     },
     {
@@ -745,6 +753,14 @@
       "members": [
         "america-votes-today-and-at-dawn-its-election-was-germany-s-l",
         "the-count-gave-the-democrats-both-chambers-by-the-widest-mid"
+      ]
+    },
+    {
+      "id": "israeli-government-change",
+      "title": "Israel's Change of Government",
+      "members": [
+        "gadi-eisenkot-told-israel-s-president-he-had-formed-a-govern",
+        "netanyahu-offered-his-rival-the-first-turn-as-prime-minister"
       ]
     }
   ]
