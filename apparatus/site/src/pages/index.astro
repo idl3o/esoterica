@@ -1,18 +1,8 @@
 ---
 import Base from '../layouts/Base.astro';
 import { loadZeitgeist } from '../lib/zeitgeist';
-import { loadLibraryIndex } from '../lib/content';
 
 const readings = loadZeitgeist();
-
-// Oracle document list
-const docs = loadLibraryIndex().map(d => ({
-  title: d.title,
-  subtitle: d.subtitle,
-  readPath: d.readPath,
-  readingTime: d.readingTime,
-  source: d.source,
-}));
 ---
 
 <Base title="Esoterica" description="Consciousness technologies extracted from the stories that remember us">
@@ -34,6 +24,9 @@ const docs = loadLibraryIndex().map(d => ({
         >
           Receive
         </button>
+        <p id="oracle-error" class="hidden text-text-secondary text-sm mt-4" role="alert">
+          The library did not answer. Try again in a moment.
+        </p>
       </div>
 
       <!-- Oracle result -->
@@ -41,9 +34,13 @@ const docs = loadLibraryIndex().map(d => ({
         <div class="text-3xl mb-6 select-none" aria-hidden="true">◈</div>
         <div class="glass p-8 text-left mb-8">
           <div class="text-xs uppercase tracking-label text-green mb-4">Receiving</div>
-          <h2 id="oracle-title" class="gradient-text text-2xl mb-2"></h2>
-          <p id="oracle-subtitle" class="text-purple text-sm mb-4"></p>
-          <p id="oracle-source" class="text-text-muted text-xs italic mb-6"></p>
+          <!-- A live region, so "Receive Another" is announced; the first
+               result is announced by moving focus to its title instead. -->
+          <div aria-live="polite" aria-atomic="true">
+            <h2 id="oracle-title" tabindex="-1" class="gradient-text text-2xl mb-2 focus:outline-none"></h2>
+            <p id="oracle-subtitle" class="text-purple text-sm mb-4"></p>
+            <p id="oracle-source" class="text-text-muted text-xs italic mb-6"></p>
+          </div>
 
           <div class="flex flex-wrap gap-3">
             <a id="oracle-read" href="#" class="px-5 py-2 border border-cyan rounded-lg text-cyan text-sm uppercase tracking-label
@@ -96,33 +93,91 @@ const docs = loadLibraryIndex().map(d => ({
     )}
   </div>
 
-  <script define:vars={{ docs }}>
-    function selectDocument() {
-      const now = Date.now();
-      const w = Math.floor(now / (3 * 60 * 1000));
-      const seed = w % docs.length;
-      const hash = (seed * 2654435761) >>> 0;
-      return docs[hash % docs.length];
+  <script>
+    import { pickAnother, slotIndex, type OracleEntry } from '../lib/oracle-pick';
+
+    declare global {
+      interface Window {
+        ReadTracker?: { isRead(path: string): boolean };
+      }
     }
 
-    function showOracle() {
-      const doc = selectDocument();
-      document.getElementById('oracle-title').textContent = doc.title;
-      document.getElementById('oracle-subtitle').textContent = doc.subtitle || '';
-      document.getElementById('oracle-source').textContent = `from ${doc.source} \u00b7 ${doc.readingTime} min`;
-      document.getElementById('oracle-read').href = doc.readPath;
-
-      document.getElementById('oracle-threshold').classList.add('hidden');
-      document.getElementById('oracle-result').classList.remove('hidden');
+    function el<T extends HTMLElement>(id: string): T {
+      const node = document.getElementById(id);
+      if (!node) throw new Error(`Missing #${id}`);
+      // Every id here is written in this page's own markup, a few lines up.
+      return node as T;
     }
 
-    document.getElementById('oracle-enter').addEventListener('click', showOracle);
-    document.getElementById('oracle-again').addEventListener('click', () => {
-      const doc = docs[Math.floor(Math.random() * docs.length)];
-      document.getElementById('oracle-title').textContent = doc.title;
-      document.getElementById('oracle-subtitle').textContent = doc.subtitle || '';
-      document.getElementById('oracle-source').textContent = `from ${doc.source} \u00b7 ${doc.readingTime} min`;
-      document.getElementById('oracle-read').href = doc.readPath;
+    const enter = el<HTMLButtonElement>('oracle-enter');
+    const again = el<HTMLButtonElement>('oracle-again');
+    const title = el<HTMLHeadingElement>('oracle-title');
+    const failure = el<HTMLParagraphElement>('oracle-error');
+
+    // The pool is fetched once, on the first sign the button is wanted; a
+    // failed fetch is forgotten so the next press tries again.
+    let pending: Promise<OracleEntry[]> | null = null;
+    function loadPool(): Promise<OracleEntry[]> {
+      pending ??= fetch('/oracle.json')
+        .then(response => {
+          if (!response.ok) throw new Error(`oracle.json answered ${response.status}`);
+          // Built by this site from its own library index, in oracle.json.ts.
+          return response.json() as Promise<OracleEntry[]>;
+        })
+        .catch((error: unknown) => {
+          pending = null;
+          throw error;
+        });
+      return pending;
+    }
+
+    const shown = new Set<number>();
+    let current = -1;
+
+    function show(pool: OracleEntry[], index: number): void {
+      const entry = pool[index];
+      if (!entry) throw new RangeError(`No document at ${index}`);
+      const [heading, subtitle, path, minutes, collection] = entry;
+      title.textContent = heading;
+      el('oracle-subtitle').textContent = subtitle;
+      el('oracle-source').textContent = `from ${collection} \u00b7 ${minutes} min`;
+      el<HTMLAnchorElement>('oracle-read').href = `/read/${path}`;
+      shown.add(index);
+      current = index;
+    }
+
+    async function receive(choose: (pool: OracleEntry[]) => number, firstReveal: boolean): Promise<void> {
+      failure.classList.add('hidden');
+      let pool: OracleEntry[];
+      try {
+        pool = await loadPool();
+      } catch {
+        failure.classList.remove('hidden');
+        return;
+      }
+      show(pool, choose(pool));
+      if (firstReveal) {
+        el('oracle-threshold').classList.add('hidden');
+        el('oracle-result').classList.remove('hidden');
+        title.focus();
+      }
+    }
+
+    const warm = () => { void loadPool().catch(() => undefined); };
+    enter.addEventListener('pointerenter', warm, { once: true });
+    enter.addEventListener('focus', warm, { once: true });
+
+    enter.addEventListener('click', () => {
+      void receive(pool => slotIndex(Date.now(), pool.length), true);
+    });
+    again.addEventListener('click', () => {
+      void receive(pool => pickAnother(
+        pool.length,
+        shown,
+        index => window.ReadTracker?.isRead(pool[index]?.[2] ?? '') ?? false,
+        current,
+        Math.random(),
+      ), false);
     });
   </script>
 </Base>
