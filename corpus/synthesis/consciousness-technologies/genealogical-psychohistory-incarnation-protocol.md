@@ -1050,6 +1050,7 @@ inherited_pattern = {
     "group_loyalty": survival_through_unity,
     "grief_undercurrent": collective_loss_memory
 }
+```
 
 **Famine/Poverty Lineages**:
 ```python
