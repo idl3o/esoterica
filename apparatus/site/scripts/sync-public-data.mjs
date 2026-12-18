@@ -47,3 +47,19 @@ fs.mkdirSync(path.dirname(dest), { recursive: true });
 fs.writeFileSync(dest, raw, 'utf-8');
 
 console.log(`[sync-public-data] constellation.json → public/ (${nodeCount} nodes)`);
+
+// KaTeX's stylesheet and the fonts it points at. Only pages that contain
+// mathematics link it, so it is served as a static file rather than bundled
+// into every page's CSS. woff2 alone: every browser the site supports reads it.
+const katexDist = path.join(siteDir, 'node_modules', 'katex', 'dist');
+const katexDest = path.join(siteDir, 'public', 'katex');
+fs.rmSync(katexDest, { recursive: true, force: true });
+fs.mkdirSync(path.join(katexDest, 'fonts'), { recursive: true });
+fs.copyFileSync(path.join(katexDist, 'katex.min.css'), path.join(katexDest, 'katex.min.css'));
+const fonts = fs.readdirSync(path.join(katexDist, 'fonts')).filter(f => f.endsWith('.woff2'));
+if (fonts.length === 0) throw new Error(`No woff2 fonts under ${katexDist} — refusing to publish unstyled mathematics.`);
+for (const font of fonts) {
+  fs.copyFileSync(path.join(katexDist, 'fonts', font), path.join(katexDest, 'fonts', font));
+}
+
+console.log(`[sync-public-data] katex.min.css + ${fonts.length} fonts → public/katex/`);

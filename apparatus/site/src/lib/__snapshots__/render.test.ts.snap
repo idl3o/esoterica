@@ -1,0 +1,15 @@
+// Vitest Snapshot v1, https://vitest.dev/guide/snapshot.html
+
+exports[`the corpus > finds mathematics only where the corpus has mathematics 1`] = `
+[
+  "film-slate/v2/H7-the-bekenstein-bound-and-the-arrow/dossier.md",
+  "film-slate/wave-4/76-the-maximal-fold.md",
+  "film-slate/wave-4/78-the-arrow-on-the-surface.md",
+  "synthesis/architectures/holarchy.md",
+  "synthesis/cosmology/the-arrow-on-the-surface.md",
+  "synthesis/information-geometry-the-mathematics.md",
+  "synthesis/topos-as-above-so-below.md",
+  "synthesis/topos-theory-the-mathematics.md",
+  "traditions/the-maximal-fold.md",
+]
+`;

@@ -4,6 +4,7 @@
 
 import fs from 'node:fs';
 import path from 'node:path';
+import { parseFrontmatter } from './frontmatter';
 import { CORPUS_ROOT } from './paths';
 
 export const SITE_URL = 'https://esoterica.vercel.app';
@@ -53,22 +54,17 @@ export function getAttribution(contentPath: string): Attribution | null {
 
   try {
     const raw = fs.readFileSync(path.join(CORPUS_ROOT, contentPath), 'utf-8');
-    const fm = /^---\r?\n([\s\S]*?)\r?\n---/.exec(raw);
-    if (fm) {
-      const field = (name: string) =>
-        new RegExp(`^${name}:\\s*"?(.*?)"?\\s*$`, 'm').exec(fm[1])?.[1]?.trim() || undefined;
-      const url = field('url');
-      // A transcript declares both what it came from and where it lives.
-      if (url && field('source') === 'youtube') {
-        result = {
-          url,
-          title: field('title') || 'the original recording',
-          channel: field('channel'),
-          uploadDate: field('upload_date'),
-        };
-      }
+    const fm = parseFrontmatter(raw);
+    // A transcript declares both what it came from and where it lives.
+    if (fm.kind === 'parsed' && fm.data.url && fm.data.source === 'youtube') {
+      result = {
+        url: fm.data.url,
+        title: fm.data.title || 'the original recording',
+        channel: fm.data.channel,
+        uploadDate: fm.data.upload_date ?? undefined,
+      };
     }
-  } catch { /* unreadable, or no frontmatter: the library's own */ }
+  } catch { /* unreadable: treated as the library's own */ }
 
   _attributions.set(contentPath, result);
   return result;

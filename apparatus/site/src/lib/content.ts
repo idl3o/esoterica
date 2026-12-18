@@ -8,6 +8,7 @@ import path from 'node:path';
 import { CORPUS_ROOT } from './paths';
 import { loadConstellation } from './constellation';
 import { buildDocumentNodeLinks, type DocumentMeta, type DocumentNodeLinks } from './document-links';
+import { splitFrontmatter } from './frontmatter';
 
 // --- Types ---
 
@@ -184,7 +185,8 @@ function parseDocument(filePath: string, content: string): ContentDocument {
     }
   }
 
-  const wordCount = content.split(/\s+/).length;
+  // The frontmatter is the keepers' metadata, not part of the reading.
+  const wordCount = splitFrontmatter(content).body.split(/\s+/).filter(Boolean).length;
   const excerpt = quotes[0] || excerptCandidates[0]?.substring(0, 297) || '';
   const tags = extractTags(content, category);
 
@@ -256,7 +258,7 @@ export function loadLibraryIndex(): LibraryDocument[] {
             const title = (lines.find(l => l.startsWith('# ')) || '').replace(/^#\s*/, '') || entry.name.replace('.md', '');
             const subtitleLine = lines.find(l => l.startsWith('## '));
             const subtitle = subtitleLine ? subtitleLine.replace(/^##\s*/, '') : '';
-            const wordCount = content.split(/\s+/).length;
+            const wordCount = splitFrontmatter(content).body.split(/\s+/).filter(Boolean).length;
             const parts = relativePath.split(/[/\\]/);
             const category = parts.length > 2 ? parts[1] : '';
 

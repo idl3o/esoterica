@@ -2,11 +2,11 @@
 import Base from '../../layouts/Base.astro';
 import ThreadSidebar from '../../components/ThreadSidebar.astro';
 import { loadBridges, readBridgeContent } from '../../lib/bridges';
-import { loadDocumentLinks, rewriteDocLinks } from '../../lib/content';
+import { loadDocumentLinks } from '../../lib/content';
 import { getNode } from '../../lib/constellation';
 import { getDomainForType } from '../../lib/domains';
-import { marked } from 'marked';
-import { expandWikiLinks } from '../../lib/wikilinks';
+import { renderDocument } from '../../lib/render';
+import DocumentMeta from '../../components/DocumentMeta.astro';
 
 export function getStaticPaths() {
   const bridges = loadBridges();
@@ -18,9 +18,8 @@ export function getStaticPaths() {
 
 const { bridge } = Astro.props;
 const markdown = readBridgeContent(bridge.slug);
-const html = markdown
-  ? rewriteDocLinks(marked.parse(expandWikiLinks(markdown)) as string, `fiction-bridges/${bridge.slug}.md`)
-  : '';
+const doc = markdown ? renderDocument(markdown, `fiction-bridges/${bridge.slug}.md`) : null;
+const html = doc ? doc.html : '';
 
 // Get constellation links for this bridge
 const links = loadDocumentLinks();
@@ -48,6 +47,7 @@ const enrichNode = (nodeId: string) => {
 ---
 
 <Base title={bridge.title} description={bridge.subtitle || `A fiction bridge: ${bridge.franchise}`}>
+  {doc?.hasMath && <link slot="head" rel="stylesheet" href="/katex/katex.min.css" />}
   <div class="max-w-7xl mx-auto px-4 md:px-6 py-8 md:py-12">
     <!-- Breadcrumb -->
     <div class="mb-8">
@@ -65,6 +65,7 @@ const enrichNode = (nodeId: string) => {
             {bridge.readingTime} min · {bridge.wordCount.toLocaleString()} words
           </div>
         </div>
+        {doc?.panel && <DocumentMeta panel={doc.panel} />}
         <div class="prose" set:html={html} />
       </article>
 

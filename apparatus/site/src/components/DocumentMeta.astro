@@ -1,0 +1,48 @@
+---
+/**
+ * A document's frontmatter, shown as metadata rather than as text.
+ *
+ * Facts and tags are visible. Provenance and the notes written for future
+ * editors sit behind a native disclosure: they belong to the record, and a
+ * reader who wants them can open it, but they are not the document.
+ */
+import type { MetaPanel } from '../lib/frontmatter';
+import { renderNote } from '../lib/render';
+
+interface Props {
+  panel: MetaPanel;
+}
+
+const { panel } = Astro.props;
+---
+
+<aside class="doc-meta glass p-4 mb-6 text-sm" aria-label="About this document">
+  {panel.facts.length > 0 && (
+    <dl class="doc-meta-facts">
+      {panel.facts.map(f => (
+        <div>
+          <dt>{f.label}</dt>
+          <dd set:html={renderNote(f.value)} />
+        </div>
+      ))}
+    </dl>
+  )}
+  {panel.tags.length > 0 && (
+    <ul class="doc-meta-tags" aria-label="Tags">
+      {panel.tags.map(tag => <li>{tag}</li>)}
+    </ul>
+  )}
+  {panel.notes.length > 0 && (
+    <details>
+      <summary>Provenance and editorial notes</summary>
+      <dl class="doc-meta-notes">
+        {panel.notes.map(n => (
+          <div>
+            <dt>{n.label}</dt>
+            <dd set:html={renderNote(n.value)} />
+          </div>
+        ))}
+      </dl>
+    </details>
+  )}
+</aside>

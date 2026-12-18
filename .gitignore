@@ -75,6 +75,8 @@ apparatus/cli/output/
 
 # Generated from constellation/constellation.json by apparatus/site/scripts/sync-public-data.mjs
 apparatus/site/public/constellation.json
+# Copied from node_modules/katex by the same script
+apparatus/site/public/katex/
 
 # Source audio — superseded by the transcripts; originals kept locally, out of git
 corpus/audio-transcripts/raw/

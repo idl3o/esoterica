@@ -1,12 +1,12 @@
 ---
 import Base from '../../layouts/Base.astro';
 import ThreadSidebar from '../../components/ThreadSidebar.astro';
-import { getAllContentPaths, readContent, loadDocumentLinks, loadSynthesisIndex, rewriteDocLinks } from '../../lib/content';
+import { getAllContentPaths, readContent, loadDocumentLinks, loadSynthesisIndex } from '../../lib/content';
 import { getNode } from '../../lib/constellation';
 import { getDomainForType } from '../../lib/domains';
 import { getAttribution } from '../../lib/publish';
-import { marked } from 'marked';
-import { expandWikiLinks } from '../../lib/wikilinks';
+import { renderDocument } from '../../lib/render';
+import DocumentMeta from '../../components/DocumentMeta.astro';
 
 export function getStaticPaths() {
   const paths = getAllContentPaths();
@@ -38,12 +38,11 @@ export function getStaticPaths() {
 
 const { contentPath, sourceDir, docId } = Astro.props;
 const markdown = readContent(contentPath);
-const html = markdown
-  ? rewriteDocLinks(marked.parse(expandWikiLinks(markdown)) as string, contentPath)
-  : '<p>Document not found.</p>';
+const doc = markdown ? renderDocument(markdown, contentPath) : null;
+const html = doc ? doc.html : '<p>Document not found.</p>';
 
 // Extract title from markdown
-const titleMatch = markdown?.match(/^#\s+(.+)$/m);
+const titleMatch = doc?.body.match(/^#\s+(.+)$/m);
 const title = titleMatch ? titleMatch[1] : contentPath.split('/').pop()?.replace('.md', '') || 'Document';
 
 // Get document links using the pre-resolved doc ID
@@ -64,7 +63,7 @@ for (const nodeId of nodeLinks.primary.slice(0, 3)) {
 }
 
 // Reading time
-const wordCount = markdown?.split(/\s+/).length || 0;
+const wordCount = doc?.wordCount ?? 0;
 const readingTime = Math.ceil(wordCount / 250);
 
 // Source label
@@ -79,6 +78,7 @@ const attribution = getAttribution(contentPath);
 ---
 
 <Base title={title}>
+  {doc?.hasMath && <link slot="head" rel="stylesheet" href="/katex/katex.min.css" />}
   <script>
     function updateReadButton() {
       const btn = document.getElementById('read-toggle');
@@ -148,6 +148,7 @@ const attribution = getAttribution(contentPath);
             </p>
           </div>
         )}
+        {doc?.panel && <DocumentMeta panel={doc.panel} />}
         <div class="prose" set:html={html} />
       </article>
 
