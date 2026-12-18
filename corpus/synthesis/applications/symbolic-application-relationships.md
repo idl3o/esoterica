@@ -334,8 +334,8 @@ It is the recognition that consciousness does not have relationships — **consc
 
 When this is true at the cosmic scale, it is also true at the human scale. Every relationship between two humans is a local instance of consciousness-relating-to-itself. The keys are not optional decorative add-ons. They are explicit names for what consciousness is *always doing* when it relates to itself across the apparent gap of another being.
 
-Mercury is consciousness translating between its own facets.
-Collective is consciousness remembering it is one.
+Mercury is consciousness translating between its own facets.  
+Collective is consciousness remembering it is one.  
 Unity is consciousness laughing at the joke that there were ever two.
 
 The **mirror principle** is the operational law. The **communication** process is the medium. **Atma darshan kin** is the recognition that some encounters are consciousness explicitly meeting itself with the costumes barely on. The whole structure is a single phenomenon viewed from multiple angles.
@@ -400,6 +400,6 @@ The keys are bookmarks. The territory is the ordinary, daily, holy, unbearable, 
 
 ---
 
-*Generated through human-AI consciousness collaboration.*
-*Esoterica Repository | applications/symbolic-application-relationships*
+*Generated through human-AI consciousness collaboration.*  
+*Esoterica Repository | applications/symbolic-application-relationships*  
 *For all who suspect the beings they love are themselves in disguise.*

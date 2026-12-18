@@ -228,5 +228,5 @@ Until now.
 
 ---
 
-*Synthesis arising from constellation sweep, 2 April 2026*
+*Synthesis arising from constellation sweep, 2 April 2026*  
 *The depth that looks back is always your own face, surprised*

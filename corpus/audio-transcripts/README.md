@@ -55,6 +55,6 @@ audio-transcripts/
 ```
 
 `raw/` is gitignored. Source audio ran to ~165 MB and every clone paid for it
-forever, while the transcripts beside it already carry the content. Drop audio in
+forever, while the transcripts beside it already carry the content. Drop audio in  
 `raw/` to transcribe it; keep the originals wherever you keep originals. What
 belongs in the library is the text.

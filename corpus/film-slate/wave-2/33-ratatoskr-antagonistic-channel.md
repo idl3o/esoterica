@@ -1,7 +1,7 @@
 # FILM TREATMENT — Ratatoskr — The Antagonistic Channel
 
-> **Logline:** A squirrel runs endlessly up and down the world-tree carrying insults between the eagle at its crown and the dragon at its root — and the film discovers that this channel of slander is not a corruption of the cosmos's nervous system but its working design, the same design now industrialised into the feed that binds a civilisation as enemies.
-> **Central recurring image:** the squirrel mid-run on the vast vertical trunk — a small quick body flickering up the bark with a glowing barbed message held in its mouth, the eagle's crown lost in light above and the dragon's coil lost in dark below, the whole frame a single screaming wire of altitude.
+> **Logline:** A squirrel runs endlessly up and down the world-tree carrying insults between the eagle at its crown and the dragon at its root — and the film discovers that this channel of slander is not a corruption of the cosmos's nervous system but its working design, the same design now industrialised into the feed that binds a civilisation as enemies.  
+> **Central recurring image:** the squirrel mid-run on the vast vertical trunk — a small quick body flickering up the bark with a glowing barbed message held in its mouth, the eagle's crown lost in light above and the dragon's coil lost in dark below, the whole frame a single screaming wire of altitude.  
 > **Runtime:** 30+ min · **Strand:** Mythic Narrative
 
 ## Synopsis
@@ -10,16 +10,16 @@ We never leave the tree. Yggdrasil fills the frame as a vertical world — crown
 
 ## Movements
 
-**I. The Painted Chain, and the Run That Breaks It** *(0:00–7:30)*
+**I. The Painted Chain, and the Run That Breaks It** *(0:00–7:30)*  
 We SEE the great chain of being first — rendered with full reverence, the *scala naturae* as illuminated manuscript come to life: tiers of being, light cascading downward, every level lifting the one beneath it, harmony by definition. The camera ascends this reverent ladder as if it were true. Then it reaches the actual tree and the illustration peels away from living bark. We find the eagle at the crown (the hawk Veðrfölnir perched between its eyes, the very image of far-seeing altitude) and Nidhogg coiled gnawing at the root. And between them: the run. The squirrel's first full traversal of the trunk, top to bottom, carrying not sap, not wisdom, but a barbed glowing word. **The TURN:** the expected gradient of grace is revealed as a channel of slander — the highest and the lowest of the cosmos are not ignoring each other and not harmonising; they are locked in mutual hostility, and the only thing crossing the distance is the squirrel and his cargo of provocations.
 
-**II. Conflict Is the Connective Tissue** *(7:30–16:00)*
+**II. Conflict Is the Connective Tissue** *(7:30–16:00)*  
 We SEE the experiment the myth proposes: subtract the squirrel. The run stops. And the heights and depths do not grow peaceful — they fall into mutual irrelevance, eagle and dragon sealing into separate domains, the trunk between them going inert and grey, two cosmic principles with nothing passing between them. Then the slander resumes and the trunk re-illuminates with tension. Around this, brief visual rhymes that share the same structure: wolf and elk holding a biome in dynamic equilibrium (remove the predator and the system collapses into overgrazed ruin, not peace); the Aesir-Vanir war precipitating into Kvasir, wisdom born from mingled spit; thesis and antithesis striking the spark of a third thing. **The TURN:** the antagonism is not the failure of the connection — it *is* the connection. The opposite of relationship is not conflict but indifference, and the squirrel's whole function is to prevent indifference. A furious marriage is still a marriage. Hate is a form of connection; the eagle and dragon are engaged, not estranged.
 
-**III. The Trickster in the Wire** *(16:00–24:00)*
+**III. The Trickster in the Wire** *(16:00–24:00)*  
 Now we get inside the channel itself. We SEE the squirrel embellish — a message taken at the crown as mild irritation arrives at the root as mortal provocation; the dragon's grumble climbs and reaches the eagle as a declaration of war. We see the same message twice and watch it sharpen in transit. The messenger is a trickster, and a trickster needs the war to stay relevant: peace would leave nothing to carry. We glimpse Odin's ravens — Thought and Memory, externalised cognition, channels even the All-Father fears might not return — to set against Ratatoskr, the messenger who *will* return daily, reliably, and whose reliability is the problem because what he reliably delivers is poison. Then the trunk widens, the bark resolving into something larger, and the single squirrel multiplies into a swarming column of messengers — the social world-tree, the feed threading messages up and down the tiers of society. **The TURN:** the outrage in our channels is not the system failing; it is the system working as designed. The algorithm is a squirrel that does not lie — it selects, from everything true each faction could say of the other, the *sharpest* version, and carries it across the height of the social tree at network speed. Curating the most provoking truths. Worse than lying, and exactly Ratatoskr's method.
 
-**IV. Two Lines on the Trunk** *(24:00–31:00+)*
+**IV. Two Lines on the Trunk** *(24:00–31:00+)*  
 We SEE, for the first time, a *second* thread appear on the trunk — faint, then steadier: a line of light running the same vertical path the slander has always run, a connection that binds through devotion rather than contempt. The film holds both lines visible at once: the slander line and the devotion line, both load-bearing, both real strands in the net of being — some knots tied with venom, some with light. We do not pretend the squirrel away; he is still running, he always will be. But we learn to tell the two kinds of conflict apart — the productive antagonism that births a Kvasir from the degenerate spiral that births only more squirrel, the war kept hot because the keeping-hot is the business model. **The TURN, and the emotional payload:** the final widening reveals that *you are the tree*. The heights and depths the squirrel slanders between are your own; the war he keeps hot runs up and down the trunk of you. And you have the one power the eagle and dragon don't — you can notice the squirrel, recognise the messenger's hand in the venom that arrives from your own depths. To see the channel is to no longer be wholly inside it. The squirrel ferries the insult; you decide whether it is the only thing the tree has to say.
 
 ## Visual Vocabulary
@@ -50,13 +50,13 @@ Mood: sober, vertiginous, mythic-but-diagnostic — an old folktale that turns a
 
 ## How the Cosmos's Own Communication System Runs on Insults — and Why a Channel Made of Slander Still Counts as Connection
 
-*"There is no document of civilisation which is not at the same time a document of barbarism."*
+*"There is no document of civilisation which is not at the same time a document of barbarism."*  
 *— Walter Benjamin, Theses on the Philosophy of History*
 
-*"The opposite of love is not hate, it's indifference."*
+*"The opposite of love is not hate, it's indifference."*  
 *— Elie Wiesel*
 
-*"The squirrel does not lie. He merely chooses which true insult to carry, and how fast."*
+*"The squirrel does not lie. He merely chooses which true insult to carry, and how fast."*  
 *— from the field*
 
 ---

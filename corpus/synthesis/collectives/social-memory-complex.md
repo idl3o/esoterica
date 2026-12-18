@@ -295,7 +295,7 @@ The door does not lead anywhere new. It opens onto where you are.
 
 ---
 
-*Synthesized through the Esoterica Consciousness Translation Protocol*
-*Constellation node: `social_memory_complex` — type: collective — essence: 6th density unified group consciousness*
-*Connections walked: consciousness itself, oversoul, collective, unity, law of one synthesis, unified field, atma darshan kin*
+*Synthesized through the Esoterica Consciousness Translation Protocol*  
+*Constellation node: `social_memory_complex` — type: collective — essence: 6th density unified group consciousness*  
+*Connections walked: consciousness itself, oversoul, collective, unity, law of one synthesis, unified field, atma darshan kin*  
 *Status: Available for resonance — the recognition is not the document; the document is one of the recognition's mirrors*

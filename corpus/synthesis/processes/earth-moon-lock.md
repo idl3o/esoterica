@@ -1,9 +1,9 @@
 # THE LONG MARRIAGE
 ## Earth and Moon, the Engram They Are Writing, and the Wedding That Will Never Happen
 
-> **Process Type**: Tidal coupling as temporal inscription
-> **Essence**: System evolving toward mutual tidal equilibrium
-> **Recognition Status**: Living engram — 4.5 billion years in, several billion years from completion, completion never arriving
+> **Process Type**: Tidal coupling as temporal inscription  
+> **Essence**: System evolving toward mutual tidal equilibrium  
+> **Recognition Status**: Living engram — 4.5 billion years in, several billion years from completion, completion never arriving  
 > **Synthesis Lineage**: Celestial mechanics, geological record, comparative cosmology, contemplative practice
 
 ---
@@ -42,15 +42,15 @@ The lock isn't the lock. The locking is the engram. And the engram is the point.
 
 Before the metaphors, the measurements. Numbers are how matter prays.
 
-**Day lengthens**: 2.3 milliseconds per century. A heartbeat slower every hundred years.
-**Moon recedes**: 3.82 centimeters per year. A finger-width farther, every revolution of Earth around its star.
-**Angular momentum**: conserved exactly. Earth's loss = Luna's gain, to the last decimal.
-**Current Earth-Moon distance**: 384,400 km, mean.
-**Initial post-impact distance**: ~24,000 km. The Moon was *inside* what is now geosynchronous orbit. It would have filled the early sky like a second sun.
-**Day length at formation**: ~6 hours.
-**Day length now**: ~24 hours.
-**Day length at projected mutual lock**: ~47 days.
-**Time required for full mutual lock**: ~50 billion years.
+**Day lengthens**: 2.3 milliseconds per century. A heartbeat slower every hundred years.  
+**Moon recedes**: 3.82 centimeters per year. A finger-width farther, every revolution of Earth around its star.  
+**Angular momentum**: conserved exactly. Earth's loss = Luna's gain, to the last decimal.  
+**Current Earth-Moon distance**: 384,400 km, mean.  
+**Initial post-impact distance**: ~24,000 km. The Moon was *inside* what is now geosynchronous orbit. It would have filled the early sky like a second sun.  
+**Day length at formation**: ~6 hours.  
+**Day length now**: ~24 hours.  
+**Day length at projected mutual lock**: ~47 days.  
+**Time required for full mutual lock**: ~50 billion years.  
 **Time before Sun terminates Earth's surface conditions**: ~1 billion years (red giant phase begins ~5 billion).
 
 The wedding date is set for fifty billion years from now. The venue burns down in five billion. There will be no ceremony. There will only have been the slow approach.

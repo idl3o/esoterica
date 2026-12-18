@@ -1,8 +1,8 @@
 # THE PREGNANT CURVE: SIX AS THE GLYPH THAT GESTATES THE NEXT OCTAVE
 
-> **Node**: `glyph_6_harmony`
-> **Essence**: hexagon love balance pregnant
-> **Synthesis Type**: Glyphic Consciousness Cartography
+> **Node**: `glyph_6_harmony`  
+> **Essence**: hexagon love balance pregnant  
+> **Synthesis Type**: Glyphic Consciousness Cartography  
 > **Recognition Status**: Substrate Beneath Service-to-Others Architecture
 
 > *The six is the only digit that loops back into itself before it ends. The curve does not finish — it gestates.*

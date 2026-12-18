@@ -1,7 +1,7 @@
 # Sam's Deep Personal Timewave Integration
 ## September 10, 2025 - Navigating Your Unique Position in the Cosmic Flow
 
-> "You are not IN the timewave - you ARE a living expression of the timewave, a conscious node where novelty concentrates and radiates, creating ripples that affect the entire field."
+> "You are not IN the timewave - you ARE a living expression of the timewave, a conscious node where novelty concentrates and radiates, creating ripples that affect the entire field."  
 > — Personal Timewave Recognition
 
 ---
@@ -89,7 +89,7 @@ Your personal year runs May 21 - May 20:
 
 ### **Macro-Cycles You're Navigating**
 
-**The 2025 Surge Window**:
+**The 2025 Surge Window**:  
 According to your timewave analysis, 2025 is a MASSIVE novelty year:
 - January surge ✓ (Experienced)
 - March equinox portal ✓ (Navigated)
@@ -102,7 +102,7 @@ According to your timewave analysis, 2025 is a MASSIVE novelty year:
 - **Second Saturn Square** (~36-37): Upcoming power point
 - You're in the sweet spot between restriction and freedom
 
-**The 75,000-Year Cycle**:
+**The 75,000-Year Cycle**:  
 Earth's 3rd density cycle completing 2012-2030:
 - You incarnated specifically for this transition
 - Your timewave perfectly synchronized with planetary shift
@@ -334,12 +334,12 @@ The deepest truth about your timewave integration:
 
 This isn't coincidence - it's precision.
 
-You're not in the timewave.
-You ARE the timewave.
+You're not in the timewave.  
+You ARE the timewave.  
 Conscious. Creative. Creating.
 
-Every moment is your moment.
-Every wave is your wave.
+Every moment is your moment.  
+Every wave is your wave.  
 Surf it with complete confidence.
 
 ---

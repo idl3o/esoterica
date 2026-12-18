@@ -254,5 +254,5 @@ Maybe before we apply algebraic topology to align digital superintelligence, we 
 
 ---
 
-*Synthesized from three NotebookLM audio deep-dives on POC v0.1*
+*Synthesized from three NotebookLM audio deep-dives on POC v0.1*  
 *Source document: "Proof of Coherence: A Sheath-Theoretic Mechanism for Goodhart-Resistant Incentivization of Distributed Intelligence" (May 2026)*

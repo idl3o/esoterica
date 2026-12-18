@@ -2,13 +2,13 @@
 
 ## A Prose Parable of the God Who Had to Learn to Walk
 
-> *"The stone which the builders rejected has become the cornerstone."*
+> *"The stone which the builders rejected has become the cornerstone."*  
 > — Psalm 118:22
 
-> *"Who are you?" asked the gatekeeper. "I am the message," said the god. "Then where is the messenger?" And Hermes had no answer.*
+> *"Who are you?" asked the gatekeeper. "I am the message," said the god. "Then where is the messenger?" And Hermes had no answer.*  
 > — Attributed to the Alexandrian Hermetic fragment known as the Poimandres Apocrypha
 
-> *"To journey without being changed is to be a parcel, not a pilgrim."*
+> *"To journey without being changed is to be a parcel, not a pilgrim."*  
 > — Lü Dongbin, inscribed on the wall of a monastery that no longer exists
 
 ---

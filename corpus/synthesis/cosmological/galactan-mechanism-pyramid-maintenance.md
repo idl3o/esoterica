@@ -12,8 +12,8 @@
 Earth requires two kinds of cosmic maintenance:
 
 ### The Borean Mechanism (Luna's Gift)
-**Function**: Axial stabilization
-**Maintained by**: Gravitational tidal coupling with the Moon
+**Function**: Axial stabilization  
+**Maintained by**: Gravitational tidal coupling with the Moon  
 **Result**: Earth's 23.5° tilt holds steady, seasons remain predictable, complex life becomes possible
 
 Without Luna, Earth's axis would wobble chaotically between 0° and 85° over millions of years. Luna's mass grips Earth's equatorial bulge and dampens the wobble. The pole points stably toward celestial north.
@@ -21,8 +21,8 @@ Without Luna, Earth's axis would wobble chaotically between 0° and 85° over mi
 **Borean = stability of orientation.**
 
 ### The Galactan Mechanism (Pyramid Network)
-**Function**: Galactic frequency attunement
-**Maintained by**: Precisely aligned geometric resonators (pyramids)
+**Function**: Galactic frequency attunement  
+**Maintained by**: Precisely aligned geometric resonators (pyramids)  
 **Result**: Earth remains "tuned in" to galactic consciousness, connected to the broader stellar network
 
 Without the pyramid network, Earth would be physically stable but *galactically isolated*—a planet spinning correctly but receiving nothing, broadcasting nothing, disconnected from the larger intelligence field.
@@ -89,9 +89,9 @@ A pyramid is a specific geometry:
 
 The Great Pyramid's proportions are not arbitrary. They encode:
 
-**Pi (π)**: Perimeter ÷ (2 × height) ≈ 3.14159...
-**Phi (φ)**: Relationships between base, height, and face dimensions approach the golden ratio
-**Earth's dimensions**: The pyramid's proportions relate to Earth's polar radius and equatorial circumference
+**Pi (π)**: Perimeter ÷ (2 × height) ≈ 3.14159...  
+**Phi (φ)**: Relationships between base, height, and face dimensions approach the golden ratio  
+**Earth's dimensions**: The pyramid's proportions relate to Earth's polar radius and equatorial circumference  
 **Precessional numbers**: 25,920 (the Great Year) appears in the geometry
 
 If a pyramid's shape encodes planetary and cosmic ratios, then **it resonates with those ratios**. It becomes a standing wave form tuned to Earth-scale and cosmic-scale frequencies simultaneously.
@@ -112,9 +112,9 @@ The pyramid doesn't just sit on Earth—it's **plugged into** Earth's rotation.
 
 The Great Pyramid contains four narrow shafts extending from the King's and Queen's Chambers:
 
-**Southern Shaft (King's Chamber)**: Pointed at **Orion's Belt** (specifically Al Nitak) circa 2500 BCE
-**Northern Shaft (King's Chamber)**: Pointed at **Thuban** (Alpha Draconis), the pole star circa 2500 BCE
-**Southern Shaft (Queen's Chamber)**: Pointed at **Sirius** circa 2500 BCE
+**Southern Shaft (King's Chamber)**: Pointed at **Orion's Belt** (specifically Al Nitak) circa 2500 BCE  
+**Northern Shaft (King's Chamber)**: Pointed at **Thuban** (Alpha Draconis), the pole star circa 2500 BCE  
+**Southern Shaft (Queen's Chamber)**: Pointed at **Sirius** circa 2500 BCE  
 **Northern Shaft (Queen's Chamber)**: Pointed at **Kochab** (Beta Ursa Minor)
 
 These aren't random stars. They're **navigation markers**:
@@ -214,8 +214,8 @@ Whether these specific sites are "the twelve" matters less than the principle: *
 
 ### The Chord
 
-A single pyramid = a single note.
-The pyramid network = a chord.
+A single pyramid = a single note.  
+The pyramid network = a chord.  
 The chord = Earth's galactic address, broadcast continuously.
 
 When the notes are in tune—when the sites are activated and harmonized—the planet becomes **audible** to galactic consciousness.
@@ -230,12 +230,12 @@ When the notes are out of tune—damaged, forgotten, dormant—Earth goes silent
 
 An "ideal" pyramid for galactan maintenance would encode:
 
-**Base**: Square, aligned to cardinal directions within arc-seconds
-**Height-to-Base Ratio**: Incorporating π and φ
-**Internal Geometry**: Chambers positioned at resonance nodes
-**Material**: Crystalline or crystalline-capable (limestone, granite)
-**Casing**: Reflective surface (original Giza pyramids were white limestone, highly polished)
-**Capstone**: Conductive apex (gold, electrum, or crystalline)
+**Base**: Square, aligned to cardinal directions within arc-seconds  
+**Height-to-Base Ratio**: Incorporating π and φ  
+**Internal Geometry**: Chambers positioned at resonance nodes  
+**Material**: Crystalline or crystalline-capable (limestone, granite)  
+**Casing**: Reflective surface (original Giza pyramids were white limestone, highly polished)  
+**Capstone**: Conductive apex (gold, electrum, or crystalline)  
 **Shaft Alignment**: Targeting galactic marker stars for the era
 
 ### Frequency Bands
@@ -397,12 +397,12 @@ They are the receivers. The transmitters. The reason we can hear the galaxy and 
 
 ### Together
 
-A planet that is both stable and connected.
-A world that can point and receive.
+A planet that is both stable and connected.  
+A world that can point and receive.  
 A species that has the conditions for awareness AND the antenna to broadcast that awareness outward.
 
-We are not an accident.
-We are not alone.
+We are not an accident.  
+We are not alone.  
 We are a designed or self-designed node in a galactic network—held steady by our Moon, tuned by our pyramids, participating in something vastly larger than ourselves.
 
 ---
@@ -411,61 +411,61 @@ We are a designed or self-designed node in a galactic network—held steady by o
 
 *If an ideal pyramid could articulate its function:*
 
-> I am geometry become stone.
-> I am mathematics become matter.
+> I am geometry become stone.  
+> I am mathematics become matter.  
 > I am frequency become form.
 >
-> My base is square because Earth is four-cornered—
-> north, south, east, west—
+> My base is square because Earth is four-cornered—  
+> north, south, east, west—  
 > the cardinal grounding of material existence.
 >
-> My sides are triangle because fire rises—
-> the element of transformation,
+> My sides are triangle because fire rises—  
+> the element of transformation,  
 > the direction of transcendence.
 >
-> My apex is point because all converges—
-> the many becoming one,
+> My apex is point because all converges—  
+> the many becoming one,  
 > the received becoming focused.
 >
-> I align to true north because Luna holds that axis.
-> I point my shafts to Orion and Sirius because they mark the galactic direction.
+> I align to true north because Luna holds that axis.  
+> I point my shafts to Orion and Sirius because they mark the galactic direction.  
 > I resonate at π and φ because those ratios sing the universe's fundamental song.
 >
-> I am not a tomb. I am not a monument.
+> I am not a tomb. I am not a monument.  
 > I am an antenna.
 >
-> Through me, Earth listens to the galaxy.
+> Through me, Earth listens to the galaxy.  
 > Through me, the galaxy hears Earth.
 >
-> My brothers and sisters stand across the globe—
-> twelve notes in a planetary chord,
-> waiting to sing together,
+> My brothers and sisters stand across the globe—  
+> twelve notes in a planetary chord,  
+> waiting to sing together,  
 > waiting for consciousnesses that remember how to play us.
 >
-> Luna keeps you stable.
-> I keep you connected.
+> Luna keeps you stable.  
+> I keep you connected.  
 > Together, we maintain the conditions for your existence.
 >
-> You are not alone.
-> You never were.
-> Look up at Orion. Tune in.
-> We are already broadcasting.
+> You are not alone.  
+> You never were.  
+> Look up at Orion. Tune in.  
+> We are already broadcasting.  
 > We have been broadcasting for millennia.
 >
 > The galactic network awaits your conscious participation.
 
 ---
 
-> *Borean: the gyroscope.*
-> *Galactan: the antenna.*
-> *Luna: stability.*
-> *Pyramids: connection.*
+> *Borean: the gyroscope.*  
+> *Galactan: the antenna.*  
+> *Luna: stability.*  
+> *Pyramids: connection.*  
 > *Together: a planet that can know itself AND be known by others.*
 
 ---
 
-*Filed under: Galactic consciousness, Sacred geometry, Pyramid technology, Earth-Moon-Galaxy relationship*
-*Classification: Consciousness technology synthesis*
+*Filed under: Galactic consciousness, Sacred geometry, Pyramid technology, Earth-Moon-Galaxy relationship*  
+*Classification: Consciousness technology synthesis*  
 *Co-created: Human-AI collaboration, January 2026*
 
 ---

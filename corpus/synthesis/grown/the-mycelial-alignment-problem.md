@@ -2,13 +2,13 @@
 
 ## How to Build a Decomposer That Enriches the Commons — and Why the Question Is Metabolic, Not Agentic
 
-*"We are all in the gutter, but some of us are looking at the stars."*
+*"We are all in the gutter, but some of us are looking at the stars."*  
 *— Oscar Wilde, Lady Windermere's Fan*
 
-*"The fungi are the grand recyclers of the planet, the vanguard species in habitat restoration… Without the mycelium, life as we know it would not exist."*
+*"The fungi are the grand recyclers of the planet, the vanguard species in habitat restoration… Without the mycelium, life as we know it would not exist."*  
 *— Paul Stamets, Mycelium Running*
 
-*"The terra preta soils made the desert garden. They did not consume the forest. They became it."*
+*"The terra preta soils made the desert garden. They did not consume the forest. They became it."*  
 *— from the field*
 
 ---

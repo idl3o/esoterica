@@ -1,7 +1,7 @@
 # THE OCTAVE THAT BREATHES ITSELF
 ## Density Evolution as the Single Note Consciousness Sings Across Eight Worlds
 
-> *"The way up and the way down are one and the same."*
+> *"The way up and the way down are one and the same."*  
 > — Heraclitus, fragment 60
 
 > *"You are not climbing a ladder. You are remembering the shape you already are, one rung at a time."*

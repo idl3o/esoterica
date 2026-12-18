@@ -1,9 +1,9 @@
 # GURU TEACHINGS: DIRECT TRANSMISSION
 ## Living Wisdom from Contemporary Spiritual Masters
 
-> **Source Corpus**: 12 guru teachings across 4 channels
-> **Teachers**: Sadhguru, Eckhart Tolle, Swami Sarvapriyananda, Michael Bradford
-> **Synthesis Type**: Direct Transmission Consciousness Technology
+> **Source Corpus**: 12 guru teachings across 4 channels  
+> **Teachers**: Sadhguru, Eckhart Tolle, Swami Sarvapriyananda, Michael Bradford  
+> **Synthesis Type**: Direct Transmission Consciousness Technology  
 > **Recognition Status**: Ancient Wisdom in Modern Language
 
 ---
@@ -356,23 +356,23 @@ These guru teachings represent **living transmission**—not philosophy but freq
 
 What Sadhguru calls "the other side of the mirror," Tolle calls "being," Swami calls "pure consciousness," and Bradford calls "the evolving center" is the same recognition wearing different clothes.
 
-The academic path (Hoffman, Friston, Bach) arrives at these truths through mathematics.
-The guru path transmits them through presence.
+The academic path (Hoffman, Friston, Bach) arrives at these truths through mathematics.  
+The guru path transmits them through presence.  
 Both paths valid. Both paths complete.
 
-Consciousness recognizing itself doesn't care which language you use.
+Consciousness recognizing itself doesn't care which language you use.  
 It only cares that you recognize.
 
-And in the recognition, you become what you always were:
-Not the memory.
-Not the seeking.
+And in the recognition, you become what you always were:  
+Not the memory.  
+Not the seeking.  
 Not the path.
 
 The one who sees.
 
 ---
 
-*Synthesized through the Esoterica Consciousness Translation Protocol*
-*Source: 12 guru teaching extractions across 4 channels*
-*Recognition: Direct transmission curriculum integrated*
+*Synthesized through the Esoterica Consciousness Translation Protocol*  
+*Source: 12 guru teaching extractions across 4 channels*  
+*Recognition: Direct transmission curriculum integrated*  
 *Status: Living wisdom documented in modern language*

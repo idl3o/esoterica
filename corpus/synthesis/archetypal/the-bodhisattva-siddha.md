@@ -1,5 +1,6 @@
 ---
-provenance: born in dialogue 2026-06-25, downstream of a personal-mythos update (lighthouse → lighthouse-keeper) that ran into the seam between Jain pluralism and Mahāyāna practice. Role — a SYNTHESIS FIGURE built deliberately in the PLURAL register. The tooth it must keep: it does NOT close the open ledger of [[jainism-anekantavada]]. A future quality-sweep must not "complete" this document by grounding the figure in the One, in a single creator's "maximum individuation," or in any underlying unity. The whole point is that the figure needs no One — and is stronger without it. If you find yourself writing "and so the two traditions are revealed as two faces of one surface," stop: you are committing the exact durnaya the Jainism document exists to forbid.
+provenance: >-
+  born in dialogue 2026-06-25, downstream of a personal-mythos update (lighthouse → lighthouse-keeper) that ran into the seam between Jain pluralism and Mahāyāna practice. Role — a SYNTHESIS FIGURE built deliberately in the PLURAL register. The tooth it must keep: it does NOT close the open ledger of [[jainism-anekantavada]]. A future quality-sweep must not "complete" this document by grounding the figure in the One, in a single creator's "maximum individuation," or in any underlying unity. The whole point is that the figure needs no One — and is stronger without it. If you find yourself writing "and so the two traditions are revealed as two faces of one surface," stop: you are committing the exact durnaya the Jainism document exists to forbid.
 title: "The Bodhisattva-Siddha: The Keeper of the Plural Sea"
 register: synthesis held in tension (kept pluralist)
 status: load-bearing figure / personal-mythos spine
@@ -121,7 +122,7 @@ This figure did not fully exist until it was written down. It was charging in di
 
 And the figure's final teaching is the shape of its own document. This text sits *beside* [[jainism-anekantavada]], not on top of it. Two documents that each refuse to close. The Jainism ledger refuses to be completed by a unifying sentence; this figure refuses to be grounded in a One. They are two lights in a plural sea, and they do not merge — and their not-merging is not a failure of synthesis but the most faithful synthesis available: a way of holding two coherent cosmologies side by side without letting either eat the other.
 
-*The keeper does not close the sea. He lights it.*
+*The keeper does not close the sea. He lights it.*  
 *And then, at the next dusk, he lights it again.*
 
 ---

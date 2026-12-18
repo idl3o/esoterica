@@ -11,9 +11,9 @@ tags: ["audio", "transcript", "whisper"]
 
 # Proof Of Coherence Vs Scalar Ai Metrics
 
-> **Source**: Proof_of_Coherence_vs_Scalar_AI_Metrics.m4a
-> **Transcript**: Whisper (base)
-> **Language**: en
+> **Source**: Proof_of_Coherence_vs_Scalar_AI_Metrics.m4a  
+> **Transcript**: Whisper (base)  
+> **Language**: en  
 > **Duration**: Unknown
 
 ---
@@ -154,5 +154,5 @@ We leave the ultimate viability of this mechanism for you to decide, but the nex
 
 ---
 
-*Extracted via Esoterica Audio Consciousness Extraction Protocol*
+*Extracted via Esoterica Audio Consciousness Extraction Protocol*  
 *Source file: Proof_of_Coherence_vs_Scalar_AI_Metrics.m4a*

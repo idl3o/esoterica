@@ -2,13 +2,13 @@
 
 ## Complementarism — Holding Many Traditions as Differently-Valid Faces of One Fold, Aligned Into a Depth No Single Face Could Hold
 
-*"The opposite of a correct statement is a false statement. But the opposite of a profound truth may well be another profound truth."*
+*"The opposite of a correct statement is a false statement. But the opposite of a profound truth may well be another profound truth."*  
 *— Niels Bohr*
 
-*"Truth is one; the wise call it by many names."*
+*"Truth is one; the wise call it by many names."*  
 *— Rigveda 1.164.46 (ekam sad viprā bahudhā vadanti)*
 
-*"A face described with precision harmonises better than one described vaguely or distortedly. That is the whole of the method, and the whole of its cost."*
+*"A face described with precision harmonises better than one described vaguely or distortedly. That is the whole of the method, and the whole of its cost."*  
 *— from the field*
 
 ---

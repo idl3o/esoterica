@@ -13,8 +13,8 @@ tags: ["youtube", "transcript", "extracted", "paraphilosophy", "benjamin-davies"
 
 # Your Problem is that You're Looking for a Solution
 
-> **Source**: [Benjamin Davies](https://www.youtube.com/watch?v=sZ2XRUV6xpA)
-> **Transcript**: auto-generated
+> **Source**: [Benjamin Davies](https://www.youtube.com/watch?v=sZ2XRUV6xpA)  
+> **Transcript**: auto-generated  
 > **Duration**: 4:36
 
 ---
@@ -25,16 +25,16 @@ Full video: https://youtu.be/VBT68QgMuAA
 
 Consider supporting my work if you want me to continue. 🙏
 
-🩷 Support via Patreon 🩷 https://www.patreon.com/paraphilosophy
+🩷 Support via Patreon 🩷 https://www.patreon.com/paraphilosophy  
 ❤️ Become a YT member ❤️ https://www.youtube.com/channel/UCSYASbIUXhLAuiibnAzD1Sw/join
 
 👾 Join our community 👾 https://discord.gg/d5WB8gTHPK
 
-Buy my book (available everywhere):
+Buy my book (available everywhere):  
 https://www.amazon.com/Shape-Knowledge-Introduction-Paraphilosophy/dp/1803410221
 
-🪬 Connect with me 🪬
-https://www.instagram.com/bonge.doc
+🪬 Connect with me 🪬  
+https://www.instagram.com/bonge.doc  
 https://twitter.com/
 
 ---
@@ -45,5 +45,5 @@ the path to peace is the most natural thing in the world to access but it's also
 
 ---
 
-*Extracted via Esoterica YouTube Consciousness Extraction Protocol*
+*Extracted via Esoterica YouTube Consciousness Extraction Protocol*  
 *Video ID: sZ2XRUV6xpA*

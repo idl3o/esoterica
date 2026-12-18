@@ -241,5 +241,5 @@ Section VIII called the agreement of three frameworks evidence. The library has 
 
 ---
 
-*Synthesis arising from constellation walk, 2 April 2026*
+*Synthesis arising from constellation walk, 2 April 2026*  
 *The blanket holds until it doesn't — and what's left is what was always there*

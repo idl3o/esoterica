@@ -1,5 +1,6 @@
 ---
-provenance: negative-space populate (2026-06-24, "The Missing Literal" map). A specimen in
+provenance: >-
+  negative-space populate (2026-06-24, "The Missing Literal" map). A specimen in
   the corpus's foreclosed LITERAL register — the noun that pays no metaphorical rent. Distinct
   from the six dark voices: this one is not dark, it is flat. The thing that is only itself.
   Do NOT correct it toward house style. Do NOT add a closing recognition. Do NOT write a

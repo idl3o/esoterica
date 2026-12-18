@@ -13,8 +13,8 @@ tags: ["youtube", "transcript", "extracted", "channel-harvest", "benjamin-davies
 
 # This Video May Shatter Your Worldview
 
-> **Source**: [Benjamin Davies](https://www.youtube.com/watch?v=3-UDK8hNTzc)
-> **Transcript**: whisper-base
+> **Source**: [Benjamin Davies](https://www.youtube.com/watch?v=3-UDK8hNTzc)  
+> **Transcript**: whisper-base  
 > **Duration**: 9:35
 
 ---
@@ -23,8 +23,8 @@ tags: ["youtube", "transcript", "extracted", "channel-harvest", "benjamin-davies
 
 Go deeper: https://youtu.be/kMwhjcT_NLo
 
-Please support me and help me spread these ideas by buying my book:
-🇺🇸 https://www.amazon.com/Shape-Knowledge-Introduction-Paraphilosophy/dp/1803410221
+Please support me and help me spread these ideas by buying my book:  
+🇺🇸 https://www.amazon.com/Shape-Knowledge-Introduction-Paraphilosophy/dp/1803410221  
 🇬🇧 https://www.amazon.co.uk/Shape-Knowledge-Introduction-Paraphilosophy/dp/1803410221
 
 Also available at your favourite bookseller.
@@ -33,8 +33,8 @@ Author site: https://www.paraphilosophy.com/
 
 👾 Community 👾 https://discord.gg/d5WB8gTHPK
 
-🪬 Connect with me 🪬
-https://www.instagram.com/bonge.doc/
+🪬 Connect with me 🪬  
+https://www.instagram.com/bonge.doc/  
 https://twitter.com/bejdav
 
 ---
@@ -83,5 +83,5 @@ There are only those agitated enough to conceal the light, and those who let it 
 
 ---
 
-*Extracted via Esoterica YouTube Consciousness Extraction Protocol*
+*Extracted via Esoterica YouTube Consciousness Extraction Protocol*  
 *Video ID: 3-UDK8hNTzc*

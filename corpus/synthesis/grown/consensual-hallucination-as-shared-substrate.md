@@ -2,13 +2,13 @@
 
 ## Consensual Does Not Mean Unreal — It Means Maintained, and That Is a Distinct Kind of Reality
 
-*"Cyberspace. A consensual hallucination experienced daily by billions of legitimate operators, in every nation…"*
+*"Cyberspace. A consensual hallucination experienced daily by billions of legitimate operators, in every nation…"*  
 *— William Gibson, Neuromancer*
 
-*"Quantum mechanics is a tool everyone can use to make better decisions on the basis of incomplete information."*
+*"Quantum mechanics is a tool everyone can use to make better decisions on the basis of incomplete information."*  
 *— Christopher Fuchs, on QBism*
 
-*"Money is not real apart from our agreement to treat it as real — and neither is it fake."*
+*"Money is not real apart from our agreement to treat it as real — and neither is it fake."*  
 *— from the field*
 
 ---

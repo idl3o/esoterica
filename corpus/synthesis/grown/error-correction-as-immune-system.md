@@ -2,13 +2,13 @@
 
 ## Why Spacetime Heals — and What It Teaches Anything Built to Last
 
-*"The most beautiful thing we can experience is the mysterious. It is the source of all true art and science."*
+*"The most beautiful thing we can experience is the mysterious. It is the source of all true art and science."*  
 *— Albert Einstein, The World As I See It*
 
-*"A complex system that works is invariably found to have evolved from a simple system that worked."*
+*"A complex system that works is invariably found to have evolved from a simple system that worked."*  
 *— John Gall, Systemantics*
 
-*"Reality survives local damage because every fact about it is written in more than one place."*
+*"Reality survives local damage because every fact about it is written in more than one place."*  
 *— from the field*
 
 ---

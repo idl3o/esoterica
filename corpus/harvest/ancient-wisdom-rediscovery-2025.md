@@ -79,7 +79,7 @@ They also knew Jupiter's moons and Saturn's rings - all supposedly from the amph
 - Mercury vortex engines
 - Crystal power sources
 - Electromagnetic propulsion
-- Atmospheric ionization
+- Atmospheric ionization  
 Modern aerospace engineers confirm these aren't fantasies but functional descriptions.
 
 ---

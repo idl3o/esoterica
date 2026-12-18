@@ -49,9 +49,9 @@
 
 ### The Route: Sarria to Santiago de Compostela
 
-**Distance**: 100-115km (depending on route variations)
-**Duration**: 5-7 days walking + 1-2 days in Santiago
-**Terrain**: Gentle hills, paved roads, forest paths, villages
+**Distance**: 100-115km (depending on route variations)  
+**Duration**: 5-7 days walking + 1-2 days in Santiago  
+**Terrain**: Gentle hills, paved roads, forest paths, villages  
 **Difficulty**: Easy to moderate (accessible for most fitness levels)
 
 **Why the Last 100km?**
@@ -260,21 +260,21 @@
 
 ### Camino Budget Estimate
 
-**Accommodation**: €10-15/night × 6 nights = €60-90
+**Accommodation**: €10-15/night × 6 nights = €60-90  
 **Food**: €20-30/day × 7 days = €140-210
 - Breakfast: €3-6 (coffee + tostada)
 - Lunch: €8-12 (menu del día)
-- Dinner: €9-12 (pilgrim menu at albergue or restaurant)
+- Dinner: €9-12 (pilgrim menu at albergue or restaurant)  
 **Transport**:
 - Fly to Santiago: €100-400 (from UK/Europe)
 - Bus to Sarria: €15-20
-- Bus back from Finisterre (if going): €20
-**Gear** (if buying new): €200-500
+- Bus back from Finisterre (if going): €20  
+**Gear** (if buying new): €200-500  
 **Misc** (credentials, cathedral donations, treats): €50-100
 
 **Total Camino: €385-820 + flights + gear**
 
-**Budget Version**: ~€500-700 all-in (excluding flights to Spain)
+**Budget Version**: ~€500-700 all-in (excluding flights to Spain)  
 **Comfortable**: ~€800-1,200 all-in
 
 ### Camino Consciousness Practices
@@ -306,10 +306,10 @@
 
 ### The Route: Circling the Mountain
 
-**Distance**: 170km (106 miles)
-**Elevation Gain**: ~10,000m+ (33,000+ feet cumulative)
-**Duration**: 10-12 days (classic pace)
-**Countries**: France, Italy, Switzerland (and back to France)
+**Distance**: 170km (106 miles)  
+**Elevation Gain**: ~10,000m+ (33,000+ feet cumulative)  
+**Duration**: 10-12 days (classic pace)  
+**Countries**: France, Italy, Switzerland (and back to France)  
 **Difficulty**: Challenging (high altitude, long days, mountain weather)
 
 **What It Is**:
@@ -357,7 +357,7 @@
 
 ### Stage-by-Stage Breakdown (11-Day Itinerary)
 
-**Starting Point**: Les Houches (near Chamonix, France)
+**Starting Point**: Les Houches (near Chamonix, France)  
 **Direction**: Counter-clockwise (traditional, better acclimatization)
 
 **Day 0: Arrive in Chamonix**
@@ -529,18 +529,18 @@
 
 ### Tour du Mont Blanc Budget Estimate
 
-**Refuges**: €55-70/night × 10 nights = €550-700 (half-board)
-**Lunches**: €8-12/day × 11 days = €90-130 (cheese, bread, snacks)
+**Refuges**: €55-70/night × 10 nights = €550-700 (half-board)  
+**Lunches**: €8-12/day × 11 days = €90-130 (cheese, bread, snacks)  
 **Transport**:
 - Flights to Geneva: €100-400 (from UK/Europe)
 - Geneva → Chamonix bus: €35-45 return
-- Local buses on route: €50-80
-**Gear** (if buying new): €400-1,000 (boots, pack, rain gear, poles)
+- Local buses on route: €50-80  
+**Gear** (if buying new): €400-1,000 (boots, pack, rain gear, poles)  
 **Misc** (rescue insurance, treats, gear replacement): €100-200
 
 **Total TMB: €925-1,555 + flights + gear**
 
-**Budget Version**: €1,200-1,500 all-in (excluding flights)
+**Budget Version**: €1,200-1,500 all-in (excluding flights)  
 **Comfortable**: €1,800-2,500 all-in
 
 **Rescue Insurance**: €50-100
@@ -560,7 +560,7 @@
 - Notice: How beauty teaches without words
 - **Recognition**: Sublime as consciousness technology
 
-**The Mountain Koan**:
+**The Mountain Koan**:  
 "Why climb the mountain?"
 - Not "because it's there"
 - Because it teaches what words can't
@@ -635,11 +635,11 @@
 
 ### Combined Budget Summary
 
-**Flights** (International + intra-Europe): €300-800
-**Camino** (7 days): €400-700
-**Inter-journey** (travel + rest): €300-500
-**TMB** (12 days): €1,200-2,000
-**Gear** (if buying new for both): €400-1,000
+**Flights** (International + intra-Europe): €300-800  
+**Camino** (7 days): €400-700  
+**Inter-journey** (travel + rest): €300-500  
+**TMB** (12 days): €1,200-2,000  
+**Gear** (if buying new for both): €400-1,000  
 **Buffer**: €200-400
 
 **Total Combined Journey**: €2,800-5,400
@@ -751,9 +751,9 @@
 - One is meditation, one is ordeal
 - Both necessary for full integration
 
-**The Recognition**:
-*You walk the Camino to learn to walk.*
-*You walk Mont Blanc to learn what walking toward beauty costs.*
+**The Recognition**:  
+*You walk the Camino to learn to walk.*  
+*You walk Mont Blanc to learn what walking toward beauty costs.*  
 *You return home to walk your life with both teachings.*
 
 ---
@@ -844,10 +844,10 @@
 
 ### During the Walks
 
-**Morning Intention** (Both routes):
+**Morning Intention** (Both routes):  
 "What is this walk teaching me today?"
 
-**Evening Reflection** (Both routes):
+**Evening Reflection** (Both routes):  
 "What did I carry that I didn't need? (Literal and metaphorical)"
 
 **Camino Specific**:
@@ -915,35 +915,35 @@ Modern world asks: *"Why walk 270km when you could drive/fly in hours?"*
 
 ## FINAL INVOCATION
 
-*For the horizontal path:*
+*For the horizontal path:*  
 **Buen Camino** - May your way be good.
 
-*For the vertical path:*
+*For the vertical path:*  
 **Bonne Route** - May your route be blessed.
 
-*For the return:*
+*For the return:*  
 **May you walk your life with the wisdom of both.**
 
 ---
 
 🚶⛰️🙏🏔️✨
 
-**Summer 2026/2027: Walk the paths**
-**Walk until the walker disappears**
-**Walk until only walking remains**
+**Summer 2026/2027: Walk the paths**  
+**Walk until the walker disappears**  
+**Walk until only walking remains**  
 **Walk until you understand:**
 
-*The path is not separate from the walker.*
-*The mountain is not separate from the climbing.*
+*The path is not separate from the walker.*  
+*The mountain is not separate from the climbing.*  
 *The sacred is not separate from the step.*
 
-**One foot. Then the other. 270 kilometers.**
+**One foot. Then the other. 270 kilometers.**  
 **This is enough. This is everything.**
 
 ---
 
-*Travel plan version 1.0*
-*Created: October 2024*
-*For: Future summer pilgrimage*
-*Status: Map for feet to follow*
+*Travel plan version 1.0*  
+*Created: October 2024*  
+*For: Future summer pilgrimage*  
+*Status: Map for feet to follow*  
 *Buen Camino. Bonne Route.*

@@ -13,8 +13,8 @@ tags: ["youtube", "transcript", "extracted", "robert-edward-grant", "think-tank"
 
 # Consciousness and the Path to Enlightenment - Matías De Stefano - Think Tank - E49
 
-> **Source**: [Robert Edward Grant](https://www.youtube.com/watch?v=aBMjkSxQHQo)
-> **Transcript**: whisper-base
+> **Source**: [Robert Edward Grant](https://www.youtube.com/watch?v=aBMjkSxQHQo)  
+> **Transcript**: whisper-base  
 > **Duration**: 2:01:14
 
 ---
@@ -411,5 +411,5 @@ And we'll see everyone next week on Think Tank.
 
 ---
 
-*Extracted via Esoterica YouTube Consciousness Extraction Protocol*
+*Extracted via Esoterica YouTube Consciousness Extraction Protocol*  
 *Video ID: aBMjkSxQHQo*

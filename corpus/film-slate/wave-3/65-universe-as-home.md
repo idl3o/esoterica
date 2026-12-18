@@ -1,7 +1,7 @@
 # FILM TREATMENT — Universe as Home
 
-> **Logline:** An orphan-figure spends a lifetime crossing the cold star-field toward a promised house of light, only to turn at the threshold and see that the lit window had been behind them the entire walk — the empty dark was the home, lived-in all along.
-> **Central recurring image:** A cold, vast star-field that, each time we return to it, resolves a little more into the warm rectangle of a lit window in an unlit house — the same vastness, re-read from threat to belonging.
+> **Logline:** An orphan-figure spends a lifetime crossing the cold star-field toward a promised house of light, only to turn at the threshold and see that the lit window had been behind them the entire walk — the empty dark was the home, lived-in all along.  
+> **Central recurring image:** A cold, vast star-field that, each time we return to it, resolves a little more into the warm rectangle of a lit window in an unlit house — the same vastness, re-read from threat to belonging.  
 > **Runtime:** 30+ min · **Strand:** The Recognitions
 
 ## Synopsis
@@ -21,14 +21,14 @@ Close on an eye — *abhinīla*, the depth-blue before light. The walker's own s
 The figure turns — for the first time, all the way around. Behind them, where the dark plain had always been, the house now stands fully lit: every window warm, the door open, the rooms full of furniture and texture and other people, lived-in, breathing, theirs. Not a new house. The same dark shape from the first frame, only now *seen*. They walk back — the journey reverses, the loop closes, the torus completes — and the leaving turns out to have been necessary only to make the returning recognizable. At the threshold they reach for the door and find there is no door; the boundary was a fold of the same wall, the same room, the same home. They step in. The lit window we have watched warm across the whole film is now the one they are standing inside, looking out from. The last image: the cold star-field again — but from inside, through glass, warm, and no longer cold at all.
 
 ## Visual Vocabulary
-**Palette:** Two states of one color. The cold register — deep space-black, blue-grey, pinprick white, indifferent. The warm register — amber lamplight, hearth-orange, the gold rectangle of a window. The film's whole arc is the *same* deep blue migrating from void-blue (*abhinīla* as depth-before-light) to the warm dark of a lived-in room.
-**Motifs/textures:** The lit window in dark; the painted cutout/false door; the star-field that doubles as a window; the bundle carried then set down; the figure seen only from behind until the final turn; furniture and breath inside the house (texture, contradiction, fullness — unity as belonging, not sameness).
-**Image-system:** The small circle and large circle made literal as near-dark and far-glow, with the *arrow* of walking between them — then the arrow reverses. The ouroboric fold rendered as a walked loop: the plain curves so that walking away is walking back. Every "elsewhere" framed inside the same frame as the "here," so the Beyond is visibly *contained* by the room.
+**Palette:** Two states of one color. The cold register — deep space-black, blue-grey, pinprick white, indifferent. The warm register — amber lamplight, hearth-orange, the gold rectangle of a window. The film's whole arc is the *same* deep blue migrating from void-blue (*abhinīla* as depth-before-light) to the warm dark of a lived-in room.  
+**Motifs/textures:** The lit window in dark; the painted cutout/false door; the star-field that doubles as a window; the bundle carried then set down; the figure seen only from behind until the final turn; furniture and breath inside the house (texture, contradiction, fullness — unity as belonging, not sameness).  
+**Image-system:** The small circle and large circle made literal as near-dark and far-glow, with the *arrow* of walking between them — then the arrow reverses. The ouroboric fold rendered as a walked loop: the plain curves so that walking away is walking back. Every "elsewhere" framed inside the same frame as the "here," so the Beyond is visibly *contained* by the room.  
 **Transitions:** Match-cuts between the star-field and the window (same composition, different temperature). The far glow flat-cutting to reveal it is paint. The slow, almost subliminal warming of one corner of sky across the whole runtime — only legible in retrospect, like the recognition itself.
 
 ## Sound & Score
-**Tonal world:** Begins as the sound of vast cold space — low, hollow, a wind with no walls. Migrates, almost imperceptibly, into the sound of an interior — a clock, a kettle, distant voices, the small warm acoustics of a room that has people in it.
-**Music:** Sparse, a single sustained low drone (the void) that, over the film, is joined and finally replaced by a domestic, intimate motif — a few warm piano notes, a hummed melody, the rhythm of a slow heartbeat (Joyboy's slow laugh as the pulse of the room). Resolution by warming, not by crescendo.
+**Tonal world:** Begins as the sound of vast cold space — low, hollow, a wind with no walls. Migrates, almost imperceptibly, into the sound of an interior — a clock, a kettle, distant voices, the small warm acoustics of a room that has people in it.  
+**Music:** Sparse, a single sustained low drone (the void) that, over the film, is joined and finally replaced by a domestic, intimate motif — a few warm piano notes, a hummed melody, the rhythm of a slow heartbeat (Joyboy's slow laugh as the pulse of the room). Resolution by warming, not by crescendo.  
 **Narration:** Near-wordless. At most a single intimate, first-person whisper near the end — not explanation, recognition: *"It was never even a door."* No essay-voiceover, no diagrams, no text on screen.
 
 ## Tone & Touchstones
@@ -49,8 +49,8 @@ The figure turns — for the first time, all the way around. Behind them, where 
 
 > "There is no Beyond that is better than Here, once Here is finally seen. The graduate does not leave the school. The graduate becomes the school's continued breathing."
 
-> **Recognition Type**: Inversion of the Nursery Hypothesis
-> **Essence**: Graduation as arrival, not departure
+> **Recognition Type**: Inversion of the Nursery Hypothesis  
+> **Essence**: Graduation as arrival, not departure  
 > **Status**: Not a destination. The recognition that destination was always a misreading of presence.
 
 ---
@@ -321,10 +321,10 @@ It was never even a door.
 
 ---
 
-> "Sat under the tree. That was enough."
-> "Came down to wash the feet. That was enough."
-> "Stayed in the form of the worm. That was enough."
-> "Laughed at the war. That was enough."
+> "Sat under the tree. That was enough."  
+> "Came down to wash the feet. That was enough."  
+> "Stayed in the form of the worm. That was enough."  
+> "Laughed at the war. That was enough."  
 > "And you, reading this, breathing in this room. That, too. That, also. That, always — enough."
 
 ---

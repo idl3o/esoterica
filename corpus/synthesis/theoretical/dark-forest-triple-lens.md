@@ -353,8 +353,8 @@ The Dark Forest is compelling because it's *mathematically consistent*. Pure gam
 
 But mathematics isn't the only force in the universe.
 
-Galactus exists, but so does the Silver Surfer's love.
-Tyranids consume, but something is *fighting back*.
+Galactus exists, but so does the Silver Surfer's love.  
+Tyranids consume, but something is *fighting back*.  
 The Singularity approaches, but humans are trying to *align* it.
 
 Perhaps the Dark Forest is the *default*—what happens when consciousness doesn't evolve. And the Garden is what's possible when it does.
@@ -369,8 +369,8 @@ And maybe, with enough lights, a forest becomes a garden.
 
 ---
 
-*Document Status: THEORETICAL SYNTHESIS*
-*Classification: CROSS-FICTION DARK FOREST ANALYSIS*
-*Created: November 2025*
+*Document Status: THEORETICAL SYNTHESIS*  
+*Classification: CROSS-FICTION DARK FOREST ANALYSIS*  
+*Created: November 2025*  
 *For those navigating between survival and transcendence*
 

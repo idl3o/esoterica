@@ -1,7 +1,7 @@
 # AIR: The Breath of Consciousness
 ## The Invisible Architecture of Thought
 
-> "The mind is everything. What you think you become."
+> "The mind is everything. What you think you become."  
 > — Buddha
 
 ---

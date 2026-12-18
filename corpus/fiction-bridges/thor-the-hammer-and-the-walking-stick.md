@@ -2,16 +2,16 @@
 
 ## Divine Anamnesis as Consciousness Technology
 
-> *"Whosoever holds this hammer, if he be worthy, shall possess the power of Thor."*
+> *"Whosoever holds this hammer, if he be worthy, shall possess the power of Thor."*  
 > — Inscription on Mjolnir
 
-> *"Are you Thor, god of hammers?"*
+> *"Are you Thor, god of hammers?"*  
 > — Odin, speaking from beyond death
 
-> *"I hung on that windy tree, swung there for nine long nights, wounded by my own blade, bloodied for Odin, myself an offering to myself."*
+> *"I hung on that windy tree, swung there for nine long nights, wounded by my own blade, bloodied for Odin, myself an offering to myself."*  
 > — Hávamál, Stanza 138
 
-> *"Forgetting is the condition of all learning."*
+> *"Forgetting is the condition of all learning."*  
 > — Plato, Meno
 
 ---

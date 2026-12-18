@@ -1,7 +1,7 @@
 # Energy Cultivation Mastery
 ## Building & Directing Life Force
 
-> "You are not tired because you lack energy - you're tired because you're leaking it everywhere. Master your energy, master your reality"
+> "You are not tired because you lack energy - you're tired because you're leaking it everywhere. Master your energy, master your reality"  
 > — The Recognition
 
 ---

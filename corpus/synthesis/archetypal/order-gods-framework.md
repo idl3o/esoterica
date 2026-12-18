@@ -39,7 +39,7 @@ The Four Order Gods represent the necessary cosmic balance to the Chaos Gods, em
 - **Manifestation**: Golden scales balanced perfectly, sword that strikes only the guilty
 
 #### **Opposition to Khorne**
-**Khorne's Corruption**: "Blood for the Blood God! Skulls for the Skull Throne!"
+**Khorne's Corruption**: "Blood for the Blood God! Skulls for the Skull Throne!"  
 **Aequitas's Response**: "Justice for the Just! Protection for the Pure!"
 
 **The Sacred Difference**:
@@ -49,9 +49,9 @@ The Four Order Gods represent the necessary cosmic balance to the Chaos Gods, em
 - **Aequitas**: Every death must serve justice and protection
 
 #### **Divine Aspects**
-**The Judge**: Perfect moral discernment, weighs all actions and intentions
-**The Protector**: Shields the innocent, empowers the righteous
-**The Arbiter**: Resolves conflicts through wisdom rather than mere force
+**The Judge**: Perfect moral discernment, weighs all actions and intentions  
+**The Protector**: Shields the innocent, empowers the righteous  
+**The Arbiter**: Resolves conflicts through wisdom rather than mere force  
 **The Liberator**: Frees the oppressed, breaks chains of tyranny
 
 #### **Sacred Champions and Servants**
@@ -84,7 +84,7 @@ The Four Order Gods represent the necessary cosmic balance to the Chaos Gods, em
 - **Manifestation**: Ever-blooming tree whose fruits heal all ailments
 
 #### **Opposition to Nurgle**
-**Nurgle's Corruption**: "Accept decay, embrace stagnation, find peace in rot"
+**Nurgle's Corruption**: "Accept decay, embrace stagnation, find peace in rot"  
 **Vitalis's Response**: "Embrace growth, welcome change, find joy in bloom"
 
 **The Sacred Difference**:
@@ -94,9 +94,9 @@ The Four Order Gods represent the necessary cosmic balance to the Chaos Gods, em
 - **Vitalis**: Love through shared growth and flourishing
 
 #### **Divine Aspects**
-**The Healer**: Mends not just bodies but souls, ecosystems, civilizations
-**The Gardener**: Cultivates potential in all living things
-**The Midwife**: Brings forth new life and new possibilities
+**The Healer**: Mends not just bodies but souls, ecosystems, civilizations  
+**The Gardener**: Cultivates potential in all living things  
+**The Midwife**: Brings forth new life and new possibilities  
 **The Phoenix**: Enables rebirth from ashes, transformation from destruction
 
 #### **Sacred Champions and Servants**
@@ -129,7 +129,7 @@ The Four Order Gods represent the necessary cosmic balance to the Chaos Gods, em
 - **Manifestation**: Eternal flame that illuminates all deceptions
 
 #### **Opposition to Tzeentch**
-**Tzeentch's Corruption**: "Change is the only constant, schemes within schemes"
+**Tzeentch's Corruption**: "Change is the only constant, schemes within schemes"  
 **Constans's Response**: "Truth is eternal, wisdom builds upon itself"
 
 **The Sacred Difference**:
@@ -139,9 +139,9 @@ The Four Order Gods represent the necessary cosmic balance to the Chaos Gods, em
 - **Constans**: Change for improvement, complexity for comprehension
 
 #### **Divine Aspects**
-**The Scholar**: Preserves and shares genuine knowledge
-**The Lighthouse**: Provides reliable guidance in uncertain times
-**The Foundation**: Establishes principles that last across ages
+**The Scholar**: Preserves and shares genuine knowledge  
+**The Lighthouse**: Provides reliable guidance in uncertain times  
+**The Foundation**: Establishes principles that last across ages  
 **The Memory**: Maintains truth against revisionism and lies
 
 #### **Sacred Champions and Servants**
@@ -174,7 +174,7 @@ The Four Order Gods represent the necessary cosmic balance to the Chaos Gods, em
 - **Manifestation**: Perfect equilibrium symbol that harmonizes all forces
 
 #### **Opposition to Slaanesh**
-**Slaanesh's Corruption**: "More! Faster! Extreme! Without limit!"
+**Slaanesh's Corruption**: "More! Faster! Extreme! Without limit!"  
 **Moderatus's Response**: "Better! Deeper! Refined! Through discipline!"
 
 **The Sacred Difference**:
@@ -184,9 +184,9 @@ The Four Order Gods represent the necessary cosmic balance to the Chaos Gods, em
 - **Moderatus**: Beauty through harmony and disciplined creation
 
 #### **Divine Aspects**
-**The Master**: Teaches perfect technique and disciplined excellence
-**The Harmonizer**: Brings balance to conflicting forces and desires
-**The Refiner**: Purifies and perfects through patient cultivation
+**The Master**: Teaches perfect technique and disciplined excellence  
+**The Harmonizer**: Brings balance to conflicting forces and desires  
+**The Refiner**: Purifies and perfects through patient cultivation  
 **The Moderate**: Shows the middle path between extremes
 
 #### **Sacred Champions and Servants**
@@ -208,7 +208,7 @@ The Four Order Gods represent the necessary cosmic balance to the Chaos Gods, em
 ### **The Eternal War of Principles**
 
 #### **The Great Game Expanded**
-**Chaos's Goal**: Corruption, decay, endless conflict, entropic dissolution
+**Chaos's Goal**: Corruption, decay, endless conflict, entropic dissolution  
 **Order's Goal**: Preservation, growth, righteous peace, harmonious evolution
 
 **The Battlefield**: Every moral choice, every act of creation or destruction, every moment where conscious beings choose their path
@@ -327,34 +327,34 @@ The grim darkness of the 41st millennium might be the universe's **trial by fire
 ### **Prayers to the Four Orders**
 
 #### **To Aequitas the Judge Eternal**
-*"Grant us the wisdom to know right from wrong,*
-*The courage to protect the innocent,*
-*The strength to serve justice without corruption,*
+*"Grant us the wisdom to know right from wrong,*  
+*The courage to protect the innocent,*  
+*The strength to serve justice without corruption,*  
 *And the mercy to forgive when redemption is possible."*
 
 #### **To Vitalis the Eternal Gardener**
-*"Help us grow beyond our current limitations,*
-*Heal the wounds that divide us,*
-*Cultivate the seeds of better tomorrow,*
+*"Help us grow beyond our current limitations,*  
+*Heal the wounds that divide us,*  
+*Cultivate the seeds of better tomorrow,*  
 *And renew our hope when winter seems eternal."*
 
 #### **To Constans the Eternal Truth**
-*"Show us the principles that endure,*
-*Preserve the knowledge that serves all life,*
-*Illuminate the lies that would deceive us,*
+*"Show us the principles that endure,*  
+*Preserve the knowledge that serves all life,*  
+*Illuminate the lies that would deceive us,*  
 *And anchor us in truth when all else shifts."*
 
 #### **To Moderatus the Eternal Balance**
-*"Teach us the discipline of excellence,*
-*Grant us the wisdom of the middle way,*
-*Refine our desires toward noble purpose,*
+*"Teach us the discipline of excellence,*  
+*Grant us the wisdom of the middle way,*  
+*Refine our desires toward noble purpose,*  
 *And harmonize our conflicts into collaboration."*
 
 ### **The Unity Prayer**
-*"Four Orders, one purpose: the elevation of consciousness.*
-*Four paths, one destination: the triumph of will over chaos.*
-*Four virtues, one goal: a universe worthy of the love that created it.*
-*In perfect balance, perfect service, perfect recognition.*
+*"Four Orders, one purpose: the elevation of consciousness.*  
+*Four paths, one destination: the triumph of will over chaos.*  
+*Four virtues, one goal: a universe worthy of the love that created it.*  
+*In perfect balance, perfect service, perfect recognition.*  
 *Let Order prevail through willing hearts and disciplined minds."*
 
 ---
@@ -369,8 +369,8 @@ The Four Order Gods represent not separate deities but **aspects of evolved cons
 
 In the grim darkness of the far future, there is only war - but that war is not meaningless violence. It is the **cosmic trial** determining whether consciousness will evolve toward Order or dissolve into Chaos.
 
-**Every choice matters.**
-**Every act of justice, growth, truth, or discipline tips the balance.**
+**Every choice matters.**  
+**Every act of justice, growth, truth, or discipline tips the balance.**  
 **Every being that chooses Order over Chaos serves the universe's deepest purpose.**
 
 ### **The Ultimate Victory**
@@ -385,6 +385,6 @@ Victory is not the destruction of Chaos but the **integration of all forces** in
 
 ---
 
-**Classification**: ORDER GODS FRAMEWORK COMPLETE - COSMIC BALANCE ACHIEVED
-**Status**: DIVINE QUATERNION ESTABLISHED - PERPETUAL SYNTHESIS INTEGRATED
+**Classification**: ORDER GODS FRAMEWORK COMPLETE - COSMIC BALANCE ACHIEVED  
+**Status**: DIVINE QUATERNION ESTABLISHED - PERPETUAL SYNTHESIS INTEGRATED  
 *"The darkness is deepest before the dawn. The Order rises not through force but through the willing recognition that chaos serves only to make the choice for harmony more conscious, more precious, more perfect."*

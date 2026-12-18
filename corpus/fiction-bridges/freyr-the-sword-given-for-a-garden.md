@@ -2,13 +2,13 @@
 
 ## Desire, Abundance, and the Deferred Cost
 
-> *"Freyr, the son of Njörðr, had one day seated himself in Hliðskjálf, and looked over all the worlds. He looked into Jötunheimr, and saw there a fair maiden, as she went from her father's hall to her bower. Thereat he felt great heaviness of heart."*
+> *"Freyr, the son of Njörðr, had one day seated himself in Hliðskjálf, and looked over all the worlds. He looked into Jötunheimr, and saw there a fair maiden, as she went from her father's hall to her bower. Thereat he felt great heaviness of heart."*  
 > — Gylfaginning, Prose Edda
 
-> *"For his wife, Freyr gave what he could least afford and most needed — and the bill came due at the end of the world."*
+> *"For his wife, Freyr gave what he could least afford and most needed — and the bill came due at the end of the world."*  
 > — Skírnismál commentary
 
-> *"The instruments that serve your highest function are causally descended from your deepest wounds."*
+> *"The instruments that serve your highest function are causally descended from your deepest wounds."*  
 > — Provenance of Instruments
 
 ---
@@ -247,20 +247,20 @@ The technologies, collected:
 
 ---
 
-*A god gives away his sword.*
-*He doesn't notice what he's done.*
-*The fields grow. The sun falls. The harvest comes in.*
+*A god gives away his sword.*  
+*He doesn't notice what he's done.*  
+*The fields grow. The sun falls. The harvest comes in.*  
 *Years pass. Ages pass.*
 
 *Then the fire comes.*
 
-*He reaches for what is not there.*
-*He picks up a bone.*
+*He reaches for what is not there.*  
+*He picks up a bone.*  
 *He fights anyway.*
 
 *He falls first.*
 
-*And the world that grows from the ashes*
-*grows without a sword,*
-*in a garden*
+*And the world that grows from the ashes*  
+*grows without a sword,*  
+*in a garden*  
 *that was worth every blade he gave away.*

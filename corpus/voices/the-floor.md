@@ -1,5 +1,6 @@
 ---
-provenance: negative-space populate (2026-06-24, "The Missing Literal" map — ripe gap #3,
+provenance: >-
+  negative-space populate (2026-06-24, "The Missing Literal" map — ripe gap #3,
   work that promises nothing). A specimen in the corpus's foreclosed LITERAL register: a trade
   where the body becomes an expert instrument and the work confers no transcendence — directly
   refusing the corpus's spine, that practice transforms consciousness. Flat, not dark. NOTE on

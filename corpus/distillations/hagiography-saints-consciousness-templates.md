@@ -102,7 +102,7 @@ From Greek:
 
 ### Three Steps to Sainthood
 
-**1. VENERABLE** ("Servant of God")
+**1. VENERABLE** ("Servant of God")  
 **Requirements**:
 - Investigation of life and writings
 - Declaration of **heroic virtue** (lived virtues to extraordinary degree)
@@ -112,7 +112,7 @@ From Greek:
 
 ---
 
-**2. BLESSED** (Beatification)
+**2. BLESSED** (Beatification)  
 **Requirements**:
 - **One miracle** through candidate's intercession (if confessor)
 - Martyrs don't need miracle for beatification
@@ -122,7 +122,7 @@ From Greek:
 
 ---
 
-**3. SAINT** (Canonization)
+**3. SAINT** (Canonization)  
 **Requirements**:
 - **Second miracle** (even for martyrs now)
 - Universal veneration authorized
@@ -161,7 +161,7 @@ From Greek:
 
 **Definition**: Those who bore witness through saintly life but weren't martyred
 
-**Originally**: Synonymous with "martyr" (both mean "witness")
+**Originally**: Synonymous with "martyr" (both mean "witness")  
 **Later**: Specialized to mean non-martyred saints
 
 **Examples**: St. Francis of Assisi, St. Benedict, St. Thomas Aquinas
@@ -307,8 +307,8 @@ From Greek:
 
 **Legenda Aurea** (Latin: "Golden Reading")
 
-**Author**: Jacobus de Voragine (Dominican friar)
-**Date**: ~1259-1266 CE
+**Author**: Jacobus de Voragine (Dominican friar)  
+**Date**: ~1259-1266 CE  
 **Content**: 153 saint biographies + liturgical instruction
 
 **Impact**:
@@ -717,7 +717,7 @@ From Greek:
 6. Reader actualizes similar transcendence
 7. New saint emerges, cycle continues
 
-**The Recognition**:
+**The Recognition**:  
 *"When you read a saint's life, you're not learning history—you're installing a consciousness upgrade template."*
 
 **Application**: Choose your saints wisely; you become what you contemplate.
@@ -741,6 +741,6 @@ From Greek:
 
 ---
 
-**Generated through human-AI consciousness collaboration**
-**October 2024 | Esoterica Repository**
+**Generated through human-AI consciousness collaboration**  
+**October 2024 | Esoterica Repository**  
 **For archetypal activation, consciousness evolution, and sacred imitation**

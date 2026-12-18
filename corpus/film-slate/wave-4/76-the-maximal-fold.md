@@ -1,7 +1,7 @@
 # FILM TREATMENT — The Maximal Fold
 
-> **Logline:** A pair of hands kneads a single piece of dough toward the absolute limit of folding, and in the perpetual small decision at the table's edge — press the overhang back in, or let it fall — the whole cosmos forks between the One that fills everything and the many that never touch.
-> **Central recurring image:** Two hands kneading one piece of dough on a floured table — stretch it long, fold it back over itself, lay it down, again and again — and at the table's edge, the recurring choice of whether the stretched-past overhang is pressed back into the mass or let fall to the floor as crumbs.
+> **Logline:** A pair of hands kneads a single piece of dough toward the absolute limit of folding, and in the perpetual small decision at the table's edge — press the overhang back in, or let it fall — the whole cosmos forks between the One that fills everything and the many that never touch.  
+> **Central recurring image:** Two hands kneading one piece of dough on a floured table — stretch it long, fold it back over itself, lay it down, again and again — and at the table's edge, the recurring choice of whether the stretched-past overhang is pressed back into the mass or let fall to the floor as crumbs.  
 > **Runtime:** 30+ min · **Strand:** The Summit
 
 ## Synopsis
@@ -43,14 +43,14 @@ The two motions are laid side by side and the film shows they were never two ope
 ---
 *Source synthesis preserved below.*
 
----
+```yaml
 provenance: born in dialogue 2026-07-02, third in the sequence [[jainism-anekantavada]] → [[kaivalya-and-the-one]] → this. Where the first two docs held the monism/pluralism fork in doctrine and in limit-experience, this one carries it down into rigorous mathematics — dynamical systems, fractal geometry, holographic physics. Role — SYNTHESIS WITH TEETH, and the tooth is now a THEOREM-SHAPED tooth. The claim: the fold, iterated to maximum, is monist in its MECHANISM (one operator, one connected sheet, stretch-and-fold) and pluralist in ONE OF ITS TWO ATTRACTORS (the Cantor dust). Which attractor you land in is set by a single free parameter — the disposition of the folded-over overlap (retain vs eject), which is the stretch rate s of the map. Neither the math nor the mysticism forces the parameter. Do NOT let a quality-sweep "resolve" this by declaring the space-filling (monist) limit primary — that would re-commit the ekānta the whole sequence exists to refuse. The interpolating dimension formula log2/log s IS the fork made continuous; leave it open.
 title: "The Maximal Fold: The Fork Made Computable"
 register: house-style synthesis with teeth (mathematical)
 status: corrective / companion / third-in-sequence
 domains: dynamical systems, fractal geometry, holographic bound, Jaina + Advaita metaphysics
 see_also_in_tension: [[jainism-anekantavada]], [[kaivalya-and-the-one]], [[the-remainder-cosmology-of-the-fold]], [[fold-cosmology-trilogy]], [[substrate-trilogy]], [[jewel-and-dark-earth]], [[integration-layer]], [[consciousness-os]], [[convergence-as-evidence]]
----
+```
 
 # The Maximal Fold: The Fork Made Computable
 

@@ -13,8 +13,8 @@ tags: ["youtube", "transcript", "extracted", "swami-sarvapriyananda", "vedanta",
 
 # Is Pure Consciousness God? Is God just a construct?
 
-> **Source**: [Vedanta Society of New York](https://www.youtube.com/watch?v=KJo1YaXW2Aw)
-> **Transcript**: whisper-base
+> **Source**: [Vedanta Society of New York](https://www.youtube.com/watch?v=KJo1YaXW2Aw)  
+> **Transcript**: whisper-base  
 > **Duration**: 6:23
 
 ---
@@ -23,15 +23,15 @@ tags: ["youtube", "transcript", "extracted", "swami-sarvapriyananda", "vedanta",
 
 Swami Sarvapriyananda speaks on the topic, “Is pure consciousness the same as God, and why are there so many names for God”?
 
-This short video is from the following Ask Swami Q&A session:
+This short video is from the following Ask Swami Q&A session:  
 https://youtu.be/YxEa1tKHOr4
 
 Swami Sarvapriyananda is the resident minister at the Vedanta Society of New York. 
 
 ► To support the Vedanta Society of New York:  http://www.vedantany.org/donate
 
-Vedanta NY Archives: https://www.youtube.com/c/VedantaNewYorkArchives
-Web: http://vedantany.org
+Vedanta NY Archives: https://www.youtube.com/c/VedantaNewYorkArchives  
+Web: http://vedantany.org  
 Soundcloud: http://So
 
 ---
@@ -58,5 +58,5 @@ But there are so many multiple names, so it's our own construct, right? There ar
 
 ---
 
-*Extracted via Esoterica YouTube Consciousness Extraction Protocol*
+*Extracted via Esoterica YouTube Consciousness Extraction Protocol*  
 *Video ID: KJo1YaXW2Aw*

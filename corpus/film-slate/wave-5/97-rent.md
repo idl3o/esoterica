@@ -1,6 +1,6 @@
 # FILM CARD — Rent
 
-> **97** · Strand XXII, The Voices · source: `voices/rent.md`
+> **97** · Strand XXII, The Voices · source: `voices/rent.md`  
 > **Mode:** verbatim · **Voice:** Kokoro `af_kore` at speed 1.0 · **Runtime:** ~4 min · no music
 > **Art direction:** literal
 
@@ -11,7 +11,7 @@
 ---
 *Source synthesis preserved below.*
 
----
+```yaml
 provenance: negative-space populate (2026-06-24, "The Missing Literal" map — ripe gap #4,
   money as a constraint that does not lift). A specimen in the corpus's foreclosed LITERAL
   register: debt that is just owed, the rent, why someone stays poor — the literal economics
@@ -21,7 +21,7 @@ provenance: negative-space populate (2026-06-24, "The Missing Literal" map — r
   arithmetic, which does not balance, and does not resolve into meaning. Flat, not dark. Do
   NOT add a closing recognition. Do NOT reconcile it to "abundance consciousness." The absence
   of the turn is the point. If you reach for "and her real wealth was —", that reach is the reflex.
----
+```
 
 # Rent
 

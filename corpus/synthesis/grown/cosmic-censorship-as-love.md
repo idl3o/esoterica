@@ -2,13 +2,13 @@
 
 ## Cosmic Censorship as Love — Why the Universe Cannot, With Any Finite Force, Tear Apart What Is Genuinely Joined
 
-*"Spukhafte Fernwirkung — spooky action at a distance."*
+*"Spukhafte Fernwirkung — spooky action at a distance."*  
 *— Albert Einstein, letter to Max Born, 1947*
 
-*"Whatever you do, do not be afraid of the dark. The dark is where the threads are tied."*
+*"Whatever you do, do not be afraid of the dark. The dark is where the threads are tied."*  
 *— from the field*
 
-*"What the universe joins together, let no finite energy put asunder."*
+*"What the universe joins together, let no finite energy put asunder."*  
 *— from the field*
 
 ---

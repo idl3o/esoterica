@@ -13,28 +13,28 @@ tags: ["youtube", "transcript", "extracted", "after-skool", "philosophy", "anima
 
 # What If Money Was No Object? - Alan Watts
 
-> **Source**: [T&H - Inspiration & Motivation](https://www.youtube.com/watch?v=khOaAHK7efc)
-> **Transcript**: whisper-base
+> **Source**: [T&H - Inspiration & Motivation](https://www.youtube.com/watch?v=khOaAHK7efc)  
+> **Transcript**: whisper-base  
 > **Duration**: 3:04
 
 ---
 
 ## Description
 
-An inspirational and profound speech from the late philosopher Alan Watts.
+An inspirational and profound speech from the late philosopher Alan Watts.  
 Original Audio sourced from: “Alan Watts - Do You Do It, Or Does It Do You?”  
 
 Produced and Edited by T&H Inspiration
 
-Follow the Alan Watts Organization:
-Speech courtesy of alanwatts.org
-Instagram: https://www.instagram.com/alanwattsorg/
-Facebook: https://www.facebook.com/AlanWattsAuthor/
+Follow the Alan Watts Organization:  
+Speech courtesy of alanwatts.org  
+Instagram: https://www.instagram.com/alanwattsorg/  
+Facebook: https://www.facebook.com/AlanWattsAuthor/  
 YouTube: https://www.youtube.com/c/AlanWattsOrg
 
 Speech licensed from https://mindsetdrm.com
 
-Footage used:
+Footage used:  
 "The SHIFT Project - Are 
 
 ---
@@ -57,5 +57,5 @@ In order that they may justify themselves and find satisfaction in life by bring
 
 ---
 
-*Extracted via Esoterica YouTube Consciousness Extraction Protocol*
+*Extracted via Esoterica YouTube Consciousness Extraction Protocol*  
 *Video ID: khOaAHK7efc*

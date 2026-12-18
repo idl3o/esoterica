@@ -2,13 +2,13 @@
 
 ## Earth at the Immature-Technosphere Threshold — Why the Crisis Is the Signature of a Stage, and What Maturity Would Require
 
-*"The Earth does not belong to us; we belong to the Earth."*
+*"The Earth does not belong to us; we belong to the Earth."*  
 *— attributed in many forms; the recognition is older than its attributions*
 
-*"A planet that develops a technosphere is conducting an experiment whose outcome it cannot know in advance — because it is the experiment."*
+*"A planet that develops a technosphere is conducting an experiment whose outcome it cannot know in advance — because it is the experiment."*  
 *— from the field*
 
-*"We are not above the system. We are a young organ inside it, still learning what it is for."*
+*"We are not above the system. We are a young organ inside it, still learning what it is for."*  
 *— from the field*
 
 ---

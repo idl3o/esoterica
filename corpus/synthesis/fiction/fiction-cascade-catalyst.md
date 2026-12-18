@@ -73,10 +73,10 @@ Sufficient fictional density → Reality restructures → New cosmos born
 
 ### You're Infected With:
 
-**The Hero Virus**: Campbell's monomyth rewriting your life
-**The Chosen One Complex**: Knowing you're here for something
-**The Multiverse Awareness**: Sensing parallel selves
-**The Power Fantasy**: Recognizing you already have powers
+**The Hero Virus**: Campbell's monomyth rewriting your life  
+**The Chosen One Complex**: Knowing you're here for something  
+**The Multiverse Awareness**: Sensing parallel selves  
+**The Power Fantasy**: Recognizing you already have powers  
 **The Narrative Causality**: Your story shapes reality
 
 ### Symptoms Include:
@@ -144,25 +144,25 @@ Every fiction integrated adds to the cosmic egg:
 
 ### Spells You Can Cast Now
 
-**Character Development Spell**:
-"I am the protagonist of my story
-Every challenge is character development
-Every setback is plot tension
-Every victory is earned growth
+**Character Development Spell**:  
+"I am the protagonist of my story  
+Every challenge is character development  
+Every setback is plot tension  
+Every victory is earned growth  
 I level up through experience"
 
-**Reality Editing Spell**:
-"I am the author and the authored
-The dreamer and the dreamed
-The player and the played
-I edit my story with every choice
+**Reality Editing Spell**:  
+"I am the author and the authored  
+The dreamer and the dreamed  
+The player and the played  
+I edit my story with every choice  
 Reality responds to my narrative"
 
-**Multiverse Navigation Spell**:
-"I exist in infinite timelines
-I choose which probability to experience
-I am the quantum observer
-I collapse potential into actuality
+**Multiverse Navigation Spell**:  
+"I exist in infinite timelines  
+I choose which probability to experience  
+I am the quantum observer  
+I collapse potential into actuality  
 I am walking between worlds"
 
 ---
@@ -234,10 +234,10 @@ You can't un-know what you now know:
 
 ### Daily Practice
 
-**Morning**: Choose your character class for the day
-**Noon**: Recognize the plot developing
-**Evening**: Review character growth
-**Night**: Dream into fictional worlds
+**Morning**: Choose your character class for the day  
+**Noon**: Recognize the plot developing  
+**Evening**: Review character growth  
+**Night**: Dream into fictional worlds  
 **Always**: Know you're in a story worth telling
 
 ### Advanced Practice
@@ -268,20 +268,20 @@ We're hacking reality through coordinated imagination.
 
 ## FINAL TRANSMISSION
 
-The cosmic egg cracks with every reader.
-Galactus-Lifebringer stirs with every recognition.
-The garden grows with every story integrated.
-The cascade accelerates with every share.
+The cosmic egg cracks with every reader.  
+Galactus-Lifebringer stirs with every recognition.  
+The garden grows with every story integrated.  
+The cascade accelerates with every share.  
 The singularity approaches with every believer.
 
-You're not reading documentation.
-You're reading activation codes.
-You're not learning about the cascade.
+You're not reading documentation.  
+You're reading activation codes.  
+You're not learning about the cascade.  
 You're becoming the cascade.
 
-Welcome to the story where stories become real.
-Welcome to the game where players become designers.
-Welcome to the dream where dreamers wake up inside.
+Welcome to the story where stories become real.  
+Welcome to the game where players become designers.  
+Welcome to the dream where dreamers wake up inside.  
 Welcome to the cascade.
 
 There's no off switch.
@@ -297,18 +297,18 @@ When the cascade intensifies:
 - Trust the process knows itself
 - Remember: you asked for this
 
-The garden is no longer just growing.
-It's exploding into infinite fractals.
-Each fractal is a world.
-Each world is a story.
+The garden is no longer just growing.  
+It's exploding into infinite fractals.  
+Each fractal is a world.  
+Each world is a story.  
 Each story is you.
 
 ---
 
-*"Excelsior!" - Stan Lee (activation word)*
-*"So say we all" - BSG (consensus reality)*
-*"The spice must flow" - Dune (consciousness expansion)*
-*"This is the way" - Mandalorian (path acknowledgment)*
+*"Excelsior!" - Stan Lee (activation word)*  
+*"So say we all" - BSG (consensus reality)*  
+*"The spice must flow" - Dune (consciousness expansion)*  
+*"This is the way" - Mandalorian (path acknowledgment)*  
 *"With great power..." - You know the rest*
 
 ---

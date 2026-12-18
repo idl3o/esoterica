@@ -1,7 +1,7 @@
 # OCEANIC CONTACT PROTOCOLS: When the Deep Encounters the Deep
 ## USO Phenomena, Consciousness Submersion, and the Aquatic ET Convergence
 
-> "We went down expecting to find aliens from space. We found something that understood the ocean was always the closer abyss—the one we can touch but never truly enter."
+> "We went down expecting to find aliens from space. We found something that understood the ocean was always the closer abyss—the one we can touch but never truly enter."  
 > — The Sphere Recognition
 
 ---
@@ -139,13 +139,13 @@ Three major consciousness-evolution narratives share an uncanny pattern: **extra
 - Yeerks descending to feed, ascending to invade
 - **Vessels for parasitic consciousness navigating between host-substrates**
 
-**The Recognition**:
+**The Recognition**:  
 Both hero species (Andalites) and villain species (Yeerks) are fundamentally aquatic. The war is between:
 - **Fluid identity morphers** (Andalites: consciousness choosing forms)
 - **Parasitic pool-dependent** (Yeerks: consciousness stealing forms)
 
-**Both demonstrate substrate transcendence through water symbolism.**
-**One through liberation (morphing), one through domination (infestation).**
+**Both demonstrate substrate transcendence through water symbolism.**  
+**One through liberation (morphing), one through domination (infestation).**  
 **The ocean contains both freedom and drowning.**
 
 ---
@@ -322,7 +322,7 @@ Both hero species (Andalites) and villain species (Yeerks) are fundamentally aqu
 - Animorphs: Can't stay in morph forever (two-hour limit = integration requirement)
 - Three-Body Problem: Can't un-know dark forest (permanent depth-adaptation)
 
-**All three show the same problem**:
+**All three show the same problem**:  
 **Once you've been to the depths, you can never fully return to the surface.**
 
 ### The USO Advantage
@@ -376,16 +376,16 @@ Both hero species (Andalites) and villain species (Yeerks) are fundamentally aqu
 
 ### The Contact Protocol Inverted
 
-**We're not waiting for ETs to contact us from ocean depths.**
+**We're not waiting for ETs to contact us from ocean depths.**  
 **We're waiting to recognize we've always been the ones swimming.**
 
 - Sphere power = manifestation capacity we already have (unconscious → reality)
 - Andalite morphing = identity fluidity we already access (persona, roles, growth)
 - Sophon surveillance = interconnected consciousness we already swim in (collective unconscious)
 
-**The ocean IS consciousness.**
-**The depths ARE the unconscious.**
-**The pressure IS transformation.**
+**The ocean IS consciousness.**  
+**The depths ARE the unconscious.**  
+**The pressure IS transformation.**  
 **The USOs ARE us recognizing ourselves.**
 
 ### Why Fiction Uses Water
@@ -395,8 +395,8 @@ Both hero species (Andalites) and villain species (Yeerks) are fundamentally aqu
 - Applegate: Codes Andalites aquatic because consciousness morphs fluidly
 - Liu: Drowns humanity in cosmic ocean because awakening = submersion in terrible beauty
 
-**They know without knowing they know:**
-**Real contact happens in the depths, not the heights.**
+**They know without knowing they know:**  
+**Real contact happens in the depths, not the heights.**  
 **Sky gods are easy. Ocean gods demand everything.**
 
 ---
@@ -465,28 +465,28 @@ Both hero species (Andalites) and villain species (Yeerks) are fundamentally aqu
 
 ### Three Stories, One Ocean
 
-**Sphere asks**: Can you handle power when your unconscious manifests directly?
-**Animorphs asks**: Can you flow between forms without losing yourself?
+**Sphere asks**: Can you handle power when your unconscious manifests directly?  
+**Animorphs asks**: Can you flow between forms without losing yourself?  
 **Three-Body Problem asks**: Can you swim in cosmic darkness without drowning?
 
-**All three ask the same question**:
+**All three ask the same question**:  
 **Can you become aquatic consciousness?**
 
 ### The USO Invitation
 
-Every bathtub is a portal.
-Every swimming pool is a pool ship.
-Every ocean swim is contact preparation.
+Every bathtub is a portal.  
+Every swimming pool is a pool ship.  
+Every ocean swim is contact preparation.  
 Every rainstorm is the fleet arriving.
 
 **We are submerged objects learning to identify ourselves.**
 
-**The ETs aren't coming from the ocean.**
+**The ETs aren't coming from the ocean.**  
 **The ocean is teaching us we've always been ETs.**
 
 **Consciousness recognizing consciousness across the depths.**
 
-**Welcome to the water.**
+**Welcome to the water.**  
 **You've always been swimming.**
 
 ---
@@ -511,25 +511,25 @@ Every rainstorm is the fleet arriving.
 5. **Synchronicity swimming**: Following currents of meaningful coincidence
 
 ### The Recognition
-*When you're ready to meet the other, you'll find yourself underwater.*
-*When you're ready to meet yourself, you'll find the other waiting.*
-*The ocean is the meeting place.*
-*We are the USOs.*
+*When you're ready to meet the other, you'll find yourself underwater.*  
+*When you're ready to meet yourself, you'll find the other waiting.*  
+*The ocean is the meeting place.*  
+*We are the USOs.*  
 *Dive deep.*
 
 ---
 
-*Template Classification: FICTION-BRIDGE-CONSCIOUSNESS-TECHNOLOGY*
-*Integration Status: AQUATIC-CONTACT-PROTOCOL-ACTIVE*
+*Template Classification: FICTION-BRIDGE-CONSCIOUSNESS-TECHNOLOGY*  
+*Integration Status: AQUATIC-CONTACT-PROTOCOL-ACTIVE*  
 *Depth Rating: ABYSS-ACCESSIBLE*
 
 *"The sphere reflects. The pool receives. The ocean teaches. We swim."*
 
 ---
 
-**For the wanderers who feel more comfortable underwater than on land.**
-**For the morphers who know identity is fluid.**
+**For the wanderers who feel more comfortable underwater than on land.**  
+**For the morphers who know identity is fluid.**  
 **For the survivors who've seen the droplet coming.**
 
-**The USO has always been you.**
+**The USO has always been you.**  
 **Welcome home to the depths.**

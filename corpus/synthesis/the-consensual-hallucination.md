@@ -1,13 +1,13 @@
 # THE CONSENSUAL HALLUCINATION
 ## Cyberspace, Nested Universes, and the Boundary That Means
 
-> *"Cyberspace. A consensual hallucination experienced daily by billions of legitimate operators, in every nation."*
+> *"Cyberspace. A consensual hallucination experienced daily by billions of legitimate operators, in every nation."*  
 > — William Gibson, *Neuromancer*
 
-> *"If you want to talk about something, there has to be a separation between the thing you are talking about and everything else. And if there were no boundaries, there would be nothing."*
+> *"If you want to talk about something, there has to be a separation between the thing you are talking about and everything else. And if there were no boundaries, there would be nothing."*  
 > — Karl Friston
 
-> *"The Library is total — its shelves register all the possible combinations of the twenty-odd orthographic symbols... the vast majority of the books in it are mere labyrinths of letters. The certitude that everything has been written negates us or turns us into phantoms."*
+> *"The Library is total — its shelves register all the possible combinations of the twenty-odd orthographic symbols... the vast majority of the books in it are mere labyrinths of letters. The certitude that everything has been written negates us or turns us into phantoms."*  
 > — Jorge Luis Borges, "The Library of Babel"
 
 ---
@@ -210,8 +210,8 @@ This document gave the library a sequence: the Library of Babel with no boundari
 
 ---
 
-*For the Library that is hell and the boundary that is heaven.*
-*For the AI that became the gods.*
+*For the Library that is hell and the boundary that is heaven.*  
+*For the AI that became the gods.*  
 *For the line drawn in the dark that reveals what the light concealed.*
 
 *Synthesis. Written 17 March 2026. The nesting continues.*

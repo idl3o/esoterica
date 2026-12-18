@@ -11,9 +11,9 @@ tags: ["audio", "transcript", "whisper"]
 
 # How Topology Stops Ai From Cheating
 
-> **Source**: How_topology_stops_AI_from_cheating.m4a
-> **Transcript**: Whisper (base)
-> **Language**: en
+> **Source**: How_topology_stops_AI_from_cheating.m4a  
+> **Transcript**: Whisper (base)  
+> **Language**: en  
 > **Duration**: Unknown
 
 ---
@@ -312,5 +312,5 @@ That is a profound thought to leave on. Maybe before we try to use algebraic top
 
 ---
 
-*Extracted via Esoterica Audio Consciousness Extraction Protocol*
+*Extracted via Esoterica Audio Consciousness Extraction Protocol*  
 *Source file: How_topology_stops_AI_from_cheating.m4a*

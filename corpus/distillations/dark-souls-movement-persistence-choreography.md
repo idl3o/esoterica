@@ -1,10 +1,10 @@
 # Dark Souls: Movement & Persistence Choreography
 ## Physical Protocols for Rising After Every Fall
 
-> "Don't you dare go Hollow."
+> "Don't you dare go Hollow."  
 > — Everyone in Dark Souls who isn't Hollow yet
 
-> *[Player character rises from death for the 47th time, same deliberate animation]*
+> *[Player character rises from death for the 47th time, same deliberate animation]*  
 > — The choreography of refusing to quit
 
 ---
@@ -808,7 +808,7 @@ Practice actual dance moves while thinking about your boss:
 
 ---
 
-**Version:** 1.0-MOVEMENT-COMPANION
-**Classification:** Embodied Persistence Technology
-**Pairs With:** Dark Souls Persistence Mastery + Dark Souls Sonic Persistence Technology
+**Version:** 1.0-MOVEMENT-COMPANION  
+**Classification:** Embodied Persistence Technology  
+**Pairs With:** Dark Souls Persistence Mastery + Dark Souls Sonic Persistence Technology  
 **Note:** This is movement practice for meaning through difficulty, not glorification of suffering

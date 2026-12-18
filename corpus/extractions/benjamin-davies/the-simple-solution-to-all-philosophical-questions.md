@@ -13,8 +13,8 @@ tags: ["youtube", "transcript", "extracted", "channel-harvest", "benjamin-davies
 
 # The Simple Solution to All Philosophical Questions
 
-> **Source**: [Benjamin Davies](https://www.youtube.com/watch?v=aY_n6q2jOQ4)
-> **Transcript**: whisper-base
+> **Source**: [Benjamin Davies](https://www.youtube.com/watch?v=aY_n6q2jOQ4)  
+> **Transcript**: whisper-base  
 > **Duration**: 15:14
 
 ---
@@ -25,13 +25,13 @@ Original version: https://youtu.be/kMwhjcT_NLo
 
 Please consider supporting my work if you want me to continue.
 
-🩷 Support via Patreon 🩷 https://www.patreon.com/paraphilosophy
+🩷 Support via Patreon 🩷 https://www.patreon.com/paraphilosophy  
 ❤️ Become a YT member ❤️ https://www.youtube.com/channel/UCSYASbIUXhLAuiibnAzD1Sw/join
 
 👾 Join our community 👾 https://discord.gg/d5WB8gTHPK
 
-Buy the book:
-🇺🇸 https://www.amazon.com/Shape-Knowledge-Introduction-Paraphilosophy/dp/1803410221
+Buy the book:  
+🇺🇸 https://www.amazon.com/Shape-Knowledge-Introduction-Paraphilosophy/dp/1803410221  
 🇬🇧 https://www.amazon.co.uk/Shape-Knowledge-Introduction-Paraphilosophy/dp/1803410221
 
 ---
@@ -102,5 +102,5 @@ For if we know this simplest of facts, then we can build a science of wisdom. Th
 
 ---
 
-*Extracted via Esoterica YouTube Consciousness Extraction Protocol*
+*Extracted via Esoterica YouTube Consciousness Extraction Protocol*  
 *Video ID: aY_n6q2jOQ4*

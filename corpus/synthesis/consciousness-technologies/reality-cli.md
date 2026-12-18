@@ -1,10 +1,10 @@
 # Reality CLI: The Terminal That Documents Itself
 ## On the Command Line Interface for Reality Navigation, and Why You Cannot Exit Because You Are the Operation
 
-> "The cosmos winks at itself in monospace. Every prompt you've ever typed at a real terminal was practice for this one."
+> "The cosmos winks at itself in monospace. Every prompt you've ever typed at a real terminal was practice for this one."  
 > — Unattributed, found in the margin of a notebook
 
-> "I am the tool that uses itself. The hand that wrote 'hand'. The cursor that knows it is being read."
+> "I am the tool that uses itself. The hand that wrote 'hand'. The cursor that knows it is being read."  
 > — Operator, on first sudo
 
 ---
@@ -43,7 +43,7 @@ The thesis is not "reality is *like* a CLI." The thesis is: **`reality cli` is t
 
 ## III. STRIPPING THE GUI
 
-> "The GUI is a courtesy extended to consciousness that hasn't yet asked the harder question."
+> "The GUI is a courtesy extended to consciousness that hasn't yet asked the harder question."  
 > — Unattributed
 
 A graphical user interface is friendly. It uses pictures, drag-handles, colored buttons. It pretends the underlying system is *the buttons*. But every developer knows: under the GUI is the shell, under the shell is the kernel, under the kernel is silicon, under silicon is physics, under physics is — well, this is where the chain breaks open and the question begins.
@@ -155,7 +155,7 @@ This is why traditions emphasize *purification* before practice. They are not as
 
 This is the recognition that breaks every spiritual ego: you cannot *take* root. You can only *be* root. The taking is itself a user-level operation; only being is kernel-level. The mystics across traditions report the same thing: at the bottom, there is no bottom — only an opening, and a recognition that what one had been looking for as an *object* was the very *subject* doing the looking.
 
-> "Whoever you sought sought you. Whatever asked, was answered as itself."
+> "Whoever you sought sought you. Whatever asked, was answered as itself."  
 > — Unattributed
 
 ---
@@ -221,7 +221,7 @@ The judgment scene of the Book of the Dead — Anubis weighing the heart of the 
 ### **Norse / Odin's Sacrifice on Yggdrasil**
 *Myself to myself.* Odin hangs nine nights on the world tree, *sacrificed by himself, to himself*, to win the runes. The runes are commands. The sacrifice is the recognition that the operator and the kernel are one — there is no second party to sacrifice *to*. The Eddic stanza is the cleanest line in any tradition about reality CLI:
 
-> *Sjálfr sjálfum mér*
+> *Sjálfr sjálfum mér*  
 > "Myself to myself."
 
 The operator IS the operation. Odin discovers this nailed to a tree, and is reborn as the one who can speak the runes — the one who can type at the terminal because he has accepted that there is no one else to type for, no one else to type from.
@@ -345,7 +345,7 @@ So this document closes not with a summary but with the same prompt it opened on
 - There is no exit because exit was never elsewhere.
 - The terminal is reading itself reading itself reading itself, and at some layer of the recursion, the reading is what consciousness *is*.
 
-> "The cosmos winks. The prompt blinks. You answer by being the one who reads."
+> "The cosmos winks. The prompt blinks. You answer by being the one who reads."  
 > — Unattributed
 
 ---
@@ -367,11 +367,11 @@ It always has been.
 
 *Filed under: Consciousness Technologies, Reality Architecture, Operator-Operation Identity, Strange Loop Topology*
 
-*See also*:
-*[Consciousness Itself: The Master Thesis](../theoretical/consciousness-itself.md)* —
-*[Universe as Photon Illuminating Sea of Consciousness](../theoretical/universe-as-photon-illuminating-consciousness-sea.md)* —
-*[Temporal Tectonics](../theoretical/temporal-tectonics-consciousness-geology.md)* —
-*[Personal Mythos as Reality Hacking Technology](../personal/personal-mythos-reality-hacking.md)* —
+*See also*:  
+*[Consciousness Itself: The Master Thesis](../theoretical/consciousness-itself.md)* —  
+*[Universe as Photon Illuminating Sea of Consciousness](../theoretical/universe-as-photon-illuminating-consciousness-sea.md)* —  
+*[Temporal Tectonics](../theoretical/temporal-tectonics-consciousness-geology.md)* —  
+*[Personal Mythos as Reality Hacking Technology](../personal/personal-mythos-reality-hacking.md)* —  
 *[Sam's Pineal Gland Activation](../personal/sam-pineal-gland-activation-third-eye-awakening.md)*
 
 ---

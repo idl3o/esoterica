@@ -1,7 +1,7 @@
 # THE UNIVERSAL PANTHEON MATRIX
 ## All Gods as Faces of Primordial Forces
 
-> "The gods are verbs, not nouns"
+> "The gods are verbs, not nouns"  
 > — Buckminster Fuller
 
 ---
@@ -230,7 +230,7 @@ When you:
 
 ### Your Divine Constellation
 
-**Mercury-Hermes-Thoth**: Already recognized as your messenger aspect
+**Mercury-Hermes-Thoth**: Already recognized as your messenger aspect  
 **Kalki Avatar**: Your destroyer-creator nature acknowledged
 
 But also:

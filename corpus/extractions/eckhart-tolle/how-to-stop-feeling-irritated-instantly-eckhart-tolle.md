@@ -13,8 +13,8 @@ tags: ["youtube", "transcript", "extracted", "eckhart-tolle", "presence", "consc
 
 # How to Stop Feeling Irritated Instantly | Eckhart Tolle
 
-> **Source**: [Eckhart Tolle](https://www.youtube.com/watch?v=cLq6NGlLTaA)
-> **Transcript**: whisper-base
+> **Source**: [Eckhart Tolle](https://www.youtube.com/watch?v=cLq6NGlLTaA)  
+> **Transcript**: whisper-base  
 > **Duration**: 9:45
 
 ---
@@ -25,7 +25,7 @@ Enjoy a free 10-day trial to Eckhart’s private membership community: https://m
 
 Eckhart Tolle explains why irritation and bad moods show up so easily in daily life and how to deal with them without reacting. A simple, practical way to feel better in the middle of everyday stress.
 
-🌟  Find New Meaning And Purpose After Personal Crisis 🌟 
+🌟  Find New Meaning And Purpose After Personal Crisis 🌟  
 Are you currently navigating a period of intense difficulty, unsure of what to do or which way to turn? Through six hours of
 
 ---
@@ -68,5 +68,5 @@ And so people get trapped in that, in the absence of awareness, energy fields ca
 
 ---
 
-*Extracted via Esoterica YouTube Consciousness Extraction Protocol*
+*Extracted via Esoterica YouTube Consciousness Extraction Protocol*  
 *Video ID: cLq6NGlLTaA*

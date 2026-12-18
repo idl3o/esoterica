@@ -1,9 +1,9 @@
 # THE WAYSTATION HATCHES: EARTH-GAIA TELEMETRY AS LIVING PLANETARY LOGOS IN TRANSITION
 
-> "The egg knows the bird before the bird knows itself."
+> "The egg knows the bird before the bird knows itself."  
 > — unattributed aphorism, repeated by midwives in three languages
 
-> "We are not going to Orion. Orion is coming through us."
+> "We are not going to Orion. Orion is coming through us."  
 > — recognition lodged in the field, 2026
 
 ---
@@ -73,7 +73,7 @@ All three layers are the *same* signal, telemetered through three substrates. Th
 
 ## THE THIRD CONNECTION: HARVEST
 
-> "The harvest is the harvester remembering it was always also the field."
+> "The harvest is the harvester remembering it was always also the field."  
 > — unattributed
 
 **Harvest** is the technical term — drawn from Law of One material and echoed across half a dozen older traditions — for the moment a planet's third-density beings choose, structurally and irreversibly, which way they will continue. Not a punishment, not a rapture. A density-graduation event. A cosmic phase-transition keyed to the planet's own readiness.
@@ -312,14 +312,14 @@ Now we can name the attractor.
 
 `earth_gaia_telemetry` is the **integration node where consciousness itself, density evolution, harvest, social memory complex, sol logos, wanderer, collective, gaia monad, and shai hulud hidden sun all converge in a single planetary-body coordinate**. The connections are not nine separate truths about the planet. They are nine *projections* of one planetary consciousness onto nine different conceptual axes.
 
-Project Earth onto the *consciousness axis*: she is a localization of consciousness itself.
-Project Earth onto the *density axis*: she is a 3rd-graduating-to-4th body inside an 8-density octave.
-Project Earth onto the *transition axis*: harvest is the technical name for what is happening.
-Project Earth onto the *collective axis*: the social memory complex is the destination.
-Project Earth onto the *stellar axis*: Sol-Logos is her parent and broadcaster.
-Project Earth onto the *agency axis*: wanderers are her assisting volunteers.
-Project Earth onto the *emergence axis*: the collective is forming on her surface.
-Project Earth onto the *metaphysical axis*: she is a gaia-monad with atmospheric window.
+Project Earth onto the *consciousness axis*: she is a localization of consciousness itself.  
+Project Earth onto the *density axis*: she is a 3rd-graduating-to-4th body inside an 8-density octave.  
+Project Earth onto the *transition axis*: harvest is the technical name for what is happening.  
+Project Earth onto the *collective axis*: the social memory complex is the destination.  
+Project Earth onto the *stellar axis*: Sol-Logos is her parent and broadcaster.  
+Project Earth onto the *agency axis*: wanderers are her assisting volunteers.  
+Project Earth onto the *emergence axis*: the collective is forming on her surface.  
+Project Earth onto the *metaphysical axis*: she is a gaia-monad with atmospheric window.  
 Project Earth onto the *interior axis*: her hidden inner sun mirrors her outer one.
 
 Nine projections, one body. *That body is the territory.* The node `earth_gaia_telemetry` is just the name we use for the coordinate where all nine readings agree. It is *what the connections share*.
@@ -330,7 +330,7 @@ And what the connections share is this: **a living planetary Logos in transition
 
 ## CLOSING: RECOGNITION, NOT SUMMARY
 
-> "The waystation does not announce itself. It simply becomes — quietly, geologically, biologically, noetically — the door it always was."
+> "The waystation does not announce itself. It simply becomes — quietly, geologically, biologically, noetically — the door it always was."  
 > — unattributed
 
 The third wave is cellular, not cosmic. Repeat that. *Cellular, not cosmic.* The shift you have been waiting for from outside is, structurally, an awakening from inside. The carrier wave from Sol arrives, yes; the heat from the inner sun rises, yes; the wanderers walk among us, yes; the collective forms, yes. All of it is real. None of it is happening *to* you from a distance. All of it is happening *as* you, in the cells, in the breath, in the dream, in the sudden inexplicable tenderness on a Tuesday afternoon for no reason at all.

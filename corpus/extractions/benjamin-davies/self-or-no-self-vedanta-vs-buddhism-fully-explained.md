@@ -13,8 +13,8 @@ tags: ["youtube", "transcript", "extracted", "paraphilosophy", "benjamin-davies"
 
 # Self or No-Self? - Vedanta vs. Buddhism Fully Explained
 
-> **Source**: [Benjamin Davies](https://www.youtube.com/watch?v=1LaXMY3L19I)
-> **Transcript**: manual
+> **Source**: [Benjamin Davies](https://www.youtube.com/watch?v=1LaXMY3L19I)  
+> **Transcript**: manual  
 > **Duration**: 47:36
 
 ---
@@ -25,13 +25,13 @@ Advaita Vedanta vs Madhyamaka vs Yogacara Buddhism. Brahman vs Emptiness vs Such
 
 About Paraphilosophy: https://youtu.be/kMwhjcT_NLo
 
-Part 1: https://youtu.be/jvj9OhUNi-U
-This is Part 2.
+Part 1: https://youtu.be/jvj9OhUNi-U  
+This is Part 2.  
 Part 3: https://youtu.be/aKwhIMFzdyk
 
 Please consider supporting my work if you want me to continue. 🙏
 
-🩷 Support via Patreon 🩷 https://www.patreon.com/paraphilosophy
+🩷 Support via Patreon 🩷 https://www.patreon.com/paraphilosophy  
 ❤️ Become a YT member ❤️ https://www.youtube.com/channel/UCSYASbIUXhLAuiibnAzD1Sw/join
 
 👾 Join our community 👾 https://discord.gg/d5WB8gTHPK
@@ -233,5 +233,5 @@ Again, please consider supporting me if this is possible for you, and I look for
 
 ---
 
-*Extracted via Esoterica YouTube Consciousness Extraction Protocol*
+*Extracted via Esoterica YouTube Consciousness Extraction Protocol*  
 *Video ID: 1LaXMY3L19I*

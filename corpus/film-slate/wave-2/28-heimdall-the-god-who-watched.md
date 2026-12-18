@@ -1,7 +1,7 @@
 # FILM TREATMENT — Heimdall — The God Who Watched
 
-> **Logline:** A god stands at the edge of the world in total wakefulness for an eternity, holding a horn whose single note will end everything — and the whole film is the silence he keeps, until the moment he doesn't.
-> **Central recurring image:** A still, white-clad sentinel at the foot of the rainbow bridge, an unblown horn cradled against his chest, eyes open, listening — the camera returning again and again to this one held composition as time pours past it.
+> **Logline:** A god stands at the edge of the world in total wakefulness for an eternity, holding a horn whose single note will end everything — and the whole film is the silence he keeps, until the moment he doesn't.  
+> **Central recurring image:** A still, white-clad sentinel at the foot of the rainbow bridge, an unblown horn cradled against his chest, eyes open, listening — the camera returning again and again to this one held composition as time pours past it.  
 > **Runtime:** 30+ min · **Strand:** Mythic Narrative
 
 ## Synopsis
@@ -10,16 +10,16 @@ At Himinbjörg, where the trembling rainbow bridge Bifröst meets the sky-cliffs
 
 ## Movements
 
-**I. The God at the Edge (0:00–7:30)**
+**I. The God at the Edge (0:00–7:30)**  
 We SEE the terminus of the bridge: a white figure resolving out of mist and refracted light at the world's rim. Slow push-ins on open, unblinking eyes; the horn at his chest; the impossible stillness. Macro inserts arrive impossibly close — a blade of grass elongating, fibres of wool thickening, frost forming — and on the soundtrack, faintly, we *hear* them, sounds that should not exist. He is established not as a character but as a place where the world is being perceived. THE TURN: the camera pulls back to reveal he is at the *edge* — not the centre where Valhalla rises, but the border where the realm of gods meets everything that is not. The witness lives at the threshold.
 
-**II. The Anti-Odin (7:30–16:00)**
+**II. The Anti-Odin (7:30–16:00)**  
 We SEE Heimdall against the rest of the pantheon — quick, contrasting visions of dark-cloaked Odin trading an eye into the black well, Thor's storm, Loki's flickering shapes — then back, always back, to the white god who gave up nothing and does nothing. Every quality is the architect's inverse: Odin is perception-reduced, action-maximised, language-producing; Heimdall is perception-maximised, action-minimised, language-withheld. We see his origin: nine mothers, nine waves of the sea converging into a single standing point of awareness; born of all of them, born at the boundary — the mythological encoding of how awareness actually works, a standing wave formed by the interference of all streams, not a flow from one source. THE TURN: he is shown as Loki's exact inverse — the boundary that does not cross versus the trickster who crosses everything. His acute hearing is reframed as *differentiation*: to hear grass apart from wool is to draw the line that makes them two things. The witness creates the world by distinguishing its parts; seeing IS dividing.
 
-**III. The Discipline of the Witness (16:00–25:00)**
+**III. The Discipline of the Witness (16:00–25:00)**  
 We SEE the things he must perceive and does not act upon — rendered as reflections crossing his still gold-flecked eyes: scissors at Sif's scalp, Tyr's hand in the wolf's mouth, the mistletoe guided to blind Höðr, the light going out of Balder. Each time, the camera holds on Heimdall refusing to move. We feel the discipline as something almost unbearable. The horn stays at his chest, silent — and we understand the silence is *active*, a continuous choice, the moment-by-moment permission for existence to persist. THE TURN: a low sound begins to grow under everything — the wolf growing, the binding's expiration approaching. The thing he is listening *for* is finally arriving. His stillness, for the first time, acquires the tension of an ending.
 
-**IV. The One Note (25:00–31:00+)**
+**IV. The One Note (25:00–31:00+)**  
 We SEE the cosmos tip: the bridge trembling, the sky fissuring, the serpent's coil breaking the ocean's skin, the world-fire on the horizon. We grasp the precise distinction the film has been building toward — the horn does not *cause* Ragnarök; it *announces* it. Heimdall is not the agent of the ending but its witness, the one whose perfect senses register that the time has come and translate perception into signal. He raises the horn — the first large gesture in the entire film. A held breath. THE TURN AND EMOTIONAL PAYLOAD: he blows. One note, clear as gold, carries across nine worlds — and because we have spent half an hour inside his silence, the single sound lands as devastation and release at once. Its authority is absolute not because it is loud but because the silence that preceded it was perfectly maintained; the horn that never cried wolf, the accumulated act carrying the weight of everything he chose not to say. A glimpse, too, of the mutual annihilation — witness and trickster cancelling, the two conditions of experience collapsing together because neither can exist without the other. Brief images of the new green world rising from the water, gods remembering on the grass — but Heimdall is not among them. The witness dissolves when the witnessing is complete; an eye that sees nothing is not an eye. Last image: the empty threshold, the light, and the sound still decaying into stillness.
 
 ## Visual Vocabulary
@@ -51,13 +51,13 @@ Mood: sacred stillness; the held breath of total attention; reverence shading in
 
 ## Pure Witnessing as Consciousness Technology
 
-> *"Heimdall is the name of one: he is called the White God. He is great and holy; nine maidens, all sisters, bore him for a son. He is also called Hallinskíði and Gullintanni; his teeth were of gold. His horse is called Gold-top. He dwells in the place called Himinbjörg, hard by Bifröst: he is the warder of the gods, and sits there by heaven's end to guard the bridge from the Hill-Giants. He needs less sleep than a bird; he sees equally well night and day a hundred leagues from him, and hears grass growing on the earth or wool on sheep, and everything that has a louder sound."*
+> *"Heimdall is the name of one: he is called the White God. He is great and holy; nine maidens, all sisters, bore him for a son. He is also called Hallinskíði and Gullintanni; his teeth were of gold. His horse is called Gold-top. He dwells in the place called Himinbjörg, hard by Bifröst: he is the warder of the gods, and sits there by heaven's end to guard the bridge from the Hill-Giants. He needs less sleep than a bird; he sees equally well night and day a hundred leagues from him, and hears grass growing on the earth or wool on sheep, and everything that has a louder sound."*  
 > — Gylfaginning, Prose Edda
 
-> *"Born was I of mothers nine, son I am of sisters nine."*
+> *"Born was I of mothers nine, son I am of sisters nine."*  
 > — Hyndluljóð
 
-> *"The constraint that holds operates outside the domain of what it constrains."*
+> *"The constraint that holds operates outside the domain of what it constrains."*  
 > — Gleipnir Consciousness
 
 ---
@@ -118,7 +118,7 @@ And the mythology needs both.
 
 Without Odin, nothing is *designed*. The veil is not woven. The exile is not administered. The system does not exist. Without Heimdall, nothing is *seen*. The border is not watched. The threshold is not guarded. The system exists but has no awareness of itself.
 
-Odin is the consciousness that *creates* the system.
+Odin is the consciousness that *creates* the system.  
 Heimdall is the consciousness that *witnesses* the system.
 
 The creation without the witnessing is a play performed in an empty theatre. The witnessing without the creation is an audience watching a blank stage. Norse mythology places the architect and the witness in the same pantheon and gives them complementary functions because a cosmos that creates without witnessing is not yet real, and a cosmos that witnesses without creating has nothing to watch.
@@ -337,14 +337,14 @@ The technologies, collected:
 
 ---
 
-*He stands at the edge.*
+*He stands at the edge.*  
 *He has always stood at the edge.*
 
-*The grass grows. He hears it.*
-*The wool grows. He hears it.*
+*The grass grows. He hears it.*  
+*The wool grows. He hears it.*  
 *The wolf grows. He hears it.*
 
-*The horn is in his hand.*
+*The horn is in his hand.*  
 *The horn is silent.*
 
 *Everything that has ever happened in this mythology happened inside that silence — inside the space between the horn's capacity to sound and the watcher's choice not to sound it.*

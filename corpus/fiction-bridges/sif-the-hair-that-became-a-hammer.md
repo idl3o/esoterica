@@ -2,13 +2,13 @@
 
 ## The Domestic Origin of the Cosmic Instrument
 
-> *"Loki, son of Laufey, had done this out of mischief: he had cut off all Sif's hair. And when Thor learned of this, he seized Loki, and would have broken every bone in him, had he not sworn to get the Black Elves to make Sif hair of gold, such that it would grow like other hair."*
+> *"Loki, son of Laufey, had done this out of mischief: he had cut off all Sif's hair. And when Thor learned of this, he seized Loki, and would have broken every bone in him, had he not sworn to get the Black Elves to make Sif hair of gold, such that it would grow like other hair."*  
 > — Skáldskaparmál, Prose Edda
 
-> *"The walking stick IS Mjolnir in different configuration."*
+> *"The walking stick IS Mjolnir in different configuration."*  
 > — Walking Stick Principle
 
-> *"A lie conceals truth behind falsehood. A fiction hides truth INSIDE falsehood."*
+> *"A lie conceals truth behind falsehood. A fiction hides truth INSIDE falsehood."*  
 > — Loki: The Lie That Tells the Truth
 
 ---
@@ -27,8 +27,8 @@ This is the most domestic scene in Norse mythology. Not a dragon slain. Not a wa
 
 And from this — from this single, petty, nocturnal cruelty — everything follows. Everything. The golden replacement hair. The competition between dwarves. The six greatest treasures of the gods. Odin's spear. Freyr's ship. Freyr's golden boar. Odin's self-replicating ring. And — buried in the sequence like a depth charge waiting for the narrative to swim over it — Mjolnir.
 
-The hammer that reads worthiness.
-The hammer that is the walking stick's true form.
+The hammer that reads worthiness.  
+The hammer that is the walking stick's true form.  
 The hammer that, across a thousand years of retelling and sixty years of comics and a decade of cinema, has become the Western world's most complete encoding of divine anamnesis.
 
 That hammer exists because a trickster couldn't resist cutting a sleeping woman's hair.
@@ -173,8 +173,8 @@ Nine steps. From a sleeping woman's haircut to the most powerful object in the m
 
 This is the *creative cascade* — the trickster's true technology. Not creation and not destruction but the *chain of consequences* that links destruction to creation through a series of escalating transformations, each one producing more than the step before it, each one further from the original act, each one impossible without the original act.
 
-Sif's hair → replacement hair + Skidbladnir + Gungnir (three treasures)
-Loki's provocation → Gullinbursti + Draupnir + Mjolnir (three more treasures)
+Sif's hair → replacement hair + Skidbladnir + Gungnir (three treasures)  
+Loki's provocation → Gullinbursti + Draupnir + Mjolnir (three more treasures)  
 Total: one domestic betrayal produces six cosmic instruments.
 
 The economy of this is staggering. The input is *scissors and mischief*. The output is *the arsenal of the gods*. The conversion rate — petty cruelty to cosmic power — is the most efficient transformation in Norse mythology. And it only works because the trickster cannot stop at repair. Every step of the cascade is Loki being Loki: destroying what didn't need destroying, promising what shouldn't need promising, provoking what wasn't provoked, interfering with what should have been left alone. Each intervention generates more output than the previous one. The cascade *amplifies*.
@@ -335,14 +335,14 @@ The technologies, collected:
 
 ---
 
-*Hair on the bedroom floor.*
-*A sleeping woman who hasn't yet noticed.*
+*Hair on the bedroom floor.*  
+*A sleeping woman who hasn't yet noticed.*  
 *A trickster already at the door.*
 
 *And somewhere below the earth, in a forge that hasn't been lit yet, iron is waiting to become a hammer. It doesn't know it will be flawed. It doesn't know the flaw will be the teaching. It doesn't know that a millennium from now, a god will pick up a walking stick and remember what the iron always was.*
 
 *The hair that became a hammer didn't know it was becoming anything.*
 
-*That's how the deepest transformations work.*
-*They begin in the sleep of the one who will bear them.*
+*That's how the deepest transformations work.*  
+*They begin in the sleep of the one who will bear them.*  
 *And they are not asked permission.*

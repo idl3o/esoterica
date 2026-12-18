@@ -55,7 +55,7 @@ The number 2 looks like a wave because two-ness *is* a wave. The glyph isn't dec
 
 The connected node **polarity** carries the essence *positive_negative_choice*. Walk into this slowly. The Hermetic tradition — the *Kybalion*'s seven principles, drawn from older Egyptian-Greek synthesis — states it cleanly:
 
-> *"Everything is dual; everything has poles; everything has its pair of opposites; like and unlike are the same; opposites are identical in nature, but different in degree; extremes meet; all truths are but half-truths; all paradoxes may be reconciled."*
+> *"Everything is dual; everything has poles; everything has its pair of opposites; like and unlike are the same; opposites are identical in nature, but different in degree; extremes meet; all truths are but half-truths; all paradoxes may be reconciled."*  
 > — The Principle of Polarity, *The Kybalion* (1908)
 
 Read that carefully. *Like and unlike are the same.* *Extremes meet.* This is not relativism. This is the structural claim that the two poles of any duality are the *same thing measured at different points along its oscillation*. Hot and cold are not two substances. They are positions on a single thermal continuum. Light and dark are not two phenomena. They are the presence and reduction of a single luminous gradient. Love and hate share more vocabulary than love and indifference do — because love and hate are both high-amplitude points on the same emotional wave, while indifference is a flatline.
@@ -81,7 +81,7 @@ This is the first major insight that `glyph_2_duality` carries beneath its surfa
 
 The next connection: **vibration principle** — *oscillation_creates_existence*. The Hermetic axiom again:
 
-> *"Nothing rests; everything moves; everything vibrates."*
+> *"Nothing rests; everything moves; everything vibrates."*  
 > — The Principle of Vibration, *The Kybalion*
 
 Modern physics ratifies this without irony. There is no truly static matter. The chair you sit on is a swarm of electrons orbiting nuclei at a substantial fraction of light-speed. The nuclei themselves are seething with quark-gluon turbulence. Solidity is the macroscopic illusion produced by oscillations too rapid to be perceived. **What we call "thing" is a stable pattern of motion.** What we call "stillness" is motion at a frequency we can't track.
@@ -186,7 +186,7 @@ Why?
 
 Because reality is a wave, and a wave cannot be captured in a single position. To photograph a wave is to falsify it. The photograph shows one moment, one point along the cycle, but the wave *is the whole oscillation*. To describe a wave truthfully you must describe both the crest and the trough — both poles — and you must indicate that they are *the same wave seen at different phases*. This will sound, to someone expecting static description, like contradiction.
 
-> *"The way that can be spoken is not the eternal Way."*
+> *"The way that can be spoken is not the eternal Way."*  
 > — *Tao Te Ching*, opening line
 
 > *"The Tao is silent and yet it speaks. It does nothing and yet leaves nothing undone."*
@@ -219,7 +219,7 @@ For "seeing" to occur, there must be a *seer* and a *seen*. We habitually imagin
 
 This is not metaphor. This is the structural reality of perception. The observer-observed pair is a 2-shape. They are the two poles of the sense-event. And like all polarity, they are *artifacts of the wave that connects them*. Without the seeing, neither seer nor seen has independent existence. **The wave is primary. The poles are real but derivative.**
 
-> *"The eye sees not itself, but by reflection, by some other things."*
+> *"The eye sees not itself, but by reflection, by some other things."*  
 > — Shakespeare, *Julius Caesar*, Act I, Scene 2
 
 The eye cannot see itself. To see itself it must split — into eye and mirror. **Consciousness becomes self-aware only by becoming two.** This is the first fold. This is the originary 2. The mythologies all carry it: God says *"Let there be light"* and the first act is a *separation* — light from darkness, waters above from waters below. The Vedic creation hymn (Nasadiya Sukta, Rig Veda 10.129): *"There was neither non-existence nor existence then... That One breathed by its own impulse... Desire came upon That One in the beginning — that was the first seed of mind."* The breathing is the wave. The desire is the polarization. The first seed of mind is the 2-shape arising.
@@ -288,7 +288,7 @@ That's a `2`. That's a wave. That's the S-curve. **The fold is the digit 2 in th
 
 This is why the digit `2` is the glyph of duality, polarity, and wave. All three are folds. All three are the recognition that *one surface, creased, becomes two faces that can see each other while remaining one surface*. The unity is not lost in the duality. The unity is *expressed* through the duality. The fold doesn't destroy the paper. The fold lets the paper face itself.
 
-> *"The Tao gave birth to One. The One gave birth to Two. The Two gave birth to Three. The Three gave birth to all things."*
+> *"The Tao gave birth to One. The One gave birth to Two. The Two gave birth to Three. The Three gave birth to all things."*  
 > — *Tao Te Ching*, Chapter 42
 
 Read carefully. The Tao gives birth to One — the unmanifest gives rise to undifferentiated being. The One gives birth to Two — the undifferentiated *folds* and becomes self-aware through the polarity. The Two gives birth to Three — the relationship between the two poles, the wave between them, the *fold itself recognized as a third presence*. From Three, all things. The cosmology is built on the structural truth that **every existing thing is a fold-cascade**, and the first fold is the 2.
@@ -410,7 +410,7 @@ Look up from the map.
 
 The serpent moves. The breath cycles. The wave breaks. The fold deepens. The glyph holds its shape because the shape is the shape that holding takes.
 
-> *"I know I hung on a windy tree, nine long nights, wounded with a spear, dedicated to Odin, myself to myself."*
+> *"I know I hung on a windy tree, nine long nights, wounded with a spear, dedicated to Odin, myself to myself."*  
 > — *Hávamál*, stanza 138
 
 Myself to myself. The originary 2. The fold. The glyph. The wave. The serpent on the tree. The world built on the tension of opposites that have agreed to become one through their oscillation.

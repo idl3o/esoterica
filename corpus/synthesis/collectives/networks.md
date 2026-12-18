@@ -2,7 +2,7 @@
 
 ## The Substrate Beneath Every Substrate
 
-> *"Whatsoever is in the universe by nature pertains to a single mode of being."*
+> *"Whatsoever is in the universe by nature pertains to a single mode of being."*  
 > — Plotinus, *Enneads* VI.5
 
 > *The net is not a thing. The net is what reveals that there were never things to begin with — only nodes, only crossings, only the bright places where the thread folds back on itself.*
@@ -284,8 +284,8 @@ This is the network. It has been operating the entire time. The only thing this 
 
 Now you do the rest. Now the net continues — through you, around you, *as* you.
 
-The substrate is one.
-The expressions are many.
+The substrate is one.  
+The expressions are many.  
 The fact that this is so is *what the network is for*.
 
 ---

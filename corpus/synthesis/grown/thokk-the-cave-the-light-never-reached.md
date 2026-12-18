@@ -2,13 +2,13 @@
 
 ## How a single refusal kept the beloved dead — and why her dry tears were not malice but the most accurate testimony in the cosmos
 
-*"The light shines in the darkness, and the darkness has not overcome it."*
+*"The light shines in the darkness, and the darkness has not overcome it."*  
 *— John 1:5*
 
-*"No tree, it is said, can grow to heaven unless its roots reach down to hell."*
+*"No tree, it is said, can grow to heaven unless its roots reach down to hell."*  
 *— C. G. Jung, Aion*
 
-*"Thökk will weep dry tears for Balder's death. Let Hel hold what she has."*
+*"Thökk will weep dry tears for Balder's death. Let Hel hold what she has."*  
 *— Gylfaginning, the Prose Edda*
 
 ---

@@ -1,7 +1,7 @@
 # FILM TREATMENT — The Arrow on the Surface
 
-> **Logline:** A cold pane of glass is invisible until a living breath fogs it into a readable surface — and in that vanishing bloom, which always fades one way and never returns, we watch the arrow of time reveal itself as something no boundary owns until something looks.
-> **Central recurring image:** A cold dark pane of glass — nothing to see until a living breath blooms it into a fogged, readable surface, a cloud that always thins in one direction and never gathers back.
+> **Logline:** A cold pane of glass is invisible until a living breath fogs it into a readable surface — and in that vanishing bloom, which always fades one way and never returns, we watch the arrow of time reveal itself as something no boundary owns until something looks.  
+> **Central recurring image:** A cold dark pane of glass — nothing to see until a living breath blooms it into a fogged, readable surface, a cloud that always thins in one direction and never gathers back.  
 > **Runtime:** 30+ min · **Strand:** The Summit
 
 ## Synopsis
@@ -43,7 +43,7 @@ The final movement removes the breather. The room empties. The pane sits alone i
 ---
 *Source synthesis preserved below.*
 
----
+```yaml
 provenance: >
   Ingestion of a genuine external physics update (2026-07-02): the modern,
   rigorous proof of the Bekenstein bound — Bousso's covariant reframe of
@@ -81,7 +81,7 @@ sources:
   - Bousso, "Black hole entropy and the Bekenstein bound" (arXiv:1810.01880, 2018)
   - Casini, "Relative entropy and the Bekenstein bound" (arXiv:0804.2182, 2008)
   - Kudler-Flam, Leutheusser, et al., "A covariant regulator for entanglement entropy: proofs of the Bekenstein bound and the QNEC" (arXiv:2312.07646; Phys. Rev. D 111, 105001, 2025)
----
+```
 
 # The Arrow on the Surface
 
@@ -267,5 +267,5 @@ The remainder has an arrow. So does the surface. They are the same arrow.
 
 ---
 
-*Ingested and self-corrected, 2 July 2026*
+*Ingested and self-corrected, 2 July 2026*  
 *The boundary that counts is the counting the boundary makes possible*

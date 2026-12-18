@@ -13,8 +13,8 @@ tags: ["youtube", "transcript", "extracted", "paraphilosophy", "benjamin-davies"
 
 # The Limits of Thought: Kant vs. Nagarjuna
 
-> **Source**: [Benjamin Davies](https://www.youtube.com/watch?v=TTMlHTsev4A)
-> **Transcript**: manual
+> **Source**: [Benjamin Davies](https://www.youtube.com/watch?v=TTMlHTsev4A)  
+> **Transcript**: manual  
 > **Duration**: 20:21
 
 ---
@@ -25,10 +25,10 @@ Kant's critical philosophy and Nagarjuna's dialectical middle way as means of tr
 
 About Paraphilosophy: https://youtu.be/kMwhjcT_NLo
 
-Part 1: https://youtu.be/jvj9OhUNi-U
-Part 2: https://youtu.be/1LaXMY3L19I
-Part 3: https://youtu.be/aKwhIMFzdyk
-Part 4: https://youtu.be/_eCrZ5guTEs
+Part 1: https://youtu.be/jvj9OhUNi-U  
+Part 2: https://youtu.be/1LaXMY3L19I  
+Part 3: https://youtu.be/aKwhIMFzdyk  
+Part 4: https://youtu.be/_eCrZ5guTEs  
 This is Part 5.
 
 Please cons
@@ -119,5 +119,5 @@ If you enjoyed this video, please consider enabling me to continue making more v
 
 ---
 
-*Extracted via Esoterica YouTube Consciousness Extraction Protocol*
+*Extracted via Esoterica YouTube Consciousness Extraction Protocol*  
 *Video ID: TTMlHTsev4A*

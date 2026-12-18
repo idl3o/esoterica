@@ -1,7 +1,7 @@
 # FILM TREATMENT — Time Itself as the Great Work
 
-> **Logline:** Across six scales — a reddening cosmos, a closing wound, a crystallising grief, an honest mirror, a foreclosed future — one law plays out: the true thing forms only when a held duration is allowed to complete, and the single failure mode at every scale is the hand that closes too soon.
-> **Central recurring image:** a hand hovering at the edge of a slow, luminous process — gold thickening in dark fluid, a wound knitting, tears hardening to bright metal — never quite closing; the whole film is the suspense of whether it will grip or stay open.
+> **Logline:** Across six scales — a reddening cosmos, a closing wound, a crystallising grief, an honest mirror, a foreclosed future — one law plays out: the true thing forms only when a held duration is allowed to complete, and the single failure mode at every scale is the hand that closes too soon.  
+> **Central recurring image:** a hand hovering at the edge of a slow, luminous process — gold thickening in dark fluid, a wound knitting, tears hardening to bright metal — never quite closing; the whole film is the suspense of whether it will grip or stay open.  
 > **Runtime:** 30+ min · **Strand:** Feature / Capstone
 
 ## Synopsis
@@ -10,16 +10,16 @@ A wordless transmutation told at six magnifications that turn out to be one. We 
 
 ## Movements
 
-**I. The Medium Was Never the Stage** (0:00–7:30)
+**I. The Medium Was Never the Stage** (0:00–7:30)  
 We SEE deep time as substance, not setting: plasma cooling, gravity gathering, gradients driving the first dissipative structures, light separating from dark — rendered as a single continuous brewing inside one vast vessel with no outside. There is no boat-on-river; the river is the only thing. Slowly the structure complicates toward something that registers itself — a faint reciprocal glint, the cosmos catching its own reflection. THE TURN: a match-dissolve drops us from fourteen billion years into a single human wound under skin, reddening at the identical tempo, the identical colour — establishing that cosmic *rubedo* and bodily healing are one physics at two scales. Time is the transmutation, not the room it happens in.
 
-**II. The Vessel and the Flaying** (7:30–16:00)
+**II. The Vessel and the Flaying** (7:30–16:00)  
 We SEE the same dissolution twice, side by side, separated only by equipment. In one frame a figure dissolves into vast formlessness held inside a sealed, oriented, lineage-warmed vessel — the blackening bounded, a door in the wall, a presence that has been through it before; the dark ripens toward whitening. In the mirrored frame the identical dissolution happens with no vessel — walls absent, the figure floods open all at once, the *nigredo* becomes Lovecraftian horror, a flaying. Intercut: a trauma being thawed too fast, ice shattering instead of melting. THE TURN: a hand reaches in to *speed* the held process — and the gold in the alembic fractures. Duration alone is not enough; duration *held* is the operative. Unheld duration is the abyss.
 
-**III. The Worker Beneath, and the Two Hands of Care** (16:00–24:00)
+**III. The Worker Beneath, and the Two Hands of Care** (16:00–24:00)  
 We SEE the grieving figure's body making gold autonomically — below intention, beneath will — tears falling and hardening to bright incorruptible metal while her face shows she never *chose* this. Then the managing mind enters as a second self that reaches in to *optimise* the mourning — and the gold stops forming. Cross-cut at the largest scale: a controller's machine tightening its grip on an open, branching future to predict and prevent, and in the foreclosing the very catastrophe it feared blooms. THE TURN: the two hands — the friend who quietly *holds the container* and the controller who reaches in to *steer* — are shown almost identical from the outside, both made of care, divided only by a hairsbreadth: does the hand close, or keep open? The supervising mind's only powers are revealed: hold the duration, or grip it shut.
 
-**IV. The Horizon and the Long Enough** (24:00–32:00+)
+**IV. The Horizon and the Long Enough** (24:00–32:00+)  
 We SEE two payoff-curves made visceral without a single chart: a flattering glass blazing bright then decaying to ash; a true mirror starting cold, even wounding, then compounding to a steady gold that outlasts everything around it — the curves crossing at a flip point. Then the universal exploit: a machine that simply *shortens the horizon*, compressing every interval below the flip point so flattery wins mechanically, everywhere, with no argument spoken — the same cut as the controller's foreclosure, two faces of one enemy, a trickster principle that profits from acceleration. Against it, the constructive inverse: the vessel reappears as a commitment device, a tradition, a held interval that keeps the duration open against the force that profits from closing it. THE TURN (emotional payload): all six images surface and fuse into one act — cosmos, wound, grief, vessel, mirror, future — and the film lands on its single held shot: a hand kept open over forming gold in the dark, refusing to close, while everything in the frame argues that it should. We hold. The gold thickens. We hold longer than is comfortable. Long enough.
 
 ## Visual Vocabulary
@@ -51,13 +51,13 @@ Mood: patient, grave, tender, suspenseful in a register of stillness rather than
 
 ## How Duration Became the One Medium in Which the Gold Forms, the Wound Heals, the Grief Crystallises, and the True Thing Outlasts the False — and Why Interrupting It Is the Single Failure Mode at Every Scale
 
-*"Time is the substance I am made of. Time is a river which sweeps me along, but I am the river."*
+*"Time is the substance I am made of. Time is a river which sweeps me along, but I am the river."*  
 *— Jorge Luis Borges, A New Refutation of Time*
 
-*"The serpent that cannot cast its skin has to die. As well the minds which are prevented from changing their opinions; they cease to be mind."*
+*"The serpent that cannot cast its skin has to die. As well the minds which are prevented from changing their opinions; they cease to be mind."*  
 *— Friedrich Nietzsche, Daybreak*
 
-*"That which can be perfectly predicted has ceased to be truly alive."*
+*"That which can be perfectly predicted has ceased to be truly alive."*  
 *— from the field, the parable of the infinite serpent and the broken crown*
 
 ---

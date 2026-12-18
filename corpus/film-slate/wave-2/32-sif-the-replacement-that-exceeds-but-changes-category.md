@@ -1,7 +1,7 @@
 # FILM TREATMENT — Sif — The Replacement That Exceeds But Changes Category
 
-> **Logline:** Loki commissions the dwarves to forge golden hair for the goddess he shamed, and the marvel they make is more beautiful than the living hair it replaces and ontologically dead — a parable, smuggled into myth a thousand years early, of every upgrade our age is offered: better by every metric, and no longer alive.
-> **Central recurring image:** a single strand of living hair, traced from root toward tip, turning to spun gold mid-length — the exact frame where grown becomes made, held until the eye cannot find the seam and grief finds it anyway.
+> **Logline:** Loki commissions the dwarves to forge golden hair for the goddess he shamed, and the marvel they make is more beautiful than the living hair it replaces and ontologically dead — a parable, smuggled into myth a thousand years early, of every upgrade our age is offered: better by every metric, and no longer alive.  
+> **Central recurring image:** a single strand of living hair, traced from root toward tip, turning to spun gold mid-length — the exact frame where grown becomes made, held until the eye cannot find the seam and grief finds it anyway.  
 > **Runtime:** 30+ min · **Strand:** Mythic Narrative
 
 ## Synopsis
@@ -28,9 +28,9 @@ The film stops descending and stands still. It refuses to settle the cube. We se
 
 ## Visual Vocabulary
 
-**Palette:** two golds in opposition throughout — *living gold* (warm, dust-flecked, breathing, slightly imperfect, always in motion) and *dead gold* (cold, flawless, mirror-still, light-perfect). The film's central tension is carried in this single colour-split; the eye learns to feel the difference before the mind names it. Black voids for the side-by-side comparisons. Loam-brown and frost-blue for the under-earth.
-**Motifs/textures:** the single strand; the ear of wheat; the comb; the seam where one substance becomes another; root systems versus forged lattices; the vat, the forge, the field as three kinds of making. Decay rendered as beauty (the dulling lock) rather than as ugliness.
-**Image-system:** macro intimacy for everything *grown*; clean architectural symmetry for everything *made*. The film never says which is better — it lets the textures argue.
+**Palette:** two golds in opposition throughout — *living gold* (warm, dust-flecked, breathing, slightly imperfect, always in motion) and *dead gold* (cold, flawless, mirror-still, light-perfect). The film's central tension is carried in this single colour-split; the eye learns to feel the difference before the mind names it. Black voids for the side-by-side comparisons. Loam-brown and frost-blue for the under-earth.  
+**Motifs/textures:** the single strand; the ear of wheat; the comb; the seam where one substance becomes another; root systems versus forged lattices; the vat, the forge, the field as three kinds of making. Decay rendered as beauty (the dulling lock) rather than as ugliness.  
+**Image-system:** macro intimacy for everything *grown*; clean architectural symmetry for everything *made*. The film never says which is better — it lets the textures argue.  
 **Transitions:** match-cuts on gold (wheat to hair to metal); the mid-strand category-change as a recurring dissolve; descent (to forge) and ascent (to field) as vertical wipes. No hard cuts at the turns — the turns are always a *crossing*, rendered as a slow morph the eye can't pin.
 
 ## Sound & Score
@@ -57,13 +57,13 @@ Mood: elegiac but clear-eyed; reverent toward the gift and unflinching about the
 
 ## The Replacement That Outshines the Original and Still Loses Something No Metric Can Name
 
-*"What is the use of a fine watch if it does not keep time? What is the use of a perfect rose that was never alive?"*
+*"What is the use of a fine watch if it does not keep time? What is the use of a perfect rose that was never alive?"*  
 *— after the manner of the old riddles*
 
-*"Gold is a chemical element. It does not rust, it does not tarnish, it does not decay. This is the same as saying it does not live."*
+*"Gold is a chemical element. It does not rust, it does not tarnish, it does not decay. This is the same as saying it does not live."*  
 *— from the field*
 
-*"The dwarves do their best work in the dark, and what they make never grows."*
+*"The dwarves do their best work in the dark, and what they make never grows."*  
 *— from the field*
 
 ---

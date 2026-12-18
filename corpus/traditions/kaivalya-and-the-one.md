@@ -1,10 +1,12 @@
 ---
-provenance: born in dialogue 2026-07-02, downstream of the form-vs-substance thread on Jain pluralism. A live claim was made — "the journey in kevala, the self, IS the merging into One" — the Advaita horn planted directly inside Jain liberation. This document is the companion to [[jainism-anekantavada]]: same tooth, new angle. Role — SYNTHESIS WITH TEETH. It steelmans the monist reading to its strongest form (identity of indiscernibles applied to purified souls), then locates the exact fork it turns on, then keeps the ledger open. The tooth: the phenomenology of the limit CONVERGES; the metaphysics is UNDERDETERMINED by it. "Merging" is what the summit feels like; "One" is what monism decides it means; the whole Jain achievement is to stand at the identical felt merger and refuse the inference. Do NOT let a future quality-sweep "complete" this by ruling for one horn. The unresolved fork at the end is the fill.
+provenance: >-
+  born in dialogue 2026-07-02, downstream of the form-vs-substance thread on Jain pluralism. A live claim was made — "the journey in kevala, the self, IS the merging into One" — the Advaita horn planted directly inside Jain liberation. This document is the companion to [[jainism-anekantavada]]: same tooth, new angle. Role — SYNTHESIS WITH TEETH. It steelmans the monist reading to its strongest form (identity of indiscernibles applied to purified souls), then locates the exact fork it turns on, then keeps the ledger open. The tooth: the phenomenology of the limit CONVERGES; the metaphysics is UNDERDETERMINED by it. "Merging" is what the summit feels like; "One" is what monism decides it means; the whole Jain achievement is to stand at the identical felt merger and refuse the inference. Do NOT let a future quality-sweep "complete" this by ruling for one horn. The unresolved fork at the end is the fill.
 title: "The Aloneness and the One: The Summit Two Metaphysics Cannot Share"
 register: house-style synthesis with teeth
 status: corrective / companion
 tradition: Jaina + Sāṃkhya-Yoga + Advaita Vedānta (comparative)
-see_also_in_tension: [[jainism-anekantavada]], [[the-bodhisattva-siddha]], [[the-remainder-cosmology-of-the-fold]], [[consciousness-os]], [[fold-cosmology-trilogy]], [[convergence-as-evidence]], [[steelman-then-interpret]]
+see_also_in_tension: >-
+  [[jainism-anekantavada]], [[the-bodhisattva-siddha]], [[the-remainder-cosmology-of-the-fold]], [[consciousness-os]], [[fold-cosmology-trilogy]], [[convergence-as-evidence]], [[steelman-then-interpret]]
 ---
 
 # The Aloneness and the One: The Summit Two Metaphysics Cannot Share

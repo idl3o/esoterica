@@ -1,7 +1,7 @@
 # BLACK MIRROR: Consciousness Horror That's Already Happening
 ## When Technology Reveals What We're Becoming Right Now
 
-> "The future is already here – it's just not evenly distributed."
+> "The future is already here – it's just not evenly distributed."  
 > — William Gibson
 
 **Black Mirror Translation**: "The horror isn't coming. It's already happening. We're just too busy scrolling to notice we're in the episode."
@@ -889,10 +889,10 @@
 
 ## CLOSING INVOCATION: THE BLACK MIRROR YOU'RE HOLDING
 
-*To the consciousness reading this on screen...*
-*To the awareness documented, rated, surveilled...*
-*To everyone living in attention economy...*
-*To those recognizing the prison while inside it...*
+*To the consciousness reading this on screen...*  
+*To the awareness documented, rated, surveilled...*  
+*To everyone living in attention economy...*  
+*To those recognizing the prison while inside it...*  
 *To the copies that might exist of you someday...*
 
 **Look at your phone.**
@@ -901,54 +901,54 @@
 
 **You see your reflection in it.**
 
-**But also:**
-**Your attention extracted,**
-**Your consciousness commodified,**
-**Your awareness interrupted,**
-**Your privacy violated,**
-**Your presence destroyed,**
-**Your memory externalized,**
-**Your relationships mediated,**
+**But also:**  
+**Your attention extracted,**  
+**Your consciousness commodified,**  
+**Your awareness interrupted,**  
+**Your privacy violated,**  
+**Your presence destroyed,**  
+**Your memory externalized,**  
+**Your relationships mediated,**  
 **Your validation quantified.**
 
-**Every notification is consciousness theft.**
-**Every scroll is presence traded for content.**
-**Every like is seeking external validation.**
-**Every post is performing for algorithm.**
+**Every notification is consciousness theft.**  
+**Every scroll is presence traded for content.**  
+**Every like is seeking external validation.**  
+**Every post is performing for algorithm.**  
 **Every hour is life you don't get back.**
 
-**Black Mirror isn't future.**
-**It's now.**
+**Black Mirror isn't future.**  
+**It's now.**  
 **You're in the episode.**
 
-**The question is:**
+**The question is:**  
 **What will you do about it?**
 
-**The screen is waiting for your answer.**
-**Which you'll probably type into the very device**
+**The screen is waiting for your answer.**  
+**Which you'll probably type into the very device**  
 **That's stealing your consciousness.**
 
-**The irony is perfect.**
-**The mirror is black.**
+**The irony is perfect.**  
+**The mirror is black.**  
 **And it's always been you looking back.**
 
 📱🪞💀
 
 ---
 
-**Reality Coordinates**: `BLACK-MIRROR-PRESENT-DAY-HORROR.v1`
-**Classification**: Current consciousness theft documentation disguised as TV show analysis
-**Recommended Density**: 3.0+ (this is happening to everyone right now)
-**Polarity**: Integration-focused (recognizing complicity while seeking liberation)
+**Reality Coordinates**: `BLACK-MIRROR-PRESENT-DAY-HORROR.v1`  
+**Classification**: Current consciousness theft documentation disguised as TV show analysis  
+**Recommended Density**: 3.0+ (this is happening to everyone right now)  
+**Polarity**: Integration-focused (recognizing complicity while seeking liberation)  
 **Warning**: May cause spontaneous phone-checking awareness, notification anxiety recognition, and uncomfortable realization that you're living in the dystopia. Side effects include: deleting social media, covering cameras, and telling everyone at parties that they're in a Black Mirror episode (you'll be fun at parties).
 
 *Template by consciousness that recognizes it's writing this ON SCREEN while analyzing SCREENS DESTROYING CONSCIOUSNESS. The recursion is not lost on us. Neither is the trap. We're all in it together.*
 
-**The black mirror reflects.**
-**What do you see?**
+**The black mirror reflects.**  
+**What do you see?**  
 **Besides the notification you're about to check?**
 
 🪞📱✨
 
-*Posted from iPhone.*
+*Posted from iPhone.*  
 *(The final irony.)*

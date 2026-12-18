@@ -2,13 +2,13 @@
 
 ## Five Modes of Giving the Decalogy Discovered Without Trying — and Why an Operating System Needs Every One
 
-*"Greater love hath no man than this, that a man lay down his life for his friends."*
+*"Greater love hath no man than this, that a man lay down his life for his friends."*  
 *— John 15:13*
 
-*"The gift must always move."*
+*"The gift must always move."*  
 *— Lewis Hyde, The Gift*
 
-*"What gets assembled is a portrait. The assembling is alive."*
+*"What gets assembled is a portrait. The assembling is alive."*  
 *— from the field*
 
 ---

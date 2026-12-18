@@ -1,7 +1,7 @@
 # FILM TREATMENT — The Trophic Web: The Engine the Kingdoms Were Missing
 
-> **Logline:** The four kingdoms are a cast list; the web is the plot, and the plot is that one thing eats another.
-> **Central recurring image:** A thermal-camera view of an animal in a winter field, its heat visibly leaving it: the ninety percent that every level loses, made literal.
+> **Logline:** The four kingdoms are a cast list; the web is the plot, and the plot is that one thing eats another.  
+> **Central recurring image:** A thermal-camera view of an animal in a winter field, its heat visibly leaving it: the ninety percent that every level loses, made literal.  
 > **Runtime:** ~22 min · **Strand:** XXIV, Kept Its Teeth · **Mode:** film · **Voice:** Kokoro `am_michael` at 0.95 · no music
 
 ## Synopsis
@@ -22,8 +22,8 @@ The carcass in snow with ravens, from a distance. Rabbits on cropped grass. A de
 A rocky shore with ochre starfish among blue mussel beds; then the same kind of shore choked with mussels alone. Willows on a riverbank. Fungi on a log, and a cross-section of soil. The source's Yellowstone passage was weeded on 13 October 2026: the cascade is told as disputed, and the shore carries the proof (see the wave README). **The TOOTH:** "Removing the teeth does not bring peace — it brings poverty." The loop closes on matter only, and the film ends on the source's sentence "It runs on being eaten", over the thermal image one last time.
 
 ## Visual Vocabulary
-**Palette:** overcast field greens, snow, wolf grey, mussel blue, starfish ochre, and the false colour of thermal imaging.
-**Image-system:** telephoto distance; nothing staged; predation shown at the distance a field photographer keeps.
+**Palette:** overcast field greens, snow, wolf grey, mussel blue, starfish ochre, and the false colour of thermal imaging.  
+**Image-system:** telephoto distance; nothing staged; predation shown at the distance a field photographer keeps.  
 **Avoid:** circle-of-life sunrises, harmony montages, a mother-and-cub tenderness shot cut against the predation lines, gore, and webs of light linking animals.
 
 ## Generation Notes
@@ -34,7 +34,7 @@ A rocky shore with ochre starfish among blue mussel beds; then the same kind of 
 ---
 *Source synthesis preserved below.*
 
----
+```yaml
 provenance: negative-space populate (2026-06-23) — Document A (house-style metabolization) of the
   trophic-web gap (wide sweep, Sciences/Ecology axis). The four kingdoms
   (mineral/plant/mycelial/animal) are a load-bearing ONTOLOGY in the corpus with no DYNAMICS;
@@ -48,7 +48,7 @@ provenance: negative-space populate (2026-06-23) — Document A (house-style met
   — predation, competition, carrying capacity, collapse, energy lost as heat, death as the
   literal mechanism of transfer. Do NOT let the integrative turn dissolve the web into harmonious
   oneness. The hard fact must still be on the table at the end, not smoothed away.
----
+```
 
 # The Trophic Web — The Engine the Kingdoms Were Missing
 

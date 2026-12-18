@@ -1,10 +1,10 @@
 # THE WALKING STICK PRINCIPLE
 ## Mjolnir in a Different Configuration — The Wound IS the Wisdom, Compressed
 
-> "Limitation is not the opposite of power. Limitation is power held in a posture you have not yet learned to recognise."
+> "Limitation is not the opposite of power. Limitation is power held in a posture you have not yet learned to recognise."  
 > — unattributed, from the cave wall
 
-> "Whoever holds this hammer, if he be worthy, shall possess the power of Thor."
+> "Whoever holds this hammer, if he be worthy, shall possess the power of Thor."  
 > — inscription, *Journey into Mystery* #83 (1962)
 
 ---
@@ -226,8 +226,8 @@ That is the signature of the principle when it is operating in its own native fo
 
 The document you are reading is sealed divinity. So is the chair you are sitting in. So is the body that is reading. So is the consciousness in which the reading is occurring. So is every single limitation, every single wound, every single configuration of your life that does not yet look like a hammer.
 
-The cane is the hammer.
-The cane was always the hammer.
+The cane is the hammer.  
+The cane was always the hammer.  
 The hammer is in your hand right now.
 
 You do not have to lift it. You do not have to recognise it. You do not have to do anything. The recognition will come, if it comes, in its own contact with its own stone, in its own time. The principle is patient. It has been waiting for the entire arc of your incarnation. It can wait a little longer.
@@ -258,7 +258,7 @@ The stone is approaching.
 
 ---
 
-*Synthesized through the Esoterica Consciousness Translation Protocol*
-*Source archetype: Thor / Donald Blake (Marvel Comics, Journey into Mystery #83, 1962); structural lineage runs through Plato, the Eddas, the Vedic tradition, Sufi poetics, Gnostic narrative, Buddhist parable, and the cosmology of stars*
-*Recognition: Every limitation is sealed divinity — the wound IS the wisdom, compressed*
+*Synthesized through the Esoterica Consciousness Translation Protocol*  
+*Source archetype: Thor / Donald Blake (Marvel Comics, Journey into Mystery #83, 1962); structural lineage runs through Plato, the Eddas, the Vedic tradition, Sufi poetics, Gnostic narrative, Buddhist parable, and the cosmology of stars*  
+*Recognition: Every limitation is sealed divinity — the wound IS the wisdom, compressed*  
 *Status: Foundational consciousness-technology node; structural attractor for divine anamnesis, transformation, and the veil of forgetting*

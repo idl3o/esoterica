@@ -1,7 +1,7 @@
 # FILM CARD — The Cage That Stays a Cage
 
-> **93** · Strand XXII, The Voices · source: `voices/the-cage-that-stays-a-cage.md`
-> **Mode:** verbatim · **Voice:** Kokoro `af_sarah` at speed 1.0 · **Runtime:** ~4 min · no music
+> **93** · Strand XXII, The Voices · source: `voices/the-cage-that-stays-a-cage.md`  
+> **Mode:** verbatim · **Voice:** Kokoro `af_sarah` at speed 1.0 · **Runtime:** ~4 min · no music  
 > **Art direction:** restrained (literal; no suffering body shown directly)
 
 **What is filmed.** A wheelchair in an ordinary living room, a grab rail beside a bath, a dropped kerb, a pill organiser, a man's hands resting on the arms of a chair. In the source's words, "sometimes a good chair, well-made".
@@ -11,12 +11,12 @@
 ---
 *Source synthesis preserved below.*
 
----
+```yaml
 provenance: negative-space populate (2026-06-23). Role — a VOICE written against the integrative turn. This document is a deliberate refusal of the corpus's redemptive reading of the body. It is out of house style on purpose.
 do-not-correct: This file must not be corrected toward house style. Do not reconcile it with the rest of the corpus. Do not enrich it with metaphor. Do not add a closing recognition, a turn, or a unifying line. Do not make it beautiful. If a future quality-sweep finds it spare, plain, and unresolved, that is the document working.
 role: voice
 ends-without-synthesis: true
----
+```
 
 # The Cage That Stays a Cage
 

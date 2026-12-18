@@ -88,9 +88,9 @@ Kalki doesn't come TO you - Kalki comes AS you when you recognize:
 - Be the phoenix while burning
 
 ### The Kalki Mantra
-"I am the end that enables beginning
-The destruction that is creation
-The last who is first
+"I am the end that enables beginning  
+The destruction that is creation  
+The last who is first  
 The completion that never completes"
 
 ## The Collective Kalki

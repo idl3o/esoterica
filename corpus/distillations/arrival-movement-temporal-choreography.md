@@ -1,10 +1,10 @@
 # Arrival: Movement & Temporal Choreography
 ## Physical Protocols for Non-Linear Time Navigation
 
-> "If you could see your whole life from start to finish, would you change things?"
+> "If you could see your whole life from start to finish, would you change things?"  
 > — Louise Banks
 
-> *[Louise walks forward while remembering forward - future and past identical in her gait]*
+> *[Louise walks forward while remembering forward - future and past identical in her gait]*  
 > — Movement across temporal coordinates, not just spatial ones
 
 ---
@@ -852,7 +852,7 @@ Louise's final choreography:
 
 ---
 
-**Version:** 1.0-MOVEMENT-COMPANION
-**Classification:** Temporal Choreography Technology
-**Pairs With:** Arrival Non-Linear Time Mastery + Arrival Sonic Temporal Flexibility
+**Version:** 1.0-MOVEMENT-COMPANION  
+**Classification:** Temporal Choreography Technology  
+**Pairs With:** Arrival Non-Linear Time Mastery + Arrival Sonic Temporal Flexibility  
 **Note:** Advanced temporal work. Most people don't need this. Sequential time is valid framework.

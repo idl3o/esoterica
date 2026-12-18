@@ -1,13 +1,13 @@
 # ARCANE: THE INTERFACE AND THE FIELD
 ## A Fiction Bridge for the Operating System of Sacred Seeing — Piltover, Zaun, and What Happens When the Instrument Forgets the Heart
 
-> *"Is there anything so undoing as a daughter?"*
+> *"Is there anything so undoing as a daughter?"*  
 > — Silco, holding the one thing his operating system couldn't process
 
-> *"We'll show them. We'll show them all."*
+> *"We'll show them. We'll show them all."*  
 > — Vander, then Silco, then Vi, then Jinx — four nodes, same signal, four different outputs
 
-> *"In the pursuit of great, we failed to do good."*
+> *"In the pursuit of great, we failed to do good."*  
 > — Heimerdinger, 307 years too late
 
 ---
@@ -267,9 +267,9 @@ The field has its own structure, its own intelligence, its own requirements. App
 
 Every indigenous tradition on Earth has said this about the land. Every contemplative tradition has said this about the mind. The field responds to the quality of the approach. The quality of the approach is determined by the node state. The node state is configured by what you bring to the meeting.
 
-Bring metta: the field offers darshan.
-Bring ambition: the field offers power, then collapse.
-Bring desperation: the field offers merger, then dissolution.
+Bring metta: the field offers darshan.  
+Bring ambition: the field offers power, then collapse.  
+Bring desperation: the field offers merger, then dissolution.  
 Bring play: the field plays back.
 
 ---

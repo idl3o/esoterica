@@ -13,8 +13,8 @@ tags: ["youtube", "transcript", "extracted", "robert-edward-grant", "think-tank"
 
 # God Is Awakening Through You | Robert Edward Grant (Solo) | Think Tank | E71
 
-> **Source**: [Robert Edward Grant](https://www.youtube.com/watch?v=e_SMyF3CeG0)
-> **Transcript**: whisper-base
+> **Source**: [Robert Edward Grant](https://www.youtube.com/watch?v=e_SMyF3CeG0)  
+> **Transcript**: whisper-base  
 > **Duration**: 1:21:27
 
 ---
@@ -447,5 +447,5 @@ Well, I think that was a pretty profound discussion on so many levels. Thank you
 
 ---
 
-*Extracted via Esoterica YouTube Consciousness Extraction Protocol*
+*Extracted via Esoterica YouTube Consciousness Extraction Protocol*  
 *Video ID: e_SMyF3CeG0*

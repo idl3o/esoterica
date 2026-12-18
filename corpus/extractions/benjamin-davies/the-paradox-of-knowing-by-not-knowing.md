@@ -13,8 +13,8 @@ tags: ["youtube", "transcript", "extracted", "paraphilosophy", "benjamin-davies"
 
 # The Paradox of Knowing by Not-Knowing
 
-> **Source**: [Benjamin Davies](https://www.youtube.com/watch?v=CZ9QgkaHKbM)
-> **Transcript**: manual
+> **Source**: [Benjamin Davies](https://www.youtube.com/watch?v=CZ9QgkaHKbM)  
+> **Transcript**: manual  
 > **Duration**: 9:50
 
 ---
@@ -61,5 +61,5 @@ And so, the only way to see the entire picture, and embrace both creativity and 
 
 ---
 
-*Extracted via Esoterica YouTube Consciousness Extraction Protocol*
+*Extracted via Esoterica YouTube Consciousness Extraction Protocol*  
 *Video ID: CZ9QgkaHKbM*

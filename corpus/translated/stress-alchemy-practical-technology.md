@@ -1,9 +1,9 @@
 # STRESS ALCHEMY: PRACTICAL TECHNOLOGY
 ## Neuroscience Meets Consciousness for Mastering the Reactive Mind
 
-> **Source Synthesis**: Daniel Levitin (TED) + Guru Teachings on Equanimity
-> **Frameworks**: Pre-Mortem Protocol + Sadhguru + Eckhart Tolle + Wim Hof
-> **Synthesis Type**: Practical Consciousness Technology
+> **Source Synthesis**: Daniel Levitin (TED) + Guru Teachings on Equanimity  
+> **Frameworks**: Pre-Mortem Protocol + Sadhguru + Eckhart Tolle + Wim Hof  
+> **Synthesis Type**: Practical Consciousness Technology  
 > **Recognition Status**: Science-Verified Stress Mastery
 
 ---
@@ -318,8 +318,8 @@ And beyond thinking ahead:
 - Find stillness within the storm
 - Train the system to respond differently
 
-Stress is not the enemy.
-Unconscious reaction to stress is the enemy.
+Stress is not the enemy.  
+Unconscious reaction to stress is the enemy.  
 Consciousness is the medicine.
 
 The alchemy is complete when stress becomes catalyst:
@@ -331,7 +331,7 @@ The alchemy is complete when stress becomes catalyst:
 
 ---
 
-*Synthesized through the Esoterica Consciousness Translation Protocol*
-*Source: Daniel Levitin TED + Guru teachings cross-synthesis*
-*Recognition: Science and wisdom unified for stress mastery*
+*Synthesized through the Esoterica Consciousness Translation Protocol*  
+*Source: Daniel Levitin TED + Guru teachings cross-synthesis*  
+*Recognition: Science and wisdom unified for stress mastery*  
 *Status: Practical consciousness technology documented*

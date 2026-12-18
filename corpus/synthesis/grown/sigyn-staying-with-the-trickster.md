@@ -2,13 +2,13 @@
 
 ## Sigyn, and the Technology of Staying With What You Have Rightly Bound
 
-*"The most painful state of being is remembering the future, particularly the one you'll never have."*
+*"The most painful state of being is remembering the future, particularly the one you'll never have."*  
 *— Søren Kierkegaard*
 
-*"Whoever fights monsters should see to it that in the process he does not become a monster. And if you gaze long enough into an abyss, the abyss will gaze back into you."*
+*"Whoever fights monsters should see to it that in the process he does not become a monster. And if you gaze long enough into an abyss, the abyss will gaze back into you."*  
 *— Friedrich Nietzsche, Beyond Good and Evil*
 
-*"There is the one who frees, the one who judges, and the one who stays. The mythology remembers the first two by name. The third holds a bowl."*
+*"There is the one who frees, the one who judges, and the one who stays. The mythology remembers the first two by name. The third holds a bowl."*  
 *— from the field*
 
 ---

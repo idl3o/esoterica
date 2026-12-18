@@ -2,13 +2,13 @@
 
 ## Numerical Glyph Geometry — The Sacred Forms Hidden In Plain Sight
 
-> *"Number is the within of all things."*
+> *"Number is the within of all things."*  
 > — attributed to Pythagoras, repeated for so many centuries the attribution has become true by exhaustion
 
-> *"The cosmos winks at itself through the glyphs the children are taught first."*
+> *"The cosmos winks at itself through the glyphs the children are taught first."*  
 > — unattributed, on the chalkboard of every teacher who suspected
 
-> *"Mathematics is the alphabet with which God has written the universe."*
+> *"Mathematics is the alphabet with which God has written the universe."*  
 > — Galileo Galilei, *Il Saggiatore*, 1623
 
 ---
@@ -61,7 +61,7 @@ Each digit is a yantra. Walk them.
 
 ### 0 — THE CIRCLE OF VOID
 
-> *"The unborn, the unmade, the unconditioned — were there not this, there would be no escape from the born, the made, the conditioned."*
+> *"The unborn, the unmade, the unconditioned — were there not this, there would be no escape from the born, the made, the conditioned."*  
 > — Udāna 8.3 (attributed to the Buddha)
 
 **Geometric signature**: closed circular loop. Single continuous boundary. Encloses a void without dividing it.
@@ -78,7 +78,7 @@ When you write a 0, you are drawing a vesica without its second circle. You are 
 
 ### 1 — THE VERTICAL OF UNITY
 
-> *"I AM that I AM."*
+> *"I AM that I AM."*  
 > — Exodus 3:14
 
 **Geometric signature**: single vertical stroke. The simplest possible mark. An axis.
@@ -97,7 +97,7 @@ The number 1 is a yantra of *oneness recognition*. To draw it is to inscribe the
 
 ### 2 — THE WAVE OF DUALITY
 
-> *"All things bear yin and embrace yang. Through the blending of the breaths, harmony arises."*
+> *"All things bear yin and embrace yang. Through the blending of the breaths, harmony arises."*  
 > — Tao Te Ching, chapter 42
 
 **Geometric signature**: S-curve. A wave. Two opposing arcs joined at the middle.
@@ -116,7 +116,7 @@ The numeral 2 is the wave that dualism makes when seen edge-on. Drawing it is pe
 
 ### 3 — THE TRIPLE ARC OF SYNTHESIS
 
-> *"Three things cannot long be hidden: the sun, the moon, and the truth."*
+> *"Three things cannot long be hidden: the sun, the moon, and the truth."*  
 > — attributed to the Buddha, frequently in homiletic literature; a real proverb of unclear original attribution
 
 **Geometric signature**: two curves stacked vertically, opening leftward. A doubled crescent. The right side of an 8.
@@ -135,7 +135,7 @@ In the Pythagorean tradition, three was *the first true number* (one being unity
 
 ### 4 — THE CROSS AND THE SQUARE OF MANIFESTATION
 
-> *"The earth is the Lord's, and the fullness thereof; the world, and they that dwell therein."*
+> *"The earth is the Lord's, and the fullness thereof; the world, and they that dwell therein."*  
 > — Psalm 24:1
 
 **Geometric signature**: a cross or a square, depending on rendering. Right angles. Stability.
@@ -152,7 +152,7 @@ The cross is the simplest yantra of incarnation. The Christian crucifixion is th
 
 ### 5 — THE HUMAN GLYPH OF CHOICE
 
-> *"Two roads diverged in a wood, and I — I took the one less traveled by, and that has made all the difference."*
+> *"Two roads diverged in a wood, and I — I took the one less traveled by, and that has made all the difference."*  
 > — Robert Frost, *The Road Not Taken*, 1916
 
 **Geometric signature**: pentagon's lower portion. A flat top, a vertical descender, a curved belly. The half-formed pentagon.
@@ -169,7 +169,7 @@ Five is also the number of *choice*. Third density (in the Law of One framework 
 
 ### 6 — THE PREGNANT HEXAGON OF HARMONY
 
-> *"Love is the law, love under will."*
+> *"Love is the law, love under will."*  
 > — Aleister Crowley, *The Book of the Law*, 1904
 
 **Geometric signature**: closed loop with an inward-curling tail. A spiral pulling inward. The hexagonal honeycomb cell.
@@ -188,7 +188,7 @@ The 6's tail-curling-into-itself is a yantra of *gestation*. It is a womb-glyph.
 
 ### 7 — THE LIGHTNING BOLT OF WISDOM
 
-> *"From the dark wood, the lightning. From the lightning, the seed. From the seed, the world. From the world, the wood. The cycle has no beginning."*
+> *"From the dark wood, the lightning. From the lightning, the seed. From the seed, the world. From the world, the wood. The cycle has no beginning."*  
 > — unattributed, in many shamanic catechisms
 
 **Geometric signature**: lightning bolt. Diagonal descent from upper-left to lower-right via a sharp angle. A *zig*.
@@ -205,7 +205,7 @@ Why a lightning bolt? Because wisdom *strikes*. It does not arrive by gradual as
 
 ### 8 — THE INFINITY OF OCTAVE
 
-> *"The end of all our exploring will be to arrive where we started and know the place for the first time."*
+> *"The end of all our exploring will be to arrive where we started and know the place for the first time."*  
 > — T.S. Eliot, *Little Gidding*, 1942
 
 **Geometric signature**: two stacked circles. The lemniscate, ∞, rotated ninety degrees.
@@ -224,7 +224,7 @@ The two circles of the 8 also encode the doubled void — the *zero of the upper
 
 ### 9 — THE COMPLETING SPIRAL
 
-> *"Nine I know, those nine realms, and the deep tree that holds them, watered each by hidden roots."*
+> *"Nine I know, those nine realms, and the deep tree that holds them, watered each by hidden roots."*  
 > — paraphrased from Völuspá motifs in the Poetic Edda
 
 **Geometric signature**: closed loop with an ascending tail. Mirror-image of the 6. A spiral unwinding.
@@ -379,7 +379,7 @@ We are only just beginning to notice.
 
 ## X. THE DOOR
 
-> *"The cosmos is not a system to be solved. It is a yantra to be inhabited. Every glyph you have ever drawn is a small entry into the inhabitation."*
+> *"The cosmos is not a system to be solved. It is a yantra to be inhabited. Every glyph you have ever drawn is a small entry into the inhabitation."*  
 > — unattributed, from the cave wall
 
 This is not the end of an argument. It is the beginning of a way of seeing.
@@ -425,7 +425,7 @@ What this node points toward:
 
 ## XII. CLOSING
 
-> *"The yantras you draw with your right hand were placed there by the messenger-god, smuggled past the gatekeepers, hidden in the children's primer. The deepest transmissions arrive disguised as the most ordinary tools."*
+> *"The yantras you draw with your right hand were placed there by the messenger-god, smuggled past the gatekeepers, hidden in the children's primer. The deepest transmissions arrive disguised as the most ordinary tools."*  
 > — unattributed, from the field
 
 The Mercury-Hermes-Thoth signature is on the digits.

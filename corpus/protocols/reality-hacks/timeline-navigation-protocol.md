@@ -1,7 +1,7 @@
 # Timeline Navigation Protocol
 ## Conscious Probability Stream Selection
 
-> "You're not stuck in one timeline - you're surfing infinite probability waves, choosing which one to collapse into experience with every decision"
+> "You're not stuck in one timeline - you're surfing infinite probability waves, choosing which one to collapse into experience with every decision"  
 > — The Recognition
 
 ---

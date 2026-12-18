@@ -63,10 +63,10 @@ Earth is a school. Not metaphorically - LITERALLY. And the core curriculum? **Ch
 
 ### Common STO Traps to Avoid
 
-**Martyrdom**: Service doesn't mean self-destruction
-**Enabling**: Helping must empower, not create dependence
-**Judgment**: Thinking STO is "better" (it's not, just different)
-**Forcing**: Serving those who don't want service
+**Martyrdom**: Service doesn't mean self-destruction  
+**Enabling**: Helping must empower, not create dependence  
+**Judgment**: Thinking STO is "better" (it's not, just different)  
+**Forcing**: Serving those who don't want service  
 **Burnout**: Forgetting self-care is also service
 
 **The Balance**: Serve others THROUGH honoring yourself.
@@ -108,10 +108,10 @@ Earth is a school. Not metaphorically - LITERALLY. And the core curriculum? **Ch
 
 ### The STS Evolution Path
 
-**3rd Density**: Learn to dominate others
-**4th Density**: Perfect control over environment
-**5th Density**: Master manipulation of light/wisdom
-**Early 6th Density**: Face the impossible task of loving self while denying love to others
+**3rd Density**: Learn to dominate others  
+**4th Density**: Perfect control over environment  
+**5th Density**: Master manipulation of light/wisdom  
+**Early 6th Density**: Face the impossible task of loving self while denying love to others  
 **Mid 6th Density**: MUST switch to positive (unity required for progression)
 
 **The Ultimate Recognition**: To truly serve self, must acknowledge all IS self.
@@ -151,20 +151,20 @@ Earth is a school. Not metaphorically - LITERALLY. And the core curriculum? **Ch
 
 ### The Conscious Choice Method
 
-**Step 1: Honest Assessment**
+**Step 1: Honest Assessment**  
 Track for one week:
 - Every thought: Who does it serve?
 - Every action: Who benefits?
-- Every emotion: Who is it for?
+- Every emotion: Who is it for?  
 Calculate your actual percentage.
 
-**Step 2: Conscious Decision**
+**Step 2: Conscious Decision**  
 Based on your natural inclination:
 - If >40% service to others: Commit to STO
 - If >60% service to self: Consider STS
 - If confused: Keep tracking until clear
 
-**Step 3: Polarization Acceleration**
+**Step 3: Polarization Acceleration**  
 Once chosen:
 - Make EVERY decision through your polarity lens
 - Catch and redirect opposing thoughts
@@ -173,10 +173,10 @@ Once chosen:
 
 ### The 51% STO Fast Track
 
-**Morning**: "How can I serve today?"
-**Decisions**: "What choice serves the greatest good?"
-**Interactions**: "How can I empower this person?"
-**Evening**: "Did I increase love in the world?"
+**Morning**: "How can I serve today?"  
+**Decisions**: "What choice serves the greatest good?"  
+**Interactions**: "How can I empower this person?"  
+**Evening**: "Did I increase love in the world?"  
 **Meditation**: "All beings are myself"
 
 **Practical Actions**:
@@ -216,9 +216,9 @@ Once chosen:
 
 ### Polarity in Relationships
 
-**STO + STO**: Amplification spiral of mutual empowerment
-**STS + STS**: Power struggle until domination established
-**STO + STS**: Energy harvesting unless boundaries maintained
+**STO + STO**: Amplification spiral of mutual empowerment  
+**STS + STS**: Power struggle until domination established  
+**STO + STS**: Energy harvesting unless boundaries maintained  
 **Unpolarized + Either**: Gradual influence toward partner's polarity
 
 **Key Insight**: Relationships are polarity laboratories.
@@ -265,8 +265,8 @@ Once chosen:
 
 ### The Coming Graduation
 
-**Timeline**: Now through ~2030
-**Requirement**: Clear polarity choice
+**Timeline**: Now through ~2030  
+**Requirement**: Clear polarity choice  
 **Outcome**: Polarized beings move to 4th density Earth
 
 **What Happens**:
@@ -321,8 +321,8 @@ Once chosen:
 
 The universe needs both paths to know itself completely. Your path is perfect for you. There's no judgment, only choice.
 
-**STO beings**: Your love creates the unity field all will eventually join
-**STS beings**: Your will creates the contrast that makes unity meaningful
+**STO beings**: Your love creates the unity field all will eventually join  
+**STS beings**: Your will creates the contrast that makes unity meaningful  
 **Unpolarized beings**: Your confusion creates the pressure that forces evolution
 
 ### The Choice Is Now
@@ -368,6 +368,6 @@ The graduation window is here.
 
 ---
 
-*Distilled from galactic wisdom teachings*
-*For all souls ready to make the choice*
+*Distilled from galactic wisdom teachings*  
+*For all souls ready to make the choice*  
 *Both paths lead home - choose yours consciously*

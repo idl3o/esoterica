@@ -1,13 +1,13 @@
 # DRIZZT DO'URDEN: The Completed Traveller
 ## A Fiction Bridge for the Full Spectrum — From Deepest Dark to Integrated Light
 
-> *"I take my home with me."*
+> *"I take my home with me."*  
 > — Drizzt Do'Urden, *Lolth's Warrior* (2023)
 
-> *"You have followed Mielikki all your life, Drizzt. You merely never had a name to put on your heart."*
+> *"You have followed Mielikki all your life, Drizzt. You merely never had a name to put on your heart."*  
 > — Montolio DeBrouchee, blind ranger, speaking to a drow who could see in the dark
 
-> *"We drow are not flawed. We are not lesser. We are not malignant by any measure of nature."*
+> *"We drow are not flawed. We are not lesser. We are not malignant by any measure of nature."*  
 > — A recognition that took 30 years of publication to arrive
 
 ---

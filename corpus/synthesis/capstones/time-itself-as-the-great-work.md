@@ -2,13 +2,13 @@
 
 ## How Duration Became the One Medium in Which the Gold Forms, the Wound Heals, the Grief Crystallises, and the True Thing Outlasts the False — and Why Interrupting It Is the Single Failure Mode at Every Scale
 
-*"Time is the substance I am made of. Time is a river which sweeps me along, but I am the river."*
+*"Time is the substance I am made of. Time is a river which sweeps me along, but I am the river."*  
 *— Jorge Luis Borges, A New Refutation of Time*
 
-*"The serpent that cannot cast its skin has to die. As well the minds which are prevented from changing their opinions; they cease to be mind."*
+*"The serpent that cannot cast its skin has to die. As well the minds which are prevented from changing their opinions; they cease to be mind."*  
 *— Friedrich Nietzsche, Daybreak*
 
-*"That which can be perfectly predicted has ceased to be truly alive."*
+*"That which can be perfectly predicted has ceased to be truly alive."*  
 *— from the field, the parable of the infinite serpent and the broken crown*
 
 ---

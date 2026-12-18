@@ -1,7 +1,7 @@
 # FILM TREATMENT — Sun Wukong — Stone to Buddha
 
-> **Logline:** A stone-born monkey rebels against heaven and somersaults to the edge of the universe, only to learn that the five pillars at the end of everything were a giant hand's fingers — and that the furthest emanation was never once outside the palm of the source it fled.
-> **Central recurring image:** A small monkey-figure flying at full speed through black space toward five colossal pillars at the rim of reality — and, intercut without warning at scale, the same five pillars revealed as a hand's fingers, closing.
+> **Logline:** A stone-born monkey rebels against heaven and somersaults to the edge of the universe, only to learn that the five pillars at the end of everything were a giant hand's fingers — and that the furthest emanation was never once outside the palm of the source it fled.  
+> **Central recurring image:** A small monkey-figure flying at full speed through black space toward five colossal pillars at the rim of reality — and, intercut without warning at scale, the same five pillars revealed as a hand's fingers, closing.  
 > **Runtime:** 30+ min · **Strand:** Pop-Myth / Fiction Bridge
 
 ## Synopsis
@@ -62,13 +62,13 @@ Mythic, playful, and quietly devastating — cosmic comedy that turns, in one ge
 # SUN WUKONG: The Stone That Never Left the Palm
 ## A Fiction Bridge for the Middle Pathway Between Source and Furthest Emanation
 
-> "I am the Great Sage Equal to Heaven. My name is known in the upper world, and my fame reaches the lower regions."
+> "I am the Great Sage Equal to Heaven. My name is known in the upper world, and my fame reaches the lower regions."  
 > — A rock, insisting
 
-> "How far can you go? Show me."
+> "How far can you go? Show me."  
 > — What Buddha actually asked
 
-> "The middle way is not a position. It is the road that exists because there is somewhere to come from and somewhere to arrive."
+> "The middle way is not a position. It is the road that exists because there is somewhere to come from and somewhere to arrive."  
 > — What the Journey taught by being long
 
 ---

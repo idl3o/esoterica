@@ -1,7 +1,7 @@
 # FILM TREATMENT — Void-Perception — Abhinila, the Blue-Black That Can Be Seen
 
-> **Logline:** A watcher fixes on the small dark hollow at the heart of a candle flame and, refusing to look away, discovers that the darkness is not empty but deep — a saturated blue-black that thickens into a pupil, a night sky, a presence that has been calmly looking back the whole time.
-> **Central recurring image:** The blue-black hollow at the heart of a candle flame — a darkness that, watched long enough, stops reading as absence and deepens into a *seen* presence: pupil, night-sky, the void with the light around it.
+> **Logline:** A watcher fixes on the small dark hollow at the heart of a candle flame and, refusing to look away, discovers that the darkness is not empty but deep — a saturated blue-black that thickens into a pupil, a night sky, a presence that has been calmly looking back the whole time.  
+> **Central recurring image:** The blue-black hollow at the heart of a candle flame — a darkness that, watched long enough, stops reading as absence and deepens into a *seen* presence: pupil, night-sky, the void with the light around it.  
 > **Runtime:** 30+ min · **Strand:** Ground & Void
 
 ## Synopsis
@@ -22,14 +22,14 @@ The saturated core resolves into a shape the eye cannot un-see: a pupil, ringed 
 The blue-black leaves the candle and is suddenly *everywhere the film looks*: the space between stars, the deep of the water, the shadow-side of the room, the pupil of a passing face, the dark under a child's lashes. The seeking eye — the one that spent Movement I hunting outward for the next thing — goes still. Nothing further to reach. Only witnessing, which is the verb of a gaze that has already come home. The watcher is not travelling toward the depth; they are sitting inside it, looking around in recognition. **The TURN:** a breath, and the candle is blown out. For one held beat the screen seems to go to the blank black of Movement I — and then it doesn't. The saturated blue-black *remains*, now filling the whole frame, grained and deep and gently looking, the room and the night and the eye all made of the one dark. Extinguishing the flame took nothing, because the dark was never the light's absence. It was the presence the light had been floating on. The final image holds on that seen darkness until the viewer feels it seeing them.
 
 ## Visual Vocabulary
-**Palette:** Deep indigo and Ibad-blue as the true subject; candle-amber only as the foil that makes the blue-black legible; touches of star-white and bronze. Never neutral flat black — every dark is tinted, graded, given a floor that recedes.
-**Motifs/textures:** Candle-flame core; foaming/grained darkness (subtle particulate churn); the star-inside-the-dark; the wholly-blue iris and its pupil; deep still water; the un-struck bell; reflected eyes in dark glass.
-**Image-system:** One escalating rhyme — flame-core → night-sky deep → pupil → whole-frame dark. Each is the same blue-black at a different scale, so the cut between them reads as *zoom of one substance*, not change of subject.
+**Palette:** Deep indigo and Ibad-blue as the true subject; candle-amber only as the foil that makes the blue-black legible; touches of star-white and bronze. Never neutral flat black — every dark is tinted, graded, given a floor that recedes.  
+**Motifs/textures:** Candle-flame core; foaming/grained darkness (subtle particulate churn); the star-inside-the-dark; the wholly-blue iris and its pupil; deep still water; the un-struck bell; reflected eyes in dark glass.  
+**Image-system:** One escalating rhyme — flame-core → night-sky deep → pupil → whole-frame dark. Each is the same blue-black at a different scale, so the cut between them reads as *zoom of one substance*, not change of subject.  
 **Transitions:** Slow match-dissolves that hold both images superimposed (flame-core over pupil over star-field); the inverted gaze-cone enacted by a rack focus that pulls the plane of attention *behind* the eye rather than in front of it; a single hard match-cut reserved for the "cut/decision" beat in Movement III.
 
 ## Sound & Score
-**Tonal world:** Near-silence with a low sub-bass drone that feels like a room's own depth; the fine hiss and tick of a candle; the long decay of a struck bell that fades so completely into its own silence you cannot name the moment it ends.
-**Music:** Minimal — sustained drones, a bowed metal shimmer, one bell whose overtones bloom and dissolve. Music enters only to deepen the dark, never to fill it. Silence is an active ingredient, not a gap.
+**Tonal world:** Near-silence with a low sub-bass drone that feels like a room's own depth; the fine hiss and tick of a candle; the long decay of a struck bell that fades so completely into its own silence you cannot name the moment it ends.  
+**Music:** Minimal — sustained drones, a bowed metal shimmer, one bell whose overtones bloom and dissolve. Music enters only to deepen the dark, never to fill it. Silence is an active ingredient, not a gap.  
 **Narration:** None. No voice, no on-screen text, no named concept. The image carries it or it isn't carried.
 
 ## Tone & Touchstones
@@ -51,7 +51,7 @@ The blue-black leaves the candle and is suddenly *everywhere the film looks*: th
 # THE EYE THE COLOR OF SPACE BEFORE LIGHT
 ## Abhinīla-Netta and the Gaze That Sees From the End
 
-> "Not eyes that see blue. Eyes that see *from* blue."
+> "Not eyes that see blue. Eyes that see *from* blue."  
 > — repository fragment
 
 > "The void looked back, and recognized itself wearing a face."

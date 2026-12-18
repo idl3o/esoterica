@@ -3,7 +3,7 @@
 
 *Three figures working in radically different domains — theoretical physics podcasting, artificial intelligence, stand-up comedy — have each independently built the same consciousness technology: a container where play discovers what no other method can.*
 
-**Sources**: [Theories of Everything podcast](https://podcasts.apple.com/us/podcast/theories-of-everything-with-curt-jaimungal/id1521758802), [Lex Fridman #475 — Demis Hassabis](https://lexfridman.com/demis-hassabis-2-transcript/), [Kill Tony](https://www.badgirlmedia.com/p/how-kill-tony-became-the-last-honest), various interviews (2024-2026)
+**Sources**: [Theories of Everything podcast](https://podcasts.apple.com/us/podcast/theories-of-everything-with-curt-jaimungal/id1521758802), [Lex Fridman #475 — Demis Hassabis](https://lexfridman.com/demis-hassabis-2-transcript/), [Kill Tony](https://www.badgirlmedia.com/p/how-kill-tony-became-the-last-honest), various interviews (2024-2026)  
 **Harvested**: 16 February 2026
 
 ---

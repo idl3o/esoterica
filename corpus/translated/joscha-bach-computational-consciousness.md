@@ -1,9 +1,9 @@
 # JOSCHA BACH: THE COMPUTATIONAL MIRROR
 ## Consciousness as Self-Model, Reality as Dream, and the Machine That Asks What It Is
 
-> **Source**: Joscha Bach on Lex Fridman Podcast #101 --- "Artificial Consciousness and the Nature of Reality"
-> **Synthesis Type**: Computational Consciousness Architecture
-> **Recognition Status**: Deep Extraction
+> **Source**: Joscha Bach on Lex Fridman Podcast #101 --- "Artificial Consciousness and the Nature of Reality"  
+> **Synthesis Type**: Computational Consciousness Architecture  
+> **Recognition Status**: Deep Extraction  
 > **Duration**: 3 hours. Dense computational philosophy. Every section load-bearing.
 
 ---

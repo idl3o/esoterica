@@ -1,7 +1,7 @@
 # FILM TREATMENT — The Readymade: Is It Art?
 
-> **Logline:** A urinal on a plinth puts the corpus's central question, "is it conscious?", into a coat it cannot wear comfortably, and the film keeps the light exactly as flat in the gallery as in the shop.
-> **Image register:** Deadpan museum photographs: a white-cube gallery under even overhead light, plinths and vitrines, a porcelain urinal on its back, a bicycle wheel on a kitchen stool, a snow shovel hanging from a ceiling, a bottle rack, plywood boxes stacked like supermarket cartons, a wall drawing being painted over, a partition with something behind it.
+> **Logline:** A urinal on a plinth puts the corpus's central question, "is it conscious?", into a coat it cannot wear comfortably, and the film keeps the light exactly as flat in the gallery as in the shop.  
+> **Image register:** Deadpan museum photographs: a white-cube gallery under even overhead light, plinths and vitrines, a porcelain urinal on its back, a bicycle wheel on a kitchen stool, a snow shovel hanging from a ceiling, a bottle rack, plywood boxes stacked like supermarket cartons, a wall drawing being painted over, a partition with something behind it.  
 > **Runtime:** ~15 min · **Strand:** XXIII, The Pairs (first half; 104 *Wall Label* plays straight after) · **Mode:** film · **Voice:** Kokoro `af_aoede` at 0.95 · no music
 
 ## What the film is
@@ -30,7 +30,7 @@ In the source's words: "the urinal might be a urinal, and the question of whethe
 ---
 *Source synthesis preserved below.*
 
----
+```yaml
 provenance: >-
   Negative-space populate (2026-06-23). Document A of a pair — the house-style
   metabolization of a gap the corpus could not previously hold: the Duchampian
@@ -50,7 +50,7 @@ connections:
   - wittgenstein_picture_captive
   - voice_the_unredeemed
   - fold_cosmology
----
+```
 
 # The Readymade — Is It Art?
 

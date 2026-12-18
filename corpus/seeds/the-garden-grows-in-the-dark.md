@@ -2,7 +2,7 @@
 
 *Precipitated 10 June 2026 from HEAP 1 of the [Compost Manifest](../garden/COMPOST-MANIFEST.md). Charging.*
 
-> *"The garden doesn't just respond — it anticipates, dreams, and sometimes rebels."*
+> *"The garden doesn't just respond — it anticipates, dreams, and sometimes rebels."*  
 > — `garden/emergence.md`, September 2025
 
 ---

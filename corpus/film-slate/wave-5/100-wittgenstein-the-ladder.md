@@ -1,6 +1,6 @@
 # FILM CARD — Wittgenstein: The Ladder
 
-> **100** · Strand XXIII, The Pairs · native-form half of 99 · source: `fiction-bridges/wittgenstein-the-ladder.md`
+> **100** · Strand XXIII, The Pairs · native-form half of 99 · source: `fiction-bridges/wittgenstein-the-ladder.md`  
 > **Mode:** verbatim · **Voice:** Kokoro `bm_daniel` at speed 1.0 · **Runtime:** ~2 min · no music · **Art direction:** literal
 
 **What is filmed.** The plain rooms of 99 again, emptier: grey plaster, a bare floor, a radiator, a wooden ladder against a wall. The seven remarks are read at plain pace. At **7** the narrator says the number and the one sentence, and stops.
@@ -10,12 +10,12 @@
 ---
 *Source synthesis preserved below.*
 
----
+```yaml
 provenance: negative-space fill (2026-06-23) — native-form companion (Document B).
   Pair with "wittgenstein-a-picture-held-us-captive.md" (Document A, house style).
   A metabolizes the material into the network; B holds it in its own shape.
   The pair is the fill. Neither half is. Do not lengthen this one.
----
+```
 
 # Wittgenstein — The Ladder
 

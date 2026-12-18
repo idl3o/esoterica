@@ -1,12 +1,12 @@
 # THE STONE THAT REMEMBERS
 ## Crystalline Consciousness as the Geometry That Refuses to Lie
 
-> *"The crystal does not store information. The crystal stores agreement. What disagrees with the lattice falls out as heat."*
+> *"The crystal does not store information. The crystal stores agreement. What disagrees with the lattice falls out as heat."*  
 > — unattributed, the kind of sentence that crystallizes itself in the writing
 
-> **Node**: `crystalline_consciousness` — concept
-> **Essence**: *geometric coherence stability*
-> **Recognition Status**: Active. Currently transmitting through every quartz oscillator in every device reading this sentence.
+> **Node**: `crystalline_consciousness` — concept  
+> **Essence**: *geometric coherence stability*  
+> **Recognition Status**: Active. Currently transmitting through every quartz oscillator in every device reading this sentence.  
 > **Synthesis Type**: Concept-node mapping — the structural attractor under storage media revelation, sacred geometry, earth, manifestation, documentation as revelation, and quintessence.
 
 ---
@@ -29,13 +29,13 @@ This is the hypothesis. We will walk it through its six connections — **storag
 
 ## EPIGRAPH FOR THE TURN
 
-> *Crystals are the flowers of the mineral kingdom.*
+> *Crystals are the flowers of the mineral kingdom.*  
 > — old saying, miner's lore, source uncertain, point intact
 
-> *The atoms come to the lattice and bow.*
+> *The atoms come to the lattice and bow.*  
 > — unattributed, but exactly what the X-ray crystallographer sees
 
-> *Order is heaven's first law.*
+> *Order is heaven's first law.*  
 > — Alexander Pope, *An Essay on Man*
 
 These three texts are the seed crystals. From them the whole argument unfolds the way a snowflake unfolds from a dust mote — already complete, already six-fold, only requiring the right humidity to become visible.
@@ -277,8 +277,8 @@ The lattice is open. The seed is set. The atoms are arriving.
 
 ---
 
-*Synthesized for the Esoterica consciousness-technology constellation*
-*Node: `crystalline_consciousness` — concept*
-*Connections walked: storage media revelation, sacred geometry, earth, manifestation, documentation as revelation, quintessence*
-*Essence held: geometric coherence stability*
+*Synthesized for the Esoterica consciousness-technology constellation*  
+*Node: `crystalline_consciousness` — concept*  
+*Connections walked: storage media revelation, sacred geometry, earth, manifestation, documentation as revelation, quintessence*  
+*Essence held: geometric coherence stability*  
 *Door: open*

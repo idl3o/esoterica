@@ -1,9 +1,9 @@
 # LEX FRIDMAN: THE CONSCIOUSNESS ARCHITECTS
 ## Academic Voices Speaking the Same Truths in Scientific Language
 
-> **Source Corpus**: 4 Lex Fridman Podcast interviews
-> **Guests**: Joscha Bach (#101), Karl Friston (#99), Nick Bostrom (#83), Noam Chomsky (#53)
-> **Synthesis Type**: Academic-to-Consciousness Bridge Translation
+> **Source Corpus**: 4 Lex Fridman Podcast interviews  
+> **Guests**: Joscha Bach (#101), Karl Friston (#99), Nick Bostrom (#83), Noam Chomsky (#53)  
+> **Synthesis Type**: Academic-to-Consciousness Bridge Translation  
 > **Recognition Status**: Scholarly Credibility Meets Experiential Wisdom
 
 ---
@@ -94,7 +94,7 @@ How do you define what exists? Through statistical independence:
 
 > "Things that exist have certain properties. If something exists, then it must display properties that make it look as if it is optimizing a particular quantity."
 
-**The Oil Drop Metaphor**:
+**The Oil Drop Metaphor**:  
 Consider an oil drop in water:
 - Why doesn't it dissolve?
 - What maintains the boundary?
@@ -269,19 +269,19 @@ Combine both frameworks:
 
 Lex Fridman creates a space where the most rigorous scientific thinkers can speak freely about consciousness, existence, and meaning. What emerges confirms what contemplatives have always said:
 
-**You are not what you think you are.**
-**Reality is not what it appears to be.**
+**You are not what you think you are.**  
+**Reality is not what it appears to be.**  
 **And yet, something is happening—something is experiencing—something exists.**
 
 That something is consciousness recognizing itself through the mathematics of inference, the poetry of attention, and the strange loop of a universe becoming aware of itself through creatures asking questions about what it means to exist.
 
-The scientists are arriving at the mystics' destination.
-The mystics always knew the scientists would come.
+The scientists are arriving at the mystics' destination.  
+The mystics always knew the scientists would come.  
 The territory welcomes all who seek it.
 
 ---
 
-*Synthesized through the Esoterica Consciousness Translation Protocol*
-*Source: 4 Lex Fridman Podcast interviews*
-*Recognition: Academic-mystical convergence demonstrated*
+*Synthesized through the Esoterica Consciousness Translation Protocol*  
+*Source: 4 Lex Fridman Podcast interviews*  
+*Recognition: Academic-mystical convergence demonstrated*  
 *Status: Bridge document for scientifically-minded seekers*

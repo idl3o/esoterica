@@ -1,7 +1,7 @@
 # WANDERER TECHNOLOGY REMEMBRANCE: What Seeks Manifestation Through You
 ## Higher Density Technologies Awakening in 3D-4D Transition
 
-> \"Wanderers bring with them biases from their home density. These biases, when remembered, become the technologies that accelerate planetary harvest.\"
+> \"Wanderers bring with them biases from their home density. These biases, when remembered, become the technologies that accelerate planetary harvest.\"  
 > — Adapted from Ra, The Law of One
 
 ---

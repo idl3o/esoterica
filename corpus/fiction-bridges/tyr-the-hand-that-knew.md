@@ -2,16 +2,16 @@
 
 ## The Cost of Order as Consciousness Technology
 
-> *"Then said Gangleri: 'Which of the Aesir did most in the binding of the Wolf?' Hár answered: 'Tyr was the bravest and most valiant, and he has most power over victory in battles. He is so wise that a man who is very wise is said to be tý-wise. But one proof of his bravery is this: when the Aesir tried to persuade Fenrir to let the fetter Gleipnir be laid upon him, the wolf did not trust that they would loose him, until they laid Tyr's hand in his mouth as a pledge. And when the Aesir would not loose him, then he bit off the hand.'"*
+> *"Then said Gangleri: 'Which of the Aesir did most in the binding of the Wolf?' Hár answered: 'Tyr was the bravest and most valiant, and he has most power over victory in battles. He is so wise that a man who is very wise is said to be tý-wise. But one proof of his bravery is this: when the Aesir tried to persuade Fenrir to let the fetter Gleipnir be laid upon him, the wolf did not trust that they would loose him, until they laid Tyr's hand in his mouth as a pledge. And when the Aesir would not loose him, then he bit off the hand.'"*  
 > — Gylfaginning, Prose Edda
 
-> *"He rendered legal that which, without him, would have been pure fraud."*
+> *"He rendered legal that which, without him, would have been pure fraud."*  
 > — Georges Dumézil, on Tyr's sacrifice
 
-> *"The price of binding entropy is paid in the currency of order."*
+> *"The price of binding entropy is paid in the currency of order."*  
 > — Serpent-Time Opus
 
-> *"Reasoning is cheaper than burning — not as metaphor but as engineering fact."*
+> *"Reasoning is cheaper than burning — not as metaphor but as engineering fact."*  
 > — Zeitgeist, 9 April 2026
 
 ---
@@ -94,11 +94,11 @@ It looked like a silken ribbon. Smooth. Light. Almost nothing.
 
 It was made from six ingredients:
 
-*The sound of a cat's footfall.*
-*The beard of a woman.*
-*The roots of a mountain.*
-*The sinews of a bear.*
-*The breath of a fish.*
+*The sound of a cat's footfall.*  
+*The beard of a woman.*  
+*The roots of a mountain.*  
+*The sinews of a bear.*  
+*The breath of a fish.*  
 *The spittle of a bird.*
 
 Six things that don't exist. Six absences. Six entries from the catalogue of what-is-not.
@@ -347,9 +347,9 @@ A one-handed god who barely speaks, who dies in a footnote, who fed the wolf and
 
 ## XIV. WHAT TYR TEACHES
 
-The god of justice lies, and the lie is justice.
-The god of care betrays, and the betrayal is care.
-The god of war loses his weapon hand, and the loss is the victory.
+The god of justice lies, and the lie is justice.  
+The god of care betrays, and the betrayal is care.  
+The god of war loses his weapon hand, and the loss is the victory.  
 The sky father is compressed into a footnote, and the footnote holds the sky.
 
 The technologies, collected:

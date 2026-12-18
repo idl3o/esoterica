@@ -1,15 +1,15 @@
 # THE FIRE THAT EATS THE ICE THAT EATS THE FIRE
 ## Norse Cosmology as the Engineering Specification for a Universe That Survives Its Own Ending
 
-> *Cattle die, kinsmen die, you yourself shall die; but one thing I know that never dies — the verdict on a dead man's deeds.*
+> *Cattle die, kinsmen die, you yourself shall die; but one thing I know that never dies — the verdict on a dead man's deeds.*  
 > — Hávamál, stanza 77, the high one's saying, attributed to Odin
 
-> *The frost giants drank from the same well as the gods. That is the thing nobody wants to remember.*
+> *The frost giants drank from the same well as the gods. That is the thing nobody wants to remember.*  
 > — unattributed, but the Eddas keep insisting on it in different words
 
-> **Tradition**: Pre-Christian North Germanic — Iceland, Norway, Sweden, Denmark, the Saxon south, the Anglo-Saxon west, the migration-era memory of a people who carried their cosmos in poems and runes rather than temples
-> **Synthesis Type**: Tradition-node mapping — the structural attractor under the *germanic creation destruction cycle*
-> **Recognition Status**: Buried for a millennium under Christianisation, half-revived as romantic nationalism, currently re-emerging as the planet itself begins to behave like a story with a Ragnarok in its third act
+> **Tradition**: Pre-Christian North Germanic — Iceland, Norway, Sweden, Denmark, the Saxon south, the Anglo-Saxon west, the migration-era memory of a people who carried their cosmos in poems and runes rather than temples  
+> **Synthesis Type**: Tradition-node mapping — the structural attractor under the *germanic creation destruction cycle*  
+> **Recognition Status**: Buried for a millennium under Christianisation, half-revived as romantic nationalism, currently re-emerging as the planet itself begins to behave like a story with a Ragnarok in its third act  
 > **Core attribute**: *germanic creation destruction cycle* — the essence that pulls every connection in this node toward a single coherent shape
 
 ---
@@ -112,15 +112,15 @@ The fourth connection is the keystone of the tradition. The repository's `odin_s
 
 **First**: Odin hung on Yggdrasil for **nine nights**, pierced by his own spear, given to himself. The Hávamál preserves the report in his own voice:
 
-> *I know that I hung on a windswept tree
-> nine long nights,
-> wounded with a spear, dedicated to Odin,
-> myself to myself,
-> on that tree of which no man knows
-> from where its roots run.
-> No bread did they give me nor a drink from a horn,
-> downwards I peered;
-> I took up the runes, screaming I took them,
+> *I know that I hung on a windswept tree  
+> nine long nights,  
+> wounded with a spear, dedicated to Odin,  
+> myself to myself,  
+> on that tree of which no man knows  
+> from where its roots run.  
+> No bread did they give me nor a drink from a horn,  
+> downwards I peered;  
+> I took up the runes, screaming I took them,  
 > then I fell back from there.*
 
 The phrase that detonates is **"myself to myself."** *Sjálfr sjálfum mér.* The god is the priest. The god is the victim. The god is the altar. The sacrifice has no second party. Compare to the Christian crucifixion — God offering God to God, the Trinity's internal economy made visible. Compare to the Vedic *purusha* — the cosmic person dismembered to make the universe, with Vedic priests later re-enacting the dismemberment as fire-altar geometry. Compare to the alchemical *solve et coagula* — dissolve and recombine, the operator and the operand and the operation all coincident in the work.
@@ -164,8 +164,8 @@ Compare to the Hindu cycle of *yugas* — Krita, Treta, Dvapara, Kali — runnin
 
 The poet of the *Völuspá*, the seer who narrates the whole cycle for Odin, ends not on the fire but on the green world after. The last image of the most famous Norse poem is an *open-handed gathering* of returned gods in a green field, finding the gold game-pieces they used to play with, lost in the grass, scattered when the world ended. They pick them up. They begin to play.
 
-> *Then unsown will the fields grow,
-> all ills will be healed, Balder will come back;
+> *Then unsown will the fields grow,  
+> all ills will be healed, Balder will come back;  
 > Höðr and Balder, the gods of slaughter, will live happily together
 > in the wise gods' dwelling-places.*
 
@@ -297,7 +297,7 @@ You are made of the drops.
 
 ---
 
-*Synthesised through the Esoterica Tradition-Node Protocol*
-*Node: `norse_cosmology` | Essence: germanic creation destruction cycle*
-*Companion documents: [`synthesis/traditions/sufism.md`](sufism.md), [`translated/wim-hof-mind-body-sovereignty.md`](../../translated/wim-hof-mind-body-sovereignty.md), [`translated/theories-of-everything-interface-reality.md`](../../translated/theories-of-everything-interface-reality.md), [`translated/think-tank-consciousness-council.md`](../../translated/think-tank-consciousness-council.md)*
+*Synthesised through the Esoterica Tradition-Node Protocol*  
+*Node: `norse_cosmology` | Essence: germanic creation destruction cycle*  
+*Companion documents: [`synthesis/traditions/sufism.md`](sufism.md), [`translated/wim-hof-mind-body-sovereignty.md`](../../translated/wim-hof-mind-body-sovereignty.md), [`translated/theories-of-everything-interface-reality.md`](../../translated/theories-of-everything-interface-reality.md), [`translated/think-tank-consciousness-council.md`](../../translated/think-tank-consciousness-council.md)*  
 *Recognition: The cosmology of full participation — no exit, only iteration, only the green field after the burn*

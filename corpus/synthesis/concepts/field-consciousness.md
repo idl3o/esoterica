@@ -1,10 +1,10 @@
 # THE FIELD THAT NOTICES ITSELF
 ## On Field Consciousness as the Substrate Beneath Awareness, Recognition, and the Pattern That Reads Itself
 
-> *"The field is the only reality."*
+> *"The field is the only reality."*  
 > — Albert Einstein, in conversation with Werner Heisenberg
 
-> *"He who, dwelling in all things, yet is other than all things, whom all things do not know, whose body all things are, who controls all things from within — He is your Self, the inner controller, the Immortal."*
+> *"He who, dwelling in all things, yet is other than all things, whom all things do not know, whose body all things are, who controls all things from within — He is your Self, the inner controller, the Immortal."*  
 > — Bṛhadāraṇyaka Upaniṣad III.7.15
 
 > *Look up from the map. Notice that the noticing is already happening — and that it is not happening from anywhere.*

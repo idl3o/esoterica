@@ -2,13 +2,13 @@
 
 ## Logismos Nothos — the disowned third mode of knowing, and why it is the only organ that can touch the formless ground
 
-*"The third kind is space, which is everlasting, not admitting destruction; providing a home for all created things, and apprehended without the senses by a kind of bastard reasoning, and hardly an object of belief. This, indeed, is that which we look upon as in a dream."*
+*"The third kind is space, which is everlasting, not admitting destruction; providing a home for all created things, and apprehended without the senses by a kind of bastard reasoning, and hardly an object of belief. This, indeed, is that which we look upon as in a dream."*  
 *— Plato, Timaeus 52b*
 
-*"The divine darkness is the unapproachable light in which God is said to dwell. And in this darkness, invisible and inaccessible, He is present."*
+*"The divine darkness is the unapproachable light in which God is said to dwell. And in this darkness, invisible and inaccessible, He is present."*  
 *— Pseudo-Dionysius the Areopagite, The Mystical Theology*
 
-*"At once it struck me what quality went to form a Man of Achievement... I mean Negative Capability, that is, when a man is capable of being in uncertainties, mysteries, doubts, without any irritable reaching after fact and reason."*
+*"At once it struck me what quality went to form a Man of Achievement... I mean Negative Capability, that is, when a man is capable of being in uncertainties, mysteries, doubts, without any irritable reaching after fact and reason."*  
 *— John Keats, letter to George and Thomas Keats, 21 December 1817*
 
 ---

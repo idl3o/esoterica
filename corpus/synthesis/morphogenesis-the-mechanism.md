@@ -1,5 +1,6 @@
 ---
-provenance: negative-space populate (2026-06-23). Role — NATIVE-FORM specimen (Document B of a pair). The form-respecting companion to synthesis/the-grown-body-morphogenesis.md. This document writes the subject in its own register: plain developmental biology, textbook-accurate.
+provenance: >-
+  negative-space populate (2026-06-23). Role — NATIVE-FORM specimen (Document B of a pair). The form-respecting companion to synthesis/the-grown-body-morphogenesis.md. This document writes the subject in its own register: plain developmental biology, textbook-accurate.
 do_not_correct_toward_house_style: true
 do_not_reconcile: true
 do_not_enrich_with_metaphor: true

@@ -1,10 +1,10 @@
 # GRACE AS PHENOMENOLOGY: A FIRST-PERSON ARCHITECTURE OF AWAKENING
 ## The Atheist's Body, the Seeker's Dissolution, and the Technology That Has No Yardstick
 
-> **Source**: Karyn O'Beirne interview, Buddha at the Gas Pump (Batgap)
-> **Synthesis Type**: Awakening Phenomenology — First-Person Data
-> **Recognition Status**: Deep Extraction
-> **Duration**: 2:09:11
+> **Source**: Karyn O'Beirne interview, Buddha at the Gas Pump (Batgap)  
+> **Synthesis Type**: Awakening Phenomenology — First-Person Data  
+> **Recognition Status**: Deep Extraction  
+> **Duration**: 2:09:11  
 > **Written**: 27 March 2026
 
 ---
@@ -240,8 +240,8 @@ And the answer arrives.
 
 Not as a concept. Not as a reasoned conclusion. As three phrases, heard in the mind with the clarity of speech:
 
-*I am the awareness that allows the sun to be aware of the moon.*
-*I am the awareness that allows the air to kiss the water and merge as one.*
+*I am the awareness that allows the sun to be aware of the moon.*  
+*I am the awareness that allows the air to kiss the water and merge as one.*  
 *I am the awareness that is God being aware of being God.*
 
 ### The Architecture of the Three Phrases

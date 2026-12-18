@@ -2,13 +2,13 @@
 
 ## The Consciousness Operating System — Three Layers, One Fixed Point, and What a Practitioner Does with a Ground That Cannot Be Written To
 
-*"Not inwardly cognitive, not outwardly cognitive, not both-wise cognitive … unseen, with which there can be no dealing, ungraspable, having no distinctive mark, non-thinkable, that cannot be designated … the cessation of development, tranquil, benign, without a second — such they think is the fourth. He is the Self."*
+*"Not inwardly cognitive, not outwardly cognitive, not both-wise cognitive … unseen, with which there can be no dealing, ungraspable, having no distinctive mark, non-thinkable, that cannot be designated … the cessation of development, tranquil, benign, without a second — such they think is the fourth. He is the Self."*  
 *— Māṇḍūkya Upaniṣad 7 (trans. after R. E. Hume, abridged; the omitted epithets include the verse's one positive clause, *ekātmya-pratyaya-sāra*, and its closing imperative)*
 
-*"That which is below is like that which is above, and that which is above is like that which is below, to do the miracles of one only thing."*
+*"That which is below is like that which is above, and that which is above is like that which is below, to do the miracles of one only thing."*  
 *— the Emerald Tablet, in Isaac Newton's translation*
 
-*"You cannot write to the layer you are writing from."*
+*"You cannot write to the layer you are writing from."*  
 *— from the field*
 
 ---

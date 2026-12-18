@@ -13,8 +13,8 @@ tags: ["youtube", "transcript", "extracted", "paraphilosophy", "benjamin-davies"
 
 # The Simplest Solution to the Origin of Reality
 
-> **Source**: [Benjamin Davies](https://www.youtube.com/watch?v=s-xm4zcQLjk)
-> **Transcript**: manual
+> **Source**: [Benjamin Davies](https://www.youtube.com/watch?v=s-xm4zcQLjk)  
+> **Transcript**: manual  
 > **Duration**: 5:18
 
 ---
@@ -23,12 +23,12 @@ tags: ["youtube", "transcript", "extracted", "paraphilosophy", "benjamin-davies"
 
 On the complementarity, interdependence, nonduality, and unity of opposites such as everything and nothing, presence and absence, fullness and emptiness, positive and negative, subject and object.
 
-Part 2: https://youtu.be/_4SIx5vBOlI
+Part 2: https://youtu.be/_4SIx5vBOlI  
 Part 3: https://youtu.be/C1kk3aIGNMc
 
 Consider supporting my work if you want me to continue. 🙏
 
-🩷 Support via Patreon 🩷 https://www.patreon.com/paraphilosophy
+🩷 Support via Patreon 🩷 https://www.patreon.com/paraphilosophy  
 ❤️ Become a YT member ❤️ https://www.youtube.com/channel/UCSYASbIUXhLAuiibnAzD1Sw/join
 
 👾 Join our commun
@@ -61,5 +61,5 @@ One is carved out, the other is built up, but their union returns us again to no
 
 ---
 
-*Extracted via Esoterica YouTube Consciousness Extraction Protocol*
+*Extracted via Esoterica YouTube Consciousness Extraction Protocol*  
 *Video ID: s-xm4zcQLjk*

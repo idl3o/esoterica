@@ -2,13 +2,13 @@
 
 ## Individuation and Dissolution as One Breath — the Practice the Cosmology Was For
 
-*"Until you make the unconscious conscious, it will direct your life and you will call it fate."*
+*"Until you make the unconscious conscious, it will direct your life and you will call it fate."*  
 *— C. G. Jung*
 
-*"The way up and the way down are one and the same."*
+*"The way up and the way down are one and the same."*  
 *— Heraclitus, Fragment 60*
 
-*"Before enlightenment, chop wood, carry water. After enlightenment, chop wood, carry water."*
+*"Before enlightenment, chop wood, carry water. After enlightenment, chop wood, carry water."*  
 *— Zen saying*
 
 ---

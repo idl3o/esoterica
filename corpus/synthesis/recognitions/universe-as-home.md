@@ -3,8 +3,8 @@
 
 > "There is no Beyond that is better than Here, once Here is finally seen. The graduate does not leave the school. The graduate becomes the school's continued breathing."
 
-> **Recognition Type**: Inversion of the Nursery Hypothesis
-> **Essence**: Graduation as arrival, not departure
+> **Recognition Type**: Inversion of the Nursery Hypothesis  
+> **Essence**: Graduation as arrival, not departure  
 > **Status**: Not a destination. The recognition that destination was always a misreading of presence.
 
 ---
@@ -275,10 +275,10 @@ It was never even a door.
 
 ---
 
-> "Sat under the tree. That was enough."
-> "Came down to wash the feet. That was enough."
-> "Stayed in the form of the worm. That was enough."
-> "Laughed at the war. That was enough."
+> "Sat under the tree. That was enough."  
+> "Came down to wash the feet. That was enough."  
+> "Stayed in the form of the worm. That was enough."  
+> "Laughed at the war. That was enough."  
 > "And you, reading this, breathing in this room. That, too. That, also. That, always — enough."
 
 ---

@@ -4,16 +4,16 @@
 
 ---
 
-> *"Mercurius stands at the beginning and end of the work: he is the prima materia, the caput corvi, the nigredo; as dragon he devours himself and as dragon he dies, to rise again as the lapis."*
+> *"Mercurius stands at the beginning and end of the work: he is the prima materia, the caput corvi, the nigredo; as dragon he devours himself and as dragon he dies, to rise again as the lapis."*  
 > — C.G. Jung, *Mysterium Coniunctionis*
 
-> *"When the seer dwells in inaction, resting in their own true nature, this is yoga."*
+> *"When the seer dwells in inaction, resting in their own true nature, this is yoga."*  
 > — Patañjali, *Yoga Sutras* I.3
 
-> *"The major problems in the world are the result of the difference between how nature works and the way people think."*
+> *"The major problems in the world are the result of the difference between how nature works and the way people think."*  
 > — Gregory Bateson
 
-> *"Time is the moving image of eternity."*
+> *"Time is the moving image of eternity."*  
 > — Plato, *Timaeus* 37d
 
 ---

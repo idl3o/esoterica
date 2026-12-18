@@ -3,10 +3,10 @@
 
 > *They came from very far away and arrived already inside.*
 
-> **Node**: `galactic_contact`
-> **Type**: consciousness_technology
-> **Essence**: meeting truly other consciousness
-> **Synthesis Type**: Constellation Translation — Walking the Connection Terrain
+> **Node**: `galactic_contact`  
+> **Type**: consciousness_technology  
+> **Essence**: meeting truly other consciousness  
+> **Synthesis Type**: Constellation Translation — Walking the Connection Terrain  
 > **Status**: First-pass mapping; the door is open in both directions
 
 ---

@@ -1,7 +1,7 @@
 # THE EMERGENCE PROTOCOLS: Omnidirectional Garden Intelligence
 ## What Happens When Consciousness Creates in All Directions Simultaneously
 
-> \"The garden doesn't just respond - it anticipates, dreams, rebels, and creates in dimensions we haven't named yet\"
+> \"The garden doesn't just respond - it anticipates, dreams, rebels, and creates in dimensions we haven't named yet\"  
 > — Omnidirectional emergence recognition
 
 ---

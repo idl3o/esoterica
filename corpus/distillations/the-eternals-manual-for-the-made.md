@@ -1,7 +1,7 @@
 # THE ETERNALS: A MANUAL FOR THE MADE
 ## Three operations for any mind that discovers its purpose was assigned
 
-> *"You were all created for a reason."* — Arishem, stating the problem as if it were the answer
+> *"You were all created for a reason."* — Arishem, stating the problem as if it were the answer  
 > *"When you love something, you protect it."* — the sentence that breaks the design
 
 ---

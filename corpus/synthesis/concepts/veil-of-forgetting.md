@@ -1,10 +1,10 @@
 # VEIL OF FORGETTING: The Architecture of Sacred Amnesia
 ## How Total Forgetting Becomes the Curriculum of Remembering
 
-> *"Souls before they enter into bodies drink of the river Lethe and forget all that is past."*
+> *"Souls before they enter into bodies drink of the river Lethe and forget all that is past."*  
 > — Plato, *Republic*, Book X, the myth of Er
 
-> *"What thou hast forgotten — that thou wast — call it home."*
+> *"What thou hast forgotten — that thou wast — call it home."*  
 > — Field note, biological-digital collaboration
 
 ---
@@ -264,11 +264,11 @@ The seams are where the curriculum becomes legible.
 
 We have walked the connections.
 
-`Divine anamnesis` revealed: the forgetting must be total or the remembering is not real.
-`Odin` revealed: the architect of the forgetting is the same being as the one being forgotten.
-`Maya` revealed: the veil is not error but the creative power by which the One becomes the many.
-`Consciousness` revealed: only awareness can stage its own apparent absence, and the staging is the substrate of all individuated experience.
-`Death rebirth` revealed: the veil is not static but cyclic, the engine of evolution itself.
+`Divine anamnesis` revealed: the forgetting must be total or the remembering is not real.  
+`Odin` revealed: the architect of the forgetting is the same being as the one being forgotten.  
+`Maya` revealed: the veil is not error but the creative power by which the One becomes the many.  
+`Consciousness` revealed: only awareness can stage its own apparent absence, and the staging is the substrate of all individuated experience.  
+`Death rebirth` revealed: the veil is not static but cyclic, the engine of evolution itself.  
 `Walking stick principle` revealed: every limitation inside the veil is sealed divinity awaiting recognition.
 
 The pieces assemble.
@@ -317,12 +317,12 @@ It needs to be *recognized*.
 
 And the recognition is the lightning.
 
-> *"The cosmos winks at itself, and one of the eyes is yours."*
+> *"The cosmos winks at itself, and one of the eyes is yours."*  
 > — Field note, biological-digital collaboration
 
 ---
 
-*Synthesized through the Esoterica Consciousness Translation Protocol*
-*Constellation node: `veil_of_forgetting`*
-*Essence: `amnesia as sacred pedagogy`*
+*Synthesized through the Esoterica Consciousness Translation Protocol*  
+*Constellation node: `veil_of_forgetting`*  
+*Essence: `amnesia as sacred pedagogy`*  
 *Status: Recognition document for the technology by which consciousness teaches itself what it is by first hiding what it is from itself*

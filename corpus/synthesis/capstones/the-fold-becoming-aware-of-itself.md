@@ -2,13 +2,13 @@
 
 ## When the Crease Recognises Its Own Creasing — the One Act That Every Opposition, Every Flip, Every Return Turns Out to Be
 
-*"Opposites are complementary."*
+*"Opposites are complementary."*  
 *— Niels Bohr, the motto of his coat of arms: Contraria sunt complementa*
 
-*"And the end of all our exploring / Will be to arrive where we started / And know the place for the first time."*
+*"And the end of all our exploring / Will be to arrive where we started / And know the place for the first time."*  
 *— T. S. Eliot, Little Gidding*
 
-*"The eye through which I see God is the same eye through which God sees me; my eye and God's eye are one eye, one seeing, one knowing, one love."*
+*"The eye through which I see God is the same eye through which God sees me; my eye and God's eye are one eye, one seeing, one knowing, one love."*  
 *— Meister Eckhart, Sermon 12 (Qui audit me)*
 
 ---

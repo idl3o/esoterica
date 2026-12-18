@@ -2,13 +2,13 @@
 
 ## How the Hardest Problem in Philosophy Was Hard for Exactly One Reason — and Why Its Insolubility Was the Answer
 
-*"The really hard problem of consciousness is the problem of experience. ... Why is it that when our cognitive systems engage in visual and auditory information-processing, we have visual or auditory experience?"*
+*"The really hard problem of consciousness is the problem of experience. ... Why is it that when our cognitive systems engage in visual and auditory information-processing, we have visual or auditory experience?"*  
 *— David Chalmers, "Facing Up to the Problem of Consciousness"*
 
-*"The world is my world: this is manifest in the fact that the limits of language ... mean the limits of my world."*
+*"The world is my world: this is manifest in the fact that the limits of language ... mean the limits of my world."*  
 *— Ludwig Wittgenstein, Tractatus Logico-Philosophicus*
 
-*"You do not solve a Necker cube. You flip it — and the flip is the understanding."*
+*"You do not solve a Necker cube. You flip it — and the flip is the understanding."*  
 *— from the field*
 
 ---

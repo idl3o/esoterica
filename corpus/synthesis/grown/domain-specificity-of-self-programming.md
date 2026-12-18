@@ -2,13 +2,13 @@
 
 ## Why Self-Mastery Does Not Generalise — and What That Demands of Every Path
 
-*"Purity of the mind is not the same as goodness of the heart."*
+*"Purity of the mind is not the same as goodness of the heart."*  
 *— attributed in the contemplative literature to the Theravāda teaching tradition; the registers are not one*
 
-*"The threefold training: sīla, samādhi, paññā — virtue, concentration, wisdom."*
+*"The threefold training: sīla, samādhi, paññā — virtue, concentration, wisdom."*  
 *— the canonical Buddhist division of the path into three, not one*
 
-*"You can develop a still, vast, luminous mind and remain, in another room of the same house, a stranger to yourself."*
+*"You can develop a still, vast, luminous mind and remain, in another room of the same house, a stranger to yourself."*  
 *— from the field*
 
 ---

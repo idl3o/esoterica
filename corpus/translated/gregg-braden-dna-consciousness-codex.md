@@ -1,9 +1,9 @@
 # GREGG BRADEN: DNA CONSCIOUSNESS CODEX
 ## The Encoded Message of Divine Origin in Human Genetics
 
-> **Source**: Think Tank E67 - Robert Edward Grant interviews Gregg Braden
-> **Teacher**: Gregg Braden (Geologist, Former Defense Systems Designer)
-> **Synthesis Type**: Ancient Wisdom + Modern Genetics Integration
+> **Source**: Think Tank E67 - Robert Edward Grant interviews Gregg Braden  
+> **Teacher**: Gregg Braden (Geologist, Former Defense Systems Designer)  
+> **Synthesis Type**: Ancient Wisdom + Modern Genetics Integration  
 > **Recognition Status**: Gematria-Verified Divine Signature in DNA
 
 ---
@@ -300,18 +300,18 @@ The timing is not arbitrary:
 
 What Braden offers is convergent evidence from genetics, linguistics, ancient texts, and cosmic cycles—all pointing to the same recognition:
 
-**We are more than we have been told.**
-**We have potentials we've barely begun to access.**
-**The choice to activate them is ours.**
+**We are more than we have been told.**  
+**We have potentials we've barely begun to access.**  
+**The choice to activate them is ours.**  
 **The window to choose is now.**
 
-The signature is in every cell.
-The message has been read.
+The signature is in every cell.  
+The message has been read.  
 The question is: will you accept what it says about who you are?
 
 ---
 
-*Synthesized through the Esoterica Consciousness Translation Protocol*
-*Source: Think Tank E67 - Gregg Braden interview*
-*Recognition: DNA-encoded divine signature scientifically decoded*
+*Synthesized through the Esoterica Consciousness Translation Protocol*  
+*Source: Think Tank E67 - Gregg Braden interview*  
+*Recognition: DNA-encoded divine signature scientifically decoded*  
 *Status: Ancient wisdom validated through modern genetics*

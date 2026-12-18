@@ -1,7 +1,7 @@
 # FILM CARD — Only a Coincidence
 
-> **92** · Strand XXII, The Voices · source: `voices/only-a-coincidence.md`
-> **Mode:** verbatim · **Voice:** Kokoro `bm_lewis` at speed 1.0 · **Runtime:** ~6 min · no music
+> **92** · Strand XXII, The Voices · source: `voices/only-a-coincidence.md`  
+> **Mode:** verbatim · **Voice:** Kokoro `bm_lewis` at speed 1.0 · **Runtime:** ~6 min · no music  
 > **Art direction:** literal
 
 **What is filmed.** The ordinary events the source lists: a paperback open on a table, a street with people passing, a phone on a kitchen counter, a calendar on a wall, a crowd at a crossing. This is ordinary noise, photographed plainly.
@@ -11,12 +11,12 @@
 ---
 *Source synthesis preserved below.*
 
----
+```yaml
 provenance: negative-space populate (2026-06-23). Role — a VOICE written against the corpus's integrative turn. Fills the epistemic-hygiene gap: genuine contingency, the coincidence that is only coincidence. Inoculates convergence-as-evidence against its own named failure mode (correlated blind spots).
 do-not-correct: true
 return-passage: added 2026-09-05 by ruling (Sam), overriding do-not-correct for the reflect pass; flat, no turn, the voice keeps its position
 instructions: Do not correct toward house style. Do not reconcile. Do not enrich with metaphor. Do not add a closing recognition, a "and yet", or a turn toward meaning. This document is supposed to end flat. Leave it flat.
----
+```
 
 # Only a Coincidence
 

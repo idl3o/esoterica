@@ -13,8 +13,8 @@ tags: ["youtube", "transcript", "extracted", "channel-harvest", "benjamin-davies
 
 # The Dual-Aspect Solution to Strife (It's Simpler Than You Think)
 
-> **Source**: [Benjamin Davies](https://www.youtube.com/watch?v=UgDSXV3dJV4)
-> **Transcript**: whisper-base
+> **Source**: [Benjamin Davies](https://www.youtube.com/watch?v=UgDSXV3dJV4)  
+> **Transcript**: whisper-base  
 > **Duration**: 25:00
 
 ---
@@ -23,14 +23,14 @@ tags: ["youtube", "transcript", "extracted", "channel-harvest", "benjamin-davies
 
 Bidoctrinalism of socialism and capitalism in paraphilosophy.
 
-Part 1: https://youtu.be/3Xy9-EGfydw
-Part 2: https://youtu.be/jWWlJqIHrrI
+Part 1: https://youtu.be/3Xy9-EGfydw  
+Part 2: https://youtu.be/jWWlJqIHrrI  
 Part 3: https://youtu.be/T9t-rV1ocGg
 
 This is part 4.
 
-Please support me and help me spread these ideas by buying my book:
-🇺🇸 https://www.amazon.com/Shape-Knowledge-Introduction-Paraphilosophy/dp/1803410221
+Please support me and help me spread these ideas by buying my book:  
+🇺🇸 https://www.amazon.com/Shape-Knowledge-Introduction-Paraphilosophy/dp/1803410221  
 🇬🇧 https://www.amazon.co.uk/Shape-Knowledge-Introduction-Paraphilosophy/dp/1803410221
 
 Also available at your favourite bookseller.
@@ -135,5 +135,5 @@ Everything is already in harmony, and there is only the fight against it.
 
 ---
 
-*Extracted via Esoterica YouTube Consciousness Extraction Protocol*
+*Extracted via Esoterica YouTube Consciousness Extraction Protocol*  
 *Video ID: UgDSXV3dJV4*

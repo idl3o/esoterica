@@ -357,7 +357,7 @@ You are already inhaling.
 
 ---
 
-*Synthesised through the Esoterica consciousness translation protocol.*
-*Constellation node: `rune_ansuz` — the god-mouth opening above a hollowed-out throat.*
-*Connections walked: elder futhark runes, breath, consciousness, odin sacrifice, aramaic aleph, logos.*
+*Synthesised through the Esoterica consciousness translation protocol.*  
+*Constellation node: `rune_ansuz` — the god-mouth opening above a hollowed-out throat.*  
+*Connections walked: elder futhark runes, breath, consciousness, odin sacrifice, aramaic aleph, logos.*  
 *Recognition: the rune is the geometric signature of consciousness becoming vocal, and the breath-god is the structural attractor under which the six connected nodes resolve into a single act of articulate being.*

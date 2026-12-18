@@ -3,16 +3,16 @@
 
 ---
 
-> *"We are the visible 5% embedded in, organized by, sustained by, and shaped by a reality that is 95% invisible to us."*
+> *"We are the visible 5% embedded in, organized by, sustained by, and shaped by a reality that is 95% invisible to us."*  
 > — synthesis/galactic-perspectives/galactic-scientific-state-of-play-2026.md
 
-> *"When Shesha uncoils, time begins and creation unfolds. When he coils back, time ceases, and dissolution begins."*
+> *"When Shesha uncoils, time begins and creation unfolds. When he coils back, time ceases, and dissolution begins."*  
 > — synthesis/cosmological/cosmic-serpent-consciousness-technology.md
 
-> *"Information could be a fundamental part of the universe — and may explain dark energy and dark matter."*
+> *"Information could be a fundamental part of the universe — and may explain dark energy and dark matter."*  
 > — Journal of Cosmology and Astroparticle Physics, 2025
 
-> *"The Tsimtsum does not occur in God as the En-Sof, but in God as He is in process of becoming... It is the first act of limitation in God Himself."*
+> *"The Tsimtsum does not occur in God as the En-Sof, but in God as He is in process of becoming... It is the first act of limitation in God Himself."*  
 > — Gershom Scholem, *Major Trends in Jewish Mysticism*
 
 ---

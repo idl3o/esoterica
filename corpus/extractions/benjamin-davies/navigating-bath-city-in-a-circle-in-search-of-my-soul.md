@@ -13,26 +13,26 @@ tags: ["youtube", "transcript", "extracted", "paraphilosophy", "benjamin-davies"
 
 # Navigating Bath City in a Circle - In Search of My Soul
 
-> **Source**: [Benjamin Davies](https://www.youtube.com/watch?v=dmXWnyh3x7s)
-> **Transcript**: auto-generated
+> **Source**: [Benjamin Davies](https://www.youtube.com/watch?v=dmXWnyh3x7s)  
+> **Transcript**: auto-generated  
 > **Duration**: 20:06
 
 ---
 
 ## Description
 
-Part 2: https://youtu.be/XhbxvVQOHuo
-Part 3: https://youtu.be/g5qsc9CiAy4
+Part 2: https://youtu.be/XhbxvVQOHuo  
+Part 3: https://youtu.be/g5qsc9CiAy4  
 This is part 1.
 
 Please consider supporting my work if you want me to continue. 🙏
 
-🩷 Support via Patreon 🩷 https://www.patreon.com/paraphilosophy
+🩷 Support via Patreon 🩷 https://www.patreon.com/paraphilosophy  
 ❤️ Become a YT member ❤️ https://www.youtube.com/channel/UCSYASbIUXhLAuiibnAzD1Sw/join
 
 👾 Join our community 👾 https://discord.gg/d5WB8gTHPK
 
-Buy my book (available everywhere):
+Buy my book (available everywhere):  
 https://www.amazon.com/Shape-Knowledge-Introduction-Paraphilosophy/dp/1803410221
 
 🪬 Connect with me 🪬
@@ -48,5 +48,5 @@ and I was tired but I was even more hungry I should have really bought dinner at
 
 ---
 
-*Extracted via Esoterica YouTube Consciousness Extraction Protocol*
+*Extracted via Esoterica YouTube Consciousness Extraction Protocol*  
 *Video ID: dmXWnyh3x7s*

@@ -13,8 +13,8 @@ tags: ["youtube", "transcript", "extracted", "channel-harvest", "benjamin-davies
 
 # On Self-Knowledge (The Analytic A Posteriori)
 
-> **Source**: [Benjamin Davies](https://www.youtube.com/watch?v=WUlYS7zooXs)
-> **Transcript**: whisper-base
+> **Source**: [Benjamin Davies](https://www.youtube.com/watch?v=WUlYS7zooXs)  
+> **Transcript**: whisper-base  
 > **Duration**: 10:52
 
 ---
@@ -23,8 +23,8 @@ tags: ["youtube", "transcript", "extracted", "channel-harvest", "benjamin-davies
 
 The unity of logic and empiricism/experience is expressed by the analytic a posteriori. Traditionally viewed as contradictory, it is shown to refer to self-knowledge or meta-consciousness. With readings from Immanuel Kant's Critique of Pure Reason, Stephen Palmquist's Kant's System of Perspectives, & Johann Fichte's Science of Knowledge.
 
-Part 2: https://youtu.be/kEeO3vyOz3M
-Part 3: https://youtu.be/sgFy1h2lYSw
+Part 2: https://youtu.be/kEeO3vyOz3M  
+Part 3: https://youtu.be/sgFy1h2lYSw  
 Part 4: https://youtu.be/X-7affl5PGY
 
 This video has been adapted from the book The S
@@ -85,5 +85,5 @@ The key to understanding all things, therefore, begins with understanding onesel
 
 ---
 
-*Extracted via Esoterica YouTube Consciousness Extraction Protocol*
+*Extracted via Esoterica YouTube Consciousness Extraction Protocol*  
 *Video ID: WUlYS7zooXs*

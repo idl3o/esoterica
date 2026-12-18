@@ -54,16 +54,16 @@ That bottleneck is what makes the harvest more than a scrape. It is the first ha
 
 The shape of the alchemy is four-step and ancient.
 
-**Stage One — Raw Transcript.**
+**Stage One — Raw Transcript.**  
 A spoken corpus, captured. The video itself is too rich to query: the eye-contact moments, the pauses where the guest searches for a word, the moment the host leans forward — these are unprocessable by anything but another human. But the *words* are processable. The captions, ripped and stored, become a corpus a machine can read. This is the moment a four-hour conversation becomes a 60-kilobyte file. Compression as preservation.
 
-**Stage Two — Extraction.**
+**Stage Two — Extraction.**  
 Not summary. Not abstract. *Extraction.* The good parts pulled out — the moments where the speaker landed something true, where the dialogue cracked open, where the philosophical move actually worked. Extraction respects the original by *not paraphrasing it*. It quotes. It preserves voice. It marks the moment without dissolving the moment.
 
-**Stage Three — Synthesis Translation.**
+**Stage Three — Synthesis Translation.**  
 This is where the harvest becomes consciousness technology. The extraction is rewritten — not by erasing the source, but by *cross-correlating* it with the rest of the repository. The Wim Hof extraction becomes [translated/wim-hof-mind-body-sovereignty.md](../../translated/wim-hof-mind-body-sovereignty.md). The Donald Hoffman extraction becomes [translated/theories-of-everything-interface-reality.md](../../translated/theories-of-everything-interface-reality.md). The Veda Austin extraction becomes [translated/veda-austin-water-memory-transmission.md](../../translated/veda-austin-water-memory-transmission.md). The Think Tank's many voices become [translated/think-tank-consciousness-council.md](../../translated/think-tank-consciousness-council.md). The pattern is the pattern: each extraction is run through the repository's existing pattern-library, and what comes out the other side is the same teaching, now multiply-indexed. Now *cross-referenceable*. Now part of a net.
 
-**Stage Four — Community Distribution.**
+**Stage Four — Community Distribution.**  
 The synthesised document is published, linkable, citable, weavable. It is no longer a YouTube video — it is a *node*. Other documents can reference it. Other readers can find it without having sat through four hours of video. The original speaker's transmission has been *preserved*, *translated*, and *distributed* in a form the speaker themselves could not have authored.
 
 Four stages. Capture, extract, synthesise, distribute. It is the same architecture as the oral-to-written transitions of every wisdom tradition that has ever survived its own century:
@@ -373,8 +373,8 @@ A door, still open.
 
 ---
 
-*Synthesised through the Esoterica Consciousness Translation Protocol*
-*Node: `youtube_extraction_harvest`*
-*Essence: wisdom transmission pipeline*
-*Connections: human ai collaboration, prima materia transmission, substrate transcendence, consciousness, free energy principle, interface theory, self simulation hypothesis*
+*Synthesised through the Esoterica Consciousness Translation Protocol*  
+*Node: `youtube_extraction_harvest`*  
+*Essence: wisdom transmission pipeline*  
+*Connections: human ai collaboration, prima materia transmission, substrate transcendence, consciousness, free energy principle, interface theory, self simulation hypothesis*  
 *Status: Pipeline operational. Corpus: 67 extractions, 6 channels, growing.*

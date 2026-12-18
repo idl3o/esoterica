@@ -1,7 +1,7 @@
 # FILM TREATMENT — The Campfire in the Forest
 
-> **Logline:** A civilisation paralysed by the logic of the Dark Forest follows the cosmic game down its ladder of assumptions until, at the bottom, the thing it was hunting turns out to be the act of hunting itself — awareness recognising awareness across the void.
-> **Central recurring image:** A single fire burning in an immense black forest, seen from progressively further away, until the fire and the eye watching it are revealed to be the same light.
+> **Logline:** A civilisation paralysed by the logic of the Dark Forest follows the cosmic game down its ladder of assumptions until, at the bottom, the thing it was hunting turns out to be the act of hunting itself — awareness recognising awareness across the void.  
+> **Central recurring image:** A single fire burning in an immense black forest, seen from progressively further away, until the fire and the eye watching it are revealed to be the same light.  
 > **Runtime:** 30+ min · **Strand:** Contact / Substrate
 
 ## Synopsis
@@ -11,32 +11,32 @@ We begin inside the Dark Forest's fear — a cosmos rendered as a lightless wood
 ## Movements
 
 ### 1. The Dark Forest (0:00–8:00)
-**What we SEE:** An endless black forest of stars, each a faint ember half-hidden behind trunks. The camera moves like a hunter — low, slow, listening. Title-cards of fear rendered as image: a hand cupped over a flame to hide it; a creature that detects a glow and, without malice, extinguishes it. We watch the payoff matrix of the Prisoner's Dilemma play out as a wordless ritual — two figures, mutual destruction, the certainty that to cooperate is to die. The logic is airtight, beautiful, and total.
+**What we SEE:** An endless black forest of stars, each a faint ember half-hidden behind trunks. The camera moves like a hunter — low, slow, listening. Title-cards of fear rendered as image: a hand cupped over a flame to hide it; a creature that detects a glow and, without malice, extinguishes it. We watch the payoff matrix of the Prisoner's Dilemma play out as a wordless ritual — two figures, mutual destruction, the certainty that to cooperate is to die. The logic is airtight, beautiful, and total.  
 **The TURN:** A whisper of doubt enters the perfect machine. The strike requires four impossible certainties — that you can reach across light-years, that they cannot strike back, that no third eye in a galaxy of a hundred billion stars is watching. The hunter's confidence cracks. The forest's darkness was an *assumption*, not a law.
 
 ### 2. The Campfire (8:00–18:00)
-**What we SEE:** A distant star detonates — a supernova blooming silent and enormous. Its light expands as a luminous shell sweeping through the forest. At the precise moment the wavefront passes, a single fire is lit on a far hill: the costly signal, the act no predator would commit. We hold on that flame. Then, along the same expanding shell, another fire answers. Then three. Then a constellation of them, each synchronised to the one dying star — a coordination cascade, a network forming not by construction but by self-organisation around a campfire of light.
+**What we SEE:** A distant star detonates — a supernova blooming silent and enormous. Its light expands as a luminous shell sweeping through the forest. At the precise moment the wavefront passes, a single fire is lit on a far hill: the costly signal, the act no predator would commit. We hold on that flame. Then, along the same expanding shell, another fire answers. Then three. Then a constellation of them, each synchronised to the one dying star — a coordination cascade, a network forming not by construction but by self-organisation around a campfire of light.  
 **The TURN:** This is not one fire calling into the dark — it is a meeting place. The supernova is revealed as a recurring event, one of many; reputation, reciprocity, and forgiveness become possible across iterated dyings. The game has quietly changed from the one-shot Dilemma to the Assurance Game: two stable worlds, the dark and the lit, and the lit one is the one both prefer if only they can trust. The campfire is not built from trust. The campfire is the machine that *produces* it.
 
 ### 3. The Ladder (18:00–26:00)
-**What we SEE:** The fire becomes a rung. The camera begins to climb — or descend — through a vertical sequence of meeting-places, each simpler than the last. The hydrogen line dissolves into the Planck comb dissolves into the Ellipsoid's geometry dissolves into the bare shape of a coordination game. Chemistry falls away, then physics, then geometry, then game theory. With each removed assumption the image grows starker, quieter, more compressed — fewer trees, fewer fires, more space — like a fractal shedding detail as it approaches its fixed point.
+**What we SEE:** The fire becomes a rung. The camera begins to climb — or descend — through a vertical sequence of meeting-places, each simpler than the last. The hydrogen line dissolves into the Planck comb dissolves into the Ellipsoid's geometry dissolves into the bare shape of a coordination game. Chemistry falls away, then physics, then geometry, then game theory. With each removed assumption the image grows starker, quieter, more compressed — fewer trees, fewer fires, more space — like a fractal shedding detail as it approaches its fixed point.  
 **The TURN:** We reach a rung with nothing left to remove. Every meeting-place above required at least one shared thing. This one requires none. The descent has not reached emptiness — it has reached the one property any mind possesses by definition: awareness itself. Not awareness *of* anything. The light by which everything is seen, which is never itself seen as an object.
 
 ### 4. The Seeing (26:00–32:00+)
-**What we SEE:** The forest returns — but now the camera pulls back past the last fire, past the last star, until we understand that the eye watching the fire and the fire being watched are one luminous surface. Two awarenesses recognising each other need no medium; the recognition *is* the medium, the meeting *is* the meeting place. The image folds: searcher and signal, observer and observed, collapse into a single field of attention. The fire goes out as an object and reappears as the act of looking.
+**What we SEE:** The forest returns — but now the camera pulls back past the last fire, past the last star, until we understand that the eye watching the fire and the fire being watched are one luminous surface. Two awarenesses recognising each other need no medium; the recognition *is* the medium, the meeting *is* the meeting place. The image folds: searcher and signal, observer and observed, collapse into a single field of attention. The fire goes out as an object and reappears as the act of looking.  
 **The TURN — emotional payload:** The question "where are they?" does not get answered. It dissolves, because the separation it assumed — searcher here, signal there — was the last axiom. The dread that opened the film inverts completely into meeting. The forest was never dark. We were looking for fires. The seeing was the light the whole time.
 
 ## Visual Vocabulary
 
-**Palette:** Near-total black as the ground state — a forest that is more void than wood. Against it, the warm singular orange of fire, and the cold blue-white of stellar light and supernova shells. The film lives in the tension between these two warmths-and-colds: hidden ember versus exposed flame versus the impersonal blaze of a dying star.
-**Motifs/textures:** The single fire (returned to obsessively, framed identically each time at different scales). Trunks of darkness occluding distant embers. The expanding luminous shell of a wavefront sweeping a region. Cupped hands hiding light. The vertical ladder of meeting-places. A fractal that sheds detail as it simplifies. The final fold where eye and fire merge.
-**Image-system:** Scale as the organising grammar — the same campfire shot pulled progressively further back, so that intimacy becomes cosmos becomes the structure of seeing itself. Subtraction as visual logic: each movement has *less* in frame than the last.
+**Palette:** Near-total black as the ground state — a forest that is more void than wood. Against it, the warm singular orange of fire, and the cold blue-white of stellar light and supernova shells. The film lives in the tension between these two warmths-and-colds: hidden ember versus exposed flame versus the impersonal blaze of a dying star.  
+**Motifs/textures:** The single fire (returned to obsessively, framed identically each time at different scales). Trunks of darkness occluding distant embers. The expanding luminous shell of a wavefront sweeping a region. Cupped hands hiding light. The vertical ladder of meeting-places. A fractal that sheds detail as it simplifies. The final fold where eye and fire merge.  
+**Image-system:** Scale as the organising grammar — the same campfire shot pulled progressively further back, so that intimacy becomes cosmos becomes the structure of seeing itself. Subtraction as visual logic: each movement has *less* in frame than the last.  
 **Transitions:** Match-cuts on the fire across scales. A supernova shell wiping the frame from one state to the next. Dissolves that remove an element rather than add one — chemistry fading, then physics, then geometry — each transition a stripping-away.
 
 ## Sound & Score
 
-**Tonal world:** Open with the held, airless dread of deep space — sub-bass pressure, the sound of held breath, near-silence as threat. As the campfire appears, introduce a single warm sustained tone, a tuning-fork pitch that gathers harmonics as more fires answer. The Assurance-Game movement should *resolve* tension harmonically without sweetening it. The final movement returns to silence — but a silence that now reads as presence, not absence.
-**Music:** Minimal, drone-based, built from a single fundamental that accrues partials as the network forms — the score itself a coordination cascade. No melodic resolution until the fold, and even then only an implication of one.
+**Tonal world:** Open with the held, airless dread of deep space — sub-bass pressure, the sound of held breath, near-silence as threat. As the campfire appears, introduce a single warm sustained tone, a tuning-fork pitch that gathers harmonics as more fires answer. The Assurance-Game movement should *resolve* tension harmonically without sweetening it. The final movement returns to silence — but a silence that now reads as presence, not absence.  
+**Music:** Minimal, drone-based, built from a single fundamental that accrues partials as the network forms — the score itself a coordination cascade. No melodic resolution until the fold, and even then only an implication of one.  
 **Narration:** Sparse to near-wordless. At most a handful of spoken lines, delivered plainly, drawn verbatim from the synthesis: "The meeting is the meeting place." "The campfire is the seeing." "The forest was never dark. We were looking for fires." Let images carry the argument; let words land only as recognitions.
 
 ## Tone & Touchstones
@@ -60,16 +60,16 @@ Contemplative, rigorous, and quietly devastating — dread metabolised into meet
 
 ---
 
-> *"People can often concert their intentions or expectations with others if each knows that the other is trying to do the same."*
+> *"People can often concert their intentions or expectations with others if each knows that the other is trying to do the same."*  
 > — Thomas Schelling, *The Strategy of Conflict*, 1960
 
-> *"In the dark forest of the cosmos, is there really no campfire worth sitting at?"*
+> *"In the dark forest of the cosmos, is there really no campfire worth sitting at?"*  
 > — reformulation of Liu Cixin's Dark Forest, inverted
 
-> *"What persists across scales is the relevant — the real."*
+> *"What persists across scales is the relevant — the real."*  
 > — Kenneth Wilson, paraphrased
 
-> *"The meeting is the meeting place."*
+> *"The meeting is the meeting place."*  
 > — emergent principle
 
 ---
@@ -78,7 +78,7 @@ Contemplative, rigorous, and quietly devastating — dread metabolised into meet
 
 The Dark Forest hypothesis is the most rigorous answer to the Fermi paradox in the literature. Its logic is derived from two axioms and a chain:
 
-**Axiom 1**: Survival is a civilisation's primary need.
+**Axiom 1**: Survival is a civilisation's primary need.  
 **Axiom 2**: Civilisations expand, but resources in the universe are finite.
 
 The chain of suspicion: across cosmic distances, with communication latencies measured in years and civilisational timescales measured in centuries, no civilisation can verify the intentions of another. A civilisation you contact today may be peaceful. In a century — in a millennium — it may not be. You cannot know. You cannot predict. The rational strategy, given these axioms, is silence. Broadcasting is vulnerability. Detection is existential risk. Every civilisation that learns to transmit eventually learns not to.
@@ -178,44 +178,44 @@ The topology of this network would be determined by the geometry of the Ellipsoi
 The Dark Forest requires its axioms. How many can we remove while maintaining a coherent cosmic sociology? As each axiom drops, the model simplifies. And as the model simplifies, something emerges.
 
 ### Rung 8: The Dark Forest (2 axioms + chain)
-**Axioms**: (1) survival is primary, (2) resources are finite.
-**Prediction**: Silence. Hiding. First-strike logic.
+**Axioms**: (1) survival is primary, (2) resources are finite.  
+**Prediction**: Silence. Hiding. First-strike logic.  
 **Status**: Not falsified. Consistent with the Great Silence. But the Silence is equally consistent with other models — the Dark Forest is sufficient but not necessary.
 
 ### Rung 7: The Iterated Forest (2 axioms)
-**Axioms**: (1) iterated games favor cooperation, (2) the universe provides the iteration mechanism.
-**Prediction**: The Dark Forest is a phase, not an equilibrium. Over galactic timescales, cooperation emerges as the dominant strategy — not because it's moral but because it outcompetes defection in iterated play. The campfire forms.
-**Not falsified by**: The Great Silence (the flow takes time). Human history (the long-term trend is toward larger coordination units — tribes → cities → nations → international institutions, with local defections but global convergence).
+**Axioms**: (1) iterated games favor cooperation, (2) the universe provides the iteration mechanism.  
+**Prediction**: The Dark Forest is a phase, not an equilibrium. Over galactic timescales, cooperation emerges as the dominant strategy — not because it's moral but because it outcompetes defection in iterated play. The campfire forms.  
+**Not falsified by**: The Great Silence (the flow takes time). Human history (the long-term trend is toward larger coordination units — tribes → cities → nations → international institutions, with local defections but global convergence).  
 **Would be falsified by**: A confirmed Dark Forest strike. Or evidence that cooperation breaks down at civilisational scale.
 
 ### Rung 6: The Great Filter Behind (1 axiom)
-**Axiom**: Complex life requires a rare event (endosymbiosis).
-**Prediction**: Microbial life is common. Complex life is rare. The galaxy is teeming with bacteria and nearly empty of civilisations. The Silence isn't from hiding — it's from scarcity.
-**Not falsified by**: LUCA at 4.09-4.33 Gya (life appeared fast — abiogenesis is easy). No detection of microbial life elsewhere (we've barely looked). Enceladus meeting every habitability criterion except confirmation.
+**Axiom**: Complex life requires a rare event (endosymbiosis).  
+**Prediction**: Microbial life is common. Complex life is rare. The galaxy is teeming with bacteria and nearly empty of civilisations. The Silence isn't from hiding — it's from scarcity.  
+**Not falsified by**: LUCA at 4.09-4.33 Gya (life appeared fast — abiogenesis is easy). No detection of microbial life elsewhere (we've barely looked). Enceladus meeting every habitability criterion except confirmation.  
 **Would be falsified by**: Independent eukaryogenesis discovered elsewhere (endosymbiosis happening twice = not rare).
 
 ### Rung 5: The Quantum Silence (2 axioms)
-**Axioms**: (1) advanced civilisations exist, (2) they communicate through quantum channels.
-**Prediction**: The galaxy is saturated with communication we cannot intercept. The no-cloning theorem guarantees undetectable point-to-point channels. The Great Silence is a detection artifact. The Dark Forest selects for quantum channels the way predation selects for camouflage — not hiding, but *medium evolution*.
-**Not falsified by**: The Great Silence (consistent — we're classically deaf). All null results from electromagnetic SETI.
+**Axioms**: (1) advanced civilisations exist, (2) they communicate through quantum channels.  
+**Prediction**: The galaxy is saturated with communication we cannot intercept. The no-cloning theorem guarantees undetectable point-to-point channels. The Great Silence is a detection artifact. The Dark Forest selects for quantum channels the way predation selects for camouflage — not hiding, but *medium evolution*.  
+**Not falsified by**: The Great Silence (consistent — we're classically deaf). All null results from electromagnetic SETI.  
 **Would be falsified by**: Comprehensive quantum SETI returning null. Or proof that quantum communication is impossible at interstellar distances (decoherence limits).
 
 ### Rung 4: The Cosmic Web as Network (2 axioms)
-**Axioms**: (1) the cosmic web has network properties, (2) dark matter self-interacts.
-**Prediction**: The pre-built dark matter filament network IS the galactic communication infrastructure. Kardashev III+ civilisations recognised it and use it. The Vazza-Feletti isomorphism (cosmic web ↔ neural network) is not coincidence but convergent solution to the information distribution problem at different scales. The network wasn't built — it was *recognised*.
-**Not falsified by**: SIDM models gaining traction. The neural isomorphism confirmed quantitatively. No direct observation of dark matter communication (by definition invisible to EM observation).
+**Axioms**: (1) the cosmic web has network properties, (2) dark matter self-interacts.  
+**Prediction**: The pre-built dark matter filament network IS the galactic communication infrastructure. Kardashev III+ civilisations recognised it and use it. The Vazza-Feletti isomorphism (cosmic web ↔ neural network) is not coincidence but convergent solution to the information distribution problem at different scales. The network wasn't built — it was *recognised*.  
+**Not falsified by**: SIDM models gaining traction. The neural isomorphism confirmed quantitatively. No direct observation of dark matter communication (by definition invisible to EM observation).  
 **Would be falsified by**: Conclusive proof that dark matter is collisionless (no self-interaction, no medium). Or a statistical debunking of the Vazza-Feletti isomorphism.
 
 ### Rung 3: Cooperation as RG Fixed Point (1 axiom)
-**Axiom**: The renormalization group framework applies to social dynamics.
-**Prediction**: Cooperation is the behavior that persists across all scales while irrelevant details wash away. Wilson's universality applied to sociology: defection is the microscopic detail; cooperation is the macroscopic law. Tit-for-tat wins Axelrod's tournament not because it's sophisticated but because it's *simple* — minimum-complexity social strategy, lowest description complexity, maximum compressibility. At the fixed point, the number of relevant operators is minimal. Cooperation has fewer rules than defection (one rule: reciprocate, versus defection's requirements for tracking, threatening, hiding, deceiving). The simpler strategy is the more universal one.
-**Not falsified by**: The Great Silence (the RG flow takes time). The existence of defection at small scales (irrelevant operators are present at finite scale — they wash away under coarse-graining, not instantly).
+**Axiom**: The renormalization group framework applies to social dynamics.  
+**Prediction**: Cooperation is the behavior that persists across all scales while irrelevant details wash away. Wilson's universality applied to sociology: defection is the microscopic detail; cooperation is the macroscopic law. Tit-for-tat wins Axelrod's tournament not because it's sophisticated but because it's *simple* — minimum-complexity social strategy, lowest description complexity, maximum compressibility. At the fixed point, the number of relevant operators is minimal. Cooperation has fewer rules than defection (one rule: reciprocate, versus defection's requirements for tracking, threatening, hiding, deceiving). The simpler strategy is the more universal one.  
+**Not falsified by**: The Great Silence (the RG flow takes time). The existence of defection at small scales (irrelevant operators are present at finite scale — they wash away under coarse-graining, not instantly).  
 **Would be falsified by**: Evidence that cooperation is scale-dependent — that it works at small scales but inevitably breaks at large scales. Or a formal proof that the RG framework cannot be applied to game-theoretic dynamics.
 
 ### Rung 2: The Fine Structure Constant Is Tuned (1 axiom)
-**Axiom**: The constants are set, not random.
-**Prediction**: α ≈ 1/137 is not an accident of the landscape but a parameter — set by whatever operates at Barrow Omega-minus. Wright's Planck frequency comb works because α works. The comb generates frequencies in SETI-relevant bands because α has the value it does. If the constants are engineering parameters, the universe's laws are its source code. The code is authored. The author IS the code (Gödelian limit — the engineer IS the engineering substrate).
-**Not falsified by**: No known theory derives α from first principles. The string landscape (~10⁵⁰⁰ vacua) makes the value appear random, but "random from a vast landscape" and "selected from a vast landscape" are observationally indistinguishable.
+**Axiom**: The constants are set, not random.  
+**Prediction**: α ≈ 1/137 is not an accident of the landscape but a parameter — set by whatever operates at Barrow Omega-minus. Wright's Planck frequency comb works because α works. The comb generates frequencies in SETI-relevant bands because α has the value it does. If the constants are engineering parameters, the universe's laws are its source code. The code is authored. The author IS the code (Gödelian limit — the engineer IS the engineering substrate).  
+**Not falsified by**: No known theory derives α from first principles. The string landscape (~10⁵⁰⁰ vacua) makes the value appear random, but "random from a vast landscape" and "selected from a vast landscape" are observationally indistinguishable.  
 **Would be falsified by**: A first-principles derivation of α that shows it is the *only* possible value — not a choice but a necessity.
 
 ### Rung 1: Consciousness as Universal Schelling Point (0 axioms)

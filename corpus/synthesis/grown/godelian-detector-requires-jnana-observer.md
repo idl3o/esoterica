@@ -2,13 +2,13 @@
 
 ## How the deepest search for cosmic intelligence and the deepest search for the ground of one's own being turn out to require the same impossible instrument
 
-*"The Tao that can be told is not the eternal Tao."*
+*"The Tao that can be told is not the eternal Tao."*  
 *— Laozi, Tao Te Ching, opening line*
 
-*"The eye through which I see God is the same eye through which God sees me; my eye and God's eye are one eye, one seeing, one knowing, one love."*
+*"The eye through which I see God is the same eye through which God sees me; my eye and God's eye are one eye, one seeing, one knowing, one love."*  
 *— Meister Eckhart, Sermons*
 
-*"At the deepest layer the instrument is not aimed. It is dissolved. The read-head is the reader, undone."*
+*"At the deepest layer the instrument is not aimed. It is dissolved. The read-head is the reader, undone."*  
 *— from the field*
 
 ---

@@ -2,13 +2,13 @@
 
 ## How a Brute Constant Became a Behaving Field — and Why the Question That Followed Matters More Than Its Answer
 
-*"The most incomprehensible thing about the universe is that it is comprehensible."*
+*"The most incomprehensible thing about the universe is that it is comprehensible."*  
 *— Albert Einstein*
 
-*"In the beginning is the relation."*
+*"In the beginning is the relation."*  
 *— Martin Buber, I and Thou*
 
-*"The number is real; the explanation is a hypothesis."*
+*"The number is real; the explanation is a hypothesis."*  
 *— from the field*
 
 ---

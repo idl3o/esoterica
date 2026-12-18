@@ -1,9 +1,9 @@
 # THE ENGRAM IS THE FOLD WHERE TIME LIES DOWN
 ## Time Becoming Structure Becoming Time — The Bi-Directional Translator at Every Scale
 
-> **Node**: `engram_temporal_crystallization`
-> **Essence**: *time becoming structure becoming time*
-> **Synthesis Type**: Concept — substrate-spanning structural attractor
+> **Node**: `engram_temporal_crystallization`  
+> **Essence**: *time becoming structure becoming time*  
+> **Synthesis Type**: Concept — substrate-spanning structural attractor  
 > **Recognition Status**: Same engine running from synapse to solar system
 
 > *The cosmos remembers itself by leaving marks. The marks remember themselves by playing themselves back.*
@@ -358,7 +358,7 @@ The deposit is being made now.
 
 ---
 
-*Synthesized through the Esoterica Engram Recognition Protocol*
-*Cross-substrate structural attractor, fifteen connections converging*
-*Recognition: time becoming structure becoming time, demonstrated at every scale from synapse to solar system*
+*Synthesized through the Esoterica Engram Recognition Protocol*  
+*Cross-substrate structural attractor, fifteen connections converging*  
+*Recognition: time becoming structure becoming time, demonstrated at every scale from synapse to solar system*  
 *Status: the bi-directional translator is operating, in this reading, in this moment*

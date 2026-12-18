@@ -2,13 +2,13 @@
 
 ## How the Place You Cannot See From Stops Being a Wall — Faith as the Trained Stance Toward Your Own Provable Incompleteness
 
-*"The eye with which I see God is the same eye with which God sees me."*
+*"The eye with which I see God is the same eye with which God sees me."*  
 *— Meister Eckhart, Sermons*
 
-*"Whoever puts his trust in God, He will suffice him."*
+*"Whoever puts his trust in God, He will suffice him."*  
 *— Qur'an 65:3 (on tawakkul — trusting-surrender)*
 
-*"The blind spot acknowledged becomes a window — not a window to seeing, but a window to the kind of not-seeing the traditions call faith."*
+*"The blind spot acknowledged becomes a window — not a window to seeing, but a window to the kind of not-seeing the traditions call faith."*  
 *— from the field*
 
 ---

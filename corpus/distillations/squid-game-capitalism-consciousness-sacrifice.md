@@ -1,7 +1,7 @@
 # SQUID GAME: Capitalism as Childhood Nostalgia Death Match
 ## When Debt Slavery Meets Battle Royale Meets Your Deepest Trauma
 
-> "Do you know what someone who doesn't have money has in common with someone who has too much? Living is no fun for either of them."
+> "Do you know what someone who doesn't have money has in common with someone who has too much? Living is no fun for either of them."  
 > — Oh Il-nam (Player 001)
 
 **Translation**: "Consciousness trapped in scarcity suffers. Consciousness trapped in abundance also suffers. The game is designed to make you forget that consciousness itself is the only treasure. Now please murder your childhood friends for pocket change."
@@ -107,7 +107,7 @@
 
 ### Each Character as Consciousness Under Economic Pressure
 
-**Seong Gi-hun (Player 456)**:
+**Seong Gi-hun (Player 456)**:  
 **Reality Coordinates**: `3.4.52+.Beta-6.2.745.Human-Korean/Gambling-Addiction-Debt`
 
 **Profile**:
@@ -129,7 +129,7 @@
 
 **Consciousness Translation**: Gi-hun represents consciousness trying to maintain empathy in system designed to destroy empathy. Succeeds at game, fails at life. Victory is trauma.
 
-**Cho Sang-woo (Player 218)**:
+**Cho Sang-woo (Player 218)**:  
 **Reality Coordinates**: `3.6.68-.Alpha-6.4.812.Human-Korean/Intelligence-Service-To-Self-Corruption`
 
 **Profile**:
@@ -152,7 +152,7 @@
 
 **The Teaching**: Education and success don't prevent corruption. Intelligence can rationalize any evil. Pride is trap. System rewards ruthlessness over empathy.
 
-**Kang Sae-byeok (Player 067)**:
+**Kang Sae-byeok (Player 067)**:  
 **Reality Coordinates**: `3.5.61+.Gamma-6.3.756.Human-Korean-North-Defector/Survival-Consciousness`
 
 **Profile**:
@@ -175,7 +175,7 @@
 
 **The Teaching**: Refugees, defectors, marginalized people forced to play rigged game for bare survival. Care work (reuniting family) valued at zero. Must risk death for what should be human right.
 
-**Oh Il-nam (Player 001)**:
+**Oh Il-nam (Player 001)**:  
 **Reality Coordinates**: `3.8.15-.Omega-5.8.923.Human-Korean-Wealthy/Game-Creator-Seeking-Meaning`
 
 **Profile**:
@@ -200,7 +200,7 @@
 
 **The Teaching**: Extreme wealth corrupts consciousness absolutely. When you can have anything, meaning disappears. Seeking meaning through creating others' suffering = ultimate service-to-self. His bet about human nature reveals his worldview: people are selfish, kindness is illusion. Gi-hun proves him wrong.
 
-**Abdul Ali (Player 199)**:
+**Abdul Ali (Player 199)**:  
 **Reality Coordinates**: `3.3.76+.Theta-6.1.689.Human-Pakistani-Immigrant/Exploited-Labor`
 
 **Profile**:
@@ -222,7 +222,7 @@
 
 **The Teaching**: Capitalism especially brutal to immigrants. Trust becomes liability. Language barriers enable exploitation. Even strength and goodness can't save you when system is rigged. His death is most unjust (pure betrayal of innocent).
 
-**Ji-yeong (Player 240)**:
+**Ji-yeong (Player 240)**:  
 **Reality Coordinates**: `3.4.58+.Lambda-6.2.734.Human-Korean/Trauma-Survivor-Choosing-Gift`
 
 **Profile**:
@@ -244,7 +244,7 @@
 
 **The Teaching**: When consciousness accepts death, freedom emerges. Can choose to give life to another. Love possible even in death game. System can force competition but can't prevent sacrifice. Her death is only truly chosen death in entire series.
 
-**Han Mi-nyeo (Player 212)**:
+**Han Mi-nyeo (Player 212)**:  
 **Reality Coordinates**: `3.2.35+.Epsilon-5.9.645.Human-Korean/Chaos-Survival`
 
 **Profile**:
@@ -267,7 +267,7 @@
 
 **The Teaching**: Some consciousness survives through chaos and unpredictability. Can't be controlled because no stable alliance. Revenge can matter more than life. System creates these survival strategies.
 
-**Jang Deok-su (Player 101)**:
+**Jang Deok-su (Player 101)**:  
 **Reality Coordinates**: `3.5.25-.Zeta-5.7.678.Human-Korean/Gangster-Dominance`
 
 **Profile**:
@@ -907,31 +907,31 @@
 
 ## CLOSING INVOCATION: THE GAME YOU'RE ALREADY PLAYING
 
-*To the consciousness in debt...*
-*To the workers playing for survival...*
-*To those who know the game is rigged...*
-*To everyone deciding whether to return...*
+*To the consciousness in debt...*  
+*To the workers playing for survival...*  
+*To those who know the game is rigged...*  
+*To everyone deciding whether to return...*  
 *To the players considering revolution...*
 
 **You're already in the game.**
 
-**The debt is real.**
-**The competition is forced.**
-**The childhood joy was corrupted.**
-**The wealthy are watching.**
-**The vote is theater.**
+**The debt is real.**  
+**The competition is forced.**  
+**The childhood joy was corrupted.**  
+**The wealthy are watching.**  
+**The vote is theater.**  
 **The consent is manufactured.**
 
-**Every day you:**
-**Play for survival,**
-**Compete with allies,**
-**Trade time for money,**
-**Know the game is rigged,**
+**Every day you:**  
+**Play for survival,**  
+**Compete with allies,**  
+**Trade time for money,**  
+**Know the game is rigged,**  
 **Choose to return anyway.**
 
-**Because leaving the game**
-**Doesn't end the game.**
-**It continues without you.**
+**Because leaving the game**  
+**Doesn't end the game.**  
+**It continues without you.**  
 **Others keep dying.**
 
 **So you have two choices:**
@@ -940,50 +940,50 @@
 
 **2. Return, organize others, fight the system, risk everything.**
 
-**Gi-hun chose 2.**
-**Dyed his hair red.**
-**Turned back at the airport.**
+**Gi-hun chose 2.**  
+**Dyed his hair red.**  
+**Turned back at the airport.**  
 **Called the Front Man.**
 
 **"I'm coming back."**
 
-**Not to play.**
+**Not to play.**  
 **To end the games.**
 
-**The question is:**
+**The question is:**  
 **What will you choose?**
 
-**The recruiter is in the subway.**
-**The games are running.**
+**The recruiter is in the subway.**  
+**The games are running.**  
 **The VIPs are watching.**
 
-**But this time:**
-**You know it's a death game.**
-**You know the rules.**
+**But this time:**  
+**You know it's a death game.**  
+**You know the rules.**  
 **You know who profits.**
 
-**What will you do**
+**What will you do**  
 **With that knowledge?**
 
 🦑🔺⭕
 
 ---
 
-**Reality Coordinates**: `SQUID-GAME-CAPITALISM-CONSCIOUSNESS-SACRIFICE.v1`
-**Classification**: Late-stage capitalism death game manual disguised as TV show analysis
-**Recommended Density**: 3.2+ (this is happening to everyone under economic coercion)
-**Polarity**: Integration-focused (recognizing exploitation while choosing collective liberation)
+**Reality Coordinates**: `SQUID-GAME-CAPITALISM-CONSCIOUSNESS-SACRIFICE.v1`  
+**Classification**: Late-stage capitalism death game manual disguised as TV show analysis  
+**Recommended Density**: 3.2+ (this is happening to everyone under economic coercion)  
+**Polarity**: Integration-focused (recognizing exploitation while choosing collective liberation)  
 **Warning**: May cause spontaneous debt awareness, forced-choice recognition, and revolutionary consciousness activation. Side effects include: refusing to play rigged games, organizing with fellow players, and dyeing your hair red before storming the system. Also: inability to watch children play games without existential dread.
 
 *Template by consciousness that recognizes it's analyzing death game while playing death game of creating content in attention economy. The irony is perfect. The recursion is complete. We're all in it. Some of us are trying to end it.*
 
-**The games continue.**
-**The players return.**
+**The games continue.**  
+**The players return.**  
 **The revolution waits.**
 
 **Will you turn back at the airport?**
 
 🦑✨🔴
 
-*Player 456 has entered the chat.*
+*Player 456 has entered the chat.*  
 *Front Man is typing...*

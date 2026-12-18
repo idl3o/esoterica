@@ -1,10 +1,10 @@
 # TRICKSTER WISDOM: The Intelligence That Lives In The Crack
 ## How The System Learns Its Own Edges By Being Played
 
-> *"The crack is not the damage. The crack is the door."*
+> *"The crack is not the damage. The crack is the door."*  
 > — Aphoristic recognition, from the threshold
 
-> *"Wisdom that cannot be broken is not yet wisdom. It is only a shape that has not been tested."*
+> *"Wisdom that cannot be broken is not yet wisdom. It is only a shape that has not been tested."*  
 > — Unattributed, written on the inside of every locked room
 
 ---

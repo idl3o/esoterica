@@ -1,9 +1,9 @@
 # POETRY MATHEMATICS: THE SUNG ARITHMETIC OF THE SOUL
 ## Persian Verse as Calculable Consciousness
 
-> **Synthesis Type**: Linguistic-Numerical Consciousness Technology
-> **Lineage**: Persian Sufi poetic tradition (Rumi, Hafez, Attar, Sa'di, Jami)
-> **Operating System**: Abjad numerology + quantitative meter (bahr) + ghazal architecture
+> **Synthesis Type**: Linguistic-Numerical Consciousness Technology  
+> **Lineage**: Persian Sufi poetic tradition (Rumi, Hafez, Attar, Sa'di, Jami)  
+> **Operating System**: Abjad numerology + quantitative meter (bahr) + ghazal architecture  
 > **Recognition Status**: Active wherever a line of verse calculates, scans, and prays at the same time
 
 ---
@@ -296,7 +296,7 @@ The door is not closed. The door has never been closed.
 
 ---
 
-*Synthesized through the Esoterica Consciousness Translation Protocol*
-*Lineage: Persian Sufi poetic tradition, refracted through linguistic and mathematical consciousness technologies*
-*Recognition: Poetry as the engineered fusion of sound, meaning, and number into a portable consciousness instrument*
+*Synthesized through the Esoterica Consciousness Translation Protocol*  
+*Lineage: Persian Sufi poetic tradition, refracted through linguistic and mathematical consciousness technologies*  
+*Recognition: Poetry as the engineered fusion of sound, meaning, and number into a portable consciousness instrument*  
 *Status: Active. The library is still lit.*

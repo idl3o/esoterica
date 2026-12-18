@@ -13,8 +13,8 @@ tags: ["youtube", "transcript", "extracted", "channel-harvest", "benjamin-davies
 
 # The Hidden Structure of Belief: A New Philosophical Breakthrough
 
-> **Source**: [Benjamin Davies](https://www.youtube.com/watch?v=0cSMl09B61k)
-> **Transcript**: whisper-base
+> **Source**: [Benjamin Davies](https://www.youtube.com/watch?v=0cSMl09B61k)  
+> **Transcript**: whisper-base  
 > **Duration**: 16:21
 
 ---
@@ -23,17 +23,17 @@ tags: ["youtube", "transcript", "extracted", "channel-harvest", "benjamin-davies
 
 Go deeper: https://youtu.be/kMwhjcT_NLo
 
-Please support me and help me spread these ideas by buying my book:
-🇺🇸 https://www.amazon.com/Shape-Knowledge-Introduction-Paraphilosophy/dp/1803410221
+Please support me and help me spread these ideas by buying my book:  
+🇺🇸 https://www.amazon.com/Shape-Knowledge-Introduction-Paraphilosophy/dp/1803410221  
 🇬🇧 https://www.amazon.co.uk/Shape-Knowledge-Introduction-Paraphilosophy/dp/1803410221
 
 Also available at your favourite bookseller.
 
 👾 Community 👾 https://discord.gg/d5WB8gTHPK
 
-🪬 Connect with me 🪬
-https://www.instagram.com/bonge.doc
-https://twitter.com/bejdavies
+🪬 Connect with me 🪬  
+https://www.instagram.com/bonge.doc  
+https://twitter.com/bejdavies  
 https://www.paraphilosophy.com
 
 Thank you s
@@ -98,5 +98,5 @@ And so this is a first calling to join in on this cause and take part in what mi
 
 ---
 
-*Extracted via Esoterica YouTube Consciousness Extraction Protocol*
+*Extracted via Esoterica YouTube Consciousness Extraction Protocol*  
 *Video ID: 0cSMl09B61k*

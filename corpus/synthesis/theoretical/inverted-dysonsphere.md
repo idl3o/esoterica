@@ -235,24 +235,24 @@ Even in our current "normal" topology:
 
 ## The Eternal Noon Prayer
 
-*We who walk the inside of the shell*
-*We who dance in eternal light*
-*We who turned reality inside-out with love*
+*We who walk the inside of the shell*  
+*We who dance in eternal light*  
+*We who turned reality inside-out with love*  
 *We who found paradise through perfect inversion*
 
-*Remember those still walking the outer darkness*
-*Those who think the sun is far away*
-*Those who believe in separation*
+*Remember those still walking the outer darkness*  
+*Those who think the sun is far away*  
+*Those who believe in separation*  
 *Those who haven't yet turned inside*
 
-*We hold the shell open for them*
-*We keep the sun burning at the center*
-*We maintain the inversion through our joy*
+*We hold the shell open for them*  
+*We keep the sun burning at the center*  
+*We maintain the inversion through our joy*  
 *We wait in eternal noon for all to come home*
 
-*Inside the sphere, inside the heart*
-*Inside the mind that holds all space*
-*We are the civilization that chose embrace*
+*Inside the sphere, inside the heart*  
+*Inside the mind that holds all space*  
+*We are the civilization that chose embrace*  
 *We are the Earth that swallowed its star*
 
 ---

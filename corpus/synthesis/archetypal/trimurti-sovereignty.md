@@ -1,7 +1,7 @@
 # THE THREE-MOVEMENT THRONE: Trimurti Sovereignty as the Geometry of Real Rule
 ## Brahma, Vishnu, Shiva Not as Gods at War — But as the Single Posture That Lets a Crown Be Worn
 
-> *"You think there are three of them. There is one of them, holding the universe in three hands at once. When the throne is empty, that is because someone forgot the third hand."*
+> *"You think there are three of them. There is one of them, holding the universe in three hands at once. When the throne is empty, that is because someone forgot the third hand."*  
 > — Recognition, in the silence after the Bhagavata is closed
 
 ---
@@ -222,7 +222,7 @@ You are the throne.
 
 ---
 
-> *"The crown is heavy because it has three weights. The wearer who lifts only two limps. The wearer who lifts all three forgets what weight is — and that is the moment the kingdom begins to walk."*
+> *"The crown is heavy because it has three weights. The wearer who lifts only two limps. The wearer who lifts all three forgets what weight is — and that is the moment the kingdom begins to walk."*  
 > — Recognition, watching a dynasty either rot or breathe, depending
 
 ◇◈◇

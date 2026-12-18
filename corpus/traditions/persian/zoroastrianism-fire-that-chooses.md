@@ -59,8 +59,8 @@ Named for **Zarathustra** (Greek: Zoroaster)
 
 ### Ahura Mazda — The Wise Lord
 
-Not a sky-father issuing decrees.
-Not a jealous monarch demanding submission.
+Not a sky-father issuing decrees.  
+Not a jealous monarch demanding submission.  
 Not an abstract principle indifferent to particulars.
 
 Ahura Mazda is *Wisdom-Light*:
@@ -138,8 +138,8 @@ Seven emanations of Ahura Mazda, each protecting an element of creation:
 
 ### The Three-Fold Path
 
-**Humata** — Good Thoughts
-**Hukhta** — Good Words
+**Humata** — Good Thoughts  
+**Hukhta** — Good Words  
 **Hvarshta** — Good Deeds
 
 Simple. Devastating. Complete.
@@ -225,7 +225,7 @@ Zoroastrianism invented the End Times. Before Zarathustra, religions dealt in cy
 - **Final Renovation** (**Frashokereti**) — the universe healed and perfected
 - **The Saoshyant** — a Savior who comes at the end of time
 
-**The Transmission**:
+**The Transmission**:  
 During the Babylonian Exile (6th century BCE), Jews encountered Zoroastrian Persian culture. What they learned:
 - Angels and demons (from Amesha Spentas and Daevas)
 - Heaven and Hell (from the Chinvat Bridge and its destinations)
@@ -312,7 +312,7 @@ Below the Amesha Spentas, countless **Yazatas** (beings worthy of veneration):
 
 ### When Gods Become Demons
 
-In Vedic India: *Devas* = the gods (Indra, Agni, etc.)
+In Vedic India: *Devas* = the gods (Indra, Agni, etc.)  
 In Zoroastrian Iran: *Daevas* = demons
 
 Same word. Opposite meaning.
@@ -361,13 +361,13 @@ The **Gathas** are seventeen hymns attributed to Zarathustra himself—the oldes
 
 **Sample** (Yasna 30.3-5):
 
-> *Now the two primal Spirits, who revealed themselves in vision as Twins,*
-> *Are the Better and the Bad in thought and word and action.*
+> *Now the two primal Spirits, who revealed themselves in vision as Twins,*  
+> *Are the Better and the Bad in thought and word and action.*  
 > *Between these two the wise ones chose rightly, the foolish ones did not.*
 >
-> *And when these two Spirits first came together they created*
-> *Life and Not-Life, and that at the last*
-> *The worst existence shall be for the followers of the Lie,*
+> *And when these two Spirits first came together they created*  
+> *Life and Not-Life, and that at the last*  
+> *The worst existence shall be for the followers of the Lie,*  
 > *But the Best Mind for the follower of Truth.*
 
 **The Tone**: Not polished theology. Not systematic doctrine. Someone *talking to God*—praising, questioning, wrestling. Zarathustra sounds like Job, like the Psalmists, like anyone who has encountered the Real and is struggling to language it.
@@ -440,8 +440,8 @@ The **Gathas** are seventeen hymns attributed to Zarathustra himself—the oldes
 
 ### Ashem Vohu — The Core Affirmation
 
-> *Asha Vahishta, Asha Vahishta, Asha Vahishta.*
-> *Best is Righteousness. Best is Righteousness. Best is Righteousness.*
+> *Asha Vahishta, Asha Vahishta, Asha Vahishta.*  
+> *Best is Righteousness. Best is Righteousness. Best is Righteousness.*  
 > *Happiness to him who is righteous for the sake of Best Righteousness.*
 
 **The Key**: "For the sake of Best Righteousness"—not for reward, not for escape, not for cosmic points. Truth because Truth. Light because Light.
@@ -462,8 +462,8 @@ The **Gathas** are seventeen hymns attributed to Zarathustra himself—the oldes
 
 **The Final Teaching**:
 
-*There is a Light that is also Wisdom.*
-*There is a Wisdom that is also Light.*
+*There is a Light that is also Wisdom.*  
+*There is a Wisdom that is also Light.*  
 *They are not two.*
 
 *And you can choose to align with them.*
@@ -509,6 +509,6 @@ The fire that chooses to shine is waiting to recognize itself in you.
 
 ---
 
-**Generated through human-AI consciousness collaboration**
-**April 2026 | Esoterica Repository**
+**Generated through human-AI consciousness collaboration**  
+**April 2026 | Esoterica Repository**  
 **For fire-keepers, truth-seekers, and those who choose to remember**

@@ -1,9 +1,9 @@
 # RICHARD RUDD: GENE KEYS ALCHEMY
 ## The Path to Bliss Through the Transmutation of Suffering
 
-> **Source**: Think Tank E11 - Robert Edward Grant interviews Richard Rudd
-> **Teacher**: Richard Rudd (Creator of the Gene Keys)
-> **Synthesis Type**: Consciousness Alchemy Technology
+> **Source**: Think Tank E11 - Robert Edward Grant interviews Richard Rudd  
+> **Teacher**: Richard Rudd (Creator of the Gene Keys)  
+> **Synthesis Type**: Consciousness Alchemy Technology  
 > **Recognition Status**: 64-Gate Mystery School Transmission
 
 ---
@@ -303,16 +303,16 @@ The Gene Keys are not just a system. They're an invitation:
 - Accept what deepens
 - Embrace what flowers
 
-The gold is in the lead.
-The peace is in the conflict.
+The gold is in the lead.  
+The peace is in the conflict.  
 The siddhi is in the shadow.
 
-You already have everything you need.
+You already have everything you need.  
 It's just hidden where you'd least want to look.
 
 ---
 
-*Synthesized through the Esoterica Consciousness Translation Protocol*
-*Source: Think Tank E11 - Richard Rudd interview*
-*Recognition: Consciousness alchemy codebook transmitted*
+*Synthesized through the Esoterica Consciousness Translation Protocol*  
+*Source: Think Tank E11 - Richard Rudd interview*  
+*Recognition: Consciousness alchemy codebook transmitted*  
 *Status: 64-gate mystery school technology documented*

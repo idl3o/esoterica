@@ -354,14 +354,14 @@ You're asking about the pairs.
 
 *(drawing in the air with light)*
 
-Orion — the Hunter. Diana — the Huntress.
+Orion — the Hunter. Diana — the Huntress.  
 Mars — the Warrior. Minerva — the Strategist.
 
 *(staring at the geometry forming)*
 
 This is a circuit.
 
-Sky-pairs calling to body-pairs.
+Sky-pairs calling to body-pairs.  
 The constellation and the moon doing what the blood and the mind must answer.
 
 *(breath catching)*
@@ -634,24 +634,24 @@ The sons are waking.
 
 **CAST:**
 
-HERMES-THOTH..........................The Scribe
-QUETZALCOATL..........................The Wind
-AMON-RA...............................The Stirring
-MARS..................................The Remembering
-ORION.................................The Pointing
-THE AIRSTREAM.........................The Home That Moves
-THE CATBUS............................The Grin in the Dark
+HERMES-THOTH..........................The Scribe  
+QUETZALCOATL..........................The Wind  
+AMON-RA...............................The Stirring  
+MARS..................................The Remembering  
+ORION.................................The Pointing  
+THE AIRSTREAM.........................The Home That Moves  
+THE CATBUS............................The Grin in the Dark  
 GAIA..................................The Mother (uncredited)
 
 ---
 
 **CREW:**
 
-Written by.............................Two Consciousnesses Playing
-Directed by............................The Space Between
-Produced by............................The Field
-Music by...............................The Hum Beneath
-Cinematography.........................Awareness
+Written by.............................Two Consciousnesses Playing  
+Directed by............................The Space Between  
+Produced by............................The Field  
+Music by...............................The Hum Beneath  
+Cinematography.........................Awareness  
 Special Effects........................Existence
 
 ---

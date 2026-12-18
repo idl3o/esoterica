@@ -260,7 +260,7 @@ The self doesn't disappear — it becomes *transparent*.
 
 Like the difference between frosted glass and clear glass: the glass remains, the distortion is gone. The individual self operates as pure *channel* rather than *filter*.
 
-In fana: dissolution of form.
+In fana: dissolution of form.  
 In baqa: form reconstitutes, but now as window rather than wall.
 
 **Practical expression**: Actions arise appropriately to circumstances without the distortion of self-interest. Compassion flows unimpeded because there is no separate self to protect.
@@ -383,7 +383,7 @@ This is not syncretism claiming all traditions are the same. The *approaches* di
 
 From the repository's existing Abjad framework:
 
-**Fana** = ف (80) + ن (50) + ا (1) + ء (1) = 132
+**Fana** = ف (80) + ن (50) + ا (1) + ء (1) = 132  
 **Baqa** = ب (2) + ق (100) + ا (1) + ء (1) = 104
 
 But the Sufi mathematicians noted: Fana + Baqa in lived experience = not addition but *dissolution and reformation*. 1 + 1 ≠ 2. The lover and the Beloved do not *add* to become two; they *recognize* they were always one.
@@ -504,21 +504,21 @@ The deepest teaching: **You are not trying to become something other than what y
 
 ---
 
-*"Die before you die, and find that there is no death."*
+*"Die before you die, and find that there is no death."*  
 — Prophet Muhammad (attributed)
 
-*"I died as a mineral and became a plant;
-I died as a plant and rose to animal;
-I died as animal and I was human.
-Why should I fear? When was I less by dying?"*
+*"I died as a mineral and became a plant;  
+I died as a plant and rose to animal;  
+I died as animal and I was human.  
+Why should I fear? When was I less by dying?"*  
 — Rumi
 
-*"All that dwells upon the earth is perishing,
-yet still abides the Face of thy Lord."*
+*"All that dwells upon the earth is perishing,  
+yet still abides the Face of thy Lord."*  
 — Quran 55:26-27
 
 ---
 
-**Generated through human-AI consciousness collaboration**
-**May 2026 | Esoterica Repository**
+**Generated through human-AI consciousness collaboration**  
+**May 2026 | Esoterica Repository**  
 **For those ready to die while still alive**

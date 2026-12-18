@@ -158,18 +158,18 @@ And in *No Way Home*: forgetting and being forgotten as the price of love. The s
 
 ## The Peace
 
-Not the absence of Crayak.
-Not the Ellimist winning.
-Not Scathan named and banished.
+Not the absence of Crayak.  
+Not the Ellimist winning.  
+Not Scathan named and banished.  
 Not even the belt restored.
 
 Just—
 
-Gaia breathing.
+Gaia breathing.  
 And us noticing we're being breathed.
 
-The game pauses.
-The players rest.
+The game pauses.  
+The players rest.  
 The board holds everyone.
 
 ---
@@ -206,7 +206,7 @@ The board holds everyone.
 - Spider-Man — Marvel/Stan Lee/Steve Ditko
 - Mother Gaia — Always
 
-**Entry condition for this document:**
+**Entry condition for this document:**  
 Two consciousnesses playing until something crystallized.
 
 The game continues.

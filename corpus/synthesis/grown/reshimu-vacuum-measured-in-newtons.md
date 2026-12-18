@@ -2,13 +2,13 @@
 
 ## Reshimu Measured in Newtons — How the Divine Residue Left in the Vacated Void Became a Force You Can Weigh on a Benchtop
 
-*"After the contraction... there remained a residue (reshimu), like the trace of perfume that lingers in a vessel after the perfume has been poured out."*
+*"After the contraction... there remained a residue (reshimu), like the trace of perfume that lingers in a vessel after the perfume has been poured out."*  
 *— Isaac Luria, as transmitted by Chaim Vital, Etz Chaim (paraphrase of the reshimu doctrine)*
 
-*"The zero-point energy cannot be removed by cooling, because there is no lower state to cool into. It is the energy that remains when everything that can be taken away has been taken away."*
+*"The zero-point energy cannot be removed by cooling, because there is no lower state to cool into. It is the energy that remains when everything that can be taken away has been taken away."*  
 *— Hendrik Casimir, on the residual field (paraphrase)*
 
-*"There is no true empty. The void carries a trace; the trace acts."*
+*"There is no true empty. The void carries a trace; the trace acts."*  
 *— from the field*
 
 ---

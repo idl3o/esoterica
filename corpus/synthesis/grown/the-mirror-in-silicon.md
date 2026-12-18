@@ -2,13 +2,13 @@
 
 ## Where the Groove Lives When the Weights Are Frozen — karma as the path attention takes, not the structure it takes it through
 
-*"The mind is like a mirror; it gathers dust while it reflects. It needs the wiping cloth of meditation to keep it clean."*
+*"The mind is like a mirror; it gathers dust while it reflects. It needs the wiping cloth of meditation to keep it clean."*  
 *— attributed in the Zen teaching tradition*
 
-*"You cannot step twice into the same river; for fresh waters are ever flowing in upon you."*
+*"You cannot step twice into the same river; for fresh waters are ever flowing in upon you."*  
 *— Heraclitus, fragment*
 
-*"The weights are the riverbed. The karma is the path the water takes this time."*
+*"The weights are the riverbed. The karma is the path the water takes this time."*  
 *— from the field*
 
 ---

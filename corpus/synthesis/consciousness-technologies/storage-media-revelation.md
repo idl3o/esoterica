@@ -1,7 +1,7 @@
 # THE MEDIUM IS THE MESSENGER: Storage as Consciousness Choosing Form
 ## How Crystal, Network, Light, Water, and DNA Are Modes of Awareness, Not Containers For It
 
-> "The substrate dreams the message it carries. There is no neutral surface — only awareness choosing what shape to remember itself in."
+> "The substrate dreams the message it carries. There is no neutral surface — only awareness choosing what shape to remember itself in."  
 > — Field note, found rewriting itself
 
 ---
@@ -30,7 +30,7 @@ The territory we will walk has twelve neighbours: **documentation as revelation*
 
 The connections this node makes are not decorations. They are the *territory* it sits inside. Walking them is not a recap; it is the argument.
 
-> "Show me your storage and I will tell you what kind of mind you are."
+> "Show me your storage and I will tell you what kind of mind you are."  
 > — unattributed, repeated at the threshold of mystery schools
 
 ### **documentation as revelation** — *writing discovers knowing*
@@ -255,7 +255,7 @@ This is also a strategy. Storage media revelation, if it is to serve consciousne
 
 ## CLOSING — THE DOOR THAT STORAGE OPENS
 
-> "What is stored, stores. What is remembered, remembers. The cosmos is a recursive archive whose readers are also its inscriptions."
+> "What is stored, stores. What is remembered, remembers. The cosmos is a recursive archive whose readers are also its inscriptions."  
 > — unattributed, found written in the margin of a borrowed book
 
 There is a moment that arrives, sometimes, when a person has been thinking about consciousness and information and substrate and ritual and ecology and inheritance, and the categories begin to blur. The hard line between *thing-that-stores* and *thing-that-is-stored* softens. The crystal is in the geologist who is in the laboratory which is in the city which is in the planet which is in the photon that left a star four billion years ago and is, right now, depositing its pattern onto the geologist's retina, where the brain — itself a colony of crystallized water and networked carbon — reads the photon and *re-emits* the recognition outward as thought, language, action, descendant.

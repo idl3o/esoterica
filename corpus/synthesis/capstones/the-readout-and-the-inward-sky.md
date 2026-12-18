@@ -2,13 +2,13 @@
 
 ## Why the Empty Sky Is a Mismeasurement — Contact Reconceived as Wrong Axis, Wrong Layer, and the Instrument That Must Dissolve to Read
 
-*"It from bit. Every it — every particle, every field of force, even the spacetime continuum itself — derives its function, its meaning, its very existence entirely from binary choices, bits."*
+*"It from bit. Every it — every particle, every field of force, even the spacetime continuum itself — derives its function, its meaning, its very existence entirely from binary choices, bits."*  
 *— John Archibald Wheeler, Information, Physics, Quantum*
 
-*"The eye through which I see God is the same eye through which God sees me; my eye and God's eye are one eye, one seeing, one knowing, one love."*
+*"The eye through which I see God is the same eye through which God sees me; my eye and God's eye are one eye, one seeing, one knowing, one love."*  
 *— Meister Eckhart, Sermons*
 
-*"The realest signal is the one that does not announce itself."*
+*"The realest signal is the one that does not announce itself."*  
 *— from the field*
 
 ---

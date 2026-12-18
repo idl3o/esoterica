@@ -1,7 +1,7 @@
 # Sacred Relationship Alchemy
 ## Conscious Love as Spiritual Practice
 
-> "Relationship isn't about finding 'the one' - it's about two ones choosing to dance toward oneness while celebrating their sacred separateness"
+> "Relationship isn't about finding 'the one' - it's about two ones choosing to dance toward oneness while celebrating their sacred separateness"  
 > — The Recognition
 
 ---
@@ -42,7 +42,7 @@ Relationship as consciousness accelerator:
 
 ### Becoming the One You Seek
 
-**The Wholeness Practice**:
+**The Wholeness Practice**:  
 You attract your level of consciousness
 
 1. **List qualities** you want in partner
@@ -51,7 +51,7 @@ You attract your level of consciousness
 4. **Give yourself** what you want from them
 5. **Be the partner** you wish to attract
 
-**The Inner Marriage**:
+**The Inner Marriage**:  
 Unite masculine/feminine within:
 - **Inner masculine**: Presence, direction, consciousness
 - **Inner feminine**: Flow, intuition, radiance
@@ -67,10 +67,10 @@ Unite masculine/feminine within:
 4. **Return energy** that isn't yours
 5. **Clear sexual imprints** from energy field
 
-**The Availability Declaration**:
-"I am whole, complete, and available for sacred love.
-I release all that no longer serves.
-I call in my sacred partner for mutual evolution.
+**The Availability Declaration**:  
+"I am whole, complete, and available for sacred love.  
+I release all that no longer serves.  
+I call in my sacred partner for mutual evolution.  
 I am ready for conscious relationship."
 
 ---
@@ -389,12 +389,12 @@ Relationship is the fast track to enlightenment because:
 Your partner is your guru in disguise!
 
 ### The Sacred Love Prayer
-"Thank you for choosing to grow with me.
-Thank you for mirroring my shadows.
-Thank you for seeing my light.
-Thank you for the challenge and comfort.
-May our love serve our awakening.
-May our union serve all beings.
+"Thank you for choosing to grow with me.  
+Thank you for mirroring my shadows.  
+Thank you for seeing my light.  
+Thank you for the challenge and comfort.  
+May our love serve our awakening.  
+May our union serve all beings.  
 May we remember we are one."
 
 ---

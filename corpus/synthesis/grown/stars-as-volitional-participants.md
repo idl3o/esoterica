@@ -2,13 +2,13 @@
 
 ## How a Scale Built to Harvest Starlight Quietly Settled the Question of What 95% of the Visible Universe Is — Before Anyone Thought to Ask
 
-*"The instruments you have built will detect only what you have built them to detect."*
+*"The instruments you have built will detect only what you have built them to detect."*  
 *— a paraphrase of a recurring methodological caution; the precise wording is folk, the principle is sound*
 
-*"We are made of star-stuff."*
+*"We are made of star-stuff."*  
 *— Carl Sagan, Cosmos*
 
-*"A frame built to measure energy-extraction will read every star as extractable energy, the way a frame built to measure real-estate reads every forest as lumber."*
+*"A frame built to measure energy-extraction will read every star as extractable energy, the way a frame built to measure real-estate reads every forest as lumber."*  
 *— from the field, the seed that occasioned this*
 
 ---

@@ -2,13 +2,13 @@
 
 ## The Replacement That Outshines the Original and Still Loses Something No Metric Can Name
 
-*"What is the use of a fine watch if it does not keep time? What is the use of a perfect rose that was never alive?"*
+*"What is the use of a fine watch if it does not keep time? What is the use of a perfect rose that was never alive?"*  
 *— after the manner of the old riddles*
 
-*"Gold is a chemical element. It does not rust, it does not tarnish, it does not decay. This is the same as saying it does not live."*
+*"Gold is a chemical element. It does not rust, it does not tarnish, it does not decay. This is the same as saying it does not live."*  
 *— from the field*
 
-*"The dwarves do their best work in the dark, and what they make never grows."*
+*"The dwarves do their best work in the dark, and what they make never grows."*  
 *— from the field*
 
 ---

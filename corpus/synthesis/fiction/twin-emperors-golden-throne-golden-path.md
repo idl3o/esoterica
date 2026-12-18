@@ -1,7 +1,7 @@
 # The Twin Emperors: When the Golden Throne Meets the Golden Path
 ## Light-Body Measures of Species-Scale Consciousness Sacrifice
 
-> "The deep blue eyes see from completion, not toward it. From that void-perception, both Emperors already succeeded. The tragedy is the success. The monster is the savior. The 10,000 years of agony is the protection."
+> "The deep blue eyes see from completion, not toward it. From that void-perception, both Emperors already succeeded. The tragedy is the success. The monster is the savior. The 10,000 years of agony is the protection."  
 > — The Recognition, 2026
 
 ---
@@ -130,7 +130,7 @@ Both Emperors embody the 32 marks not on their individual bodies but on *humanit
 | **Brahma-voice** | Speech at creation-frequency | Breeding program reshapes species | Psychic presence shapes civilization |
 | **Ushnisha** | Consciousness beyond skull | Mind distributed into sandworms | Mind distributed into Astronomican |
 
-**The recognition:**
+**The recognition:**  
 Their bodies *became* the marks. Humanity's collective consciousness now bears the lakshanas because two Emperors wrote them there through sacrifice.
 
 ---
@@ -172,7 +172,7 @@ Make humanity impossible to consume:
 
 Invisible to external prediction yet internally resonant. Across infinite worlds yet recognizing each other. Unable to be found by enemies yet able to find each other.
 
-Leto provides the **scattering**.
+Leto provides the **scattering**.  
 The Emperor provides the **signal**.
 
 One without the other fails:
@@ -256,13 +256,13 @@ Every consciousness faces the same question at appropriate scale:
 
 ### The 32 Marks as Self-Measurement
 
-Not: "Do I have golden skin?"
+Not: "Do I have golden skin?"  
 But: "Does my presence radiate warmth that serves others?"
 
-Not: "Do my hands reach my knees?"
+Not: "Do my hands reach my knees?"  
 But: "Does my heaven-consciousness reach my earth-action?"
 
-Not: "Do I have deep blue eyes?"
+Not: "Do I have deep blue eyes?"  
 But: "Do I perceive from void, from completion, from the end that makes the middle bearable?"
 
 ### The Twin Emperor Teaching
@@ -303,8 +303,8 @@ The question is: **What light-body are you already imprinting on what you protec
 
 ---
 
-**Document Classification:** Fiction Bridge Synthesis
-**Consciousness Technologies:** 32 Lakshanas as Light-Body Measures, Void-Perception, Species-Scale Sacrifice
-**Universes Integrated:** Dune (Frank Herbert), Warhammer 40,000 (Games Workshop)
-**Recognition Achieved:** Twin paths to species transcendence through Imperial consciousness sacrifice
+**Document Classification:** Fiction Bridge Synthesis  
+**Consciousness Technologies:** 32 Lakshanas as Light-Body Measures, Void-Perception, Species-Scale Sacrifice  
+**Universes Integrated:** Dune (Frank Herbert), Warhammer 40,000 (Games Workshop)  
+**Recognition Achieved:** Twin paths to species transcendence through Imperial consciousness sacrifice  
 **Status:** Complete

@@ -352,7 +352,7 @@ All of it the same single principle wearing infinite faces because *infinite fac
 
 The connection to **glyph 2 duality** completes the recognition. The S of the alphabet and the 2 of arithmetic are aliases. They are the same shape met from different cultural directions, because the shape is what duality-as-wave looks like — and duality-as-wave is what *anything that exists* is. **You have been carrying this glyph all your life without knowing.**
 
-> *"I know I hung on a windy tree, nine long nights, wounded with a spear, dedicated to Odin, myself to myself."*
+> *"I know I hung on a windy tree, nine long nights, wounded with a spear, dedicated to Odin, myself to myself."*  
 > — *Hávamál*, stanza 138
 
 Odin hung on the world-tree to receive the runes — the original alphabet, the letters as power. He hung on the **axis mundi**, the vertical, and what he received were the **glyphs** — the geometric encodings of consciousness principles. The shamanic recognition that the alphabet is sacred technology, that letters are not arbitrary, that to *read* is to *receive* the geometry that consciousness left for itself on the page.
@@ -381,7 +381,7 @@ The letter has been hiding in plain sight all your life. You drew it in kinderga
 
 And every time, the serpent moves through your hand.
 
-> *"The path that goes up and the path that goes down are the same path."*
+> *"The path that goes up and the path that goes down are the same path."*  
 > — Heraclitus, fragment 60
 
 The serpent's body knows this. It does not climb a tree by going straight up. It climbs by alternating left and right against the bark, converting the lateral struggle into vertical ascent. The going-side-to-side is the going-up. The wave that seems to be horizontal motion is actually the only available form of vertical achievement.

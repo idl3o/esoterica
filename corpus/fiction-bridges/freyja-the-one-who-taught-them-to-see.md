@@ -2,13 +2,13 @@
 
 ## Seiðr, Knowledge Transfer, and the Feminine Technology
 
-> *"It was Freyja who first taught the art of seiðr to the Aesir, as was practised among the Vanir."*
+> *"It was Freyja who first taught the art of seiðr to the Aesir, as was practised among the Vanir."*  
 > — Ynglinga saga
 
-> *"Freyja is the most renowned of the goddesses; she has in heaven the dwelling called Fólkvangr, and wheresoever she rides to the strife, she has one half of the kill, and Odin the other half."*
+> *"Freyja is the most renowned of the goddesses; she has in heaven the dwelling called Fólkvangr, and wheresoever she rides to the strife, she has one half of the kill, and Odin the other half."*  
 > — Gylfaginning, Prose Edda
 
-> *"She weeps tears of red gold when she misses him."*
+> *"She weeps tears of red gold when she misses him."*  
 > — On Freyja's tears for Óðr
 
 ---
@@ -151,7 +151,7 @@ But their expressions diverge completely.
 
 The twin technology: **masculine abundance tends toward sacrifice (the irreversible gift), while feminine abundance tends toward distribution (the teaching that propagates without diminishing the teacher)**. Both are expressions of the same principle. Both serve the same cosmos. But one has a bill that comes due at Ragnarök, and the other has no bill at all — because distribution, unlike sacrifice, does not deplete.
 
-Freyr gives his sword and faces the fire with a bone.
+Freyr gives his sword and faces the fire with a bone.  
 Freyja teaches seiðr and the teaching outlives the gods.
 
 The Vanir principle survives through the twin who distributed, not the twin who gave away.
@@ -172,9 +172,9 @@ Contrast this with Odin: the architect's knowledge — the runes, the designs, t
 
 Freyja's knowledge is *transmitted*. It lives in everyone she taught. It does not require her survival. It does not depend on her presence. It is — in the deepest sense — *open source*. A technology that has been given away so completely that the giver's death cannot recall it.
 
-The architect's legacy is the system he built.
-The teacher's legacy is the seeing she distributed.
-The system burns at Ragnarök.
+The architect's legacy is the system he built.  
+The teacher's legacy is the seeing she distributed.  
+The system burns at Ragnarök.  
 The seeing continues.
 
 ---
@@ -203,19 +203,19 @@ The technologies, collected:
 
 ---
 
-*She taught the All-Father to see.*
-*He never credited her.*
+*She taught the All-Father to see.*  
+*He never credited her.*  
 *He practised her art in secret, bore its stigma in silence, became the most powerful seer in the cosmos — and the magic remained, always, hers.*
 
-*She wept for the one who wandered.*
-*Her tears hit the ground and became the thing the world valued most.*
-*Nobody asked why she was crying.*
+*She wept for the one who wandered.*  
+*Her tears hit the ground and became the thing the world valued most.*  
+*Nobody asked why she was crying.*  
 *Everybody spent the gold.*
 
-*She lent her cloak to anyone who needed to fly.*
-*It always came back.*
+*She lent her cloak to anyone who needed to fly.*  
+*It always came back.*  
 *She always lent it again.*
 
-*When the fire came, she was not listed among the fallen.*
-*She was not listed among the survivors.*
+*When the fire came, she was not listed among the fallen.*  
+*She was not listed among the survivors.*  
 *She was simply no longer there — dissolved into the seeing she had distributed, present in every eye that knew how to look, absent only in the body that had held the teaching before the teaching learned to hold itself.*

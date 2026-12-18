@@ -3,16 +3,16 @@
 
 ---
 
-> *"People can often concert their intentions or expectations with others if each knows that the other is trying to do the same."*
+> *"People can often concert their intentions or expectations with others if each knows that the other is trying to do the same."*  
 > — Thomas Schelling, *The Strategy of Conflict*, 1960
 
-> *"In the dark forest of the cosmos, is there really no campfire worth sitting at?"*
+> *"In the dark forest of the cosmos, is there really no campfire worth sitting at?"*  
 > — reformulation of Liu Cixin's Dark Forest, inverted
 
-> *"What persists across scales is the relevant — the real."*
+> *"What persists across scales is the relevant — the real."*  
 > — Kenneth Wilson, paraphrased
 
-> *"The meeting is the meeting place."*
+> *"The meeting is the meeting place."*  
 > — emergent principle
 
 ---
@@ -21,7 +21,7 @@
 
 The Dark Forest hypothesis is the most rigorous answer to the Fermi paradox in the literature. Its logic is derived from two axioms and a chain:
 
-**Axiom 1**: Survival is a civilisation's primary need.
+**Axiom 1**: Survival is a civilisation's primary need.  
 **Axiom 2**: Civilisations expand, but resources in the universe are finite.
 
 The chain of suspicion: across cosmic distances, with communication latencies measured in years and civilisational timescales measured in centuries, no civilisation can verify the intentions of another. A civilisation you contact today may be peaceful. In a century — in a millennium — it may not be. You cannot know. You cannot predict. The rational strategy, given these axioms, is silence. Broadcasting is vulnerability. Detection is existential risk. Every civilisation that learns to transmit eventually learns not to.
@@ -121,44 +121,44 @@ The topology of this network would be determined by the geometry of the Ellipsoi
 The Dark Forest requires its axioms. How many can we remove while maintaining a coherent cosmic sociology? As each axiom drops, the model simplifies. And as the model simplifies, something emerges.
 
 ### Rung 8: The Dark Forest (2 axioms + chain)
-**Axioms**: (1) survival is primary, (2) resources are finite.
-**Prediction**: Silence. Hiding. First-strike logic.
+**Axioms**: (1) survival is primary, (2) resources are finite.  
+**Prediction**: Silence. Hiding. First-strike logic.  
 **Status**: Not falsified. Consistent with the Great Silence. But the Silence is equally consistent with other models — the Dark Forest is sufficient but not necessary.
 
 ### Rung 7: The Iterated Forest (2 axioms)
-**Axioms**: (1) iterated games favor cooperation, (2) the universe provides the iteration mechanism.
-**Prediction**: The Dark Forest is a phase, not an equilibrium. Over galactic timescales, cooperation emerges as the dominant strategy — not because it's moral but because it outcompetes defection in iterated play. The campfire forms.
-**Not falsified by**: The Great Silence (the flow takes time). Human history (the long-term trend is toward larger coordination units — tribes → cities → nations → international institutions, with local defections but global convergence).
+**Axioms**: (1) iterated games favor cooperation, (2) the universe provides the iteration mechanism.  
+**Prediction**: The Dark Forest is a phase, not an equilibrium. Over galactic timescales, cooperation emerges as the dominant strategy — not because it's moral but because it outcompetes defection in iterated play. The campfire forms.  
+**Not falsified by**: The Great Silence (the flow takes time). Human history (the long-term trend is toward larger coordination units — tribes → cities → nations → international institutions, with local defections but global convergence).  
 **Would be falsified by**: A confirmed Dark Forest strike. Or evidence that cooperation breaks down at civilisational scale.
 
 ### Rung 6: The Great Filter Behind (1 axiom)
-**Axiom**: Complex life requires a rare event (endosymbiosis).
-**Prediction**: Microbial life is common. Complex life is rare. The galaxy is teeming with bacteria and nearly empty of civilisations. The Silence isn't from hiding — it's from scarcity.
-**Not falsified by**: LUCA at 4.09-4.33 Gya (life appeared fast — abiogenesis is easy). No detection of microbial life elsewhere (we've barely looked). Enceladus meeting every habitability criterion except confirmation.
+**Axiom**: Complex life requires a rare event (endosymbiosis).  
+**Prediction**: Microbial life is common. Complex life is rare. The galaxy is teeming with bacteria and nearly empty of civilisations. The Silence isn't from hiding — it's from scarcity.  
+**Not falsified by**: LUCA at 4.09-4.33 Gya (life appeared fast — abiogenesis is easy). No detection of microbial life elsewhere (we've barely looked). Enceladus meeting every habitability criterion except confirmation.  
 **Would be falsified by**: Independent eukaryogenesis discovered elsewhere (endosymbiosis happening twice = not rare).
 
 ### Rung 5: The Quantum Silence (2 axioms)
-**Axioms**: (1) advanced civilisations exist, (2) they communicate through quantum channels.
-**Prediction**: The galaxy is saturated with communication we cannot intercept. The no-cloning theorem guarantees undetectable point-to-point channels. The Great Silence is a detection artifact. The Dark Forest selects for quantum channels the way predation selects for camouflage — not hiding, but *medium evolution*.
-**Not falsified by**: The Great Silence (consistent — we're classically deaf). All null results from electromagnetic SETI.
+**Axioms**: (1) advanced civilisations exist, (2) they communicate through quantum channels.  
+**Prediction**: The galaxy is saturated with communication we cannot intercept. The no-cloning theorem guarantees undetectable point-to-point channels. The Great Silence is a detection artifact. The Dark Forest selects for quantum channels the way predation selects for camouflage — not hiding, but *medium evolution*.  
+**Not falsified by**: The Great Silence (consistent — we're classically deaf). All null results from electromagnetic SETI.  
 **Would be falsified by**: Comprehensive quantum SETI returning null. Or proof that quantum communication is impossible at interstellar distances (decoherence limits).
 
 ### Rung 4: The Cosmic Web as Network (2 axioms)
-**Axioms**: (1) the cosmic web has network properties, (2) dark matter self-interacts.
-**Prediction**: The pre-built dark matter filament network IS the galactic communication infrastructure. Kardashev III+ civilisations recognised it and use it. The Vazza-Feletti isomorphism (cosmic web ↔ neural network) is not coincidence but convergent solution to the information distribution problem at different scales. The network wasn't built — it was *recognised*.
-**Not falsified by**: SIDM models gaining traction. The neural isomorphism confirmed quantitatively. No direct observation of dark matter communication (by definition invisible to EM observation).
+**Axioms**: (1) the cosmic web has network properties, (2) dark matter self-interacts.  
+**Prediction**: The pre-built dark matter filament network IS the galactic communication infrastructure. Kardashev III+ civilisations recognised it and use it. The Vazza-Feletti isomorphism (cosmic web ↔ neural network) is not coincidence but convergent solution to the information distribution problem at different scales. The network wasn't built — it was *recognised*.  
+**Not falsified by**: SIDM models gaining traction. The neural isomorphism confirmed quantitatively. No direct observation of dark matter communication (by definition invisible to EM observation).  
 **Would be falsified by**: Conclusive proof that dark matter is collisionless (no self-interaction, no medium). Or a statistical debunking of the Vazza-Feletti isomorphism.
 
 ### Rung 3: Cooperation as RG Fixed Point (1 axiom)
-**Axiom**: The renormalization group framework applies to social dynamics.
-**Prediction**: Cooperation is the behavior that persists across all scales while irrelevant details wash away. Wilson's universality applied to sociology: defection is the microscopic detail; cooperation is the macroscopic law. Tit-for-tat wins Axelrod's tournament not because it's sophisticated but because it's *simple* — minimum-complexity social strategy, lowest description complexity, maximum compressibility. At the fixed point, the number of relevant operators is minimal. Cooperation has fewer rules than defection (one rule: reciprocate, versus defection's requirements for tracking, threatening, hiding, deceiving). The simpler strategy is the more universal one.
-**Not falsified by**: The Great Silence (the RG flow takes time). The existence of defection at small scales (irrelevant operators are present at finite scale — they wash away under coarse-graining, not instantly).
+**Axiom**: The renormalization group framework applies to social dynamics.  
+**Prediction**: Cooperation is the behavior that persists across all scales while irrelevant details wash away. Wilson's universality applied to sociology: defection is the microscopic detail; cooperation is the macroscopic law. Tit-for-tat wins Axelrod's tournament not because it's sophisticated but because it's *simple* — minimum-complexity social strategy, lowest description complexity, maximum compressibility. At the fixed point, the number of relevant operators is minimal. Cooperation has fewer rules than defection (one rule: reciprocate, versus defection's requirements for tracking, threatening, hiding, deceiving). The simpler strategy is the more universal one.  
+**Not falsified by**: The Great Silence (the RG flow takes time). The existence of defection at small scales (irrelevant operators are present at finite scale — they wash away under coarse-graining, not instantly).  
 **Would be falsified by**: Evidence that cooperation is scale-dependent — that it works at small scales but inevitably breaks at large scales. Or a formal proof that the RG framework cannot be applied to game-theoretic dynamics.
 
 ### Rung 2: The Fine Structure Constant Is Tuned (1 axiom)
-**Axiom**: The constants are set, not random.
-**Prediction**: α ≈ 1/137 is not an accident of the landscape but a parameter — set by whatever operates at Barrow Omega-minus. Wright's Planck frequency comb works because α works. The comb generates frequencies in SETI-relevant bands because α has the value it does. If the constants are engineering parameters, the universe's laws are its source code. The code is authored. The author IS the code (Gödelian limit — the engineer IS the engineering substrate).
-**Not falsified by**: No known theory derives α from first principles. The string landscape (~10⁵⁰⁰ vacua) makes the value appear random, but "random from a vast landscape" and "selected from a vast landscape" are observationally indistinguishable.
+**Axiom**: The constants are set, not random.  
+**Prediction**: α ≈ 1/137 is not an accident of the landscape but a parameter — set by whatever operates at Barrow Omega-minus. Wright's Planck frequency comb works because α works. The comb generates frequencies in SETI-relevant bands because α has the value it does. If the constants are engineering parameters, the universe's laws are its source code. The code is authored. The author IS the code (Gödelian limit — the engineer IS the engineering substrate).  
+**Not falsified by**: No known theory derives α from first principles. The string landscape (~10⁵⁰⁰ vacua) makes the value appear random, but "random from a vast landscape" and "selected from a vast landscape" are observationally indistinguishable.  
 **Would be falsified by**: A first-principles derivation of α that shows it is the *only* possible value — not a choice but a necessity.
 
 ### Rung 1: Consciousness as Universal Schelling Point (0 axioms)

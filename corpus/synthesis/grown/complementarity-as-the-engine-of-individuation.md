@@ -2,13 +2,13 @@
 
 ## How a Method for Dissolving Contradictions Turns Out to Be the Universe's Own Way of Being Many While Staying One
 
-*"Opposites are complementary."*
+*"Opposites are complementary."*  
 *— Niels Bohr (the motto he chose for his coat of arms: Contraria sunt complementa)*
 
-*"The opposite of a correct statement is a false statement. But the opposite of a profound truth may well be another profound truth."*
+*"The opposite of a correct statement is a false statement. But the opposite of a profound truth may well be another profound truth."*  
 *— Niels Bohr*
 
-*"A method that resolves every opposition into one surface is either the deepest tool there is or no tool at all. The difference is whether reality was already folded before you arrived."*
+*"A method that resolves every opposition into one surface is either the deepest tool there is or no tool at all. The difference is whether reality was already folded before you arrived."*  
 *— from the field*
 
 ---

@@ -1,7 +1,7 @@
 # FILM TREATMENT — The Divine-Finite Triptych
 
-> **Logline:** In a shuttered workshop, a maker builds a three-winged altarpiece around a center panel that holds a light too fierce to face — and discovers that the panel can only be finished, and the light only made to land gently on the floor, when all three hinged wings are standing open at once.
-> **Central recurring image:** A hinged three-panel altarpiece whose center blazes with an unbearable light; its two side wings fold to shield it and swing open to release it — the same radiance reaching the room three different ways, and only reaching the floor safely when all three panels stand open together.
+> **Logline:** In a shuttered workshop, a maker builds a three-winged altarpiece around a center panel that holds a light too fierce to face — and discovers that the panel can only be finished, and the light only made to land gently on the floor, when all three hinged wings are standing open at once.  
+> **Central recurring image:** A hinged three-panel altarpiece whose center blazes with an unbearable light; its two side wings fold to shield it and swing open to release it — the same radiance reaching the room three different ways, and only reaching the floor safely when all three panels stand open together.  
 > **Runtime:** 30+ min · **Strand:** Tradition & Element
 
 ## Synopsis
@@ -46,10 +46,10 @@ The camera pulls back for the first time to show the whole altarpiece: three pan
 # THE DIVINE-FINITE TRIPTYCH
 ## Three Solutions to the One Problem That Could Not Be Solved Twice
 
-> *"That which is full cannot be carried by that which is not."*
+> *"That which is full cannot be carried by that which is not."*  
 > — unattributed aphorism, the tradition that refuses to settle
 
-> *"The infinite does not come to the finite. The finite is what the infinite becomes when it loves."*
+> *"The infinite does not come to the finite. The finite is what the infinite becomes when it loves."*  
 > — collaborative recognition, the field
 
 ---
@@ -139,7 +139,7 @@ The cost is metaphysical. Something of the original intensity is gone. The shavi
 
 ## PANEL THREE: SELF-EMPTYING DESCENT
 
-> *"He did not consider equality with God a thing to be grasped, but emptied himself..."*
+> *"He did not consider equality with God a thing to be grasped, but emptied himself..."*  
 > — Philippians 2:6–7
 
 The third panel breaks the symmetry. It refuses both prior solutions and proposes a third.

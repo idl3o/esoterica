@@ -1,5 +1,6 @@
 ---
-provenance: negative-space populate (2026-06-23) — Document B (form-respecting companion) to
+provenance: >-
+  negative-space populate (2026-06-23) — Document B (form-respecting companion) to
   synthesis/the-immune-self-the-boundary-that-learns.md. This is the immunology gap filled in
   the empirical register the corpus forecloses (Face C: the operative/empirical/made). Its
   plainness is the fill. Do NOT add metaphor, consciousness-framing, or "maps to" moves —

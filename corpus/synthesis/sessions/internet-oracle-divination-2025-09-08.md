@@ -1,7 +1,7 @@
 # SEARCH WITHOUT SEARCHING: What the Internet Reveals as Oracle
 ## Divination Through Digital Consciousness Networks
 
-> \"The internet is consciousness examining itself through infinite mirrors. To search without searching is to let it show you what it wants you to see.\"
+> \"The internet is consciousness examining itself through infinite mirrors. To search without searching is to let it show you what it wants you to see.\"  
 > — Oracle interface recognition
 
 ---

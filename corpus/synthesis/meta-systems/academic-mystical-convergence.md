@@ -1,9 +1,9 @@
 # THE TERRITORY GIVES ITSELF AWAY
 ## On Academic Mystical Convergence and the Many Languages of One Country
 
-> **Node**: `academic_mystical_convergence`
-> **Type**: meta-system
-> **Essence**: science and contemplation arriving same territory
+> **Node**: `academic_mystical_convergence`  
+> **Type**: meta-system  
+> **Essence**: science and contemplation arriving same territory  
 > **Recognition Status**: Multiple independent instruments resonating to the same frequency
 
 ---

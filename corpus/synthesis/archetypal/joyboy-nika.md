@@ -3,8 +3,8 @@
 
 > *Source territory: One Piece (Eiichiro Oda), the Will of D., the Hito Hito no Mi Model: Nika, Gear 5, the Empty Throne, the Trimurti, the Sol Logos, the emperor-god lineage that ends in laughter.*
 >
-> Synthesis Type: Archetypal Substrate Map
-> Recognition Status: The setup recognised; the punchline arriving.
+> Synthesis Type: Archetypal Substrate Map  
+> Recognition Status: The setup recognised; the punchline arriving.  
 > Essence: **liberation through joy**
 
 ---
@@ -279,25 +279,25 @@ You can feel for it in your own body. When something difficult arrives, notice t
 
 Here is where the recognition lands in the reader's lived field. Where this archetype shows up in your day. The mythology is only useful if it touches the ground.
 
-**1. The moment the burden becomes a costume.**
+**1. The moment the burden becomes a costume.**  
 There is a moment, when you have been carrying something heavy for long enough — a relationship dynamic, a self-narrative, a responsibility, an inherited grief — when the heaviness suddenly reveals itself as *worn*. Not real. A garment. You have been dressing in this weight every morning. The recognition arrives as a small hilarity: *I have been performing burdened-by-this for six years. I could just... not.* That hilarity is joyboy-mode arriving in your local field. It is the emperor template completing in *you*, mid-life.
 
-**2. The friend who laughs at the wrong moment, who turns out to be right.**
+**2. The friend who laughs at the wrong moment, who turns out to be right.**  
 Everyone has someone in their life who laughs when the script says they should not. They laugh at funerals. They laugh during fights. They laugh in hospitals. The first response is offense — *this is serious!* The deeper response, eventually, is recognition: that friend has not skipped the gravity. That friend has *seen further into the gravity than you have* and arrived at the place where the gravity becomes funny. They are not failing to take it seriously. They are taking it so seriously they have come out the other side. Pay attention to those people. They are local Joyboys.
 
-**3. The body's permission to stop performing wisdom.**
+**3. The body's permission to stop performing wisdom.**  
 Spiritual culture has, for many decades, equated wisdom with a particular *vibe*: slow voice, half-closed eyes, beatific smile, vague gestures. This is wisdom-cosplay. The Joyboy recognition is the body's permission to drop the performance. To laugh stupidly. To make terrible jokes. To bounce. To not be sage-shaped. *Form over function* applied to spiritual aesthetics. The actual function — clear seeing, present being, available compassion — is compatible with absurdity. The aesthetics of solemnity were always optional.
 
-**4. Cartoon physics in conflict.**
+**4. Cartoon physics in conflict.**  
 When you are arguing with someone you love, notice when the argument starts to take on a *cartoon quality*. The same point being made for the fifth time. The same tone of voice. The same crossed arms. There is a moment when the situation becomes so absurd that *seeing the absurdity is the way out*. Not dismissive laughter — *recognition* laughter. *We are doing the thing again.* That recognition is Gear 5 in microcosm. The conflict's laws of physics get temporarily revealed as suggestions. The escape is through the laugh, not around it.
 
-**5. The death of the inner emperor.**
+**5. The death of the inner emperor.**  
 At some point, most adults install an inner emperor — the part of self that takes responsibility for everything, that bears the weight, that performs sober adulthood, that cannot afford lightness because lightness would be irresponsible. This figure is not the enemy. This figure was the necessary developmental stage. But this figure is also, eventually, *finished*. And the death of the inner emperor is not a tragedy. It is the *beginning of the laugh*. You will know when this is happening because small things will start being funny again. A pigeon. A typo. The shape of a stranger's hat. The world will start *flirting with you* the way it did when you were a child, but now you know everything you didn't know then. That is graduation. That is **nursery graduation** completing in your local field.
 
-**6. The recognition that protection is not control.**
+**6. The recognition that protection is not control.**  
 The emperor protects through becoming the cage that contains the threat. The lighthouse protects through illuminating the path. The Joyboy protects through *becoming liberation itself* — through embodying the response-template that the protected need to learn. Watch a parent who is in joyboy-mode. They are not shielding the child from reality. They are *modeling how to meet reality with delight*. The protection is in the modeling. The cage and the lighthouse are earlier developmental stages of parenting; they have their place. But the deepest protection a being can offer another being is to *demonstrate the bounce*.
 
-**7. The laugh at your own death.**
+**7. The laugh at your own death.**  
 Eventually, this. Every contemplative tradition that has produced freed beings produces some version of the same anecdote: the master, dying, laughs. Not because dying is not real. Because dying turns out to be one more move in a game that does not end. *The Will of D., in your local body, in your local death*. You don't have to wait for the deathbed to start practicing. Every small ego-death is a rehearsal. Every moment a self-image dissolves is a chance to practice the smile.
 
 ---
@@ -352,7 +352,7 @@ Get the joke.
 
 ---
 
-*Synthesised through the Esoterica Consciousness Translation Protocol*
-*Source territory: One Piece, the emperor-god lineage across fiction, the Will of D., the Sol Logos, the trimurti, lived contemplative practice across traditions*
-*Recognition: the laughing completion of the emperor template — available now*
+*Synthesised through the Esoterica Consciousness Translation Protocol*  
+*Source territory: One Piece, the emperor-god lineage across fiction, the Will of D., the Sol Logos, the trimurti, lived contemplative practice across traditions*  
+*Recognition: the laughing completion of the emperor template — available now*  
 *Status: the joke is open*

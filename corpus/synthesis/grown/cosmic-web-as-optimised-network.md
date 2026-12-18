@@ -2,13 +2,13 @@
 
 ## How the Same Network Topology at Two Ends of the Cosmos Asks Something We Cannot Answer and Cannot Un-Ask
 
-*"The universe is not only queerer than we suppose, but queerer than we can suppose."*
+*"The universe is not only queerer than we suppose, but queerer than we can suppose."*  
 *— J. B. S. Haldane*
 
-*"The most incomprehensible thing about the universe is that it is comprehensible."*
+*"The most incomprehensible thing about the universe is that it is comprehensible."*  
 *— Albert Einstein (as paraphrased by Hoffmann and Dukas)*
 
-*"The resemblance is real. The meaning is unknown. Hold both."*
+*"The resemblance is real. The meaning is unknown. Hold both."*  
 *— from the field*
 
 ---

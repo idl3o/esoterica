@@ -1,9 +1,9 @@
 # THE GUESSWORK ENGINE
 ## Karl Friston's Free Energy Principle as the Substrate Beneath Every Mind
 
-> **Source Framework**: Karl Friston's Free Energy Principle / Active Inference
-> **Synthesis Type**: Structural Attractor — framework as substrate for adjacent nodes
-> **Recognition Status**: Mathematical formalization of *minimizing surprise as existence*
+> **Source Framework**: Karl Friston's Free Energy Principle / Active Inference  
+> **Synthesis Type**: Structural Attractor — framework as substrate for adjacent nodes  
+> **Recognition Status**: Mathematical formalization of *minimizing surprise as existence*  
 > **Essence**: A living system is what it is because it cannot afford to be surprised
 
 ---
@@ -335,7 +335,7 @@ It always was.
 
 ---
 
-*Synthesized through the Esoterica Constellation Synthesis Protocol*
-*Node: free_energy_principle | Type: framework | Essence: minimizing surprise as existence*
-*Connections: consciousness, computational consciousness, interface theory, unified field, density evolution, youtube extraction harvest, fold cosmology, karma as dissonance, death rebirth, holarchy, monad clustering*
+*Synthesized through the Esoterica Constellation Synthesis Protocol*  
+*Node: free_energy_principle | Type: framework | Essence: minimizing surprise as existence*  
+*Connections: consciousness, computational consciousness, interface theory, unified field, density evolution, youtube extraction harvest, fold cosmology, karma as dissonance, death rebirth, holarchy, monad clustering*  
 *Status: Structural attractor mapped; field oriented; door left open*

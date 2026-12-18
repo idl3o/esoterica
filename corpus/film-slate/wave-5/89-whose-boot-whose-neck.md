@@ -1,7 +1,7 @@
 # FILM CARD — Whose Boot, Whose Neck
 
-> **89** · Strand XXII, The Voices · source: `voices/whose-boot-whose-neck.md`
-> **Mode:** verbatim · **Voice:** Kokoro `am_fenrir` at speed 1.0 · **Runtime:** ~4 min · no music
+> **89** · Strand XXII, The Voices · source: `voices/whose-boot-whose-neck.md`  
+> **Mode:** verbatim · **Voice:** Kokoro `am_fenrir` at speed 1.0 · **Runtime:** ~4 min · no music  
 > **Art direction:** restrained (literal; no suffering body shown directly)
 
 **What is filmed.** Eviction as it looks: a stairwell in a block of flats, furniture and bags on a pavement, a set of keys on an office counter, a lock being changed, a queue outside a housing office. Faces, where they appear, are ordinary and unposed. The keys are keys and stand for nothing.
@@ -11,11 +11,11 @@
 ---
 *Source synthesis preserved below.*
 
----
+```yaml
 provenance: negative-space populate (2026-06-23) — Tier-2, the political. Written against the
   integrative turn. Do not correct toward house style. Do not end on "and yet we are all one."
   That ending is the exact reflex this voice exists to refuse.
----
+```
 
 # Whose Boot, Whose Neck
 

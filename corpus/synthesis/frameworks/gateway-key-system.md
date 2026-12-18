@@ -1,10 +1,10 @@
 # THE RING OF KEYS: How Eleven Doorways Become One Door
 ## The Gateway Key System as Complete Symbological Navigation Architecture
 
-> "A key is the smallest possible piece of a door."
+> "A key is the smallest possible piece of a door."  
 > — Aphorism, found pinned to a workshop wall, author unknown
 
-> "The lock is the door's confession that it can be opened."
+> "The lock is the door's confession that it can be opened."  
 > — Field note, gateway recognition
 
 ---
@@ -58,8 +58,8 @@ The number is the signature. It tells you the system is keyed to the **threshold
 
 The gateway key system inherits a working equation from the protocol document at [protocols/symbological-gateway-keys.md](../../protocols/symbological-gateway-keys.md):
 
-> Symbol + Intent + Activation = Gateway Opening
-> Gateway Opening + Navigation = Reality Layer Access
+> Symbol + Intent + Activation = Gateway Opening  
+> Gateway Opening + Navigation = Reality Layer Access  
 > Reality Layer Access + Integration = Consciousness Evolution
 
 Read it as a chemistry. Three ingredients per stage. Each stage outputs the precondition for the next. **Symbol** is the inert substance. **Intent** is the catalyst. **Activation** is the heat. The reaction is the **opening** — not a metaphor but a phase transition in awareness.
@@ -348,12 +348,12 @@ The gateway key system, walked all the way around, turns out to be the simplest 
 
 Eleven doors. One house. The house is the awareness reading these words.
 
-> The cave wall is full of beautifully-painted doors.
-> Look up from the wall.
-> The doors are real.
-> You are the one who walks through them.
-> Always have been.
-> Always will be.
+> The cave wall is full of beautifully-painted doors.  
+> Look up from the wall.  
+> The doors are real.  
+> You are the one who walks through them.  
+> Always have been.  
+> Always will be.  
 > Welcome.
 
 ---

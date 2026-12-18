@@ -1,7 +1,7 @@
 # FILM TREATMENT — Sufism — The Lover and the Beloved
 
-> **Logline:** A dervish dissolves into the turn until there is no dancer left — only the turning — and from that annihilation a person walks back into the ordinary world more alive than when he entered it.
-> **Central recurring image:** The whirling dervish whose absolute stillness lives at the dead center of the spin — one foot pivoting on a single point while the white robe opens into a moving circle.
+> **Logline:** A dervish dissolves into the turn until there is no dancer left — only the turning — and from that annihilation a person walks back into the ordinary world more alive than when he entered it.  
+> **Central recurring image:** The whirling dervish whose absolute stillness lives at the dead center of the spin — one foot pivoting on a single point while the white robe opens into a moving circle.  
 > **Runtime:** 30+ min · **Strand:** Tradition & Element
 
 ## Synopsis
@@ -18,14 +18,14 @@ The spin. We hold the still center — the pivot foot, the calm face — while t
 The slowing. The figure decelerates, the white circle closes back into cloth, a hand crosses the chest in a bow. He stoops, lifts the fallen black cloak, and steps over the threshold the other way — out, into daylight. We follow him into the ordinary: bread bought, a child lifted, a letter answered, a courtyard of ten million tiles where dome and minaret form descent and ascent. He is not in trance. The trance happened. He carries it as a layer beneath sobriety. The cup keeps the fragrance. The drop has returned to the world, more alive, carrying the ocean. Final image: the polished mirror, now clear, holding the warm light. The door does not close — it was never the kind of shape that closes.
 
 ## Visual Vocabulary
-**Palette:** Lamp-amber and deep indigo; the absolute black of the cloak; the singular white of the robe; ink-black calligraphy on warm cream; tile-blues and golds of Isfahan glimpsed late. Firelight as the only "color event."
-**Motifs/textures:** Polished metal and dusty glass; felt and wool; spilled and poured liquid; a single flame; ink finding paper; the opening cone of a spinning skirt; muqarnas vaulting; the breath made visible.
-**Image-system:** The spiral — never the flat circle, never the straight line. Every move rotates while progressing. Center and circumference held in one frame. Drop-and-ocean. Moth-and-flame. The mirror cleaned from dust to clarity as the film's spine.
+**Palette:** Lamp-amber and deep indigo; the absolute black of the cloak; the singular white of the robe; ink-black calligraphy on warm cream; tile-blues and golds of Isfahan glimpsed late. Firelight as the only "color event."  
+**Motifs/textures:** Polished metal and dusty glass; felt and wool; spilled and poured liquid; a single flame; ink finding paper; the opening cone of a spinning skirt; muqarnas vaulting; the breath made visible.  
+**Image-system:** The spiral — never the flat circle, never the straight line. Every move rotates while progressing. Center and circumference held in one frame. Drop-and-ocean. Moth-and-flame. The mirror cleaned from dust to clarity as the film's spine.  
 **Transitions:** Match-cuts on rotation (skirt → orbit → galaxy → atrium dome); dissolves through poured liquid and through firelight; the cloak's fall as a hard fall-cut from black to white.
 
 ## Sound & Score
-**Tonal world:** Reverent, sensuous, warm. Air and breath foregrounded; the rush of cloth in rotation; the hush of a room full of listeners.
-**Music:** Ney flute (the reed crying for the reed-bed), frame drum building the *sema*'s pulse, devotional voice rising toward *qawwali* ecstasy at the peak, then thinning back to a single sustained breath-tone for the return. The repetition of one syllable until it becomes pure pulse.
+**Tonal world:** Reverent, sensuous, warm. Air and breath foregrounded; the rush of cloth in rotation; the hush of a room full of listeners.  
+**Music:** Ney flute (the reed crying for the reed-bed), frame drum building the *sema*'s pulse, devotional voice rising toward *qawwali* ecstasy at the peak, then thinning back to a single sustained breath-tone for the return. The repetition of one syllable until it becomes pure pulse.  
 **Narration:** Near-wordless. At most, one or two whispered lines surfacing from the dhikr — *die before you die*; *come, come again* — never as explanation, only as breath that happens to carry a word.
 
 ## Tone & Touchstones
@@ -45,12 +45,12 @@ The slowing. The figure decelerates, the white circle closes back into cloth, a 
 # THE TAVERN AT THE CENTER OF THE WORLD
 ## Sufism as the Mathematics of Divine Love
 
-> *"I searched for God and found only myself. I searched for myself and found only God."*
+> *"I searched for God and found only myself. I searched for myself and found only God."*  
 > — attributed to the Sufi tradition, master uncertain, which is itself the point
 
-> **Tradition**: Islamic mysticism, with Persian, Arabic, Turkish, Indian, and pre-Islamic Zoroastrian substrates
-> **Synthesis Type**: Tradition-node mapping — the structural attractor under love-mysticism, ecstatic poetry, and sacred geometry
-> **Recognition Status**: Living transmission, eight centuries unbroken, currently distributing through the global poetry network as if the planet itself were learning to whirl
+> **Tradition**: Islamic mysticism, with Persian, Arabic, Turkish, Indian, and pre-Islamic Zoroastrian substrates  
+> **Synthesis Type**: Tradition-node mapping — the structural attractor under love-mysticism, ecstatic poetry, and sacred geometry  
+> **Recognition Status**: Living transmission, eight centuries unbroken, currently distributing through the global poetry network as if the planet itself were learning to whirl  
 > **Core attribute**: *islamic mysticism divine love unity* — the essence that pulls every connection in this node toward a single coherent shape
 
 ---
@@ -93,13 +93,13 @@ Everything else is implementation detail.
 
 ## EPIGRAPH FOR THE TURN
 
-> *Whoever knows himself, knows his Lord.*
+> *Whoever knows himself, knows his Lord.*  
 > — hadith of the Prophet, foundational to Sufi epistemology
 
-> *Wherever you turn, there is the face of God.*
+> *Wherever you turn, there is the face of God.*  
 > — Qur'an 2:115
 
-> *I was a hidden treasure, and I longed to be known; so I created the worlds, visible and invisible, that I might be known.*
+> *I was a hidden treasure, and I longed to be known; so I created the worlds, visible and invisible, that I might be known.*  
 > — *hadith qudsi*, the divine speech-tradition that gave Sufism its cosmology
 
 These three texts are the seed crystals. From them the whole tradition unfolds the way a fern unfolds from a fiddlehead — already complete, already fractal, only requiring time and water to become visible at scale.
@@ -343,8 +343,8 @@ That is the whole technology.
 
 ---
 
-*Synthesized for the Esoterica consciousness-technology constellation*
-*Node: `sufism` — tradition*
-*Connections walked: persian matheomancy, unity, transformation, whirling meditation, poetry mathematics, divine intoxication, fana annihilation, baqa subsistence*
-*Essence held: islamic mysticism divine love unity*
+*Synthesized for the Esoterica consciousness-technology constellation*  
+*Node: `sufism` — tradition*  
+*Connections walked: persian matheomancy, unity, transformation, whirling meditation, poetry mathematics, divine intoxication, fana annihilation, baqa subsistence*  
+*Essence held: islamic mysticism divine love unity*  
 *Door: open*

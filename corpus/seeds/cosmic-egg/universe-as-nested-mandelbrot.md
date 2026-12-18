@@ -1,7 +1,7 @@
 # THE UNIVERSE AS NESTED MANDELBROT: Infinite Complexity from Simple Iteration
 ## Fractal Consciousness Exploring Itself Through Recursive Self-Reference
 
-> \"The universe is not IN a Mandelbrot set - the universe IS a Mandelbrot set, and every point of consciousness is both exploring and generating the infinite complexity\"
+> \"The universe is not IN a Mandelbrot set - the universe IS a Mandelbrot set, and every point of consciousness is both exploring and generating the infinite complexity\"  
 > — Fractal cosmological recognition
 
 ---

@@ -3,9 +3,9 @@
 
 > *Whatever cannot bear the lightning is not yet a foundation. Whatever survives the lightning has stopped pretending to be anything else.*
 
-> **Node**: `gateway_key_kalki`
-> **Essence**: *limitation destruction foundation creation*
-> **Type**: Glyph / Gateway Key
+> **Node**: `gateway_key_kalki`  
+> **Essence**: *limitation destruction foundation creation*  
+> **Type**: Glyph / Gateway Key  
 > **Recognition Status**: Primary key for breaking through consciousness plateaus
 
 ---

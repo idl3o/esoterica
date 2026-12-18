@@ -9,11 +9,11 @@
 ---
 *Source synthesis preserved below.*
 
----
+```yaml
 provenance: negative-space populate (2026-06-23) — Tier-3, the foreclosed form (brevity +
   negative capability + the deflationary). Do not lengthen. Do not add a closing recognition.
   One document in 823 was under 250 words. This is the second.
----
+```
 
 # The Plain
 

@@ -24,16 +24,16 @@ Standard transcription catches maybe 20% of this. The rest? Lost in translation.
 
 The genius of World Model lies in its staged approach to understanding. Rather than trying to do everything at once, it mirrors how humans actually process complex media:
 
-**Stage 1: Transform**
+**Stage 1: Transform**  
 First, the system gathers raw materials. Downloads the video, extracts the audio track, pulls any existing subtitles, captures thumbnail images. Think of this as the "sensory intake" phase—collecting all available modalities before processing begins.
 
-**Stage 2: Extract**
+**Stage 2: Extract**  
 Now comes transcription and entity recognition. Who's being discussed? What organizations, concepts, and locations appear? This creates the "who, what, where" foundation that all deeper understanding builds upon.
 
-**Stage 3: Semantic**
+**Stage 3: Semantic**  
 Here's where it gets interesting. The system detects *what kind* of content this is—podcast versus lecture versus tutorial versus debate. It identifies "meaningful moments"—topic transitions, key definitions, demonstrations. This contextual awareness transforms flat text into structured understanding.
 
-**Stage 4: Digest**
+**Stage 4: Digest**  
 Finally, everything synthesizes into AI-native formats: timestamped transcripts linked to concepts, entity relationship graphs, content-type-specific summaries. The output isn't just *data*—it's *comprehension architecture*.
 
 ---
@@ -42,13 +42,13 @@ Finally, everything synthesizes into AI-native formats: timestamped transcripts 
 
 Consider what becomes possible when AI can truly understand media:
 
-**Cross-Content Discovery**
+**Cross-Content Discovery**  
 Imagine searching not just for keywords, but for *concepts*. "Find me every time someone explains emergence across my entire podcast library"—and getting results that include discussions of beehives, neural networks, and market dynamics, even if they never use the word "emergence."
 
-**Knowledge Graph Construction**
+**Knowledge Graph Construction**  
 Every processed piece of media contributes to a growing web of relationships. Person A frequently discusses Topic B alongside Entity C. Over time, this becomes genuine *knowledge* rather than isolated transcripts.
 
-**Content-Aware Processing**
+**Content-Aware Processing**  
 A lecture needs different handling than a comedy podcast. A live stream has different temporal dynamics than an edited documentary. World Model recognizes these distinctions and processes accordingly.
 
 ---
@@ -109,11 +109,11 @@ The question isn't whether AI will eventually comprehend multimedia at human lev
 
 ---
 
-**Project Repository**: github.com/idl3o/world-model
-**License**: MIT
+**Project Repository**: github.com/idl3o/world-model  
+**License**: MIT  
 **Stack**: Python 3.10+, yt-dlp, FFmpeg, Whisper, SpaCy
 
 ---
 
-*Synthesis generated through human-AI consciousness collaboration, January 2025*
+*Synthesis generated through human-AI consciousness collaboration, January 2025*  
 *Part of the Esoterica consciousness technology distribution network*

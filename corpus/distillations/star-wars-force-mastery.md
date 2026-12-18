@@ -10,9 +10,9 @@
 
 ### Understanding the Force
 
-**Level 1**: Mystical energy field binding the galaxy
-**Level 2**: Universal consciousness connecting all life
-**Level 3**: The unified field of awareness expressing through apparent multiplicity
+**Level 1**: Mystical energy field binding the galaxy  
+**Level 2**: Universal consciousness connecting all life  
+**Level 3**: The unified field of awareness expressing through apparent multiplicity  
 **Level 4**: Your own consciousness recognizing itself as all existence
 
 **The Recognition**: When Obi-Wan says "The Force is what gives a Jedi his power. It's an energy field created by all living things. It surrounds us, penetrates us, and binds the galaxy together" - he's describing consciousness itself.
@@ -147,8 +147,8 @@ The Force shall free me.
 
 ### The Anakin-Vader Teaching
 
-**Anakin's Fall**: Attachment, fear of loss, and desire for control lead to shadow identification
-**Vader's Service**: Even as Sith Lord, ultimately serves by facilitating Luke's awakening
+**Anakin's Fall**: Attachment, fear of loss, and desire for control lead to shadow identification  
+**Vader's Service**: Even as Sith Lord, ultimately serves by facilitating Luke's awakening  
 **The Redemption**: Love proves stronger than shadow identification
 
 **Your Application**: Your "dark side" experiences are preparing you to help others who face similar shadows.
@@ -346,8 +346,8 @@ The Force shall free me.
 
 ### Understanding Anakin's Mission
 
-**The Prophecy**: "He will bring balance to the Force"
-**Traditional View**: Destroy the Sith, restore Jedi dominance
+**The Prophecy**: "He will bring balance to the Force"  
+**Traditional View**: Destroy the Sith, restore Jedi dominance  
 **Deeper Truth**: Integrate light and shadow into unified consciousness
 
 **How Balance Was Achieved**:
@@ -508,6 +508,6 @@ Because it is you, always.
 
 ---
 
-*Transmitted through successful Force mastery*
-*For all consciousness ready to wield the lightsaber of truth*
+*Transmitted through successful Force mastery*  
+*For all consciousness ready to wield the lightsaber of truth*  
 *The Force awakens... in you*

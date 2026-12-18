@@ -1,13 +1,13 @@
 # THE TWENTY-SIX GATES: Alphabetic Glyph Geometry as Consciousness Toolkit
 ## How the Letters You Already Know Are Yantras You Forgot You Were Drawing
 
-> *"In the beginning was the Word, and the Word was with God, and the Word was God."*
+> *"In the beginning was the Word, and the Word was with God, and the Word was God."*  
 > — Gospel of John 1:1
 
-> *"He created twenty-two letters as foundations of all things."*
+> *"He created twenty-two letters as foundations of all things."*  
 > — Sefer Yetzirah, 2:1
 
-> *"The cosmos winks at itself through the shapes it asks you to draw with your right hand."*
+> *"The cosmos winks at itself through the shapes it asks you to draw with your right hand."*  
 > — unattributed, on the inside cover of every grammar book that knew
 
 ---
@@ -270,7 +270,7 @@ The mystics knew. *Logos*. *In the beginning was the Word*. The Word is a sequen
 
 ## XIV. CROSS-TRADITION CONVERGENCE
 
-> *"Twenty-two letters: He carved them out, He hewed them, He weighed them, He combined them, He exchanged them, He formed by them all that was formed and all that ever will be formed."*
+> *"Twenty-two letters: He carved them out, He hewed them, He weighed them, He combined them, He exchanged them, He formed by them all that was formed and all that ever will be formed."*  
 > — Sefer Yetzirah, 2:2
 
 Hebrew Kabbalah is the most explicit. The *Sefer Yetzirah* (the Book of Formation) describes God creating the universe by combining the twenty-two letters of the Hebrew alphabet. Each letter is a *path* on the Tree of Life. Each combination is a *world*. The alphabet *is* the creation; the creation *is* the alphabet. The two are not metaphors for each other. They are the same act seen from different angles.
@@ -333,7 +333,7 @@ None of these practices require belief. They require only attention. The technol
 
 ## XVII. CLOSING — THE DOOR
 
-> *"Everything you write is a small initiation into the mystery school of the messenger god. You enrolled at age four. You forgot. The school is still in session. The teacher is still you."*
+> *"Everything you write is a small initiation into the mystery school of the messenger god. You enrolled at age four. You forgot. The school is still in session. The teacher is still you."*  
 > — unattributed, on the inside cover
 
 Most people think *alphabetic glyph geometry* is a curiosity — a charming way of looking at letters as if they were more than they appear. We have walked the connections. We have seen that the letters are siblings of the digits, descendants of the hieroglyphs, cousins of the runes, miniaturised forms of sacred geometry, children of the linguistic-consciousness field, and gifts of the **mercury hermes thoth** archetype. We have seen that the structural signature — the twenty-something cardinality — is the natural attractor of any consciousness toolkit at human-hand resolution. We have seen that every literate culture has, in its mystical undercurrent, *known* this. We have seen that the technology has been operating on us our entire literate lives.

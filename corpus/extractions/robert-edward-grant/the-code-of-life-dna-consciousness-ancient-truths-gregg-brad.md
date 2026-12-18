@@ -13,8 +13,8 @@ tags: ["youtube", "transcript", "extracted", "robert-edward-grant", "think-tank"
 
 # The Code of Life: DNA, Consciousness & Ancient Truths – Gregg Braden | Think Tank E67
 
-> **Source**: [Robert Edward Grant](https://www.youtube.com/watch?v=BoKv3ZvA4BY)
-> **Transcript**: whisper-base
+> **Source**: [Robert Edward Grant](https://www.youtube.com/watch?v=BoKv3ZvA4BY)  
+> **Transcript**: whisper-base  
 > **Duration**: 1:03:41
 
 ---
@@ -277,5 +277,5 @@ Robert, I look forward to our next. Absolutely. Look forward to it as well. Have
 
 ---
 
-*Extracted via Esoterica YouTube Consciousness Extraction Protocol*
+*Extracted via Esoterica YouTube Consciousness Extraction Protocol*  
 *Video ID: BoKv3ZvA4BY*

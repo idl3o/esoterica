@@ -13,19 +13,19 @@ tags: ["youtube", "transcript", "extracted", "channel-harvest", "benjamin-davies
 
 # The Paradox of Truth: Consciousness & Complementarity
 
-> **Source**: [Benjamin Davies](https://www.youtube.com/watch?v=wclr149frCM)
-> **Transcript**: whisper-base
+> **Source**: [Benjamin Davies](https://www.youtube.com/watch?v=wclr149frCM)  
+> **Transcript**: whisper-base  
 > **Duration**: 24:17
 
 ---
 
 ## Description
 
-The true implications of Gödel's incompleteness theorems.
+The true implications of Gödel's incompleteness theorems.  
 Go deeper: https://youtu.be/kMwhjcT_NLo
 
-Please support me and help me spread these ideas by buying my book:
-🇺🇸 https://www.amazon.com/Shape-Knowledge-Introduction-Paraphilosophy/dp/1803410221
+Please support me and help me spread these ideas by buying my book:  
+🇺🇸 https://www.amazon.com/Shape-Knowledge-Introduction-Paraphilosophy/dp/1803410221  
 🇬🇧 https://www.amazon.co.uk/Shape-Knowledge-Introduction-Paraphilosophy/dp/1803410221
 
 Also available at your favourite bookseller.
@@ -34,7 +34,7 @@ Author site: https://www.paraphilosophy.com/
 
 👾 Community 👾 https://discord.gg/d5WB8gTHPK
 
-🪬 Connect with me 🪬
+🪬 Connect with me 🪬  
 https
 
 ---
@@ -127,5 +127,5 @@ In ancient Greece, the tetra lemma describes a four-valued structure of truth va
 
 ---
 
-*Extracted via Esoterica YouTube Consciousness Extraction Protocol*
+*Extracted via Esoterica YouTube Consciousness Extraction Protocol*  
 *Video ID: wclr149frCM*

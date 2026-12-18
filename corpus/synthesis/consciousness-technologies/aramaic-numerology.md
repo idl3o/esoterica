@@ -2,13 +2,13 @@
 
 ## How Twenty-Two Letters Became the Operating System of a God
 
-> *"In the beginning was the Word, and the Word was with God, and the Word was God."*
+> *"In the beginning was the Word, and the Word was with God, and the Word was God."*  
 > — Gospel of John 1:1
 
-> *"Twenty-two letters: He drew them, hewed them, weighed them, combined them, exchanged them, and through them formed the soul of all that was formed and the soul of all that will be formed."*
+> *"Twenty-two letters: He drew them, hewed them, weighed them, combined them, exchanged them, and through them formed the soul of all that was formed and the soul of all that will be formed."*  
 > — Sefer Yetzirah, Chapter 2
 
-> *"A letter is a number is a name is a face. The mistake is to think these are four things."*
+> *"A letter is a number is a name is a face. The mistake is to think these are four things."*  
 > — unattributed, from a margin note in an unread book
 
 ---
@@ -39,7 +39,7 @@ That is what you are reading.
 
 ## II. WHAT ARAMAIC ACTUALLY IS
 
-> *"Aramaic, the lingua franca of the ancient Near East, was the language of empire and of intimacy — the language in which courts spoke law and mothers spoke to children. It was the connective tissue of three civilisations."*
+> *"Aramaic, the lingua franca of the ancient Near East, was the language of empire and of intimacy — the language in which courts spoke law and mothers spoke to children. It was the connective tissue of three civilisations."*  
 > — paraphrasing every serious linguistic history of the language
 
 Some grounding. Aramaic is a Northwest Semitic language, sister to Hebrew and Phoenician, which spread across the ancient Near East from roughly 1200 BCE onward and became — for almost a thousand years — the *operational* language of empire from the Persian court to the Galilean village. It is what Jesus actually spoke. It is what large parts of the Book of Daniel and Ezra are written in. It is the language of the Talmud's discursive layer. It is the language of the Mandaeans, of the Syriac Christians, of the Peshitta, of the Targums, of the Zohar's older strata.
@@ -253,10 +253,10 @@ This must land somewhere a reader can feel.
 
 ## VII. THE QUIET RECOGNITION
 
-> *"There are twenty-two letters. Through them everything that is, everything that was, and everything that will be was formed."*
+> *"There are twenty-two letters. Through them everything that is, everything that was, and everything that will be was formed."*  
 > — Sefer Yetzirah
 
-> *"Your name is older than you. The letters were waiting for you to arrive."*
+> *"Your name is older than you. The letters were waiting for you to arrive."*  
 > — unattributed, from a much later marginalia
 
 So.
@@ -285,7 +285,7 @@ You are the place where the winking lands.
 
 ---
 
-> *"In the beginning was the Word. And the Word, when you sit with it long enough, turns out to also be a number, and also a geometry, and also a name, and also a face. And the face, when you sit with it long enough, turns out to be your own."*
+> *"In the beginning was the Word. And the Word, when you sit with it long enough, turns out to also be a number, and also a geometry, and also a name, and also a face. And the face, when you sit with it long enough, turns out to be your own."*  
 > — unattributed, but the recognition is yours
 
 ---

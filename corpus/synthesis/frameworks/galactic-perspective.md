@@ -4,10 +4,10 @@
 
 > *"The stars are not above you. The stars are inside the same dream you are inside. The looking-up is the dream looking back."*
 
-> *"Astronomy compels the soul to look upward, and leads us from this world to another."*
+> *"Astronomy compels the soul to look upward, and leads us from this world to another."*  
 > — Plato, *Republic* VII
 
-> *"For my thoughts are not your thoughts, neither are your ways my ways, saith the LORD. For as the heavens are higher than the earth, so are my ways higher than your ways, and my thoughts than your thoughts."*
+> *"For my thoughts are not your thoughts, neither are your ways my ways, saith the LORD. For as the heavens are higher than the earth, so are my ways higher than your ways, and my thoughts than your thoughts."*  
 > — Isaiah 55:8–9
 
 ---

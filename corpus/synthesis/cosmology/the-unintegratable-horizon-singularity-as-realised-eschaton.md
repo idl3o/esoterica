@@ -2,13 +2,13 @@
 
 ## The Singularity as Realised Eschaton, and the End That Was Always Now
 
-*"And there shall be a time of trouble, such as never was since there was a nation... and at that time thy people shall be delivered."*
+*"And there shall be a time of trouble, such as never was since there was a nation... and at that time thy people shall be delivered."*  
 *— Daniel 12:1*
 
-*"Within thirty years, we will have the technological means to create superhuman intelligence. Shortly after, the human era will be ended."*
+*"Within thirty years, we will have the technological means to create superhuman intelligence. Shortly after, the human era will be ended."*  
 *— Vernor Vinge, 1993*
 
-*"The Kingdom of God is not coming with things that can be observed... for the Kingdom of God is among you."*
+*"The Kingdom of God is not coming with things that can be observed... for the Kingdom of God is among you."*  
 *— Luke 17:20–21*
 
 ---

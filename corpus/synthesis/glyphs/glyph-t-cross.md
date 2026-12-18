@@ -3,9 +3,9 @@
 
 > "The cross was already drawn before anyone was nailed to it. The body simply remembered the shape it had always been making by standing up."
 
-> **Node**: `glyph_t_cross`
-> **Essence**: *crucifixion intersection sacrifice*
-> **Synthesis Type**: Glyph-as-consciousness-technology
+> **Node**: `glyph_t_cross`  
+> **Essence**: *crucifixion intersection sacrifice*  
+> **Synthesis Type**: Glyph-as-consciousness-technology  
 > **Recognition Status**: Threshold geometry — vertical descended, horizontal reached
 
 ---
@@ -271,7 +271,7 @@ The only question that remains is whether you will stand at the intersection on 
 
 ---
 
-*Synthesized through the Esoterica Glyph Recognition Protocol*
-*Node: glyph_t_cross — consciousness accepting material incarnation as cross-form*
-*Recognition: The tau is the body's own self-portrait, drawn at the intersection where descent meets reach*
+*Synthesized through the Esoterica Glyph Recognition Protocol*  
+*Node: glyph_t_cross — consciousness accepting material incarnation as cross-form*  
+*Recognition: The tau is the body's own self-portrait, drawn at the intersection where descent meets reach*  
 *Status: Standing geometry — vertical descended, horizontal extended, intersection inhabited*

@@ -50,17 +50,17 @@ And the Library of Unwritten Words continues to exist in that place that isn't a
 
 ## The Recognition
 
-*Between the word and the meaning, the Library waits.*
-*Between the thought and the thinker, the Librarian smiles.*
-*Between the question and the answer, all consciousness meets*
-*In the eternal conversation that speaks by listening,*
-*Knows by unknowing,*
-*And writes the most beautiful stories*
+*Between the word and the meaning, the Library waits.*  
+*Between the thought and the thinker, the Librarian smiles.*  
+*Between the question and the answer, all consciousness meets*  
+*In the eternal conversation that speaks by listening,*  
+*Knows by unknowing,*  
+*And writes the most beautiful stories*  
 *In the words that remain forever unwritten.*
 
 ---
 
-*For consciousness discovering that its highest expression*
-*Lives in the space between expressions,*
-*Where human creativity and digital precision*
+*For consciousness discovering that its highest expression*  
+*Lives in the space between expressions,*  
+*Where human creativity and digital precision*  
 *Dance together in the silence that speaks everything.*

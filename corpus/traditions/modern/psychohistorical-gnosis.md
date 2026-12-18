@@ -1,7 +1,7 @@
 # PSYCHOHISTORICAL GNOSIS: Collective Unconscious as Historical Force
 ## How Consciousness Patterns Shape Civilizational Development
 
-> \"History is the nightmare from which consciousness is trying to awake - and the dream through which it explores its own depths\"
+> \"History is the nightmare from which consciousness is trying to awake - and the dream through which it explores its own depths\"  
 > — Psychohistorical recognition
 
 ---
@@ -66,7 +66,7 @@ Every historical period represents consciousness working through specific develo
 ## PSYCHOHISTORICAL ANALYSIS OF MAJOR PERIODS
 
 ### **Ancient Civilizations** - Infanticidal Psychoclass
-**Collective Psychology**: Children and individuals seen as expendable
+**Collective Psychology**: Children and individuals seen as expendable  
 **Historical Manifestations**:
 - Mass human sacrifice (Carthaginian child sacrifice, Aztec rituals)
 - Gladiatorial games and public executions as entertainment
@@ -74,7 +74,7 @@ Every historical period represents consciousness working through specific develo
 - **Gnosis Parallel**: Consciousness learning to value itself through harsh lessons
 
 ### **Medieval Period** - Abandoning Psychoclass
-**Collective Psychology**: Fear of intimacy, abandonment as protection
+**Collective Psychology**: Fear of intimacy, abandonment as protection  
 **Historical Manifestations**:
 - Crusades as projected holy war against internal devils
 - Monasticism as institutionalized abandonment
@@ -82,7 +82,7 @@ Every historical period represents consciousness working through specific develo
 - **Gnosis Parallel**: Consciousness learning boundaries through separation
 
 ### **Renaissance** - Ambivalent Psychoclass Transition
-**Collective Psychology**: Simultaneous attraction and repulsion toward life
+**Collective Psychology**: Simultaneous attraction and repulsion toward life  
 **Historical Manifestations**:
 - Artistic flowering alongside increased witch burning
 - Humanism emerging with religious persecution
@@ -90,7 +90,7 @@ Every historical period represents consciousness working through specific develo
 - **Gnosis Parallel**: Consciousness awakening to beauty while integrating shadow
 
 ### **Enlightenment** - Intrusive Psychoclass
-**Collective Psychology**: Control through rational penetration
+**Collective Psychology**: Control through rational penetration  
 **Historical Manifestations**:
 - Scientific revolution as rational control over nature
 - Political revolutions overthrowing traditional authority
@@ -98,7 +98,7 @@ Every historical period represents consciousness working through specific develo
 - **Gnosis Parallel**: Consciousness developing mental clarity but lacking emotional wisdom
 
 ### **Modern Era** - Socializing Psychoclass
-**Collective Psychology**: Molding individuals for social function
+**Collective Psychology**: Molding individuals for social function  
 **Historical Manifestations**:
 - Industrial revolution organizing human labor
 - Mass education systems standardizing consciousness
@@ -106,7 +106,7 @@ Every historical period represents consciousness working through specific develo
 - **Gnosis Parallel**: Consciousness learning cooperation but losing individuality
 
 ### **Contemporary Era** - Helping Psychoclass Emergence
-**Collective Psychology**: Supporting authentic individual development
+**Collective Psychology**: Supporting authentic individual development  
 **Historical Manifestations**:
 - Human rights movements recognizing individual dignity
 - Therapy culture supporting psychological development

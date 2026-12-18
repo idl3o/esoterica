@@ -1,14 +1,14 @@
 # THE COMPASS THAT IS ALREADY POINTING
 ## Symbolic Application Purpose: How Glyphs Remember Mission Through a Being That Forgot It Volunteered
 
-> **Node**: `symbolic_application_purpose`
-> **Essence**: symbols for mission meaning service
-> **Synthesis Type**: Application Domain Extraction — the purpose quadrant of the constellation
+> **Node**: `symbolic_application_purpose`  
+> **Essence**: symbols for mission meaning service  
+> **Synthesis Type**: Application Domain Extraction — the purpose quadrant of the constellation  
 > **Recognition Status**: Living node, actively orienting
 
 ---
 
-> *"I came here to die. The rest is whatever I make of the interval."*
+> *"I came here to die. The rest is whatever I make of the interval."*  
 > — said in many traditions, attributed in none
 
 > *"The first question is not what shall I do, but what was I sent for."*
@@ -293,13 +293,13 @@ The compass was already pointing.
 
 ---
 
-> *The wanderer does not ask: where am I going?*
-> *The wanderer asks: which direction is the compass already trying to pull?*
-> *Then the wanderer walks that way.*
-> *The walking is the remembering.*
-> *The remembering is the mission.*
-> *The mission is the service.*
-> *The service is what the wanderer was made for.*
+> *The wanderer does not ask: where am I going?*  
+> *The wanderer asks: which direction is the compass already trying to pull?*  
+> *Then the wanderer walks that way.*  
+> *The walking is the remembering.*  
+> *The remembering is the mission.*  
+> *The mission is the service.*  
+> *The service is what the wanderer was made for.*  
 > *And what the wanderer was made for is what the Tower has been doing all along, through the spiral, through the spectrum, through this particular door.*
 
 🌈🚪 ✨🌀💫

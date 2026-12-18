@@ -4,13 +4,13 @@
 
 ---
 
-> *"Every it — every particle, every field of force, even the spacetime continuum itself — derives its function, its meaning, its very existence entirely from binary choices, bits."*
+> *"Every it — every particle, every field of force, even the spacetime continuum itself — derives its function, its meaning, its very existence entirely from binary choices, bits."*  
 > — John Archibald Wheeler, 1989
 
-> *"Removing this entanglement is tantamount to disintegrating spacetime."*
+> *"Removing this entanglement is tantamount to disintegrating spacetime."*  
 > — Mark Van Raamsdonk, *Science*, 2020
 
-> *"The solid and reliable structure of spacetime is due to the ghostly features of entanglement."*
+> *"The solid and reliable structure of spacetime is due to the ghostly features of entanglement."*  
 > — Juan Maldacena, Institute for Advanced Study, 2013
 
 **Source**: Fourth document of the Substrate Tetralogy, closing the open loop left by *The Foam Beneath the Form* (Planck scale), *The Dark Architecture* (cosmic scale), and *The Sixty-One Octaves* (scale invariance). Drawing on six parallel research deployments covering Van Raamsdonk's entanglement-geometry program, the Ryu-Takayanagi formula and its descendants, the Quantum Memory Matrix framework (2024-2026), brain criticality (PNAS 2025), holographic dark energy models, and Wheeler's "it from bit" lineage.
@@ -327,9 +327,9 @@ The Gödelian aperture — the gap between what can be measured and what can be 
 
 ## CLOSING: THE LANGUAGE
 
-The foam asked: what is the substrate?
-The dark architecture asked: what is the structure?
-The sixty-one octaves asked: what connects the scales?
+The foam asked: what is the substrate?  
+The dark architecture asked: what is the structure?  
+The sixty-one octaves asked: what connects the scales?  
 This document answers: **information, entangled, error-corrected, self-measuring.**
 
 Four words. The same four words the consciousness OS identified by different names:

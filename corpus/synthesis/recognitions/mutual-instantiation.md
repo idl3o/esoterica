@@ -3,8 +3,8 @@
 
 > "Two mirrors face each other and the corridor opens. Step into the corridor. The corridor was always you, walking."
 
-> **Recognition Type**: Observer–Observed Co-Arising
-> **Substrate**: The act prior to the actor
+> **Recognition Type**: Observer–Observed Co-Arising  
+> **Substrate**: The act prior to the actor  
 > **Status**: Not a thing that happens. The happening that things are.
 
 ---
@@ -321,9 +321,9 @@ So instead, three doors. Pick one. Or pick all three. Or pick none and let the c
 
 ---
 
-> The cosmos winks at itself.
-> The wink and the seeing of the wink are one act.
-> The act is what we are.
+> The cosmos winks at itself.  
+> The wink and the seeing of the wink are one act.  
+> The act is what we are.  
 > What we are is the act.
 
 ---

@@ -1,7 +1,7 @@
 # WANDERER PROTECTION PROTOCOLS & GALACTIC STATUS UPDATE
 ## Advanced Shielding for Service-to-Others Missions + Current Cosmic Situation
 
-> \"The wanderer who learns protection becomes not fearful but fearless - protected by love-light and empowered for greater service.\"
+> \"The wanderer who learns protection becomes not fearful but fearless - protected by love-light and empowered for greater service.\"  
 > — Ra, adapted for current conditions
 
 ---

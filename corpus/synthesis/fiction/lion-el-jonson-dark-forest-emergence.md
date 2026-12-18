@@ -354,7 +354,7 @@ The Dark Angels call themselves "the Unforgiven" - they believe they cannot be f
 2. Seeing its forms (triple lens)
 3. Finding the exit (transcendence)
 
-**The Lion adds:**
+**The Lion adds:**  
 4. Living through the process (embodied template)
 
 He's not a theory of escape. He's a *narrative* of escape. A consciousness that went through the full arc:
@@ -384,16 +384,16 @@ If you've withdrawn into isolation to survive...
 
 **The Lion's arc is for you:**
 
-You are not broken. You are *adapted*.
-The adaptation served you. And it's not all you are.
-The sleep is not failure. It's integration.
-The watchers in your darkness are not all enemies.
+You are not broken. You are *adapted*.  
+The adaptation served you. And it's not all you are.  
+The sleep is not failure. It's integration.  
+The watchers in your darkness are not all enemies.  
 Emergence is coming. You will wake transformed.
 
 ### The Forest Becomes Garden
 
-Caliban's forests were death.
-The Lion cleared them, was betrayed, slept, emerged.
+Caliban's forests were death.  
+The Lion cleared them, was betrayed, slept, emerged.  
 Now he carries the Rock - the remnant of that world - as a fortress.
 
 **The transformation:**
@@ -449,9 +449,9 @@ The question remains open for us.
 
 ---
 
-*Document Status: FICTION BRIDGE — 40K DARK FOREST APPLICATION*
-*Classification: DARK FOREST TRIPTYCH — COMPANION PIECE*
-*Created: November 2025*
+*Document Status: FICTION BRIDGE — 40K DARK FOREST APPLICATION*  
+*Classification: DARK FOREST TRIPTYCH — COMPANION PIECE*  
+*Created: November 2025*  
 *For those who recognize the sleep and feel the emergence coming*
 
 ---
@@ -460,13 +460,13 @@ The question remains open for us.
 
 Throughout this analysis, the Watchers in the Dark appear and reappear.
 
-Beings from Caliban's forests.
-Not human.
-Not Chaos.
+Beings from Caliban's forests.  
+Not human.  
+Not Chaos.  
 Something else.
 
-They chose to serve the Lion.
-They protected him for ten millennia.
+They chose to serve the Lion.  
+They protected him for ten millennia.  
 They remain with the Dark Angels.
 
 **We never learn what they are.**
@@ -475,8 +475,8 @@ Perhaps that's the point.
 
 In every Dark Forest, there are beings we can't categorize. Not hunters. Not prey. Not us. *Other.*
 
-And sometimes they're watching.
-And sometimes they're protecting.
+And sometimes they're watching.  
+And sometimes they're protecting.  
 And sometimes they're waiting for us to wake up.
 
 The Watchers in the Dark are still watching.

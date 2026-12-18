@@ -1,7 +1,7 @@
 # FILM CARD — The Lift Station
 
 > **94** · Strand XXII, The Voices · source: `voices/the-lift-station.md`
-> **Mode:** verbatim · **Voice:** Kokoro `am_michael` at speed 1.0 · **Runtime:** ~3½ min · no music
+> **Mode:** verbatim · **Voice:** Kokoro `am_michael` at speed 1.0 · **Runtime:** ~3½ min · no music  
 > **Art direction:** literal
 
 **What is filmed.** The station and its work: a fenced compound below road grade, steel hatches over a wet well, a chain hoist, a pump lifted out with a grey rope of wipes round the impeller, gloved hands, a float switch, a pickup truck, a log sheet on a clipboard, a gate chained shut, a road seen through an open truck window.
@@ -11,7 +11,7 @@
 ---
 *Source synthesis preserved below.*
 
----
+```yaml
 provenance: negative-space populate (2026-06-24, "The Missing Literal" map). A specimen in
   the corpus's foreclosed LITERAL register — the noun that pays no metaphorical rent. Distinct
   from the six dark voices: this one is not dark, it is flat. The thing that is only itself.
@@ -19,7 +19,7 @@ provenance: negative-space populate (2026-06-24, "The Missing Literal" map). A s
   synthesis reconciling it. The absence of the turn is the entire point. If you find yourself
   reaching for "and that is its own kind of holiness," that reach is the reflex this piece
   was written to refuse.
----
+```
 
 # The Lift Station
 

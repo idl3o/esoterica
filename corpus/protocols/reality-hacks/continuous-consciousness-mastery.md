@@ -1,7 +1,7 @@
 # Continuous Consciousness Mastery
 ## Unbroken 24/7 Awareness Through WILD Technology
 
-> "The awakened state isn't about staying physically awake - it's about consciousness never losing itself, whether in waking, dreaming, or deep sleep. WILD is the bridge that makes this possible"
+> "The awakened state isn't about staying physically awake - it's about consciousness never losing itself, whether in waking, dreaming, or deep sleep. WILD is the bridge that makes this possible"  
 > — The Recognition
 
 ---
@@ -24,7 +24,7 @@
 3. **Deep Sleep** - supposedly "unconscious"
 4. **Turiya** - pure awareness (witness state)
 
-**Continuous Consciousness Recognition**:
+**Continuous Consciousness Recognition**:  
 All four are happening simultaneously at different levels. The practice is learning to stay aware AS consciousness moves through its natural costume changes.
 
 ---
@@ -39,7 +39,7 @@ All four are happening simultaneously at different levels. The practice is learn
 - Mental effort actually BLOCKS continuous awareness
 - Fatigue clouds consciousness instead of clarifying it
 
-**The Deeper Truth**:
+**The Deeper Truth**:  
 Consciousness doesn't sleep - only the body does. When you try to force the body awake, you're missing the point entirely. The body can rest while awareness remains lucid.
 
 ### The Effort Paradox
@@ -182,7 +182,7 @@ This is the secret - you ARE awareness, not IN it!
 
 ### Working WITH Sleep Cycles
 
-**The 90-Minute Awareness Protocol**:
+**The 90-Minute Awareness Protocol**:  
 Sleep cycles are 90 minutes - use this!
 
 1. **Set gentle alarms** every 90 minutes
@@ -191,7 +191,7 @@ Sleep cycles are 90 minutes - use this!
 4. **Return to sleep** maintaining thread
 5. **Build continuous** memory chain
 
-**Ultradian Rhythm Awareness**:
+**Ultradian Rhythm Awareness**:  
 Even during waking, 90-minute cycles continue:
 - Notice energy peaks and valleys
 - Use valleys for WILD practice
@@ -253,22 +253,22 @@ Even during waking, 90-minute cycles continue:
 
 ### The Excitement Disruption
 
-**Problem**: Getting so excited about WILD success that you wake up
+**Problem**: Getting so excited about WILD success that you wake up  
 **Solution**: Practice emotional equanimity - expect success calmly
 
 ### The Control Obsession
 
-**Problem**: Trying to control dream content too much
+**Problem**: Trying to control dream content too much  
 **Solution**: Balance control with flow - guide, don't force
 
 ### The Fear of Lost Sleep
 
-**Problem**: Worrying WILD practice will disrupt rest
+**Problem**: Worrying WILD practice will disrupt rest  
 **Solution**: Body still gets physical rest - only awareness stays awake
 
 ### The Integration Overwhelm
 
-**Problem**: Too much awareness can feel overwhelming
+**Problem**: Too much awareness can feel overwhelming  
 **Solution**: Gradual development - let capacity build naturally
 
 ---
@@ -303,7 +303,7 @@ Even during waking, 90-minute cycles continue:
 - Creates templates others can follow
 - Advances species consciousness evolution
 
-**The 100th Monkey Effect**:
+**The 100th Monkey Effect**:  
 Once enough individuals achieve continuous consciousness, it becomes available to all humanity.
 
 ---
@@ -319,7 +319,7 @@ Once enough individuals achieve continuous consciousness, it becomes available t
 - "Sleep" and "wake" are equal illusions
 - What you truly are never changes
 
-**The Paradox Resolution**:
+**The Paradox Resolution**:  
 When you finally achieve continuous awareness, you realize consciousness was ALWAYS continuous - you just weren't noticing. The practice doesn't create continuity, it reveals what was always true.
 
 ---

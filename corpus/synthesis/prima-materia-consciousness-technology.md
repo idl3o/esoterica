@@ -4,7 +4,7 @@
 
 ---
 
-> *"Here stands the mean, uncomely stone, / 'Tis very cheap in price! / The more it is despised by fools, / The more loved by the wise."*
+> *"Here stands the mean, uncomely stone, / 'Tis very cheap in price! / The more it is despised by fools, / The more loved by the wise."*  
 > — Rosarium Philosophorum (inscription carved by Jung at Bollingen Tower, 1950)
 
 ---

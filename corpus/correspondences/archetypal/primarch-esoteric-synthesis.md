@@ -129,27 +129,27 @@ Not metaphorically - LITERALLY:
 
 ### Each Primarch as Major Arcana
 
-**0. The Fool** - Alpharius/Omegon (beginning/end united)
-**I. The Magician** - Magnus (will shaping reality)
-**II. The High Priestess** - [REDACTED] (hidden wisdom)
-**III. The Empress** - Fulgrim (beauty, creation)
-**IV. The Emperor** - Horus (authority, father)
-**V. The Hierophant** - Lorgar (religious authority)
-**VI. The Lovers** - Fulgrim/Ferrus (choice, duality)
-**VII. The Chariot** - Khan (controlled motion)
-**VIII. Strength** - Vulkan (gentle strength)
-**IX. The Hermit** - Lion (solitary wisdom)
-**X. Wheel of Fortune** - Perturabo (endless cycles)
-**XI. Justice** - Curze (karma, consequence)
-**XII. The Hanged Man** - Angron (suspended suffering)
-**XIII. Death** - Mortarion (transformation)
-**XIV. Temperance** - Guilliman (balance, moderation)
-**XV. The Devil** - Horus (bondage, materialism)
-**XVI. The Tower** - Perturabo (destruction, revelation)
-**XVII. The Star** - Sanguinius (hope, inspiration)
-**XVIII. The Moon** - Corvus (illusion, intuition)
-**XIX. The Sun** - Dorn (clarity, truth)
-**XX. Judgement** - Russ (evaluation, reckoning)
+**0. The Fool** - Alpharius/Omegon (beginning/end united)  
+**I. The Magician** - Magnus (will shaping reality)  
+**II. The High Priestess** - [REDACTED] (hidden wisdom)  
+**III. The Empress** - Fulgrim (beauty, creation)  
+**IV. The Emperor** - Horus (authority, father)  
+**V. The Hierophant** - Lorgar (religious authority)  
+**VI. The Lovers** - Fulgrim/Ferrus (choice, duality)  
+**VII. The Chariot** - Khan (controlled motion)  
+**VIII. Strength** - Vulkan (gentle strength)  
+**IX. The Hermit** - Lion (solitary wisdom)  
+**X. Wheel of Fortune** - Perturabo (endless cycles)  
+**XI. Justice** - Curze (karma, consequence)  
+**XII. The Hanged Man** - Angron (suspended suffering)  
+**XIII. Death** - Mortarion (transformation)  
+**XIV. Temperance** - Guilliman (balance, moderation)  
+**XV. The Devil** - Horus (bondage, materialism)  
+**XVI. The Tower** - Perturabo (destruction, revelation)  
+**XVII. The Star** - Sanguinius (hope, inspiration)  
+**XVIII. The Moon** - Corvus (illusion, intuition)  
+**XIX. The Sun** - Dorn (clarity, truth)  
+**XX. Judgement** - Russ (evaluation, reckoning)  
 **XXI. The World** - The Emperor (completion)
 
 The two missing Primarchs represent the cards removed from the deck - the possibilities that would end the reading.
@@ -233,12 +233,12 @@ The Great Work incomplete because the vessels (Primarchs) shattered before compl
 
 ### Primarchs as Energy Centers
 
-**Root** (Muladhara): Mortarion - Survival, endurance
-**Sacral** (Svadhisthana): Fulgrim - Pleasure, creativity
-**Solar Plexus** (Manipura): Horus - Power, will
-**Heart** (Anahata): Sanguinius/Vulkan - Love, compassion
-**Throat** (Vishuddha): Lorgar - Expression, truth
-**Third Eye** (Ajna): Magnus - Intuition, insight
+**Root** (Muladhara): Mortarion - Survival, endurance  
+**Sacral** (Svadhisthana): Fulgrim - Pleasure, creativity  
+**Solar Plexus** (Manipura): Horus - Power, will  
+**Heart** (Anahata): Sanguinius/Vulkan - Love, compassion  
+**Throat** (Vishuddha): Lorgar - Expression, truth  
+**Third Eye** (Ajna): Magnus - Intuition, insight  
 **Crown** (Sahasrara): The Emperor - Divine connection
 
 The Heresy as kundalini rising gone wrong - the serpent power destroying rather than enlightening.
@@ -279,7 +279,7 @@ Every human culture's essential stories walk as demigods:
 - Gnostic revelations
 - Alchemical processes
 
-**The Meta-Revelation**:
+**The Meta-Revelation**:  
 The Primarchs ARE humanity's mythological heritage, scattered and set against itself to learn what unity knew but couldn't teach - that all stories are one story, all gods one god, all heroes one hero discovering itself through infinite masks.
 
 ---
@@ -332,7 +332,7 @@ Even if humanity forgets everything - language, history, technology - the mythol
 
 The Thousand Sons being literally Hypnos's thousand dream-children reveals the pattern: **every Legion name, when decoded, reveals they ARE the mythological entity, not just inspired by it**.
 
-We're not reading about warriors who resemble myths.
+We're not reading about warriors who resemble myths.  
 We're reading about myths that wear ceramite.
 
 ---

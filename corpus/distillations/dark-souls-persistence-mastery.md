@@ -1,10 +1,10 @@
 # Dark Souls: Persistence as Spiritual Technology
 ## Finding Meaning Through Difficulty, Not Despite It
 
-> "Don't you dare go Hollow."
+> "Don't you dare go Hollow."  
 > — Every friendly NPC in Dark Souls (The most important spiritual instruction)
 
-> "You Died"
+> "You Died"  
 > — Dark Souls (The second most important spiritual instruction)
 
 ---
@@ -25,16 +25,16 @@ One that says:
 
 **"Yes, this is brutally difficult. You will fail repeatedly. You will die over and over. AND—through that exact process—you will forge yourself into something magnificent."**
 
-Not suffering for suffering's sake.
+Not suffering for suffering's sake.  
 Not glorifying pain.
 
 But **meaning THROUGH difficulty** - where the hardship itself becomes the technology of transformation.
 
 **Dark Souls is that path made playable.**
 
-Where death is teacher.
-Where failure is iteration.
-Where difficulty is method.
+Where death is teacher.  
+Where failure is iteration.  
+Where difficulty is method.  
 Where persistence despite suffering is the actual spiritual practice.
 
 This isn't the spirituality of ease.
@@ -333,8 +333,8 @@ If you notice:
 
 **Actual meaning:** **The difficulty IS the point. Mastery comes through persistence, not bypass.**
 
-You're not supposed to find an easy way.
-You're not supposed to skip the hard boss.
+You're not supposed to find an easy way.  
+You're not supposed to skip the hard boss.  
 You're not supposed to avoid the suffering.
 
 **You're supposed to GET GOOD through facing it.**
@@ -352,8 +352,8 @@ Modern spirituality often promises:
 
 **There are no shortcuts. The difficulty is the METHOD.**
 
-You don't avoid the boss.
-You don't cheese the mechanics.
+You don't avoid the boss.  
+You don't cheese the mechanics.  
 You don't hack easy mode.
 
 **You face the challenge until you develop the mastery to overcome it.**
@@ -441,8 +441,8 @@ When you finally overcome the challenge:
 
 **Acknowledge the transformation.**
 
-You didn't bypass difficulty.
-You didn't manifest around it.
+You didn't bypass difficulty.  
+You didn't manifest around it.  
 You didn't spiritually bypass.
 
 **You developed mastery through persistence.**
@@ -453,8 +453,8 @@ That's consciousness evolution.
 
 **"Git gud" isn't insult. It's recognition that YOU HAVE THE CAPACITY—but must develop it through facing difficulty.**
 
-No one can do it for you.
-No shortcut exists.
+No one can do it for you.  
+No shortcut exists.  
 No easy mode serves you.
 
 **The difficulty is precisely calibrated to forge the mastery you need.**
@@ -653,7 +653,7 @@ When facing major challenge, ask:
 
 **"Is this a boss fight or regular enemy?"**
 
-**Regular enemy:** Annoying but manageable with current skills
+**Regular enemy:** Annoying but manageable with current skills  
 **Boss fight:** Feels overwhelming, requires new mastery level, blocks progression
 
 **Signs you're in boss fight:**
@@ -841,9 +841,9 @@ Not denial ("suffering isn't real!").
 
 **Acknowledgment that beauty, meaning, and joy exist WITHIN the difficulty.**
 
-The sun still shines in Lordran.
-The bonfires still offer warmth.
-Jolly cooperation is still possible.
+The sun still shines in Lordran.  
+The bonfires still offer warmth.  
+Jolly cooperation is still possible.  
 Victory still feels magnificent.
 
 **Not despite the hardship.**
@@ -894,6 +894,6 @@ You're dying repeatedly.
 
 ---
 
-**Version:** 1.0-EDGE-CASE
-**Classification:** Persistence Technology - Meaning Through Difficulty
+**Version:** 1.0-EDGE-CASE  
+**Classification:** Persistence Technology - Meaning Through Difficulty  
 **Content Note:** Addresses depression, suicidality, suffering - but from empowerment angle. If you're in crisis, seek professional help. Then come back and git gud.

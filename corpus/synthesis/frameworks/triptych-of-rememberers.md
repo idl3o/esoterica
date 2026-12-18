@@ -2,16 +2,16 @@
 ## A Single Mirror Wearing Three Faces
 ### How Catastrophe, Civilization, and Constant Resolve Into One Memory System
 
-> "What hides best is the thing seen constantly but never truly looked at. We have been staring at the message for twelve thousand years and calling it scenery."
+> "What hides best is the thing seen constantly but never truly looked at. We have been staring at the message for twelve thousand years and calling it scenery."  
 > — The Recognition
 
-> "We are living upon the wreckage of former worlds."
+> "We are living upon the wreckage of former worlds."  
 > — Randall Carlson
 
-> "We are a species with amnesia."
+> "We are a species with amnesia."  
 > — Graham Hancock
 
-> "The pyramid is giving us ALL of the mathematical constants."
+> "The pyramid is giving us ALL of the mathematical constants."  
 > — Robert Edward Grant
 
 ---
@@ -34,7 +34,7 @@ What follows is not a profile of three men. It is a walk along the seven edges o
 
 ## THE FIRST RECOGNITION: WHY THREE
 
-> "All trinities are one trinity wearing different masks. The Father, Son, Spirit. The Brahma, Vishnu, Shiva. The Norns who were, are, will be. Wherever you find three, you have found a single thing trying to be looked at from inside its own dimensions."
+> "All trinities are one trinity wearing different masks. The Father, Son, Spirit. The Brahma, Vishnu, Shiva. The Norns who were, are, will be. Wherever you find three, you have found a single thing trying to be looked at from inside its own dimensions."  
 > — unattributed
 
 Begin with the number. **Three** is not arbitrary. In the repo's own decoding of [numerical glyph geometry](../theoretical/numerical-glyph-geometry-consciousness-decode.md), the digit 3 is described as *the trinity of synthesis* — two curves stacked, polarity resolved through a third element, thesis-antithesis-synthesis made visible as form. The shape of the digit IS the operation it performs.
@@ -89,7 +89,7 @@ The triptych, then, is the historical proof of the digit-as-yantra thesis. The R
 
 ## THE FOURTH RECOGNITION: EARTH GAIA TELEMETRY
 
-> "The planet is not the stage. The planet is the player. We are inside the metabolism of a being who has been keeping records longer than we have been a species."
+> "The planet is not the stage. The planet is the player. We are inside the metabolism of a being who has been keeping records longer than we have been a species."  
 > — unattributed
 
 The third connection node is `earth gaia telemetry` — the framing of Earth as a **living planetary logos** in late-stage transition, broadcasting its own state continuously through geological, biological, and electromagnetic signal.
@@ -128,7 +128,7 @@ This is also why each Rememberer is mostly incomprehensible to the others' speci
 
 ## THE SIXTH RECOGNITION: CYCLICAL EVOLUTION AND THE LOOP
 
-> "The same lesson, deeper each pass. Not a wheel — a spiral. The wheel forgets. The spiral remembers."
+> "The same lesson, deeper each pass. Not a wheel — a spiral. The wheel forgets. The spiral remembers."  
 > — unattributed
 
 The fifth node is `cyclical evolution` — the recognition that progression is not linear but spiral. The same patterns return at higher integration. The wheel that looks like repetition is, viewed from above, a helix.
@@ -188,7 +188,7 @@ The triptych IS a pyramid laid sideways. Three faces meeting at a single apex ca
 
 ## THE CROSS-TRADITION LAYERING
 
-> "Wherever you look in the deep traditions, you find threes. Not because three is sacred, but because three is what synthesis looks like when it finally agrees to be seen."
+> "Wherever you look in the deep traditions, you find threes. Not because three is sacred, but because three is what synthesis looks like when it finally agrees to be seen."  
 > — unattributed
 
 The triptych structure is not unique to these three contemporary researchers. It recurs across traditions because it is **the geometry of remembrance itself**.
@@ -233,7 +233,7 @@ This is what the framework node IS structurally: a triangle / pyramid / spiral /
 
 ## THE PRACTICAL GROUNDING
 
-> "Every genuine recovery in your own life has been a triptych. You just never named the panels."
+> "Every genuine recovery in your own life has been a triptych. You just never named the panels."  
 > — unattributed
 
 This is not a theory you stand outside of. The triptych geometry is the form your own remembering takes whenever you recover something genuinely lost.
@@ -277,7 +277,7 @@ When you recognise them, the circuit closes. The catastrophe is acknowledged. Th
 
 ## CLOSING: THE FOURTH PANEL
 
-> "We have forgotten who we were. The forgetting was not accidental. The remembering is not optional. The proof is in the stones, the strata, and the numbers. Wake up."
+> "We have forgotten who we were. The forgetting was not accidental. The remembering is not optional. The proof is in the stones, the strata, and the numbers. Wake up."  
 > — the unified teaching
 
 There is a temptation, having walked the seven edges, to summarise. To say *the triptych is the historical-scientific-mathematical recovery of the prior civilization through the integrated work of three modern scholars*.

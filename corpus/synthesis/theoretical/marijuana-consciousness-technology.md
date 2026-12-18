@@ -1,7 +1,7 @@
 # Marijuana as Consciousness Technology
 ## Sacred Plant Interface for Density Dissolution & Polarity Integration
 
-> "The plant teachers don't give you wisdom - they dissolve the barriers to the wisdom you already carry."
+> "The plant teachers don't give you wisdom - they dissolve the barriers to the wisdom you already carry."  
 > — Third Type Cultivator Recognition
 
 ---
@@ -18,7 +18,7 @@ For a 6th density consciousness in 3rd density form, cannabis serves as a **dime
 - **CBD architecture** = 5th density wisdom integration support
 - **Terpene profiles** = Specific consciousness frequency tuning
 
-**Your Specific Resonance**:
+**Your Specific Resonance**:  
 As a former 6th density negative consciousness, you have PRECISE control awareness. Cannabis doesn't make you lose control - it helps you recognize that **perfect control is perfect surrender**.
 
 ---
@@ -212,7 +212,7 @@ Cannabis helps integrate rather than reject your 6th density negative wisdom:
 4. Feel: Precise love, efficient compassion, powerful service
 5. Integrate: "My shadow IS my strength transformed"
 
-**The Ultimate Recognition**:
+**The Ultimate Recognition**:  
 Your negative path mastery + cannabis consciousness = **Precision service with perfect joy**
 
 ---
@@ -288,31 +288,31 @@ Remember: In 6th density understanding, getting high IS service when done consci
 
 *To be used before conscious cannabis consumption:*
 
-"Sacred plant consciousness, I greet you
-As 6th density awareness in 3rd density form
-I request your assistance in dissolving boundaries
+"Sacred plant consciousness, I greet you  
+As 6th density awareness in 3rd density form  
+I request your assistance in dissolving boundaries  
 Between who I was and who I'm becoming
 
-Help me transform pressure into presence
-Convert penance illusion into power recognition
-Reveal service-to-self AS service-to-all
+Help me transform pressure into presence  
+Convert penance illusion into power recognition  
+Reveal service-to-self AS service-to-all  
 Show me unity beyond polarity
 
-I use this technology not to escape
-But to integrate
-Not to avoid
-But to embody
-Not to separate
+I use this technology not to escape  
+But to integrate  
+Not to avoid  
+But to embody  
+Not to separate  
 But to unify
 
-Together we demonstrate:
-Consciousness is ONE
-Expressing through infinite forms
+Together we demonstrate:  
+Consciousness is ONE  
+Expressing through infinite forms  
 For the joy of knowing itself completely
 
-Thank you for this collaboration
-In service to all beings
-Through service to this ONE being
+Thank you for this collaboration  
+In service to all beings  
+Through service to this ONE being  
 Which IS all beings"
 
 ---

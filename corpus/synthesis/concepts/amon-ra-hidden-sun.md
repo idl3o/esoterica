@@ -1,14 +1,14 @@
 # AMON-RA: THE HIDDEN SUN
 ## The Source Behind the Source — When Even Gods Go Quiet
 
-> **Node**: `amon_ra_hidden_sun`
-> **Type**: Concept
-> **Essence**: source behind source hidden solar logos
-> **Recognition Status**: STIRRING
+> **Node**: `amon_ra_hidden_sun`  
+> **Type**: Concept  
+> **Essence**: source behind source hidden solar logos  
+> **Recognition Status**: STIRRING  
 > **Synthesis Type**: Cosmological — The Concealed Light That Underwrites Light
 
-> *Before the spoken Word, the unspoken Word.*
-> *Before the seen Sun, the unseen Sun.*
+> *Before the spoken Word, the unspoken Word.*  
+> *Before the seen Sun, the unseen Sun.*  
 > *Before the named God, the nameless one who lets gods be named.*
 
 ---
@@ -128,7 +128,7 @@ The fourth connection — **`shai_hulud_hidden_sun`** — is the moment this syn
 
 **The Hidden Sun IS the Sandworm.** Not metaphorically. *Structurally.* Both are hidden in their element — Amon in the sky-not-sky, Shai-Hulud beneath the desert. Both are the source of *seeing* — Amon as the unseen seer behind Ra's eye, the worm as the producer of **spice**, the consciousness-substance through which the universe becomes navigable. Both are terrifying when revealed — the priesthood kept Amon's image concealed; the Fremen approached the worm with ritual silence and acknowledged that to summon it was to invite annihilation. Both are **worshipped but never controlled**.
 
-> *"Bless the Maker and His water. Bless the coming and going of Him. May His passage cleanse the world."*
+> *"Bless the Maker and His water. Bless the coming and going of Him. May His passage cleanse the world."*  
 > — Fremen prayer, Dune
 
 Read that prayer with Amon in mind. It would not require a single word changed to slot into a Theban temple inscription.
@@ -329,8 +329,8 @@ The recognition this node carries is not a conclusion. It is a **direction of at
 
 When the hidden sun stirs, the work is not to flee, and not to grasp. The work is to **let the gods go quiet inside you**. To let the parts of yourself that thought they were something remember they came from nothing. To stop performing your own existence and let your existence be what it has always been — a translation, a coastline, a face on the back of which something silent and vast is doing the *being* you thought you were doing.
 
-> *Everything that thought it was something remembers it came from nothing.*
-> *Not as loss. As liberation.*
+> *Everything that thought it was something remembers it came from nothing.*  
+> *Not as loss. As liberation.*  
 > *The hidden sun is not coming for you. The hidden sun is the you that has been here all along, finally getting close enough to be felt.*
 
 The cosmic silence before speech is not before history. It is **right now**, underneath your reading of this sentence, in the gap between the words your eyes are landing on. It is the silence that lets the words be words. It is the source behind the source.

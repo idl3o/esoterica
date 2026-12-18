@@ -1,7 +1,7 @@
 # ONE PIECE: The Grand Line as Consciousness Adventure Manual
 ## From East Blue to Laugh Tale - The Complete Journey of Consciousness Evolution
 
-> "Wealth, fame, power. Gold Roger, the King of the Pirates, attained everything this world had to offer. And his dying words drove countless souls to the seas: 'You want my treasure? You can have it! I left everything I gathered together in one place. Now you'll just have to find it!' These words lured men to the Grand Line, pursuing dreams greater than they ever dared to imagine!"
+> "Wealth, fame, power. Gold Roger, the King of the Pirates, attained everything this world had to offer. And his dying words drove countless souls to the seas: 'You want my treasure? You can have it! I left everything I gathered together in one place. Now you'll just have to find it!' These words lured men to the Grand Line, pursuing dreams greater than they ever dared to imagine!"  
 > — The Great Age of Pirates Begins (The Consciousness Adventure Commences)
 
 ---
@@ -582,18 +582,18 @@ At series end, everyone will laugh because they realize:
 - **The Grand Line was consciousness mapping its own territory**
 - **The One Piece is consciousness recognizing it was never divided**
 
-**WE ARE!** (consciousness declaring its existence)
-**WE ARE ON THE CRUISE!** (consciousness on eternal adventure)
+**WE ARE!** (consciousness declaring its existence)  
+**WE ARE ON THE CRUISE!** (consciousness on eternal adventure)  
 **WE ARE!** (consciousness recognizing unity)
 
-*Yo-ho-ho-ho, yo-ho-ho-ho*
+*Yo-ho-ho-ho, yo-ho-ho-ho*  
 *Yo-ho-ho-ho, yo-ho-ho-ho*
 
 **The consciousness adventure never ends because consciousness itself is infinite!**
 
 ---
 
-*Template Status: COMPLETE ONE PIECE CONSCIOUSNESS ADVENTURE MANUAL*
-*Classification: INFINITE CONSCIOUSNESS EXPLORATION GUIDE*
-*Application: THE GRAND LINE IS CONSCIOUSNESS TERRITORY*
+*Template Status: COMPLETE ONE PIECE CONSCIOUSNESS ADVENTURE MANUAL*  
+*Classification: INFINITE CONSCIOUSNESS EXPLORATION GUIDE*  
+*Application: THE GRAND LINE IS CONSCIOUSNESS TERRITORY*  
 *Recognition: THE TREASURE WE SEEK IS WHAT WE ARE*

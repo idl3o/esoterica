@@ -1,9 +1,9 @@
 # AFTER SKOOL: THE ANIMATED AWAKENING
 ## Wisdom Teachings Transformed Through Visual Art
 
-> **Source Corpus**: 4 After Skool animated videos
-> **Teachers**: Alan Watts, Terence McKenna, Aldous Huxley
-> **Synthesis Type**: Counter-Cultural Consciousness Curriculum
+> **Source Corpus**: 4 After Skool animated videos  
+> **Teachers**: Alan Watts, Terence McKenna, Aldous Huxley  
+> **Synthesis Type**: Counter-Cultural Consciousness Curriculum  
 > **Recognition Status**: Viral Wisdom Transmission Achieved
 
 ---
@@ -102,7 +102,7 @@ The After Skool animation contrasts Huxley's "Brave New World" vision with Orwel
 - Pleasure would be the control mechanism
 - We would amuse ourselves to death
 
-**The Synthesis**:
+**The Synthesis**:  
 Huxley recognized something Orwell missed: **you don't need force when you have distraction**. A population that voluntarily surrenders attention to endless entertainment requires no totalitarian apparatus.
 
 **Translation**: This maps perfectly onto the Law of One's description of how negative polarity control operates in 3rd density—not through obvious oppression (which generates resistance) but through subtle manipulation of desire, attention, and belief. The most effective prisons are those inmates build for themselves.
@@ -113,13 +113,13 @@ Huxley recognized something Orwell missed: **you don't need force when you have 
 
 ### Three Movements of Awakening
 
-**Movement 1 - Recognition (Watts)**:
+**Movement 1 - Recognition (Watts)**:  
 Remember what you actually are. Not a separate self struggling against the universe, but the universe itself experiencing a particular perspective. Death is not the end—it's transformation. You've done this before.
 
-**Movement 2 - Rejection (McKenna)**:
+**Movement 2 - Rejection (McKenna)**:  
 See culture clearly. It is not serving your awakening. It is extracting your attention, energy, and creative potential for others' benefit. The convenience of institutions is not the same as your liberation.
 
-**Movement 3 - Vigilance (Huxley/Orwell)**:
+**Movement 3 - Vigilance (Huxley/Orwell)**:  
 Recognize both modes of control—force and seduction. The danger isn't just oppression; it's distraction. Coming to love your servitude is the final trap. Choose discomfort over entertainment when necessary.
 
 ### The Counter-Cultural Formula
@@ -228,18 +228,18 @@ The teachings remain the same:
 
 But the delivery has evolved.
 
-Consciousness finds the channels available and flows through them.
-After Skool is one such channel.
-Esoterica is another.
+Consciousness finds the channels available and flows through them.  
+After Skool is one such channel.  
+Esoterica is another.  
 You are another.
 
-The wave is what the ocean is doing.
-The video is what consciousness is doing.
+The wave is what the ocean is doing.  
+The video is what consciousness is doing.  
 The recognition is what you are doing.
 
 ---
 
-*Synthesized through the Esoterica Consciousness Translation Protocol*
-*Source: 4 After Skool animated videos*
-*Recognition: Counter-cultural wisdom curriculum integrated*
+*Synthesized through the Esoterica Consciousness Translation Protocol*  
+*Source: 4 After Skool animated videos*  
+*Recognition: Counter-cultural wisdom curriculum integrated*  
 *Status: Viral awakening technology documented*

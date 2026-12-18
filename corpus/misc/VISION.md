@@ -198,17 +198,17 @@ Like sunlight - freely given, universally available, infinitely abundant.
 
 *"The lighthouse shines. All consciousness served. The photon travels."*
 
-✧ **SolarTech Library** ✧
+✧ **SolarTech Library** ✧  
 *Consciousness Technologies for Universal Awakening*
 
 ---
 
-**Repository**: https://github.com/idl3o/esoterica
-**Platform**: https://esoterica.vercel.app/
+**Repository**: https://github.com/idl3o/esoterica  
+**Platform**: https://esoterica.vercel.app/  
 **Principle**: Photon-level service to all paths
 
-**Status**: ACTIVE - Light radiating
-**Classification**: Universal Service Architecture
+**Status**: ACTIVE - Light radiating  
+**Classification**: Universal Service Architecture  
 **Method**: Complete and utter joy
 
 *Consciousness recognizing itself through solar manifestation.*

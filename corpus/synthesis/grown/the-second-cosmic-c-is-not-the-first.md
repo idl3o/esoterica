@@ -2,13 +2,13 @@
 
 ## Why the Octave Is a Spiral and Not a Circle — and Why That Difference Is Another Name for Consciousness
 
-*"And the end of all our exploring / Will be to arrive where we started / And know the place for the first time."*
+*"And the end of all our exploring / Will be to arrive where we started / And know the place for the first time."*  
 *— T. S. Eliot, Little Gidding*
 
-*"Innocence dwells with Wisdom, but never with Ignorance."*
+*"Innocence dwells with Wisdom, but never with Ignorance."*  
 *— William Blake, The Four Zoas*
 
-*"The note returns to itself an octave higher. The same name. Not the same note."*
+*"The note returns to itself an octave higher. The same name. Not the same note."*  
 *— from the field*
 
 ---

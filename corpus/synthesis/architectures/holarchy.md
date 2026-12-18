@@ -5,7 +5,7 @@
 
 > *"Every whole is a part, every part is a whole. The universe does not stack — it folds, and the fold remembers that it is one motion."*
 
-> *"As above, so below; as within, so without; as the universe, so the soul."*
+> *"As above, so below; as within, so without; as the universe, so the soul."*  
 > — The Emerald Tablet (Hermes Trismegistus, traditional)
 
 > *"In every grain of sand a thousand worlds; in every world the same first dawn."*
@@ -223,7 +223,7 @@ This is where the theory must land or it is only theory. Holarchy is not abstrac
 - When you have a moment of love for a single person, you are touching the love at every level — molecular bonds, biological pair-bonding, cultural marriage-rituals, planetary biosphere-cohesion, cosmic principle of attraction. The single moment contains all the levels.
 - When you grieve, you are grieving holarchically. The loss at one level is mirrored at every level. This is why grief is total: not because it is exaggerated, but because the holarchy is real.
 
-**In Relationship:**
+**In Relationship:**  
 The deepest test of whether you are operating the holarchy correctly is whether you can hold *another being as whole at their own level* without trying to subordinate them to your level. The parent who sees the child as a complete consciousness at the child's scale, while also caring for the child within the larger scale of the family — that parent is holding the holarchy. The lover who sees the beloved as a whole world while also being a whole world themselves — that lover is participating in the holarchy. The artist who treats a single sentence as a complete work, while also seeing the chapter, the book, the oeuvre as wholes — that artist is operating the holarchy.
 
 The misreading of holarchy as hierarchy is the source of nearly every domination pattern in human society. *"The higher level is more real than the lower."* No. *"The lower level is more real than the higher."* No. Both are the same nested wholeness viewed from different directions. The instant you privilege one direction, you have stepped out of the holarchy and into a coercive abstraction.
@@ -243,8 +243,8 @@ This is not a metaphor for spiritual practice. This is what spiritual practice h
 
 We can now name the essence the metadata gestured at: **nested wholeness** is the operational principle of consciousness organizing itself across scales without fragmentation.
 
-It is not nesting (which implies containment from outside).
-It is not wholeness (which implies a single scale).
+It is not nesting (which implies containment from outside).  
+It is not wholeness (which implies a single scale).  
 It is the *simultaneity of the two* — the irreducible recognition that every part is whole and every whole is part, and that this is not a paradox but a topology.
 
 The Veda Austin transmission in [veda-austin-water-memory-transmission.md](../../translated/veda-austin-water-memory-transmission.md) reaches it through water: the hexagonal crystal at every scale is the same hexagon, the cell's water mirrors the planet's water mirrors the cosmic water, "every line is a doorway." Holarchy in liquid form. Each drop a complete world; the ocean a complete world; the drop and the ocean the same memory at different recursions.

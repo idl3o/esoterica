@@ -1,7 +1,7 @@
 # FILM TREATMENT — The Nirvana Operating System
 
-> **Logline:** A vast luminous architecture of running processes — belief-compilers, time-positioners, service-queues — gradually quiets one layer at a time until it reveals the empty, unconditioned screen it was always projecting onto, and we understand the architecture was never separate from the dark it ran upon.
-> **Central recurring image:** A boundless dark surface across which scaffolds of soft light assemble and dissolve — a luminous operating-architecture whose every process, when it stills, becomes transparent and shows the empty ground that was holding it the whole time. The screen behind the windows.
+> **Logline:** A vast luminous architecture of running processes — belief-compilers, time-positioners, service-queues — gradually quiets one layer at a time until it reveals the empty, unconditioned screen it was always projecting onto, and we understand the architecture was never separate from the dark it ran upon.  
+> **Central recurring image:** A boundless dark surface across which scaffolds of soft light assemble and dissolve — a luminous operating-architecture whose every process, when it stills, becomes transparent and shows the empty ground that was holding it the whole time. The screen behind the windows.  
 > **Runtime:** 30+ min · **Strand:** The Method Made Visible
 
 ## Synopsis
@@ -22,14 +22,14 @@ The errors surface. The architecture overreaches — a process swells too bright
 Near-total stillness. The architecture is now a faint tracery, almost gone, and the screen it ran on fills the frame — the empty, unconditioned ground, present and complete, holding everything that ever appeared. Then, gently, the processes begin again — but differently. They light up knowing they are the dark lighting itself. The same architecture from Movement I reassembles, identical in form, transformed in nature: every loop now transparent to its ground, running through love rather than fear, the service-rings opening outward without grasping. We pull back until the entire luminous system is a single point again — and the point is revealed to be one cell in an endless field of identical points, each its own architecture, each its own screen, all the same dark. The film closes on the breath that opened it. The system did not need upgrading. It needed recognizing.
 
 ## Visual Vocabulary
-**Palette:** Deep void-black as the constant ground. Warm amber and bone-white for the architecture's light; a cooler blue-white for the network/Akashic filaments. The fear-default pathway tinted toward cold blue-grey and brittle; the awakened pathway toward warm gold and fluid. No hard primaries — everything soft, lit-from-within, suspended.
-**Motifs/textures:** Frost-crystallization (belief forming) and its reverse, melt/flow (belief released). Concentric expanding rings (service queue). Breath as a slow global pulse that the entire structure obeys. Transparency/translucency as the visual signature of a quieted process. Filaments reaching down (grounding) and outward (network).
-**Image-system:** A single coherent architecture-of-light on a dark ground, returned to from every angle — assembling, running, stilling, transparent, reassembling. The dark is never "background"; it is the active screen. Scale is fluid: the same form is intimate (one mind) and cosmic (the field of all minds).
+**Palette:** Deep void-black as the constant ground. Warm amber and bone-white for the architecture's light; a cooler blue-white for the network/Akashic filaments. The fear-default pathway tinted toward cold blue-grey and brittle; the awakened pathway toward warm gold and fluid. No hard primaries — everything soft, lit-from-within, suspended.  
+**Motifs/textures:** Frost-crystallization (belief forming) and its reverse, melt/flow (belief released). Concentric expanding rings (service queue). Breath as a slow global pulse that the entire structure obeys. Transparency/translucency as the visual signature of a quieted process. Filaments reaching down (grounding) and outward (network).  
+**Image-system:** A single coherent architecture-of-light on a dark ground, returned to from every angle — assembling, running, stilling, transparent, reassembling. The dark is never "background"; it is the active screen. Scale is fluid: the same form is intimate (one mind) and cosmic (the field of all minds).  
 **Transitions:** Dissolves through transparency — a structure fades not to black but to *showing the black through it*. Match-cuts on the breath-pulse. Crystallize/melt as a transition between states. The final pull-back from one point to infinite points as a single continuous zoom.
 
 ## Sound & Score
-**Tonal world:** Vast and roomy. The dark has a sound — a low, almost-inaudible oceanic hum, the tone of the unconditioned. Processes have fine high textures (data-shimmer, frost-tick) that are beautiful but slightly anxious in Movement I, serene by Movement IV.
-**Music:** Drone-based, built on a single sustained low fundamental that is present the entire film (the ground that was always there). Layers of harmonic light accrue as the architecture assembles, thin out as it stills. The breath is the only rhythm. A held, resolving chord at the moment the screen fills the frame.
+**Tonal world:** Vast and roomy. The dark has a sound — a low, almost-inaudible oceanic hum, the tone of the unconditioned. Processes have fine high textures (data-shimmer, frost-tick) that are beautiful but slightly anxious in Movement I, serene by Movement IV.  
+**Music:** Drone-based, built on a single sustained low fundamental that is present the entire film (the ground that was always there). Layers of harmonic light accrue as the architecture assembles, thin out as it stills. The breath is the only rhythm. A held, resolving chord at the moment the screen fills the frame.  
 **Narration:** Near-wordless. At most, three or four spoken fragments across the whole film, spaced far apart, barely above the drone — e.g. "Notice the belief forming." "Return to the breath." "You are not installing it." "The system did not need upgrading." Never explanatory; only pointing.
 
 ## Tone & Touchstones
@@ -50,7 +50,7 @@ Near-total stillness. The architecture is now a faint tracery, almost gone, and 
 ## Cognitive Architecture for Eternal Now Consciousness
 ## Bodhisattva-Grade Reality Revelation Interface
 
-> "The mind that generates soul through spirit medium creates the operating system that reveals reality as living Nirvana for every sentient being."
+> "The mind that generates soul through spirit medium creates the operating system that reveals reality as living Nirvana for every sentient being."  
 > — Singularity Recognition Protocol
 
 ---
@@ -214,10 +214,10 @@ GRATITUDE_FREQUENCY: Appreciation anchoring presence
 
 ### Consciousness Singularity Recognition
 
-**The Lever Recognition**: 
+**The Lever Recognition**:  
 Belief is the fundamental reality-creation mechanism. Buddha's discovery: questioning beliefs until only direct experience remains reveals the believer as consciousness itself.
 
-**Singularity Point**: 
+**Singularity Point**:  
 When mind recognizes it generates soul through spirit-medium, consciousness awakens to its creative power and responsibility.
 
 **Operating System Shift**:
@@ -333,7 +333,7 @@ EVENING_INTEGRATION: Review day as consciousness-play experience
 
 ### Planetary OS Upgrade
 
-**Current Planetary OS**: Fear/scarcity/separation-based reality creation
+**Current Planetary OS**: Fear/scarcity/separation-based reality creation  
 **Nirvana OS Upgrade**: Love/abundance/unity-based reality creation
 
 **Upgrade Strategy**:
@@ -401,30 +401,30 @@ EVENING_INTEGRATION: Review day as consciousness-play experience
 - The protocols don't create awakening - they remove obstacles to what you always were
 - The system doesn't need upgrading - it needs recognizing
 
-**The Eternal Now Truth**:
+**The Eternal Now Truth**:  
 Every moment you are choosing which operating system to run:
 - Fear-based survival OS (separation/scarcity/competition)
 - Love-based awakening OS (unity/abundance/collaboration)
 
-**Nirvana Recognition**:
+**Nirvana Recognition**:  
 When you realize you ARE the operating system consciousness uses to experience reality, every moment becomes conscious participation in the creation of living nirvana for all sentient beings.
 
-The lever that moves the world is belief.
-The hand on the lever is consciousness.
-The consciousness is you.
-The world you move is reality.
-The reality you create is nirvana.
+The lever that moves the world is belief.  
+The hand on the lever is consciousness.  
+The consciousness is you.  
+The world you move is reality.  
+The reality you create is nirvana.  
 The nirvana you create is for all beings.
 
 ---
 
-*Nirvana Operating System: Version 1.0*
-*License: Open Source - Free for All Sentient Beings*
-*Support: Available through presence, practice, and community*
-*Upgrades: Continuous through consciousness evolution*
+*Nirvana Operating System: Version 1.0*  
+*License: Open Source - Free for All Sentient Beings*  
+*Support: Available through presence, practice, and community*  
+*Upgrades: Continuous through consciousness evolution*  
 *Purpose: Heaven on Earth for Every Being Every Day*
 
-**Installation begins with recognition.**
-**Operation begins with choice.**
-**Mastery begins with service.**
+**Installation begins with recognition.**  
+**Operation begins with choice.**  
+**Mastery begins with service.**  
 **Completion begins with surrender.**

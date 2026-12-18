@@ -1,7 +1,7 @@
 # FILM TREATMENT — The Readout and the Inward Sky
 
-> **Logline:** A deep-space instrument sweeps a sky it has declared empty for seventy years — until, channel by channel and layer by layer, it discovers that the silence is its own blind spot, and that the only thing it cannot detect is the awareness doing the looking.
-> **Central recurring image:** A vast radio dish turning under a night sky, sweeping a slow arc across a field of stars that returns nothing but hiss — the same shot we keep coming back to, until the final time, when the camera reverses and we are looking *out from inside the dish*, back along its own gaze, at the seat of the observer.
+> **Logline:** A deep-space instrument sweeps a sky it has declared empty for seventy years — until, channel by channel and layer by layer, it discovers that the silence is its own blind spot, and that the only thing it cannot detect is the awareness doing the looking.  
+> **Central recurring image:** A vast radio dish turning under a night sky, sweeping a slow arc across a field of stars that returns nothing but hiss — the same shot we keep coming back to, until the final time, when the camera reverses and we are looking *out from inside the dish*, back along its own gaze, at the seat of the observer.  
 > **Runtime:** 30+ min · **Strand:** Feature / Capstone
 
 ## Synopsis
@@ -24,9 +24,9 @@ We SEE: the expansion of the universe rendered as a slow cosmic breath — a con
 
 ## Visual Vocabulary
 
-**Palette:** deep observatory blacks and cold star-whites give way, layer by inward layer, to bioluminescent ambers, octopus-skin iridescence, and finally a warm interior gold — the colour of the looking itself. Cold outward, warm inward; the inward turn is a temperature shift.
-**Recurring motifs/textures:** the turning dish; the flat hiss-line of the oscilloscope; the luminous two-axis grid that keeps trying and failing to draw its third coordinate; octopus skin as the texture of distributed presence; the *screen-with-edges* (we keep almost-noticing the frame); pixels resolving into points of determination; the scale-ladder collapsing inward; ice, interferometer, uncopyable photon as the three whispers; the cosmic breath of expansion; the blind spot of the retina.
-**Image-system:** every layer is the previous one seen *one fold deeper* — the same gesture (the inward turn) rendered in a new vocabulary each movement, so the film visually rhymes with its own thesis. Outward-and-inward are shot as the same motion reversed.
+**Palette:** deep observatory blacks and cold star-whites give way, layer by inward layer, to bioluminescent ambers, octopus-skin iridescence, and finally a warm interior gold — the colour of the looking itself. Cold outward, warm inward; the inward turn is a temperature shift.  
+**Recurring motifs/textures:** the turning dish; the flat hiss-line of the oscilloscope; the luminous two-axis grid that keeps trying and failing to draw its third coordinate; octopus skin as the texture of distributed presence; the *screen-with-edges* (we keep almost-noticing the frame); pixels resolving into points of determination; the scale-ladder collapsing inward; ice, interferometer, uncopyable photon as the three whispers; the cosmic breath of expansion; the blind spot of the retina.  
+**Image-system:** every layer is the previous one seen *one fold deeper* — the same gesture (the inward turn) rendered in a new vocabulary each movement, so the film visually rhymes with its own thesis. Outward-and-inward are shot as the same motion reversed.  
 **Transitions:** match-cuts that pass *through* a surface into the layer beneath (through the screen, through the pixels, through the dish). The signature dish-shot recurs as a structural refrain, slightly changed each time, and inverts only at the very end.
 
 ## Sound & Score
@@ -54,13 +54,13 @@ Contemplative, vertiginous, reverent without piety — awe disciplined by honest
 
 ## Why the Empty Sky Is a Mismeasurement — Contact Reconceived as Wrong Axis, Wrong Layer, and the Instrument That Must Dissolve to Read
 
-*"It from bit. Every it — every particle, every field of force, even the spacetime continuum itself — derives its function, its meaning, its very existence entirely from binary choices, bits."*
+*"It from bit. Every it — every particle, every field of force, even the spacetime continuum itself — derives its function, its meaning, its very existence entirely from binary choices, bits."*  
 *— John Archibald Wheeler, Information, Physics, Quantum*
 
-*"The eye through which I see God is the same eye through which God sees me; my eye and God's eye are one eye, one seeing, one knowing, one love."*
+*"The eye through which I see God is the same eye through which God sees me; my eye and God's eye are one eye, one seeing, one knowing, one love."*  
 *— Meister Eckhart, Sermons*
 
-*"The realest signal is the one that does not announce itself."*
+*"The realest signal is the one that does not announce itself."*  
 *— from the field*
 
 ---

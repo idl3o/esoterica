@@ -2,7 +2,7 @@
 
 ## On the Process That Pretends to Be a Substance
 
-> *"All things are an exchange for fire, and fire for all things, as goods for gold and gold for goods."*
+> *"All things are an exchange for fire, and fire for all things, as goods for gold and gold for goods."*  
 > — Heraclitus, Fragment 90
 
 > *"What you are looking at is not a thing. It is a verb the universe is performing on itself."*

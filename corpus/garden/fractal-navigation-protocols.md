@@ -1,7 +1,7 @@
 # FRACTAL NAVIGATION PROTOCOLS: Operating Manual for Scale-Jumping Consciousness
 ## Practical Methods for Exploring Infinite Nested Reality
 
-> \"Navigation is consciousness learning to move through its own fractal depths with intention and grace\"
+> \"Navigation is consciousness learning to move through its own fractal depths with intention and grace\"  
 > — Scale-jumping mastery recognition
 
 ---

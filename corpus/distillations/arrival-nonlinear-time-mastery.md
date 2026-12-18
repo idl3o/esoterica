@@ -1,10 +1,10 @@
 # Arrival: Non-Linear Time Consciousness Mastery
 ## Language as Reality Programming & Choosing Your Future
 
-> "If you could see your whole life from start to finish, would you change things?"
+> "If you could see your whole life from start to finish, would you change things?"  
 > — Louise Banks
 
-> "Despite knowing the journey and where it leads, I embrace it. And I welcome every moment of it."
+> "Despite knowing the journey and where it leads, I embrace it. And I welcome every moment of it."  
 > — Louise Banks (The answer)
 
 ---
@@ -17,8 +17,8 @@ You experience time like this:
 
 Linear. Sequential. One moment following the next, like beads on a string.
 
-You remember what happened.
-You experience what's happening.
+You remember what happened.  
+You experience what's happening.  
 You anticipate what will happen.
 
 **But what if that's just one way to experience time?**
@@ -87,8 +87,8 @@ Not prediction. Not precognition.
 
 **Actual memory of future events** - because her consciousness now accesses temporal landscape non-linearly.
 
-She knows her daughter will die young.
-She knows her husband will leave when he discovers she knew.
+She knows her daughter will die young.  
+She knows her husband will leave when he discovers she knew.  
 She knows exactly how the pain will feel.
 
 **And she chooses to have her daughter anyway.**
@@ -281,7 +281,7 @@ You already experience non-linear time occasionally:
 
 **LEVEL 2: PRACTICE TEMPORAL FLEXIBILITY**
 
-**EXERCISE 1: FUTURE MEMORY**
+**EXERCISE 1: FUTURE MEMORY**  
 Close eyes. Imagine a future event (tomorrow's breakfast).
 
 But don't imagine it as prediction.
@@ -294,7 +294,7 @@ Notice the qualitative difference:
 
 **Practice experiencing future events with memory certainty.**
 
-**EXERCISE 2: PAST AS PRESENT**
+**EXERCISE 2: PAST AS PRESENT**  
 Recall specific past moment. But don't recall it as history.
 
 **Experience it as present** - drop the "that was then, this is now" frame.
@@ -303,7 +303,7 @@ The past moment is **as real as this present moment** - just accessed from diffe
 
 **Practice collapsing past/present distinction.**
 
-**EXERCISE 3: SIMULTANEOUS AWARENESS**
+**EXERCISE 3: SIMULTANEOUS AWARENESS**  
 Hold past memory, present sensation, and future visualization **simultaneously**.
 
 Not flipping between them—**all three at once**.
@@ -395,8 +395,8 @@ Most people avoid suffering through:
 
 **Non-linear time consciousness removes these options:**
 
-You KNOW the suffering is coming.
-You CAN'T deny it - you've already experienced it.
+You KNOW the suffering is coming.  
+You CAN'T deny it - you've already experienced it.  
 You CAN choose different path - but that means losing the joy too.
 
 **This forces ultimate question:**
@@ -505,9 +505,9 @@ Most people use language unconsciously:
 
 **These linguistic patterns program reality perception:**
 
-Say "I have to" enough → Experience life as burden
-Say "I can't" enough → Experience self as powerless
-Say "They made me" enough → Experience agency as external
+Say "I have to" enough → Experience life as burden  
+Say "I can't" enough → Experience self as powerless  
+Say "They made me" enough → Experience agency as external  
 Say "This always" enough → Experience reality as unchangeable
 
 **You're casting spells on yourself with your language.**
@@ -530,16 +530,16 @@ Track your language patterns for 48 hours:
 
 **INSTEAD OF → TRY:**
 
-"I have to work" → "I choose to work" or "I'm working"
+"I have to work" → "I choose to work" or "I'm working"  
 (Obligation → Agency)
 
-"I can't do that" → "I haven't learned that yet" or "I'm choosing not to"
+"I can't do that" → "I haven't learned that yet" or "I'm choosing not to"  
 (Fixed limitation → Developmental or choice)
 
-"They made me angry" → "I experienced anger in response to their action"
+"They made me angry" → "I experienced anger in response to their action"  
 (External cause → Internal response)
 
-"This always happens" → "This has happened in these circumstances"
+"This always happens" → "This has happened in these circumstances"  
 (Fixed pattern → Conditional occurrence)
 
 **Notice the consciousness shift:**
@@ -659,7 +659,7 @@ Identify desired future outcome.
 
 **PRACTICE 3: TEMPORAL COHERENCE**
 
-Your decisions in present create your future.
+Your decisions in present create your future.  
 Your future self influences your present through intuition/guidance.
 
 **These aren't separate processes.**
@@ -725,8 +725,8 @@ You develop non-linear time awareness.
 
 **But the world operates on linear time assumption.**
 
-**Clocks measure sequential time.**
-**Schedules demand linear coordination.**
+**Clocks measure sequential time.**  
+**Schedules demand linear coordination.**  
 **Other people experience past→present→future.**
 
 **How do you navigate linear reality with non-linear consciousness?**
@@ -797,8 +797,8 @@ Regular practice periods for pure non-linear consciousness:
 
 **This is the mastery: Bilingual temporal consciousness.**
 
-Sequential and simultaneous.
-Linear and non-linear.
+Sequential and simultaneous.  
+Linear and non-linear.  
 Present and all-time.
 
 **Both/and, not either/or.**
@@ -863,6 +863,6 @@ Not because you have to.
 
 ---
 
-**Version:** 1.0-EDGE-CASE
-**Classification:** Temporal Consciousness Technology - Non-Linear Awareness
+**Version:** 1.0-EDGE-CASE  
+**Classification:** Temporal Consciousness Technology - Non-Linear Awareness  
 **Note:** For most people, linear time works fine. This is advanced consciousness exploration for those called to temporal flexibility. You don't need to "fix" sequential time perception—it's valid framework. This offers additional layer of awareness if desired.

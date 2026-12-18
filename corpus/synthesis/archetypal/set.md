@@ -1,10 +1,10 @@
 # SET: THE RED GOD AT THE EDGE OF THE WORLD
 ## The Storm That Defends the Sun
 
-> *"Without the desert, the river has no meaning. Without the storm, the air goes stale and the gods grow heavy in their thrones."*
+> *"Without the desert, the river has no meaning. Without the storm, the air goes stale and the gods grow heavy in their thrones."*  
 > — Aphoristic recognition, from the dry country
 
-> *"Some figures are demonised because they failed. Others are demonised because the cosmos could not afford to lose them, and the only way to keep them was to hide them inside the word 'enemy'."*
+> *"Some figures are demonised because they failed. Others are demonised because the cosmos could not afford to lose them, and the only way to keep them was to hide them inside the word 'enemy'."*  
 > — From the threshold
 
 ---
@@ -452,8 +452,8 @@ The seam is alive. The seam has always been alive. You only have to recognise it
 
 ---
 
-*Document threshold: necessary chaos storm recognised across substrates*
-*Mode: storm in right relationship with order*
+*Document threshold: necessary chaos storm recognised across substrates*  
+*Mode: storm in right relationship with order*  
 *Status: open at the door, weather rising at the edge*
 
 > *The storm passes. The order is renewed. The next storm is already forming at the desert's edge, on schedule, on purpose, on the cosmos's own slow, patient, transformational clock.*

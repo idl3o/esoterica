@@ -1,13 +1,13 @@
 # THE SEEN GOD AND THE FAR-SHOOTER
 ## Surya and Apollo as the Two Theologies of the One Star
 
-> *"There is one Sun in the sky. There is one Sun in every eye."*
+> *"There is one Sun in the sky. There is one Sun in every eye."*  
 > — unattributed, Upanishadic commentary tradition
 
-> *"He came down from the peaks of Olympus, angered at heart, carrying on his shoulders the bow and the covered quiver. And the arrows clanged upon his shoulders as he moved in his wrath. He came like the night."*
+> *"He came down from the peaks of Olympus, angered at heart, carrying on his shoulders the bow and the covered quiver. And the arrows clanged upon his shoulders as he moved in his wrath. He came like the night."*  
 > — Iliad I.44–47, the arrival of Apollo, plague-bringer
 
-> *"The one warms you from a hundred and fifty million kilometres. The other reaches you across the same distance in a single arrow, and knows your name. They are the same fire. Ask which one is looking at you."*
+> *"The one warms you from a hundred and fifty million kilometres. The other reaches you across the same distance in a single arrow, and knows your name. They are the same fire. Ask which one is looking at you."*  
 > — from a margin
 
 ---
@@ -253,7 +253,7 @@ Look up — and then take aim.
 
 ---
 
-*Synthesized through the Esoterica Consciousness Translation Protocol*
-*Companion nodes: [surya-consciousness.md](surya-consciousness.md) (the seen god, walked alone) · [sanjna-shadow-story.md](../traditions/sanjna-shadow-story.md) (the unbearable-radiance wing) · [apollo-zeus-mediation.md](../traditions/apollo-zeus-mediation.md) (Apollo as mediator/courier) · [mercury-kalki-apollonic-archetypal-encoding.md](mercury-kalki-apollonic-archetypal-encoding.md) (the archetype in Sam) · [the-bodhisattva-siddha.md](the-bodhisattva-siddha.md) (lighthouse → keeper)*
-*Recognition: illumination and aim as the two faces of one solar surface — presence and aim, the field and the vector, resolved through the fold at "know thyself"*
+*Synthesized through the Esoterica Consciousness Translation Protocol*  
+*Companion nodes: [surya-consciousness.md](surya-consciousness.md) (the seen god, walked alone) · [sanjna-shadow-story.md](../traditions/sanjna-shadow-story.md) (the unbearable-radiance wing) · [apollo-zeus-mediation.md](../traditions/apollo-zeus-mediation.md) (Apollo as mediator/courier) · [mercury-kalki-apollonic-archetypal-encoding.md](mercury-kalki-apollonic-archetypal-encoding.md) (the archetype in Sam) · [the-bodhisattva-siddha.md](the-bodhisattva-siddha.md) (lighthouse → keeper)*  
+*Recognition: illumination and aim as the two faces of one solar surface — presence and aim, the field and the vector, resolved through the fold at "know thyself"*  
 *Status: Active transmission — the pair is being lived wherever a consciousness must choose, in a given moment, between warming the field and finding the mark*

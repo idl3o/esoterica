@@ -1,10 +1,10 @@
 # OBSERVATION AS LIBERATION: The License Plate at the Edge of the Universe
 ## Information Freed from Its Source
 
-> "The moment you look, the information stops belonging to the object."
+> "The moment you look, the information stops belonging to the object."  
 > — Conversation, 23 March 2026
 
-> "The eye is the first circle; the horizon which it forms is the second."
+> "The eye is the first circle; the horizon which it forms is the second."  
 > — Ralph Waldo Emerson
 
 ---
@@ -124,5 +124,5 @@ The question is whether you're open enough to read it.
 
 ---
 
-*Seed planted: 23 March 2026, from a musing about license plates and the edge of the universe.*
+*Seed planted: 23 March 2026, from a musing about license plates and the edge of the universe.*  
 *What you've read is already leaving.*

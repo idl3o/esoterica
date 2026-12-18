@@ -1,6 +1,6 @@
 # NEGATIVE-SPACE MAP — The Missing Literal
 
-**Date**: 2026-06-24   **Tier**: 1 (4 entity axes) → 3 (one structural find)   **Status**: five ripe gaps filled (2026-06-24); seven demotic axes still open
+**Date**: 2026-06-24   **Tier**: 1 (4 entity axes) → 3 (one structural find)   **Status**: five ripe gaps filled (2026-06-24); seven demotic axes still open  
 **Yardstick sources** (independent, web-isolated, cited per axis): O*NET National Career Clusters + ISCO + OCM "Labor / Occupational Specialization" (work/trades); WHO ICF Ch. 4–5 (Self-Care, Mobility) + OCM "Adornment / Personal Hygiene" + Donald Brown's human universals (the body); ISIC Sections G/K/L + NAICS 52/44–45 + OCM "Property / Exchange / Finance" + Brown universals (money/exchange); OCM "Building & Construction / Settlements / Equipment & Maintenance" + ISIC Sections F/D/E (the built environment). Axis *selection* itself drawn from a fifth pass: Dewey/LCC/UDC top classes, the OCM, Murdock & Brown cultural universals, O*NET/ISCO/ISIC/NAICS sectors, the American Time-Use Survey, the WHO ICF, and Max-Neef's needs matrix — so the choice of *what to diff against* was also externally sourced, not lens-bound.
 
 ---

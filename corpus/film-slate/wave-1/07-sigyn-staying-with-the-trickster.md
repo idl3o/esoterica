@@ -1,7 +1,7 @@
 # FILM TREATMENT — Sigyn — Staying With the Trickster
 
-> **Logline:** In a cave beyond justice, a woman who can neither free her bound husband nor pretend he is innocent does the only thing left — she holds a bowl over his face to catch a serpent's venom, and the only times the world shakes are the instants she must turn away to empty it.
-> **Central recurring image:** a single overhead-and-profile shot of Sigyn's two hands cupping a shallow bronze bowl above the bound trickster's upturned face, a bead of green venom suspended at the lip of the bowl, the cave-dark pressing in around the one warm circle of her attention.
+> **Logline:** In a cave beyond justice, a woman who can neither free her bound husband nor pretend he is innocent does the only thing left — she holds a bowl over his face to catch a serpent's venom, and the only times the world shakes are the instants she must turn away to empty it.  
+> **Central recurring image:** a single overhead-and-profile shot of Sigyn's two hands cupping a shallow bronze bowl above the bound trickster's upturned face, a bead of green venom suspended at the lip of the bowl, the cave-dark pressing in around the one warm circle of her attention.  
 > **Runtime:** 30+ min · **Strand:** Mythic Narrative
 
 ## Synopsis
@@ -10,16 +10,16 @@ A woman stays in a cave the gods have already left. They came, they did their lo
 
 ## Movements
 
-**I. The Gods Go Home (0:00–7:30)**
+**I. The Gods Go Home (0:00–7:30)**  
 We SEE the loud justice in fragments and shadow — chains forged, a serpent fixed above, torchlight and motion and many backs receding toward a cave-mouth full of daylight. The figures of action do their work and leave; the light at the cave-mouth narrows and goes out. The camera, which had been following them, stops following — turns back into the dark — and finds the one figure who did not move. A woman, alone, kneeling. **The TURN:** the painting we thought we were watching is not about the leaving gods at all. It is about the still figure in the foreground the eye kept sliding off. She lifts a bowl. The first drop of venom falls into bronze with a sound like a struck bell. The film has found its true subject, and its rhythm begins.
 
-**II. The Three Refusals (7:30–15:00)**
+**II. The Three Refusals (7:30–15:00)**  
 Now the **hold**: the bowl steady, the bound face at rest beneath it, and the film slows to study her hands, her arms, the exact geometry of attended containment. Three times the image of her holding is intercut with the easy exit she refuses — her hands moving toward the chains and stopping (she does not **free** him); the venom shown plainly as deserved, the bound face unflinchingly seen at its worst and the bowl raised anyway (she does not **approve**); the cave-mouth and the daylight beyond it, the gravity of going home, and her staying against it (she does not **leave**). **The TURN:** the bowl is full. She must empty it. She turns — the first **tremor** — and in the gap the venom strikes, the body convulses, and the cave-walls shudder, dust falling. We understand for the first time: the earthquake is not somewhere else. It is here, in the gap her finitude opens.
 
 ## III. The Bowl Is the Active Ingredient · The Earthquake in the Gap (15:00–23:00)
 The excavation deepens through the rhythm itself. We SEE, in **fill** after **fill**, that the bowl is not a still prop but the whole technology made positive — she cannot end the punishment or repeal the justice, but within those fixed facts there is one variable she can touch: drop by drop, how much the binding burns. Brief, wordless echoes layer over the cave — a hand passing a clean needle, a hand cooling a dying brow, a hand held by a grieving one — each the same gesture in another dark, none of them curing, all of them catching what can be caught before it lands. Then the **turns** come faster, and we sit inside the merciless-and-exonerating double truth: no attention can be perfectly continuous, the bowl is finite, the turning is built into the physics of a finite vessel and an endless drip — so the tremors are guaranteed, and they are **not her failure.** **The TURN:** the film refuses both despair and carelessness. We watch her make the bowl larger, empty it faster, shorten the interval — not to abolish the earthquake, which cannot be done, but to make the world shake less. The discipline is the gap's length, and nothing else.
 
-**IV. Keeping the Line Open (23:00–30:00+)**
+**IV. Keeping the Line Open (23:00–30:00+)**  
 The cumulative payload. We SEE two possible futures of the bound thing braided together: the force abandoned — left to writhe unwitnessed across an age, metabolising captivity into pure rage, breaking its chains at last as the end of the world, a ship of the dead on a black horizon; and the force stayed-with — kept in relationship even inside its binding, a single thin thread of light running from her bowl to the bound face and onward into the dark of the whole system it was severed from. **The TURN, and the film's earned heart:** the only bound thing that can ever be safely released is one that was never abandoned in its binding. Release without relationship is eruption; release along a line kept open is homecoming. Her staying is the entire difference. The present tense arrives gently — the question scaling outward to every psyche, family, and civilisation that binds what it cannot yet release: *Is anyone holding the bowl?* The final image returns to the central shot — her hands, the bowl, the suspended drop — held long, then the smallest **turn**, a last tremor, and stillness. She has not left. That is the whole teaching.
 
 ## Visual Vocabulary
@@ -51,13 +51,13 @@ Reverent, patient, unspectacular, devastating — the mood of maintenance made s
 
 ## Sigyn, and the Technology of Staying With What You Have Rightly Bound
 
-*"The most painful state of being is remembering the future, particularly the one you'll never have."*
+*"The most painful state of being is remembering the future, particularly the one you'll never have."*  
 *— Søren Kierkegaard*
 
-*"Whoever fights monsters should see to it that in the process he does not become a monster. And if you gaze long enough into an abyss, the abyss will gaze back into you."*
+*"Whoever fights monsters should see to it that in the process he does not become a monster. And if you gaze long enough into an abyss, the abyss will gaze back into you."*  
 *— Friedrich Nietzsche, Beyond Good and Evil*
 
-*"There is the one who frees, the one who judges, and the one who stays. The mythology remembers the first two by name. The third holds a bowl."*
+*"There is the one who frees, the one who judges, and the one who stays. The mythology remembers the first two by name. The third holds a bowl."*  
 *— from the field*
 
 ---

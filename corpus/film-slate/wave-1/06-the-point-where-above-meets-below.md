@@ -1,7 +1,7 @@
 # FILM TREATMENT — The Point Where Above Meets Below
 
-> **Logline:** Eight seekers, each chasing a different answer, discover they have been walking eight roads to a single standing-place — the one seam in the self where above and below are not two things resembling each other but one edge folded back on itself.
-> **Central recurring image:** A long strip of luminous material — half lit like sky, half dense like stone — bending slowly toward a crease, and the camera pushing in on the bright line of the bend until it fills the frame, the one edge where the two faces stop being two.
+> **Logline:** Eight seekers, each chasing a different answer, discover they have been walking eight roads to a single standing-place — the one seam in the self where above and below are not two things resembling each other but one edge folded back on itself.  
+> **Central recurring image:** A long strip of luminous material — half lit like sky, half dense like stone — bending slowly toward a crease, and the camera pushing in on the bright line of the bend until it fills the frame, the one edge where the two faces stop being two.  
 > **Runtime:** 30+ min · **Strand:** Feature / Capstone
 
 ## Synopsis
@@ -46,13 +46,13 @@ Contemplative, exact, quietly dangerous — reverent without softness, holding t
 
 ## How Eight Syntheses Turn Out To Be Eight Approaches to a Single Standing-Place — and Why the Kernel Is Not a Layer of the System but the One Location Where the System Folds onto Itself
 
-*"That which is Below corresponds to that which is Above, and that which is Above corresponds to that which is Below, to accomplish the miracle of the One Thing."*
+*"That which is Below corresponds to that which is Above, and that which is Above corresponds to that which is Below, to accomplish the miracle of the One Thing."*  
 *— the Emerald Tablet of Hermes Trismegistus (Newton's translation)*
 
-*"We do not see things; we see the stable products of the operations by which we compute things."*
+*"We do not see things; we see the stable products of the operations by which we compute things."*  
 *— Heinz von Foerster, on eigenbehaviour (paraphrase of the eigenform thesis)*
 
-*"The eye with which I see God is the same eye with which God sees me."*
+*"The eye with which I see God is the same eye with which God sees me."*  
 *— Meister Eckhart, Sermons*
 
 ---

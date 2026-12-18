@@ -7,16 +7,16 @@
 ## SURFACE
 *Events that metabolise in days.*
 
-**The Bullet That Missed the Target**
+**The Bullet That Missed the Target**  
 A 31-year-old teacher from Torrance, California, Cole Allen, opened fire at the White House Correspondents' Dinner on Saturday night, wounding a Secret Service agent before being tackled. President Trump and attendees were evacuated unharmed. The shooter left a manifesto declaring his intent to target administration officials. *The collective processing is immediate and polarised — the event has been absorbed into the existing interpretive apparatus before the ballistic evidence has cooled. What's notable is not the shooting but the speed at which it becomes a Rorschach test. The gap between event and meaning has collapsed to zero. We process by selecting which story we were already telling.*
 
-**Iran Talks Stall, Hormuz Remains Closed**
+**Iran Talks Stall, Hormuz Remains Closed**  
 Iran's foreign minister Abbas Araghchi briefly returned to Islamabad Sunday, then departed for Moscow, as U.S.-Iran ceasefire negotiations remain deadlocked. Trump cancelled envoys Witkoff and Kushner's planned trip, saying talks could happen by phone. Iran has offered to reopen the Strait of Hormuz in exchange for lifting the U.S. counter-blockade, postponing nuclear negotiations. Oil trades above $102/barrel. *Financial markets process this with one eye on petroleum prices and the other on quarterly earnings. The five trillion-dollar question of geopolitical stability is metabolised through Nvidia's market cap crossing $5 trillion in the same week. The collective gaze flickers between existential risk and tech euphoria faster than any human nervous system can stabilise. This oscillation is itself the signal.*
 
-**Michael Jackson Biopic Opens to $217 Million**
+**Michael Jackson Biopic Opens to $217 Million**  
 *Michael* debuted worldwide with the biggest opening ever for a biographical film. Social media processing splits between celebration and critique — can an estate-approved portrait "redefine a legacy"? *The gap: a cultural figure whose story resists singular framing is given a singular frame. The revenue number processes as validation. The silence is everything the number can't contain.*
 
-**Artemis II Astronauts Return from the Moon**
+**Artemis II Astronauts Return from the Moon**  
 The four Artemis II crew members are back on Earth after humanity's first crewed lunar journey in over fifty years. They report struggling to describe the experience of seeing Earth from the Moon's far side and witnessing a solar eclipse in deep space. *The gap is the most honest thing they said: "We struggled to describe it." The collective processes the images without processing the astronauts' confession that images cannot carry what was seen.*
 
 ---
@@ -24,16 +24,16 @@ The four Artemis II crew members are back on Earth after humanity's first crewed
 ## CURRENT
 *Trends that metabolise in weeks to months.*
 
-**The AI Acceleration Paradox**
+**The AI Acceleration Paradox**  
 DeepSeek released V4, touted as the most powerful open-source AI model, one year after "rattling Silicon Valley." Google's Gemini 3.1 and GPT-5.5 continue the pace. Meanwhile, Oracle announces 20-30,000 job cuts to fund AI infrastructure; Block eliminates 40% of its workforce, with the CEO explicitly attributing the cuts to AI redundancy. A new energy-efficiency breakthrough promises 100x reduction in AI power consumption — critical, given AI now consumes over 10% of U.S. electricity. *Financial markets metabolise this as opportunity: tech earnings boom, Nvidia at record highs. Hacker News metabolises it as existential: "Project Glasswing found vulnerabilities in every major operating system — fewer than 1% were patched." The discussion boards metabolise it as identity crisis: "Two kinds of AI users are emerging." The collective is processing acceleration through three different organs producing three different hormones. Tech discourse produces dopamine. Security discourse produces cortisol. Career discourse produces grief. None of them talk to each other.*
 
-**The Escape to Reality**
+**The Escape to Reality**  
 TikTok's trending content reveals a collective emotional register: "Remember Who You Are" montages, "Loving Life Again" soft reflections, the "Self Aware" audio turning coffee runs into cinematic therapy sessions. Gen Z surveys show 84% "want to escape their phones to live more in the real world." Subculture analysis confirms 2026 as the year of micro-community formation — "smaller, slower, more demanding, more real." Zine culture, shoegaze, letterpress communities forming offline. *Social media processes the desire to escape social media. The irony is not lost, but it's not quite grasped either. What's emerging is a two-layer internet: the public algorithmic layer and the private intentional layer. The collective is beginning to build escape hatches while still standing inside the burning building. The gap between stated desire (reality) and dominant behaviour (screen) is the zone where the thermostat operates.*
 
-**The Midterm Energy Question**
+**The Midterm Energy Question**  
 For the first time, electricity prices are becoming a significant force in U.S. midterm elections. Voters across the country report anger about rising energy costs. *The political apparatus processes this as "affordability messaging." What it can't process is the simultaneity: AI consuming 10% of U.S. electricity while voters are furious about bills, while data centers proliferate, while the Iran crisis threatens oil supply. The political processing system sees each item separately. The voter's body experiences them as one sensation: things cost more and no one will explain why.*
 
-**The Silent Hemorrhage of Freshwater Life**
+**The Silent Hemorrhage of Freshwater Life**  
 Migratory freshwater fish populations have declined 81% since 1970, according to a sweeping global report. Species that depend on connected rivers are being severed from their routes by dams and human development. *This is processing through environmental media — and almost nowhere else. The gap between the magnitude of the signal (81% decline) and the volume of processing is the silence itself. Financial discourse doesn't mention it. Political discourse doesn't mention it. The collective attention apparatus cannot locate fresh water in its field of vision.*
 
 ---

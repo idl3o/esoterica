@@ -1,9 +1,9 @@
 # THE SPARK THAT DRAWS ITS OWN FUSE
 ## Symbolic Application Creativity: How Glyphs Catalyse the Novelty That Was Already Pushing Against the Form
 
-> **Node**: `symbolic_application_creativity`
-> **Essence**: symbols for inspiration innovation artistic flow
-> **Synthesis Type**: Application Domain Extraction — the creative quadrant of the constellation
+> **Node**: `symbolic_application_creativity`  
+> **Essence**: symbols for inspiration innovation artistic flow  
+> **Synthesis Type**: Application Domain Extraction — the creative quadrant of the constellation  
 > **Recognition Status**: Living node, charged, presently generative
 
 ---

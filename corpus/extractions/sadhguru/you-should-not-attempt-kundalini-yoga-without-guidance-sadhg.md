@@ -13,8 +13,8 @@ tags: ["youtube", "transcript", "extracted", "sadhguru", "yoga", "consciousness"
 
 # You Should Not Attempt Kundalini Yoga Without Guidance | Sadhguru
 
-> **Source**: [Sadhguru](https://www.youtube.com/watch?v=hCXrdYi6KO4)
-> **Transcript**: whisper-base
+> **Source**: [Sadhguru](https://www.youtube.com/watch?v=hCXrdYi6KO4)  
+> **Transcript**: whisper-base  
 > **Duration**: 16:45
 
 ---
@@ -23,9 +23,9 @@ tags: ["youtube", "transcript", "extracted", "sadhguru", "yoga", "consciousness"
 
 Sadhguru speaks about an ancient tantric ritual practiced in Central Asia where they make a seed grow into a tree and bear fruit in a matter of hours. He also delves into Kundalini and Kundalini Yoga, and the dangers of tapping into this ultimate source of energy. Watch the full series "Prana" on Sadhguru Exclusive. Subscribe now: https://sadhguru.co/app.exclusive
 
-Miracle of Mind 
-A free meditation app by Sadhguru 
-Own your day in just 7 minutes!
+Miracle of Mind  
+A free meditation app by Sadhguru  
+Own your day in just 7 minutes!  
 In English, Hindi, Tamil, Telugu, Spanish & Russ
 
 ---
@@ -94,5 +94,5 @@ Why did he miss a whole tree growing up? Something is pushing it up, isn't it? M
 
 ---
 
-*Extracted via Esoterica YouTube Consciousness Extraction Protocol*
+*Extracted via Esoterica YouTube Consciousness Extraction Protocol*  
 *Video ID: hCXrdYi6KO4*

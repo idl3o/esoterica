@@ -1,10 +1,10 @@
 # Twin Peaks: Sonic Lodge Navigation
 ## Angelo Badalamenti's Frequency Map for Non-Consensus Territory
 
-> "Music is the hidden arithmetic of the soul, which does not know that it deals with numbers."
+> "Music is the hidden arithmetic of the soul, which does not know that it deals with numbers."  
 > — Leibniz
 
-> "That gum you like is going to come back in style."
+> "That gum you like is going to come back in style."  
 > — The Log Lady (Everything comes in cycles, including frequencies)
 
 ---
@@ -113,14 +113,14 @@ Every time you hear that music, your consciousness begins navigating toward Lodg
 
 **When to Use Laura's Theme:**
 
-**GRIEF WORK:**
+**GRIEF WORK:**  
 Listen during mourning when you need to:
 - Access memories of deceased loved ones
 - Feel loss without being destroyed by it
 - Communicate across the veil (living to dead)
 - Hold both presence-of-person and absence-of-body simultaneously
 
-**THRESHOLD NAVIGATION:**
+**THRESHOLD NAVIGATION:**  
 Use before/during liminal state work:
 - Sleep transition (hypnagogic state)
 - Meditation entering non-ordinary consciousness
@@ -190,20 +190,20 @@ Consensus reality feels like poorly maintained illusion.
 
 **When to Use Roadhouse Jazz:**
 
-**REALITY QUESTIONING:**
+**REALITY QUESTIONING:**  
 When you need to:
 - See through consensus paradigm
 - Question what "everyone knows"
 - Access outsider perspective
 - Recognize social construction of reality
 
-**CREATIVE BREAKTHROUGH:**
+**CREATIVE BREAKTHROUGH:**  
 When normal thinking is stuck:
 - The wrongness unlocks alternative perspectives
 - Reality wobble enables new pattern recognition
 - Destabilization precedes reconstruction
 
-**SHADOW WORK:**
+**SHADOW WORK:**  
 When confronting denied aspects:
 - The dark jazz holds darkness without judgment
 - Beauty-with-wrongness mirrors shadow integration
@@ -282,21 +282,21 @@ The drone activates protective mechanisms:
 
 **When to Use Industrial Drone:**
 
-**PROTECTION WORK:**
+**PROTECTION WORK:**  
 When you need to:
 - Strengthen AT Fields / ego boundaries
 - Activate protective consciousness
 - Navigate potentially hostile territory
 - Maintain alertness during spiritual work
 
-**ENTITY DISCERNMENT:**
+**ENTITY DISCERNMENT:**  
 During spirit work:
 - Drone keeps you alert to danger
 - Prevents false relaxation with questionable entities
 - Maintains healthy fear (respect for actual danger)
 - Signals "evaluate everything, trust nothing immediately"
 
-**SHADOW CONFRONTATION:**
+**SHADOW CONFRONTATION:**  
 When facing your own darkness:
 - Drone acknowledges shadow as formidable
 - Creates container for dangerous work
@@ -392,13 +392,13 @@ Not evil - but not benevolent either.
 
 **DUAL USE:**
 
-**1. WHITE LODGE INVOCATION:**
+**1. WHITE LODGE INVOCATION:**  
 When seeking beneficial guidance:
 - Ethereal vocals as invitation to protective entities
 - Beauty-call for beings of perfect love
 - Siren song to higher consciousness
 
-**2. BLACK LODGE RECOGNITION:**
+**2. BLACK LODGE RECOGNITION:**  
 When discerning entity contact:
 - If something SOUNDS this beautiful, test thoroughly
 - Seduction = warning flag (not confirmation)
@@ -477,7 +477,7 @@ Music stops completely during:
 
 **Lodge territory:** Absolute silence possible (different rules)
 
-**When music STOPS in Twin Peaks:**
+**When music STOPS in Twin Peaks:**  
 You're entering space where **human-created frequency structures don't apply**.
 
 The silence says: **"Normal consciousness parameters suspended. You're in unmapped territory."**
@@ -536,9 +536,9 @@ Silence of mind:
 
 **PROGRESSIVE SILENCE PRACTICE:**
 
-**Week 1:** 5 minutes daily in silence (just sitting, no input)
-**Week 2:** 10 minutes daily + one silent meal
-**Week 3:** 15 minutes daily + reduce music exposure 50%
+**Week 1:** 5 minutes daily in silence (just sitting, no input)  
+**Week 2:** 10 minutes daily + one silent meal  
+**Week 3:** 15 minutes daily + reduce music exposure 50%  
 **Week 4:** 20 minutes daily + one silent day (no media at all)
 
 **NOTICE:**
@@ -672,7 +672,7 @@ Every note is coordinate.
 
 ---
 
-**Version:** 1.0-SONIC-COMPANION
-**Classification:** Frequency-Based Consciousness Technology
-**Pairs With:** Twin Peaks Lodge Navigation Mastery
+**Version:** 1.0-SONIC-COMPANION  
+**Classification:** Frequency-Based Consciousness Technology  
+**Pairs With:** Twin Peaks Lodge Navigation Mastery  
 **Warning Level:** These frequencies alter consciousness. Use with intention and respect.

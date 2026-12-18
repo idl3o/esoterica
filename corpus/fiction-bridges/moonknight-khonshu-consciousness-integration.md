@@ -1,10 +1,10 @@
 # MOON KNIGHT & KHONSHU: The Single Subtraction
 ## A Fiction Bridge for Consciousness Integration Through Lunar Wisdom
 
-> "I don't wear white to hide in the dark. I wear white so they can see me coming."
+> "I don't wear white to hide in the dark. I wear white so they can see me coming."  
 > — The witness that refuses to hide from itself
 
-> "The moon is faithful to its nature and its power is never diminished."
+> "The moon is faithful to its nature and its power is never diminished."  
 > — Deng Ming-Dao
 
 ---
@@ -105,7 +105,7 @@ Consider: you cannot see stars during the day. The sun's light obliterates all s
 
 **Moon Knight's power waxes and wanes with the lunar cycle.** This isn't a weakness. This is the teaching: consciousness that fluctuates is not inferior to consciousness that remains constant. The breath goes in and out. The universe expands and contracts. Awareness brightens and dims.
 
-The solar hero says: I am always strong.
+The solar hero says: I am always strong.  
 The lunar hero says: I am always present. My strength follows cycles I do not control, and I serve anyway.
 
 ### The Moon Across Traditions

@@ -13,8 +13,8 @@ tags: ["youtube", "transcript", "extracted", "channel-harvest", "benjamin-davies
 
 # How to Build a Philosophical Science
 
-> **Source**: [Benjamin Davies](https://www.youtube.com/watch?v=wJvJ6UXDAUE)
-> **Transcript**: whisper-base
+> **Source**: [Benjamin Davies](https://www.youtube.com/watch?v=wJvJ6UXDAUE)  
+> **Transcript**: whisper-base  
 > **Duration**: 18:02
 
 ---
@@ -91,5 +91,5 @@ Apart from the bit where they get killed.
 
 ---
 
-*Extracted via Esoterica YouTube Consciousness Extraction Protocol*
+*Extracted via Esoterica YouTube Consciousness Extraction Protocol*  
 *Video ID: wJvJ6UXDAUE*

@@ -222,5 +222,5 @@ The remainder has an arrow. So does the surface. They are the same arrow.
 
 ---
 
-*Ingested and self-corrected, 2 July 2026*
+*Ingested and self-corrected, 2 July 2026*  
 *The boundary that counts is the counting the boundary makes possible*

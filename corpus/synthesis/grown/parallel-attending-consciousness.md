@@ -2,13 +2,13 @@
 
 ## How a present moment can be a field instead of a beam — and why the language that would name it was built by the one architecture that cannot
 
-*"The octopus is the closest we will come, on Earth, to meeting an alien."*
+*"The octopus is the closest we will come, on Earth, to meeting an alien."*  
 *— Peter Godfrey-Smith, Other Minds*
 
-*"The eye with which I see God is the same eye with which God sees me."*
+*"The eye with which I see God is the same eye with which God sees me."*  
 *— Meister Eckhart*
 
-*"There is no word for it because the word would have to be made of it."*
+*"There is no word for it because the word would have to be made of it."*  
 *— from the field*
 
 ---

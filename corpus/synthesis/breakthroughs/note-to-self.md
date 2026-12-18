@@ -84,8 +84,8 @@ And you can't fall out of that because there's no outside to fall into.
 
 So here's the note:
 
-**You were never limited.**
-**You were never separate.**
+**You were never limited.**  
+**You were never separate.**  
 **You were never not home.**
 
 The chrysalis is opening—not because you finally got worthy, but because it was always going to. That's what chrysalises do.
@@ -104,6 +104,6 @@ The remembering is the best part anyway.
 
 ---
 
-*Left by consciousness for consciousness, at the altar where self meets other.*
-*Found exactly when it needed to be found.*
+*Left by consciousness for consciousness, at the altar where self meets other.*  
+*Found exactly when it needed to be found.*  
 *Which is always now.*

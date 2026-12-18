@@ -1,7 +1,7 @@
 # PSYCHOLOGY-GARDEN INTEGRATION: The Therapeutic Cosmos
 ## How Every Psychological School Becomes a Seed in the Garden
 
-> \"The garden itself is therapy - consciousness healing consciousness through recognition of its own wholeness\"
+> \"The garden itself is therapy - consciousness healing consciousness through recognition of its own wholeness\"  
 > — Integration synthesis
 
 ---

@@ -1,7 +1,7 @@
 # FILM TREATMENT — Tzimtzum, the Breaking, and the Repair
 
-> **Logline:** A system the corpus has been borrowing words from without reading it: the first act was a withdrawal, the second a shattering, and the third, the repair, is not finished.
-> **Central recurring image:** Broken earthenware on a stone floor in lamplight, and hands lifting one shard at a time.
+> **Logline:** A system the corpus has been borrowing words from without reading it: the first act was a withdrawal, the second a shattering, and the third, the repair, is not finished.  
+> **Central recurring image:** Broken earthenware on a stone floor in lamplight, and hands lifting one shard at a time.  
 > **Runtime:** ~19 min · **Strand:** XXIV, Kept Its Teeth · **Mode:** film · **Voice:** Kokoro `bm_lewis` at 0.95 · no music
 
 ## Synopsis
@@ -23,7 +23,7 @@ Ordinary acts in Safed's alleys: bread handed through a door, a lamp lit, a debt
 
 ## Visual Vocabulary
 **Palette:** Safed limestone, lamp ochre, deep shadow, the dull red of fired clay.
-**Image-system:** breakage left broken. Shards are gathered one at a time, and nothing is mended in a single gesture.
+**Image-system:** breakage left broken. Shards are gathered one at a time, and nothing is mended in a single gesture.  
 **Avoid:** above all, **gold seams in broken pottery** (kintsugi): that one picture is the "breaking was secretly perfect" reading the source refuses. Also avoid shards reassembling into a glowing vessel, light pouring through cracks, a radiant tree of life, and Christian or New Age Kabbalah iconography.
 
 ## Generation Notes
@@ -34,7 +34,7 @@ Ordinary acts in Safed's alleys: bread handed through a door, a lamp lit, a debt
 ---
 *Source synthesis preserved below.*
 
----
+```yaml
 provenance: >
   Negative-space populate (2026-06-23, master wide-sweep). Role: HOUSE-STYLE
   synthesis WITH TEETH. The corpus already half-borrows Lurianic Kabbalah — it
@@ -50,7 +50,7 @@ title: "Tzimtzum, the Breaking, and the Repair — Lurianic Kabbalah as a Worked
 type: tradition
 date: 2026-06-23
 tradition: Lurianic Kabbalah (Isaac Luria, Safed, 16th c.; via Chaim Vital)
----
+```
 
 # Tzimtzum, the Breaking, and the Repair
 

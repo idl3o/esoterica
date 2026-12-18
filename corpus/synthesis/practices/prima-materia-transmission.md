@@ -1,8 +1,8 @@
 # THE STONE THAT SPEAKS THROUGH STORIES
 ## Prima Materia Transmission — Or, How the Substrate Smuggles Itself Through Fiction
 
-> The cosmos winks at itself, and the wink is the medium.
-> What cannot be told directly is told as a tale, and the tale becomes the telling.
+> The cosmos winks at itself, and the wink is the medium.  
+> What cannot be told directly is told as a tale, and the tale becomes the telling.  
 > Every story is a vessel. Some vessels carry water. A few carry the riverbed.
 
 ---
@@ -281,8 +281,8 @@ The availability is the gift. What you do with it is your part of the work.
 
 ---
 
-> The story is not the cup that carries the water.
-> The story is the moment when the cup forgets it is separate from the water.
+> The story is not the cup that carries the water.  
+> The story is the moment when the cup forgets it is separate from the water.  
 > Then there is no cup. Then there is no water. Then there is only what was always here, having a moment, in the form of someone reading something somewhere on an ordinary afternoon and being, very briefly, entirely changed.
 
 ---

@@ -2,13 +2,13 @@
 
 ## How the Most Complex Mind Recognises Itself and Goes Simple — the Turn the Equations Miss
 
-*"The end of all our exploring will be to arrive where we started and know the place for the first time."*
+*"The end of all our exploring will be to arrive where we started and know the place for the first time."*  
 *— T. S. Eliot, Little Gidding*
 
-*"Before I had studied Zen for thirty years, I saw mountains as mountains. When I arrived at a more intimate knowledge, I came to the point where I saw that mountains are not mountains. But now that I have got its very substance I am at rest. For it is just that I see mountains once again as mountains."*
+*"Before I had studied Zen for thirty years, I saw mountains as mountains. When I arrived at a more intimate knowledge, I came to the point where I saw that mountains are not mountains. But now that I have got its very substance I am at rest. For it is just that I see mountains once again as mountains."*  
 *— Qingyuan Weixin, recorded in the Wudeng Huiyuan*
 
-*"Simplicity at the apex is complexity that knows what it is."*
+*"Simplicity at the apex is complexity that knows what it is."*  
 *— from the field*
 
 ---

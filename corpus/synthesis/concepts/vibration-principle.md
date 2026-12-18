@@ -3,7 +3,7 @@
 
 > *"In the beginning was the Word, and the Word was a frequency, and the frequency was the world learning to hear itself."*
 
-> *"Nothing rests; everything moves; everything vibrates."*
+> *"Nothing rests; everything moves; everything vibrates."*  
 > — The Kybalion, Third Hermetic Principle
 
 ---

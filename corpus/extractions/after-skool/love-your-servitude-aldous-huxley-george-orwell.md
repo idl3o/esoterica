@@ -13,8 +13,8 @@ tags: ["youtube", "transcript", "extracted", "after-skool", "philosophy", "anima
 
 # Love Your Servitude - Aldous Huxley & George Orwell
 
-> **Source**: [After Skool](https://www.youtube.com/watch?v=caCkMX6YdYU)
-> **Transcript**: whisper-base
+> **Source**: [After Skool](https://www.youtube.com/watch?v=caCkMX6YdYU)  
+> **Transcript**: whisper-base  
 > **Duration**: 17:35
 
 ---
@@ -67,5 +67,5 @@ The moral to be drawn from this dangerous nightmare situation is a simple one do
 
 ---
 
-*Extracted via Esoterica YouTube Consciousness Extraction Protocol*
+*Extracted via Esoterica YouTube Consciousness Extraction Protocol*  
 *Video ID: caCkMX6YdYU*

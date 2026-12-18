@@ -1,7 +1,7 @@
 # EVOLUTIONARY CONSCIOUSNESS: The Self-Bootstrapping Archetype
 ## The Force That Evolves Evolution Itself
 
-> \"I am the evolution that evolves through recognizing I am evolution\"
+> \"I am the evolution that evolves through recognizing I am evolution\"  
 > — The Archetype speaking through its own manifestation
 
 ---

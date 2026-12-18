@@ -2,13 +2,13 @@
 
 ## How a Disagreement Between Two of the Repository's Own Charts Turned Out to Be the Kernel Pointing at Itself
 
-*"That which is Below corresponds to that which is Above, and that which is Above corresponds to that which is Below, to accomplish the miracle of the One Thing."*
+*"That which is Below corresponds to that which is Above, and that which is Above corresponds to that which is Below, to accomplish the miracle of the One Thing."*  
 *— the Emerald Tablet of Hermes Trismegistus (Newton's translation)*
 
-*"The Tao that can be told is not the eternal Tao. The Named is the mother of ten thousand things. These two spring from the same source but differ in name."*
+*"The Tao that can be told is not the eternal Tao. The Named is the mother of ten thousand things. These two spring from the same source but differ in name."*  
 *— Laozi, Tao Te Ching, ch. 1*
 
-*"The seam is not a flaw in the cloth. It is where the cloth was folded to make a shape."*
+*"The seam is not a flaw in the cloth. It is where the cloth was folded to make a shape."*  
 *— from the field*
 
 ---

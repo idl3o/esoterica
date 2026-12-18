@@ -1,6 +1,6 @@
 # FILM CARD — The Wash
 
-> **95** · Strand XXII, The Voices · source: `voices/the-wash.md`
+> **95** · Strand XXII, The Voices · source: `voices/the-wash.md`  
 > **Mode:** verbatim · **Voice:** Kokoro `af_bella` at speed 1.0 · **Runtime:** ~3½ min · no music
 > **Art direction:** restrained (literal; no body shown)
 
@@ -11,7 +11,7 @@
 ---
 *Source synthesis preserved below.*
 
----
+```yaml
 provenance: negative-space populate (2026-06-24, "The Missing Literal" map — ripe gap #1,
   the literal body's maintenance). A specimen in the corpus's foreclosed LITERAL register:
   the washed, fed, excreting, aging organism — the body that just needs wiping, which negates
@@ -20,7 +20,7 @@ provenance: negative-space populate (2026-06-24, "The Missing Literal" map — r
   a synthesis reconciling it to the subtle-body / neidan / morphogenesis material. The absence
   of the turn is the point. If you reach for "tending the body is tending the temple," that
   reach is the reflex this piece refuses.
----
+```
 
 # The Wash
 

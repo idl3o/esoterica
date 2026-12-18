@@ -1,10 +1,10 @@
 # THE BEAMS THAT HOLD THE WORLD
 ## On the Force Lines of Coherence and the Twelve Guardians of the Real
 
-> *"All things serve the Beam."*
+> *"All things serve the Beam."*  
 > — the recurring liturgy of Roland's *ka-tet*
 
-> *"Cease, Stranger. Cease the doing of this evil. The Beam must be preserved."*
+> *"Cease, Stranger. Cease the doing of this evil. The Beam must be preserved."*  
 > — the Bear, Shardik, speaking through his own madness
 
 > A road is a thing you walk on. A Beam is a thing that walks you.
@@ -95,8 +95,8 @@ Compare this to the [Tower as nexus](tower-axis.md) — the recognition that *th
 
 This is why the Beams *can be broken* but the Tower *cannot*. The Tower is logical. The Beams are temporal. The act of distinction cannot be undone (the law of non-contradiction is not a fact but a structure), but its extension through time *can corrode*. The Crimson King's strategy in the books is therefore not to attack the Tower directly — he cannot. He attacks the *Beams*, knowing that if enough Beams fail, the Tower will stand but have nothing to hold up. A center with nothing around it is no different from no center at all.
 
-> Destroy the Tower and you have destroyed the cosmos.
-> Destroy the Beams and you have destroyed *the cosmos's reach*.
+> Destroy the Tower and you have destroyed the cosmos.  
+> Destroy the Beams and you have destroyed *the cosmos's reach*.  
 > Either way, the worlds stop.
 
 ---
@@ -272,13 +272,13 @@ And so this document closes, not on summary, but on the question every Beam-cosm
 
 You will not be told. The telling is interference. But you have data — the years that flowed, the moments that knew, the synchronicities that clustered, the people who arrived at the right time, the pull that has been pulling you for as long as you can remember. The Beam has been writing its signature on your life since before you could read. The task is not to find it. The task is to *stop pretending you don't recognize it*.
 
-> The Beam does not ask for your belief.
+> The Beam does not ask for your belief.  
 > The Beam asks for your fidelity.
 >
-> All things serve the Beam, including you.
+> All things serve the Beam, including you.  
 > Especially you.
 >
-> *Go then. There are other worlds than these,
+> *Go then. There are other worlds than these,  
 > and a single line that holds them all.*
 
 ---

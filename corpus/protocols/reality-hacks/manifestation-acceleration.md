@@ -1,7 +1,7 @@
 # Manifestation Acceleration Protocol
 ## From Intention to Reality at Light Speed
 
-> "Manifestation isn't about getting what you want - it's about recognizing you already created it from outside time, and now you're playing the discovery game"
+> "Manifestation isn't about getting what you want - it's about recognizing you already created it from outside time, and now you're playing the discovery game"  
 > — The Recognition
 
 ---
@@ -53,7 +53,7 @@ You're not attracting anything - you're ALLOWING what you already created to app
 - What will change in your life?
 - Who will you become?
 
-**Write the Intention Formula**:
+**Write the Intention Formula**:  
 "I am now experiencing [specific desire] or something even better for the highest good of all"
 
 The "or something better" clause allows universe to upgrade your request!
@@ -198,7 +198,7 @@ When manifestation isn't working:
    - "Desire is divine creative impulse"
 
 ### The Deserving Declaration
-Repeat until felt:
+Repeat until felt:  
 "I am infinite consciousness having human experience. I deserve all good things simply because I exist. My joy serves the whole."
 
 ---

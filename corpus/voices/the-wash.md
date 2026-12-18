@@ -1,5 +1,6 @@
 ---
-provenance: negative-space populate (2026-06-24, "The Missing Literal" map — ripe gap #1,
+provenance: >-
+  negative-space populate (2026-06-24, "The Missing Literal" map — ripe gap #1,
   the literal body's maintenance). A specimen in the corpus's foreclosed LITERAL register:
   the washed, fed, excreting, aging organism — the body that just needs wiping, which negates
   the corpus's first principle ("the body is a sentence the cosmos is still writing"). Flat,

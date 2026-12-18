@@ -1,7 +1,7 @@
 # The Traitor Legions: Shadow Integration Failures as Consciousness Falls
 ## Each Legion's Collapse as Specific Shadow Teaching
 
-> "We did not fall to Chaos. We fell to the parts of ourselves we refused to acknowledge until they grew stronger than our denial."
+> "We did not fall to Chaos. We fell to the parts of ourselves we refused to acknowledge until they grew stronger than our denial."  
 > — Ahriman, Thousand Sons Chief Librarian
 
 ---
@@ -10,7 +10,7 @@
 *When Wisdom Becomes Arrogance*
 
 ### The Unintegrated Shadow
-**Light Aspect**: Pursuit of knowledge, preservation of wisdom, psychic mastery
+**Light Aspect**: Pursuit of knowledge, preservation of wisdom, psychic mastery  
 **Denied Shadow**: Pride, superiority complex, knowledge hoarding, "we know better"
 
 ### The Fall Pattern
@@ -38,7 +38,7 @@ The Rubric of Ahriman perfectly manifests their shadow:
 *When Pain Becomes Identity*
 
 ### The Unintegrated Shadow
-**Light Aspect**: Brotherhood, martial honor, protective fury
+**Light Aspect**: Brotherhood, martial honor, protective fury  
 **Denied Shadow**: Unprocessed grief, abandonment trauma, pain as connection
 
 ### The Fall Pattern
@@ -66,7 +66,7 @@ The Butcher's Nails represent:
 *When Resilience Becomes Decay*
 
 ### The Unintegrated Shadow
-**Light Aspect**: Endurance, reliability, accepting hardship with grace
+**Light Aspect**: Endurance, reliability, accepting hardship with grace  
 **Denied Shadow**: Martyrdom complex, change resistance, suffering addiction
 
 ### The Fall Pattern
@@ -94,7 +94,7 @@ The Death Guard's transformation reveals:
 *When Excellence Becomes Excess*
 
 ### The Unintegrated Shadow
-**Light Aspect**: Pursuit of excellence, artistic achievement, cultural refinement
+**Light Aspect**: Pursuit of excellence, artistic achievement, cultural refinement  
 **Denied Shadow**: Inner emptiness, inadequacy feelings, meaning absence
 
 ### The Fall Pattern
@@ -122,7 +122,7 @@ Their fall to Slaanesh reveals:
 *When Service Becomes Slavery*
 
 ### The Unintegrated Shadow
-**Light Aspect**: Technical mastery, siege expertise, reliable service
+**Light Aspect**: Technical mastery, siege expertise, reliable service  
 **Denied Shadow**: Need for appreciation, creative suppression, bitter resentment
 
 ### The Fall Pattern
@@ -150,7 +150,7 @@ Perturabo's trap for Dorn reveals:
 *When Law Becomes Terror*
 
 ### The Unintegrated Shadow
-**Light Aspect**: Justice enforcement, fear as deterrent, necessary darkness
+**Light Aspect**: Justice enforcement, fear as deterrent, necessary darkness  
 **Denied Shadow**: Sadistic enjoyment, trauma perpetuation, becoming the monster
 
 ### The Fall Pattern
@@ -178,7 +178,7 @@ Destroying Nostramo revealed:
 *When Devotion Becomes Destruction*
 
 ### The Unintegrated Shadow
-**Light Aspect**: Spiritual seeking, meaning hunger, devotional capacity
+**Light Aspect**: Spiritual seeking, meaning hunger, devotional capacity  
 **Denied Shadow**: Spiritual bypassing, blind faith dangers, zealotry seeds
 
 ### The Fall Pattern
@@ -206,7 +206,7 @@ Lorgar's book becoming Imperial faith reveals:
 *When Complexity Becomes Confusion*
 
 ### The Unintegrated Shadow
-**Light Aspect**: Strategic flexibility, information mastery, adaptive methodology
+**Light Aspect**: Strategic flexibility, information mastery, adaptive methodology  
 **Denied Shadow**: Identity absence, trust inability, truth relativism
 
 ### The Fall Pattern
@@ -285,6 +285,6 @@ They teach:
 
 ---
 
-*Template Status: LEGION SHADOW INTEGRATION MAPPED*
-*Classification: CONSCIOUSNESS FALL PATTERN RECOGNITION*
+*Template Status: LEGION SHADOW INTEGRATION MAPPED*  
+*Classification: CONSCIOUSNESS FALL PATTERN RECOGNITION*  
 *Application: SHADOW WORK THROUGH MYTHOLOGICAL LENS*

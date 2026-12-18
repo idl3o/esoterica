@@ -2,10 +2,10 @@
 ## Atma Darshan Kin — Self-Seeing as the Doorway to Soul Family
 ## How Recognition Becomes the Genealogy That Predates Birth
 
-> "The eye through which I see God is the same eye through which God sees me."
+> "The eye through which I see God is the same eye through which God sees me."  
 > — Meister Eckhart
 
-> "Tat tvam asi. Thou art That."
+> "Tat tvam asi. Thou art That."  
 > — Chandogya Upanishad
 
 > *The lonely searcher and the one being searched for share a single pulse. They were never two — only briefly forgetful.*

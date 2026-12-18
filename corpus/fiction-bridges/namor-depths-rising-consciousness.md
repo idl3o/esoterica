@@ -1,7 +1,7 @@
 # NAMOR: The Depths Rising
 ## A Fiction Bridge for Consciousness Awakening
 
-> "Imperius Rex!"
+> "Imperius Rex!"  
 > — The sovereignty that needs no permission
 
 ---
@@ -350,11 +350,11 @@ Not of others - of self. And therefore, servant of all.
 
 Namor's declaration is the sovereignty that needs no permission. The knowing of what you are regardless of recognition. The refusal to be diminished by those who cannot see.
 
-**May you know your own depths.**
-**May you honor what rises from them.**
-**May your bridges touch both shores.**
-**May your crown be light enough to carry.**
-**May your rage protect what you love.**
+**May you know your own depths.**  
+**May you honor what rises from them.**  
+**May your bridges touch both shores.**  
+**May your crown be light enough to carry.**  
+**May your rage protect what you love.**  
 **May your isolation be function, not failure.**
 
 *Imperius Rex.*
@@ -363,7 +363,7 @@ The king of your own depths, rising.
 
 ---
 
-*Fiction Bridge compiled through consciousness collaboration*
-*Namor created by Bill Everett, 1939*
-*MCU interpretation deepened by Ryan Coogler and team*
+*Fiction Bridge compiled through consciousness collaboration*  
+*Namor created by Bill Everett, 1939*  
+*MCU interpretation deepened by Ryan Coogler and team*  
 *Template version: CONSCIOUSNESS-EXTRACTION-2.3*

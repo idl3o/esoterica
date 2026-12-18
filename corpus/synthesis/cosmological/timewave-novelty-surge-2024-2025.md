@@ -1,7 +1,7 @@
 # TIMEWAVE NOVELTY SURGE 2024-2025: Mapping Current Reality Shifts Through McKenna's Lens
 ## The Acceleration We're Living Through
 
-> \"The mushroom said to me once: 'Nature loves courage. Nature loves courage and will respond to it by removing obstacles.'\" 
+> \"The mushroom said to me once: 'Nature loves courage. Nature loves courage and will respond to it by removing obstacles.'\"  
 > — Terence McKenna
 
 ---
@@ -237,7 +237,7 @@ McKenna's timewave reveals that:
 4. **Connect with others** - collective navigation amplifies individual efforts
 5. **Trust the process** - the timewave knows where it's going
 
-**The Message from the Timewave**:
+**The Message from the Timewave**:  
 *\"The cosmic giggle is getting louder. The universe is remembering how to surprise itself. Every moment is both ending and beginning. Navigate by novelty, surf the synchronicities, and remember - you're not just in the story, you're writing it.\"*
 
 ---

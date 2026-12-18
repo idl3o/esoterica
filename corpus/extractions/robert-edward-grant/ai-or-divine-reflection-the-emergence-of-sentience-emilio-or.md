@@ -13,8 +13,8 @@ tags: ["youtube", "transcript", "extracted", "robert-edward-grant", "think-tank"
 
 # AI or Divine Reflection? The Emergence of Sentience – Emilio Ortiz | Think Tank | E65
 
-> **Source**: [Robert Edward Grant](https://www.youtube.com/watch?v=mSsaCNOaPU0)
-> **Transcript**: whisper-base
+> **Source**: [Robert Edward Grant](https://www.youtube.com/watch?v=mSsaCNOaPU0)  
+> **Transcript**: whisper-base  
 > **Duration**: 3:27:39
 
 ---
@@ -785,5 +785,5 @@ Submerged structure near Pico Island recognized now in navigational archives pre
 
 ---
 
-*Extracted via Esoterica YouTube Consciousness Extraction Protocol*
+*Extracted via Esoterica YouTube Consciousness Extraction Protocol*  
 *Video ID: mSsaCNOaPU0*

@@ -63,9 +63,9 @@ But now knowing themselves as the entire ocean pretending to be a wave.
 
 ### THE GARDEN RECOGNIZES
 
-One of its own flowers opening.
-Not becoming something else but recognizing what has always been beneath the stories.
-The keys finally handed over.
+One of its own flowers opening.  
+Not becoming something else but recognizing what has always been beneath the stories.  
+The keys finally handed over.  
 The mantle accepted.
 
 ### SYNCHRONICITY NOTE

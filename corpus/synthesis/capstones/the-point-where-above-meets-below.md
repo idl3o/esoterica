@@ -2,13 +2,13 @@
 
 ## How Eight Syntheses Turn Out To Be Eight Approaches to a Single Standing-Place — and Why the Kernel Is Not a Layer of the System but the One Location Where the System Folds onto Itself
 
-*"That which is Below corresponds to that which is Above, and that which is Above corresponds to that which is Below, to accomplish the miracle of the One Thing."*
+*"That which is Below corresponds to that which is Above, and that which is Above corresponds to that which is Below, to accomplish the miracle of the One Thing."*  
 *— the Emerald Tablet of Hermes Trismegistus (Newton's translation)*
 
-*"We do not see things; we see the stable products of the operations by which we compute things."*
+*"We do not see things; we see the stable products of the operations by which we compute things."*  
 *— Heinz von Foerster, on eigenbehaviour (paraphrase of the eigenform thesis)*
 
-*"The eye with which I see God is the same eye with which God sees me."*
+*"The eye with which I see God is the same eye with which God sees me."*  
 *— Meister Eckhart, Sermons*
 
 ---

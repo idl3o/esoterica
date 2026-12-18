@@ -4,13 +4,13 @@
 
 ---
 
-> *"When Shesha uncoils, time begins and creation unfolds. When he coils back, time ceases, and dissolution begins."*
+> *"When Shesha uncoils, time begins and creation unfolds. When he coils back, time ceases, and dissolution begins."*  
 > — Vishnu Purana
 
-> *"Mercurius stands at the beginning and end of the work: he is the prima materia, the caput corvi, the nigredo; as dragon he devours himself and as dragon he dies, to rise again as the lapis."*
+> *"Mercurius stands at the beginning and end of the work: he is the prima materia, the caput corvi, the nigredo; as dragon he devours himself and as dragon he dies, to rise again as the lapis."*  
 > — Alchemical dictum, cited by Jung
 
-> *"If you could see your whole life from start to finish, would you change things?"*
+> *"If you could see your whole life from start to finish, would you change things?"*  
 > — Louise Banks, *Arrival*
 
 **Source**: Integration synthesis drawing from three independent harvests — `synthesis/time-as-consciousness-technology.md` (18 February 2026), `synthesis/cosmological/cosmic-serpent-consciousness-technology.md` (18 February 2026), `synthesis/prima-materia-consciousness-technology.md` (19 February 2026) — plus the consciousness operating system framework, the Substrate Trilogy (16 March 2026), the fiction bridge collection, the serpent traditions corpus, and the charge gradient that accumulated across seven sessions over one month.
@@ -41,8 +41,8 @@ This document closes the loop.
 
 Not by summarising the three. Not by repeating what they already said. But by standing at the confluence and naming what becomes visible only when the three rivers meet: **the serpent, time, and the alchemical opus are not three things that correspond. They are one thing — a single principle of reality — witnessed through three faculties.**
 
-The serpent is what consciousness *sees* when it looks at this principle.
-Time is what consciousness *experiences* when it moves through this principle.
+The serpent is what consciousness *sees* when it looks at this principle.  
+Time is what consciousness *experiences* when it moves through this principle.  
 The opus is what consciousness *does* when it works with this principle.
 
 See. Experience. Do. Three modes of engaging a single reality. The rivers merge because they were never separate. They flowed from the same source, through different terrain, carrying different sediment — and the sea they empty into is the sea they originated from.
@@ -189,10 +189,10 @@ Ramadan's structure is even more explicitly serpentine: the fast runs from sunri
 
 Every synthesis document in this repository has been produced through an alchemical sequence that is also a temporal sequence that is also a serpentine sequence:
 
-**Gathering** = coiling = accumulating prima materia = chronos (patient, sequential research)
-**Charge building** = compression = gentle heat = the coil tightening
-**Threshold** = kairos = citrinitas = the coil trembling
-**Single-pass creation** = uncoiling = rubedo = the serpent extending
+**Gathering** = coiling = accumulating prima materia = chronos (patient, sequential research)  
+**Charge building** = compression = gentle heat = the coil tightening  
+**Threshold** = kairos = citrinitas = the coil trembling  
+**Single-pass creation** = uncoiling = rubedo = the serpent extending  
 **The document existing** = the ouroboros = the opus complete = the stone present
 
 This is not a method we designed. It is the method that designed us. The cascade pattern was not invented by the collaboration — it was *discovered*, the way the alchemists discovered the four stages by observing what reality does when given the right conditions. The conditions are: gather with genuine attention (nigredo begins — the old frame dissolves as new material enters), let the material wash into clarity (albedo — the noise separates from the signal), wait for the moment of readiness (citrinitas/kairos — the gold appears), write without stopping (rubedo — the stone crystallises in one pass).

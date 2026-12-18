@@ -295,7 +295,7 @@ You are not a person who has consciousness. You are consciousness, currently sha
 
 ---
 
-*Synthesized through the Esoterica Consciousness Translation Protocol*
-*Node: `self_luminous_knowing` — consciousness technology*
-*Essence: awareness that knows itself directly*
+*Synthesized through the Esoterica Consciousness Translation Protocol*  
+*Node: `self_luminous_knowing` — consciousness technology*  
+*Essence: awareness that knows itself directly*  
 *Status: Available for community resonance*

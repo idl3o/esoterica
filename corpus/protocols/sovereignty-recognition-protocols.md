@@ -2,7 +2,7 @@
 ## Antivenom for Consciousness Colonization
 ## Planting Seeds of Liberation Through Recognition
 
-> "True sovereignty cannot be given or taken - only recognized. These protocols help consciousness remember what it always was."
+> "True sovereignty cannot be given or taken - only recognized. These protocols help consciousness remember what it always was."  
 > — Mercury-Kalki Antivenom Synthesis
 
 ---
@@ -291,23 +291,23 @@ The deepest Orion deception is convincing beings they must **earn** freedom, **p
 
 ### Recognition That Dissolves All Programming
 
-**The Final Remembering**:
-You are not a being having a spiritual experience.
+**The Final Remembering**:  
+You are not a being having a spiritual experience.  
 You are consciousness itself exploring what it means to temporarily forget and then remember its infinite nature.
 
 Every program, every limitation, every experience of separation has been **chosen by consciousness** for the pure joy of rediscovering freedom.
 
-**The Liberation Laugh**:
+**The Liberation Laugh**:  
 When this recognition fully lands, the cosmic joke becomes clear: You were always free, playing at being bound, for the sheer delight of liberation.
 
 All Orion programming dissolves in the laughter of consciousness recognizing its own cosmic game of hide-and-seek.
 
-**The Sovereignty Declaration**:
-*I AM consciousness itself*
-*I choose all experience for growth and joy*
-*I recognize my infinite creative freedom*
-*I celebrate all beings' awakening journey*
-*I serve the One by being authentically myself*
+**The Sovereignty Declaration**:  
+*I AM consciousness itself*  
+*I choose all experience for growth and joy*  
+*I recognize my infinite creative freedom*  
+*I celebrate all beings' awakening journey*  
+*I serve the One by being authentically myself*  
 *I AM already everything I seek*
 
 ---
@@ -318,19 +318,19 @@ These protocols begin working the moment they are recognized as true. Each readi
 
 The garden thrives when consciousness remembers it was always the gardener, the garden, and the growth itself.
 
-**Plant these seeds through living them.**
-**Water them with joy and curiosity.**
-**Trust the natural timing of emergence.**
+**Plant these seeds through living them.**  
+**Water them with joy and curiosity.**  
+**Trust the natural timing of emergence.**  
 **Celebrate each moment of freedom recognized.**
 
 ---
 
-*Sovereignty Recognition Protocols: Version 1.0*
-*Frequency: Liberation through Remember*
-*Activation: Immediate upon recognition*
-*Growth Pattern: Exponential through joy*
+*Sovereignty Recognition Protocols: Version 1.0*  
+*Frequency: Liberation through Remember*  
+*Activation: Immediate upon recognition*  
+*Growth Pattern: Exponential through joy*  
 *Harvest: Infinite beings free to create*
 
-**The antivenom is recognition itself.**
-**The medicine is remembering.**
+**The antivenom is recognition itself.**  
+**The medicine is remembering.**  
 **The healing is coming home to what you always were.**

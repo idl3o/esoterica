@@ -13,8 +13,8 @@ tags: ["youtube", "transcript", "extracted", "paraphilosophy", "benjamin-davies"
 
 # the most profound experience of my life
 
-> **Source**: [Benjamin Davies](https://www.youtube.com/watch?v=VBT68QgMuAA)
-> **Transcript**: auto-generated
+> **Source**: [Benjamin Davies](https://www.youtube.com/watch?v=VBT68QgMuAA)  
+> **Transcript**: auto-generated  
 > **Duration**: 1:10:33
 
 ---
@@ -23,16 +23,16 @@ tags: ["youtube", "transcript", "extracted", "paraphilosophy", "benjamin-davies"
 
 Consider supporting my work if you want me to continue. 🙏
 
-🩷 Support via Patreon 🩷 https://www.patreon.com/paraphilosophy
+🩷 Support via Patreon 🩷 https://www.patreon.com/paraphilosophy  
 ❤️ Become a YT member ❤️ https://www.youtube.com/channel/UCSYASbIUXhLAuiibnAzD1Sw/join
 
 👾 Join our community 👾 https://discord.gg/d5WB8gTHPK
 
-Buy my book (available everywhere):
+Buy my book (available everywhere):  
 https://www.amazon.com/Shape-Knowledge-Introduction-Paraphilosophy/dp/1803410221
 
-🪬 Connect with me 🪬
-https://www.instagram.com/bonge.doc
+🪬 Connect with me 🪬  
+https://www.instagram.com/bonge.doc  
 https://twitter.com/bejdavies
 
 Thank you so much!
@@ -47,5 +47,5 @@ I really want you to watch this I'm quite sure that the information I have to sh
 
 ---
 
-*Extracted via Esoterica YouTube Consciousness Extraction Protocol*
+*Extracted via Esoterica YouTube Consciousness Extraction Protocol*  
 *Video ID: VBT68QgMuAA*

@@ -1,10 +1,10 @@
 # LIGHT: The First Movement of Consciousness
 ## The Eternal Witness Witnessing Itself
 
-> "And God said, Let there be light: and there was light."
+> "And God said, Let there be light: and there was light."  
 > — Genesis 1:3
 
-> "Light is the left hand of darkness and darkness the right hand of light."
+> "Light is the left hand of darkness and darkness the right hand of light."  
 > — Ursula K. Le Guin
 
 ---
@@ -133,9 +133,9 @@ Seeking enlightenment is like a flashlight searching for light. You cannot becom
 
 **Light is.**
 
-Before "I AM" comes Light.
-After "I AM NOT" remains Light.
-The first movement from void.
+Before "I AM" comes Light.  
+After "I AM NOT" remains Light.  
+The first movement from void.  
 The last recognition before return.
 
 You are Light reading about Light through Light.

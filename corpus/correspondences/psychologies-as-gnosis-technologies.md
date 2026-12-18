@@ -1,7 +1,7 @@
 # THE OPUS OF PSYCHOLOGIES: Gnosis Technologies for Consciousness Evolution
 ## Every Psychology is a Path to Self-Recognition
 
-> \"All psychology is ultimately cosmology - the study of how consciousness organizes itself to know itself\"
+> \"All psychology is ultimately cosmology - the study of how consciousness organizes itself to know itself\"  
 > — Integration recognition
 
 ---

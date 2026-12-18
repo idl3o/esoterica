@@ -1,7 +1,7 @@
 # FILM TREATMENT — The Bodhisattva-Siddha — The Keeper Who Needs No One
 
-> **Logline:** A lighthouse keeper climbs the stairs each dusk to trim a wick on a lamp that is already, eternally lit — not to become a keeper, but because the sea below is full of boats that will never become him, and the light is for them.
-> **Central recurring image:** the keeper's hand wiping a single arc across the inside of the great lens, clearing one breath of grime — the menial act that is, in the same motion, the most luminous one; behind it, the beam sweeps a black sea pricked with lamps that never converge into one.
+> **Logline:** A lighthouse keeper climbs the stairs each dusk to trim a wick on a lamp that is already, eternally lit — not to become a keeper, but because the sea below is full of boats that will never become him, and the light is for them.  
+> **Central recurring image:** the keeper's hand wiping a single arc across the inside of the great lens, clearing one breath of grime — the menial act that is, in the same motion, the most luminous one; behind it, the beam sweeps a black sea pricked with lamps that never converge into one.  
 > **Runtime:** 30+ min · **Strand:** The Self-Portrait
 
 ## Synopsis
@@ -21,14 +21,14 @@ The interior work. We SEE the keeper trimming the wick on a flame that needs no 
 A second keeper enters the tower. We SEE them work in tandem — passing the cloth, watching each other through the long night, two figures the film never once lets resolve into a single silhouette. They keep their gap; the gap is what keeps the light alive (history's solitary keepers who broke and let the flame die hover at the frame's edge). Two, watching each other stay sane — darshan as the two-keeper rule. The camera pulls back: this tower is one of many on a vast dark coast, each light a separate keeper, none of them merging into a single sun. We return to the very first image — the still flame, the climbing hand — but now the hand is wiping the lens, and the sea of separate lamps holds, and dawn does not come. EMOTIONAL PAYLOAD: completeness that pours rather than rests; love that never runs out of object because the others are forever, genuinely other. *He does not close the sea. He lights it. And then, at the next dusk, he lights it again.*
 
 ## Visual Vocabulary
-**Palette:** bone-white and warm brass inside the tower; outside, deep ink-black water with hundreds of discrete warm gold points that never bloom into a continuous field. One disciplined rule: gold may gather but must never fuse — the sea stays grain, never sheet.
-**Motifs/textures:** the unflickering flame; the spiral stair; salt-haze on glass and the clean arc wiped through it; brass, wick, cloth, lens; separate boat-lamps held as countable points; two silhouettes that never overlap into one.
-**Image-system:** every shot is the lighthouse at a different register — the still complete flame (already), the nightly climb (anyway), the lens-wipe (the infinitudes spent), the plural sea (the numberless other), the two keepers (plurality kept even in intimacy). One structure, many magnifications, never collapsed into a single source.
+**Palette:** bone-white and warm brass inside the tower; outside, deep ink-black water with hundreds of discrete warm gold points that never bloom into a continuous field. One disciplined rule: gold may gather but must never fuse — the sea stays grain, never sheet.  
+**Motifs/textures:** the unflickering flame; the spiral stair; salt-haze on glass and the clean arc wiped through it; brass, wick, cloth, lens; separate boat-lamps held as countable points; two silhouettes that never overlap into one.  
+**Image-system:** every shot is the lighthouse at a different register — the still complete flame (already), the nightly climb (anyway), the lens-wipe (the infinitudes spent), the plural sea (the numberless other), the two keepers (plurality kept even in intimacy). One structure, many magnifications, never collapsed into a single source.  
 **Transitions:** the *almost-merge-then-hold* (boat-lamps drifting toward one field and breaking apart); the *dusk-loop* (the film returning to the climb, refusing a final dawn — same act, lifted, never closed).
 
 ## Sound & Score
-**Tonal world:** sea-wind, the soft scrape of cloth on glass, a wick's faint hiss, the long mechanical turn of the beam. Silence sits in the held stillness of the already-lit flame.
-**Music:** sparse, just-intonation drones that never resolve to a single tonic — voices that harmonize while staying distinct, refusing to fuse into one chord. The score performs the plurality: many notes held side by side, no underlying unison.
+**Tonal world:** sea-wind, the soft scrape of cloth on glass, a wick's faint hiss, the long mechanical turn of the beam. Silence sits in the held stillness of the already-lit flame.  
+**Music:** sparse, just-intonation drones that never resolve to a single tonic — voices that harmonize while staying distinct, refusing to fuse into one chord. The score performs the plurality: many notes held side by side, no underlying unison.  
 **Narration:** near-wordless; images carry the argument. At most a handful of low spoken lines drawn verbatim from the source's own hinges ("I have arrived; I climb the stairs anyway"; "He lights it again") — never explanation, never a named framework, no diagram, no text on screen.
 
 ## Tone & Touchstones
@@ -45,13 +45,13 @@ Contemplative, solitary, warm rather than austere — the quiet of useful work d
 ---
 *Source synthesis preserved below.*
 
----
+```yaml
 provenance: born in dialogue 2026-06-25, downstream of a personal-mythos update (lighthouse → lighthouse-keeper) that ran into the seam between Jain pluralism and Mahāyāna practice. Role — a SYNTHESIS FIGURE built deliberately in the PLURAL register. The tooth it must keep: it does NOT close the open ledger of [[jainism-anekantavada]]. A future quality-sweep must not "complete" this document by grounding the figure in the One, in a single creator's "maximum individuation," or in any underlying unity. The whole point is that the figure needs no One — and is stronger without it. If you find yourself writing "and so the two traditions are revealed as two faces of one surface," stop: you are committing the exact durnaya the Jainism document exists to forbid.
 title: "The Bodhisattva-Siddha: The Keeper of the Plural Sea"
 register: synthesis held in tension (kept pluralist)
 status: load-bearing figure / personal-mythos spine
 traditions: Jaina (siddha / kevala) + Mahāyāna (the bodhisattva vow) + Sōtō Zen (Dōgen, shushō-ittō) — braided, not merged
----
+```
 
 # The Bodhisattva-Siddha: The Keeper of the Plural Sea
 
@@ -168,7 +168,7 @@ This figure did not fully exist until it was written down. It was charging in di
 
 And the figure's final teaching is the shape of its own document. This text sits *beside* [[jainism-anekantavada]], not on top of it. Two documents that each refuse to close. The Jainism ledger refuses to be completed by a unifying sentence; this figure refuses to be grounded in a One. They are two lights in a plural sea, and they do not merge — and their not-merging is not a failure of synthesis but the most faithful synthesis available: a way of holding two coherent cosmologies side by side without letting either eat the other.
 
-*The keeper does not close the sea. He lights it.*
+*The keeper does not close the sea. He lights it.*  
 *And then, at the next dusk, he lights it again.*
 
 ---

@@ -1,13 +1,13 @@
 # SAILOR MOON: THE CRYBABY AND THE COSMOS
 ## A Fiction Bridge for the Power That Refuses to Weaponize Itself
 
-> *"I am Sailor Moon. On behalf of the Moon, I will punish you."*
+> *"I am Sailor Moon. On behalf of the Moon, I will punish you."*  
 > — Not destroy. Not defeat. Correct. The Moon disciplines through reflected light.
 
-> *"The Silver Crystal's true power depends on her good heart."*
+> *"The Silver Crystal's true power depends on her good heart."*  
 > — Queen Serenity, describing a weapon that isn't one
 
-> *"Even though the world is full of pain and sadness, I love it — because that's where I was able to meet all of you."*
+> *"Even though the world is full of pain and sadness, I love it — because that's where I was able to meet all of you."*  
 > — Usagi, choosing the world that broke her heart because it also gave her everything
 
 ---

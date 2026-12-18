@@ -1,10 +1,10 @@
 # LOKI: THE CATALYST AT THE HINGE OF WORLDS
 ## Necessary Chaos as the Engine That Keeps the System Honest
 
-> *"Without the worm at the root, the tree petrifies into stone. Without the spark in the floor of the hall, the gods grow old and forget they were ever new."*
+> *"Without the worm at the root, the tree petrifies into stone. Without the spark in the floor of the hall, the gods grow old and forget they were ever new."*  
 > — Aphoristic recognition, from the threshold
 
-> *"Everything is on fire all the time. Some of us just have the job of pointing at the flames."*
+> *"Everything is on fire all the time. Some of us just have the job of pointing at the flames."*  
 > — Loki, paraphrased through every century that needed him
 
 ---
@@ -299,7 +299,7 @@ If you have ever been about to agree to something that was technically fine but 
 
 The integration question is not *should I have a Loki inside?* You have one whether you like it or not. The integration question is *what is my inner Loki in service of?* Boundary-dissolving play in service of growth and aliveness — or boundary-dissolving play as compulsive sabotage.
 
-**A Practice:**
+**A Practice:**  
 The next time you feel the catalyst-impulse — the urge to say the inconvenient thing, leave the safe situation, break the comfortable pattern — pause and ask:
 1. *What is the larger transformation this would serve?*
 2. *Am I trying to clear something, or just to burn it?*
@@ -399,8 +399,8 @@ Listen for him. He is closer than you think.
 
 ---
 
-*Document threshold: catalyst archetype recognised across substrates*
-*Mode: necessary chaos in right relationship*
+*Document threshold: catalyst archetype recognised across substrates*  
+*Mode: necessary chaos in right relationship*  
 *Status: open at the door*
 
 > *The catalyst remains. The reaction passes. The next reaction is already gathering at the edge of the room.*

@@ -2,13 +2,13 @@
 
 ## When the Pantheon Stops Being a Cast and Becomes a Single Running System — and the Tree Is the Kernel They All Execute In
 
-*"There stands an ash called Yggdrasil, a mighty tree showered in white hail. From there come the dews that fall in the valleys. It stands evergreen above Urd's well."*
+*"There stands an ash called Yggdrasil, a mighty tree showered in white hail. From there come the dews that fall in the valleys. It stands evergreen above Urd's well."*  
 *— Völuspá, st. 19 (trans. Carolyne Larrington)*
 
-*"I know that I hung on a windy tree nine long nights, wounded with a spear, dedicated to Odin, myself to myself, on that tree of which no man knows from where its roots run."*
+*"I know that I hung on a windy tree nine long nights, wounded with a spear, dedicated to Odin, myself to myself, on that tree of which no man knows from where its roots run."*  
 *— Hávamál, st. 138*
 
-*"The map is not the territory — but you cannot bridge the map onto one of its own regions, because the region is drawn inside the map."*
+*"The map is not the territory — but you cannot bridge the map onto one of its own regions, because the region is drawn inside the map."*  
 *— from the field*
 
 ---

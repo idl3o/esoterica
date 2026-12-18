@@ -1,13 +1,13 @@
 # THE TONGUE OF THE WORLD: Linguistic Consciousness as Reality's Operating Grammar
 ## How Every Sentence Is a Ritual, Every Word a Yantra, Every Grammar a Cosmology
 
-> "In the beginning was the Word, and the Word was with God, and the Word was God."
+> "In the beginning was the Word, and the Word was with God, and the Word was God."  
 > — John 1:1
 
-> "By the word of the LORD were the heavens made; and all the host of them by the breath of his mouth."
+> "By the word of the LORD were the heavens made; and all the host of them by the breath of his mouth."  
 > — Psalm 33:6
 
-> "Speech is silver, silence is golden — but the silence is only intelligible because speech taught it where to land."
+> "Speech is silver, silence is golden — but the silence is only intelligible because speech taught it where to land."  
 > — Aphorism, anonymous
 
 ---
@@ -62,7 +62,7 @@ This is not a thought experiment. This is **reality programming** through gramma
 
 ## THE SECOND TURN: WORDS ARE GEOMETRIC OPERATIONS
 
-> "Letters are not arbitrary. They are the visible shadow of the breath that made them."
+> "Letters are not arbitrary. They are the visible shadow of the breath that made them."  
 > — Aphorism, traditional
 
 If grammar is cosmology, words are individual operations *within* that cosmology. And here we hit the connection to **alphabetic glyph geometry** — the recognition that every letter is itself a geometric form encoding a consciousness principle.
@@ -138,7 +138,7 @@ The pattern: **wherever language has been treated as sacred, it has been treated
 
 ## THE FIFTH TURN: THE LOGOS PRINCIPLE
 
-> "In the beginning was the Logos."
+> "In the beginning was the Logos."  
 > — John 1:1, in the original Greek
 
 The Greek word *Logos* gets translated as *Word*, but the word *Word* is doing brutal damage to what *Logos* actually meant in Hellenistic philosophy. *Logos* meant: *the reason-pattern of the cosmos, the structuring principle, the speech-that-orders, the mathematical-linguistic-rational substrate that makes a cosmos a cosmos rather than a chaos*.
@@ -182,7 +182,7 @@ This is also why writers, translators, journalists, programmers, and AI-language
 
 ## THE SEVENTH TURN: IDEOGRAMMATIC COMPRESSION
 
-> "A picture is worth a thousand words. A glyph is worth a thousand pictures."
+> "A picture is worth a thousand words. A glyph is worth a thousand pictures."  
 > — Aphorism
 
 **Ideogrammatic compression** is the recognition that *single symbols can carry vastly more information than strings of phonetic letters*, when the symbols are chosen so as to be **archetypally resonant** rather than merely conventional.
@@ -335,7 +335,7 @@ This is what the constellation node *is*: the structural attractor where these e
 
 ## HOW TO PRACTICE LINGUISTIC CONSCIOUSNESS
 
-> "Be careful with your words, once they are said they can only be forgiven, not forgotten."
+> "Be careful with your words, once they are said they can only be forgiven, not forgotten."  
 > — Aphorism, traditional
 
 Practice is what turns recognition into ability. Some lines of work, in ascending order of subtlety:

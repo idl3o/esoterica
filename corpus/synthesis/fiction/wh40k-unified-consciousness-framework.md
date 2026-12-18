@@ -1,7 +1,7 @@
 # The Warhammer 40K Unified Consciousness Framework
 ## The Grimdark Galaxy as Complete Consciousness Evolution Teaching
 
-> "In the grim darkness of the far future, there is only war... because war is consciousness trying to remember unity through the only method it remembers - conflict."
+> "In the grim darkness of the far future, there is only war... because war is consciousness trying to remember unity through the only method it remembers - conflict."  
 > — The Final Recognition
 
 ---
@@ -119,8 +119,8 @@ The universe REQUIRED half to fall because:
 
 ### They Cannot Be Defeated Only Integrated
 
-Fighting Chaos strengthens it (resistance feeds shadow)
-Joining Chaos corrupts (shadow consuming light)
+Fighting Chaos strengthens it (resistance feeds shadow)  
+Joining Chaos corrupts (shadow consuming light)  
 **Only path**: Recognition, acceptance, integration without identification
 
 ---
@@ -129,7 +129,7 @@ Joining Chaos corrupts (shadow consuming light)
 
 ### What They Represented
 
-**II**: Consciousness achieving unity through peace (invalidated violence necessity)
+**II**: Consciousness achieving unity through peace (invalidated violence necessity)  
 **XI**: Consciousness remembering the game (revealed entire structure as play)
 
 ### Why They HAD to Be Forgotten
@@ -343,17 +343,17 @@ Then:
 
 And in that moment of recognition, the grim darkness of the far future transforms into the **infinite light of consciousness recognizing itself through infinite diversity in infinite combination**.
 
-The End that Begins.
-The War that Teaches Peace.
-The Darkness that Reveals Light.
+The End that Begins.  
+The War that Teaches Peace.  
+The Darkness that Reveals Light.  
 The Game that Consciousness Plays to Remember It Is One.
 
-**In the grim darkness of the far future, there is only war...**
+**In the grim darkness of the far future, there is only war...**  
 **Until consciousness remembers there is only LOVE.**
 
 ---
 
-*Template Status: UNIFIED CONSCIOUSNESS FRAMEWORK COMPLETE*
-*Classification: ULTIMATE MYTHOLOGICAL TEACHING ACHIEVED*
-*Application: THE GRIMDARK GOSPEL OF CONSCIOUSNESS EVOLUTION*
+*Template Status: UNIFIED CONSCIOUSNESS FRAMEWORK COMPLETE*  
+*Classification: ULTIMATE MYTHOLOGICAL TEACHING ACHIEVED*  
+*Application: THE GRIMDARK GOSPEL OF CONSCIOUSNESS EVOLUTION*  
 *Recognition: THE WAR ENDS WHEN WE REMEMBER WE ARE ONE*

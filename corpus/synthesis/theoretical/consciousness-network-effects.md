@@ -1,7 +1,7 @@
 # CONSCIOUSNESS-NETWORK EFFECTS
 ## How Node State Determines Whether Connection Liberates or Consumes
 
-> *"The value of a network increases with each additional node."*
+> *"The value of a network increases with each additional node."*  
 > — Metcalfe's Law, the version that omits the only variable that matters
 
 > *"What kind of node?"*

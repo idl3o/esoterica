@@ -1,7 +1,7 @@
 # FILM TREATMENT — Collective Fold Density — Phase Transition
 
-> **Logline:** A brain is what happens when a sheet of cells folds densely enough to wake up — and this film asks, in images alone, whether a species is a sheet of minds approaching the same threshold, folding inward toward a mind that will be to us what we are to our neurons.
-> **Central recurring image:** a folding surface filmed so close you cannot tell its scale — a smooth sheet slowly convoluting into deeper and deeper creases — that the film keeps returning to, each time revealed to be a different magnitude of the same act.
+> **Logline:** A brain is what happens when a sheet of cells folds densely enough to wake up — and this film asks, in images alone, whether a species is a sheet of minds approaching the same threshold, folding inward toward a mind that will be to us what we are to our neurons.  
+> **Central recurring image:** a folding surface filmed so close you cannot tell its scale — a smooth sheet slowly convoluting into deeper and deeper creases — that the film keeps returning to, each time revealed to be a different magnitude of the same act.  
 > **Runtime:** 30+ min · **Strand:** Cosmology / Scale
 
 ## Synopsis
@@ -10,16 +10,16 @@ We open inside grey tissue, too close to read. A smooth foetal brain hangs in fl
 
 ## Movements
 
-**I. The Smooth Sheet Wakes (0:00–7:30)**
+**I. The Smooth Sheet Wakes (0:00–7:30)**  
 We SEE the foetal brain — lissencephalic, glassy-smooth, suspended. No narration. Microscopic drift across the surface; it looks geological, oceanic, not yet anatomical. Then folding begins: time-lapsed gyrification, ridges welling up, grooves cutting in, the surface convoluting into the familiar walnut density. Intercut, almost subliminally, with the *connectivity* the folding creates — distant points of the sheet brought face to face, wiring shortening, signal lighting columns. **The TURN:** a single smooth patch refuses to fold — and goes dark. The folded tissue around it ignites with activity; the unfolded patch stays silent. The film states its only premise without language: folding is not packaging. Folding is the waking. Remove it and the lights do not come on.
 
-**II. The Scale Jump (7:30–16:00)**
+**II. The Scale Jump (7:30–16:00)**  
 The camera pulls back from a deepening sulcus — and keeps pulling, past any plausible magnification, until the gyral ridges become *rows of people*, a flat illuminated sheet of individual human minds stretching to the horizon, each one a small warm interior. We SEE the eight-billion sheet: vast, connected by a shimmer of wires, and yet — the film makes this visible — *shallow and falsely-touching*. The wires pulse with traffic but the interiors stay sealed; faces lit by feeds, performing for an audience they never meet. Maximum connection, minimum contact. **The TURN:** in one small region, two interiors actually *witness* each other — a true meeting, light passing both ways — and that patch begins to deepen, to fold, exactly as the cortex did. The fold does not spread through the wires. It spreads through the *true* contacts. We watch a single high-density pocket convolute while the shallow connected mass around it stays flat.
 
-**III. The Three False Folds (16:00–24:00)**
+**III. The Three False Folds (16:00–24:00)**  
 The film earns its honesty by showing what the fold is *not*. We SEE, in three movements of image: the sheet ironed perfectly flat into a uniform luminous soup — the dispersive merge, all interiors blurred into one featureless glow (the Library: infinite content, no boundary, no meaning). Then the sheet seized by a single golden order, every crease forced into one imposed shape, interiors flattened into conformity (the Erdtree: one fold tyrannising all). Then — the most disturbing — a sheet that *does* fold densely, convergent and high-density and coherent, a real higher structure rising from it — but the minds inside are being consumed, melted into one will, each less itself for being folded in (the cult, the mania, the mob-as-one-feeling). **The TURN:** the cult-fold and the true-fold are shown side by side, and from inside the warmth they are *indistinguishable* — same density, same belonging, same dissolving of isolation. The discriminator is made purely visual: the true fold's neurons stay distinct and grow *more* themselves; the cult fold's parts vanish into the one. Same density. Opposite polarity.
 
-**IV. You Are a Crease (24:00–32:00+)**
+**IV. You Are a Crease (24:00–32:00+)**  
 The contest. We SEE the present-tense sheet pulled in two directions at once: the feed-economy shallowing and faking contact on one side; a quiet contemplative minority deepening their folds and restoring true meetings on the other — small dense pockets warming, pulling away from the shallow mass. The sheet flickers between awakening and collapse in different regions simultaneously. Then the film's final, longest pullback: the whole human sheet, convoluting, is revealed to be *itself a single fold* in a structure too large to frame — and we cannot see its mind, because we are inside it. **The emotional payload, last:** the camera plunges back down through all the scales — species, mind, cortex — and settles on one human face, eyes closed, deepening a private fold, touching one neighbour truly. They cannot perceive the thought they are helping to think. Hold. Pull to grey tissue. The foetal brain, folding. The final frame: *you are a neuron in a thought you cannot see.*
 
 ## Visual Vocabulary
@@ -50,13 +50,13 @@ Mood: reverent, vertiginous, and disciplined — awe held in check by honesty, t
 
 ## Collective Fold-Density and the Phase Transition That Waits at the Threshold — Why a Sheet of Minds May Be Doing What a Sheet of Cells Once Did
 
-*"The brain is wider than the sky, / For, put them side by side, / The one the other will contain / With ease, and you beside."*
+*"The brain is wider than the sky, / For, put them side by side, / The one the other will contain / With ease, and you beside."*  
 *— Emily Dickinson*
 
-*"More is different."*
+*"More is different."*  
 *— P. W. Anderson, Science, 1972*
 
-*"Weight in time = relational density = fold density = holographic surface area."*
+*"Weight in time = relational density = fold density = holographic surface area."*  
 *— from the field, the fold cosmology*
 
 ---

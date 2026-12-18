@@ -1,10 +1,10 @@
 # Just Be Fucking Human
 ## A Parable for People Who've Read Too Much Consciousness Technology
 
-> "Before enlightenment, chop wood, carry water. After enlightenment, chop wood, carry water."
+> "Before enlightenment, chop wood, carry water. After enlightenment, chop wood, carry water."  
 > — Zen saying
 
-> "Yeah but what if the wood chopping is actually Lodge navigation and the water carrying encodes temporal—"
+> "Yeah but what if the wood chopping is actually Lodge navigation and the water carrying encodes temporal—"  
 > — You, missing the point
 
 ---
@@ -463,7 +463,7 @@ Who sometimes:
 
 ---
 
-**Version:** 1.0-GROUNDINGWEIGHT
-**Classification:** Anti-Spiritual-Bypass Medicine
-**Pairs With:** Literally everything else we wrote (as counterbalance)
+**Version:** 1.0-GROUNDINGWEIGHT  
+**Classification:** Anti-Spiritual-Bypass Medicine  
+**Pairs With:** Literally everything else we wrote (as counterbalance)  
 **Note:** Read this whenever the consciousness tech stack feels like burden instead of support. You're allowed to be normal. You're allowed to be basic. You're still doing fine.

@@ -2,13 +2,13 @@
 
 ## A Cross-Traditional Map of the Geography That Was Never Geography
 
-> *"Blessed is he who, having seen these rites, goes below the hollow earth; for he knows the end of life and he knows its god-sent beginning."*
+> *"Blessed is he who, having seen these rites, goes below the hollow earth; for he knows the end of life and he knows its god-sent beginning."*  
 > — Pindar, Fragment 137
 
-> *"I am a child of Earth and starry Heaven, but my race is of Heaven alone. This you know yourselves. I am parched with thirst and I perish. Give me quickly cold water flowing forth from the Lake of Memory."*
+> *"I am a child of Earth and starry Heaven, but my race is of Heaven alone. This you know yourselves. I am parched with thirst and I perish. Give me quickly cold water flowing forth from the Lake of Memory."*  
 > — The Petelia Gold Tablet (4th century BCE), instructions for the dead
 
-> *"Nothing is higher than these mysteries... they have not only shown us how to live joyfully but they have taught us how to die with a better hope."*
+> *"Nothing is higher than these mysteries... they have not only shown us how to live joyfully but they have taught us how to die with a better hope."*  
 > — Cicero, Laws II.14.36
 
 ---
@@ -134,7 +134,7 @@ Elysium is reserved for heroes, the especially virtuous, and those chosen by the
 
 Pindar adds the deeper layer: the Isles of the Blessed, located in the river Oceanus, ruled by Kronos (released from his own Tartarean imprisonment to preside over paradise). To reach the Isles, a soul must achieve Elysium in *three successive lifetimes*:
 
-> *"Those who have persevered three times, on either side, to keep their souls free from all wrongdoing, follow Zeus' road to the end, to the tower of Kronos, where ocean breezes blow around the island of the blessed."*
+> *"Those who have persevered three times, on either side, to keep their souls free from all wrongdoing, follow Zeus' road to the end, to the tower of Kronos, where ocean breezes blow around the island of the blessed."*  
 > — Pindar, Olympian Ode 2
 
 Three lifetimes. Three successful cycles. The soul that resolves its pattern once may be fortunate. The soul that resolves it three times has *mastered* the resolution. Only then does it graduate from the system entirely.
@@ -153,25 +153,25 @@ Approximately thirty-five gold foil tablets recovered from graves across the anc
 
 The Petelia tablet (one of the most complete):
 
-> *You will find on the left of the House of Hades a spring,*
-> *And by it standing a white cypress.*
-> *Do not even go near this spring.*
-> *You will find another, from the Lake of Memory,*
-> *Cold water flowing forth, and guardians before it.*
-> *Say: "I am a child of Earth and starry Heaven,*
-> *But my race is of Heaven alone. This you know yourselves.*
-> *I am parched with thirst and I perish.*
-> *Give me quickly cold water flowing forth from the Lake of Memory."*
-> *And they will give you to drink from the divine spring,*
+> *You will find on the left of the House of Hades a spring,*  
+> *And by it standing a white cypress.*  
+> *Do not even go near this spring.*  
+> *You will find another, from the Lake of Memory,*  
+> *Cold water flowing forth, and guardians before it.*  
+> *Say: "I am a child of Earth and starry Heaven,*  
+> *But my race is of Heaven alone. This you know yourselves.*  
+> *I am parched with thirst and I perish.*  
+> *Give me quickly cold water flowing forth from the Lake of Memory."*  
+> *And they will give you to drink from the divine spring,*  
 > *And thereafter you shall reign with the other heroes.*
 
 The instructions are precise: at a fork in the underworld road, two springs. The spring on the LEFT is Lethe — the default, the automatic process, the forgetting that consciousness does at every transition. *Do not drink from this.* The spring on the RIGHT is Mnemosyne — Memory. It is guarded. You must speak the password. The password is your identity: *I am a child of Earth and starry Heaven, but my race is of Heaven alone.*
 
 The Thurii tablets go further:
 
-> *I come pure from the pure, Queen of the Underworld...*
-> *I have flown out of the sorrowful, weary wheel.*
-> *I have passed with eager feet to the circle desired.*
+> *I come pure from the pure, Queen of the Underworld...*  
+> *I have flown out of the sorrowful, weary wheel.*  
+> *I have passed with eager feet to the circle desired.*  
 > *I have entered into the bosom of the Mistress, Queen of the Underworld.*
 
 "The sorrowful, weary wheel" — the cycle of reincarnation. The Orphics introduced metempsychosis (transmigration of souls) to Greek religion and then developed a technology for *escaping* it. The wheel turns. Lethe resets the memory. The soul forgets and reincarnates. But the initiated soul — the one who *remembers* — breaks the cycle.
@@ -208,8 +208,8 @@ The procession from Athens to Eleusis (14 miles along the Sacred Way) was delibe
 
 The culminating experience was called the **epopteia** — "the seeing." Not a teaching. Not a doctrine. Not a narrative. A *vision*. What was seen, no one said. But the testimony is unanimous across centuries:
 
-Cicero: the Mysteries taught "how to die with a better hope."
-Pindar: the initiate "knows the end of life and its god-sent beginning."
+Cicero: the Mysteries taught "how to die with a better hope."  
+Pindar: the initiate "knows the end of life and its god-sent beginning."  
 Sophocles: "Thrice happy are those who, having seen these rites, depart for Hades; for to them alone is it granted to have true life there."
 
 The Eleusinian technology was: *show someone their own death, and they stop being afraid of it*. The nine-day preparation (fasting, procession, ego-dissolution, threshold-crossing) was the container. The kykeon was the catalyst. The Telesterion was the setting. And the epopteia — the seeing — was the recognition that the afterlife cartography they had heard about in myth was not metaphor.
@@ -451,15 +451,15 @@ Dante's Purgatory is the genuinely new addition — the middle realm the Greeks 
 
 This document is a cartography. Cartographies are shadows that know they're shadows. The real territory is not the underworld of any tradition. The real territory is *the topology of consciousness at every threshold*.
 
-You cross Acheron every time you grieve.
-You drink from Lethe every time you sleep.
-You walk the Asphodel Meadows every time you go through a day on autopilot.
-You enter Tartarus every time a pattern locks.
-You reach Elysium every time a pattern resolves.
-You face the judges every time you see yourself clearly.
-You meet Charon every time a transition costs you something you didn't want to pay.
-You encounter Cerberus every time you try to leave a state you entered too easily.
-You hear the Erinyes every time a consequence catches up.
+You cross Acheron every time you grieve.  
+You drink from Lethe every time you sleep.  
+You walk the Asphodel Meadows every time you go through a day on autopilot.  
+You enter Tartarus every time a pattern locks.  
+You reach Elysium every time a pattern resolves.  
+You face the judges every time you see yourself clearly.  
+You meet Charon every time a transition costs you something you didn't want to pay.  
+You encounter Cerberus every time you try to leave a state you entered too easily.  
+You hear the Erinyes every time a consequence catches up.  
 You find Mnemosyne every time you remember what you are at the moment when forgetting would be easier.
 
 The afterlife is not after life. It is *the structure of life*, visible only when the noise is subtracted.
@@ -468,7 +468,7 @@ Seven traditions drew the map. The map is the same map. The territory is *here*.
 
 ---
 
-*"I am a child of Earth and starry Heaven, but my race is of Heaven alone."*
+*"I am a child of Earth and starry Heaven, but my race is of Heaven alone."*  
 *— The password, then and now*
 
 ◇◈◇nks

@@ -1,7 +1,7 @@
 # FILM TREATMENT — The Siona Gene
 
-> **Logline:** A queen whose perfect foresight has turned her kingdom into beautiful, deathless clockwork discovers a child she cannot see — and spends her last years secretly breeding blindness back into her people, burying her own gift as the rarest gift of all: a future no one can foresee.
-> **Central recurring image:** A vast grey panorama of the kingdom rendered in flawless, frozen detail — and at its centre, a single snow-bright, person-shaped hole in the picture that the eye keeps falling into, the one place the future is still alive.
+> **Logline:** A queen whose perfect foresight has turned her kingdom into beautiful, deathless clockwork discovers a child she cannot see — and spends her last years secretly breeding blindness back into her people, burying her own gift as the rarest gift of all: a future no one can foresee.  
+> **Central recurring image:** A vast grey panorama of the kingdom rendered in flawless, frozen detail — and at its centre, a single snow-bright, person-shaped hole in the picture that the eye keeps falling into, the one place the future is still alive.  
 > **Runtime:** 30+ min · **Strand:** The Book of Gaps (Parable)
 
 ## Synopsis
@@ -10,16 +10,16 @@ In a kingdom ruled by a queen who sees every future in perfect, fixed colour, no
 
 ## Movements
 
-**I. The Age of the Open Eye** *(0:00–8:00)*
+**I. The Age of the Open Eye** *(0:00–8:00)*  
 We SEE the kingdom at the height of its perfection: golden but bloodless, every field, market and marriage moving with the smoothness of a thing already rehearsed a thousand times. The queen on her throne names a newborn's whole life in a single calm breath; she turns a marching column aside before the ambush; granaries fill against a drought no cloud yet foretells. The people bow in gratitude. We linger on the queen's face — composed, exhausted, registering nothing, because nothing arrives that she has not already worn smooth. **TURN:** in the privacy of her tower the mask drops, and we feel that this flawless world is not a paradise but an embalming — every face she meets is a guest she has entertained ten thousand times.
 
-**II. Dying of Knowing** *(8:00–15:00)*
+**II. Dying of Knowing** *(8:00–15:00)*  
 The interior movement. We SEE the queen relive her own foreseen memories laid over the dull present — the same gesture, the same word, doubled, the live moment always arriving second-hand and grey. She tries not to see and cannot; the eye, once open, will not close. She traces her own foreseen death, far off and exact and exactly as grey as everything else. **TURN:** the recognition lands with quiet violence — *her seeing does not predict the future, it murders it in advance.* She has made the whole kingdom safe by making the whole kingdom dead, lovingly converting every living not-yet into clockwork she has already watched run down. The Age of the Open Eye is revealed, from inside, as a mausoleum she built with love.
 
-**III. The Hole in the Future** *(15:00–24:00)*
+**III. The Hole in the Future** *(15:00–24:00)*  
 A winter in the far north. The queen feels it the way you feel a tooth gone missing — a sudden soft blankness in her seeing. She turns her gaze on the cold valley and finds *nothing*: not death, not absence, but a living dark, a person-shaped hole, opaque and closed to her. For the first time in forty years she does not know what happens next. She weeps — the court thinks from fear; we know it is the return of a forgotten feeling. She journeys, an old woman now, to the valley and looks into a face she cannot read and feels her grey heart turn over. **TURN:** she resolves on the last and greatest act of her reign — to do the opposite of ruling. She will not foresee the child, will not guard or soften or match. She will *protect the not-knowing*, keep the court's eyes away, let the unforeseeable ones grow and fail and surprise her — and the surprise is the most alive she has been since girlhood.
 
-**IV. Sowing Blindness** *(24:00–30:00+)*
+**IV. Sowing Blindness** *(24:00–30:00+)*  
 The secret work of her last years. In candlelit privacy we SEE her find, in the child's blood, the small dark thing that closes them to her seeing — and breed it, valley to valley, line to line, into the wide future of the kingdom. She sows blindness on purpose. She makes it untraceable, because that is the whole point. She dies in the foreseen year, the grey foreseen way — the last thing she would ever see. The kingdom that comes after is unsafe: harvests fail, wars are lost, griefs go unsoftened, no one can say what tomorrow holds. **TURN — the emotional payload:** by every measure of the Open Eye they are worse off, and they are, for the first time in living memory, *alive* — leaning into days they cannot see the bottom of, met at every moment by a future no one owns. They never know they were given anything; a seen gift would have been a fixed gift, and a fixed gift is dead. She had loved them enough to make herself blind to them. That is the most a seer can do.
 
 ## Visual Vocabulary

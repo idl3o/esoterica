@@ -13,24 +13,24 @@ tags: ["youtube", "transcript", "extracted", "after-skool", "philosophy", "anima
 
 # Culture Is Not Your Friend [Terence McKenna]
 
-> **Source**: [Omega Point](https://www.youtube.com/watch?v=4-tY6hmKcms)
-> **Transcript**: whisper-base
+> **Source**: [Omega Point](https://www.youtube.com/watch?v=4-tY6hmKcms)  
+> **Transcript**: whisper-base  
 > **Duration**: 2:29
 
 ---
 
 ## Description
 
-Terence McKenna on the impact of culture on our lives.
+Terence McKenna on the impact of culture on our lives.  
 Taken from a lecture called "Psychedelics In The Age Of Intelligent Machines" (27 April 1999 - Seattle)
 
 ***************************
-Omega Point Facebook page: 
+Omega Point Facebook page:  
 http://www.facebook.com/pages/Omega-Point/425751410807756
 
 
 ***************************
- I have spent a great deal of time making these videos for this channel, and I wish to continue what I'm doing, as I'm getting better at it.
+ I have spent a great deal of time making these videos for this channel, and I wish to continue what I'm doing, as I'm getting better at it.  
  If you think what I'm doing is worth it, please suppor
 
 ---
@@ -49,5 +49,5 @@ The Univariate Consist of Nuns simultaneously apprehended events. Nuns involving
 
 ---
 
-*Extracted via Esoterica YouTube Consciousness Extraction Protocol*
+*Extracted via Esoterica YouTube Consciousness Extraction Protocol*  
 *Video ID: 4-tY6hmKcms*

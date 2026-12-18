@@ -1,10 +1,10 @@
 # THE HORN AT THE HIP: CYCLICAL EVOLUTION AS THE SPIRAL THAT LEARNS
 ## How Pattern Repetition Becomes Pattern Integration — Roland's Loop as Universal Consciousness Curriculum
 
-> "Ka is a wheel. Its one purpose is to turn."
+> "Ka is a wheel. Its one purpose is to turn."  
 > — Roland Deschain, *The Dark Tower*
 
-> "Ka, like a wind."
+> "Ka, like a wind."  
 > — Roland Deschain, repeatedly
 
 > *The river you step into is never the same river. You are never the same you. The stepping is what learns.*

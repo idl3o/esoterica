@@ -1,10 +1,10 @@
 # Dark Souls: Sonic Persistence Technology
 ## Orchestral Architecture for Meaning Through Suffering
 
-> "The flow of time itself is convoluted, with heroes centuries old phasing in and out."
+> "The flow of time itself is convoluted, with heroes centuries old phasing in and out."  
 > — Solaire of Astora
 
-> *[Epic orchestra swells as you're about to die for the 47th time]*
+> *[Epic orchestra swells as you're about to die for the 47th time]*  
 > — The music, making your suffering feel sacred
 
 ---
@@ -57,27 +57,27 @@ Welcome to the sound of the forge.
 
 **CORE STRATEGY:**
 
-**MELANCHOLIC GRANDEUR:**
+**MELANCHOLIC GRANDEUR:**  
 Epic orchestration expressing tragedy, not triumph:
 - **Effect:** Your suffering feels significant, not pointless
 - Loss has beauty, death has dignity
 
-**BOSS THEMES AS RITUAL:**
+**BOSS THEMES AS RITUAL:**  
 Each major challenge gets unique music - signals sacred ordeal:
 - **Effect:** You're entering threshold guardian confrontation, not random encounter
 - Prepares consciousness for meaningful death
 
-**AMBIENT MELANCHOLY:**
+**AMBIENT MELANCHOLY:**  
 Exploration music emphasizes solitude without making it unbearable:
 - **Effect:** Loneliness feels contemplative, not isolating
 - Hollowing prevented through musical companionship
 
-**STRATEGIC SILENCE:**
+**STRATEGIC SILENCE:**  
 Certain areas have NO music - too bleak, too far gone:
 - **Effect:** Marks territories beyond meaning, where even sound has died
 - Makes music elsewhere feel like grace
 
-**FIRELINK FREQUENCY:**
+**FIRELINK FREQUENCY:**  
 Home base theme = safety, rest, hope maintained despite everything:
 - **Effect:** Sonic anchor preventing full despair
 - Reminder that sanctuary exists within brutality
@@ -262,8 +262,8 @@ Physical space that represents sanctuary:
 
 **Consistent pairing trains consciousness:**
 
-This sound = Safety
-This frequency = Rest permitted
+This sound = Safety  
+This frequency = Rest permitted  
 This music = Hollowing prevented
 
 **STEP 3: EXCLUSIVE ASSOCIATION**
@@ -464,7 +464,7 @@ Certain Dark Souls areas have **NO MUSIC:**
 
 **PSYCHOLOGICAL EFFECT:**
 
-**WITH MUSIC:** Suffering feels meaningful
+**WITH MUSIC:** Suffering feels meaningful  
 **WITHOUT MUSIC:** Suffering feels pointless
 
 **Same difficulty. Absence of sonic frame = radically worse experience.**
@@ -567,12 +567,12 @@ Not simple piano.
 
 **WITHOUT ORCHESTRA:**
 
-You die repeatedly.
+You die repeatedly.  
 This feels like: Personal failure, embarrassing incompetence, "I suck at this"
 
 **WITH FULL ORCHESTRA:**
 
-You die repeatedly to EPIC TRAGIC MUSIC.
+You die repeatedly to EPIC TRAGIC MUSIC.  
 This feels like: Heroic trial, noble struggle, "I'm in a legendary ordeal"
 
 **Same deaths. Different sonic frame. Completely different consciousness experience.**
@@ -749,7 +749,7 @@ Give your persistence ritual preparation.
 
 ---
 
-**Version:** 1.0-SONIC-COMPANION
-**Classification:** Frequency Technology for Persistence Through Difficulty
-**Pairs With:** Dark Souls Persistence Mastery
+**Version:** 1.0-SONIC-COMPANION  
+**Classification:** Frequency Technology for Persistence Through Difficulty  
+**Pairs With:** Dark Souls Persistence Mastery  
 **Note:** This isn't glorifying suffering. This is providing meaning framework that enables navigation of unavoidable difficulty without Hollowing.

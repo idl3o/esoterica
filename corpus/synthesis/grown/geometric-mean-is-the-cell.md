@@ -2,13 +2,13 @@
 
 ## How the Geometric Mean of the Smallest and Largest Lengths Lands on a Single Cell — and Whether That Is a Coincidence of Who Is Looking or the Place Where Matter Must Learn to See
 
-*"The eternal mystery of the world is its comprehensibility."*
+*"The eternal mystery of the world is its comprehensibility."*  
 *— Albert Einstein, "Physics and Reality"*
 
-*"We are a way for the cosmos to know itself."*
+*"We are a way for the cosmos to know itself."*  
 *— Carl Sagan, Cosmos*
 
-*"As above, so below; as below, so above — to accomplish the miracle of the one thing."*
+*"As above, so below; as below, so above — to accomplish the miracle of the one thing."*  
 *— the Emerald Tablet (Latin tradition)*
 
 ---

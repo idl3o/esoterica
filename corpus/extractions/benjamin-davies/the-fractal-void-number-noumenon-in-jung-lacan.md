@@ -13,8 +13,8 @@ tags: ["youtube", "transcript", "extracted", "channel-harvest", "benjamin-davies
 
 # The Fractal Void: Number & Noumenon in Jung & Lacan
 
-> **Source**: [Benjamin Davies](https://www.youtube.com/watch?v=jWWlJqIHrrI)
-> **Transcript**: whisper-base
+> **Source**: [Benjamin Davies](https://www.youtube.com/watch?v=jWWlJqIHrrI)  
+> **Transcript**: whisper-base  
 > **Duration**: 22:52
 
 ---
@@ -23,14 +23,14 @@ tags: ["youtube", "transcript", "extracted", "channel-harvest", "benjamin-davies
 
 Carl Jung's psychoid unus mundus and Jacques Lacan's Real in paraphilosophy.
 
-Part 1: https://youtu.be/3Xy9-EGfydw
-Part 3: https://youtu.be/T9t-rV1ocGg
+Part 1: https://youtu.be/3Xy9-EGfydw  
+Part 3: https://youtu.be/T9t-rV1ocGg  
 Part 4: https://youtu.be/UgDSXV3dJV4
 
 This is part 2.
 
-Please support me and help me spread these ideas by buying my book:
-🇺🇸 https://www.amazon.com/Shape-Knowledge-Introduction-Paraphilosophy/dp/1803410221
+Please support me and help me spread these ideas by buying my book:  
+🇺🇸 https://www.amazon.com/Shape-Knowledge-Introduction-Paraphilosophy/dp/1803410221  
 🇬🇧 https://www.amazon.co.uk/Shape-Knowledge-Introduction-Paraphilosophy/dp/1803410221
 
 Also available at your favourite bookseller.
@@ -125,5 +125,5 @@ It is always present within the structure of human understanding for we would ha
 
 ---
 
-*Extracted via Esoterica YouTube Consciousness Extraction Protocol*
+*Extracted via Esoterica YouTube Consciousness Extraction Protocol*  
 *Video ID: jWWlJqIHrrI*

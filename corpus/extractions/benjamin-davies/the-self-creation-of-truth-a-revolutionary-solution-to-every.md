@@ -13,8 +13,8 @@ tags: ["youtube", "transcript", "extracted", "channel-harvest", "benjamin-davies
 
 # The Self-Creation of Truth: A Revolutionary Solution to Everything
 
-> **Source**: [Benjamin Davies](https://www.youtube.com/watch?v=kMwhjcT_NLo)
-> **Transcript**: whisper-base
+> **Source**: [Benjamin Davies](https://www.youtube.com/watch?v=kMwhjcT_NLo)  
+> **Transcript**: whisper-base  
 > **Duration**: 14:24
 
 ---
@@ -23,8 +23,8 @@ tags: ["youtube", "transcript", "extracted", "channel-harvest", "benjamin-davies
 
 A summary and introduction to paraphilosophy. Go EVEN deeper: https://youtu.be/02oZ0GvsJo8
 
-Please support me and help me spread these ideas by buying my book:
-🇺🇸 https://www.amazon.com/Shape-Knowledge-Introduction-Paraphilosophy/dp/1803410221
+Please support me and help me spread these ideas by buying my book:  
+🇺🇸 https://www.amazon.com/Shape-Knowledge-Introduction-Paraphilosophy/dp/1803410221  
 🇬🇧 https://www.amazon.co.uk/Shape-Knowledge-Introduction-Paraphilosophy/dp/1803410221
 
 Also available at your favourite bookseller.
@@ -33,7 +33,7 @@ Author site: https://www.paraphilosophy.com/
 
 👾 Community 👾 https://discord.gg/d5WB8gTHPK
 
-🪬 Connect with me 🪬
+🪬 Connect with me 🪬  
 https://www.
 
 ---
@@ -106,5 +106,5 @@ Rejoice in the fact that all is one, and the one is I. For if we can know this s
 
 ---
 
-*Extracted via Esoterica YouTube Consciousness Extraction Protocol*
+*Extracted via Esoterica YouTube Consciousness Extraction Protocol*  
 *Video ID: kMwhjcT_NLo*

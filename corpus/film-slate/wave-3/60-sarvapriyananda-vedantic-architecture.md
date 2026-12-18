@@ -1,7 +1,7 @@
 # FILM TREATMENT — Sarvapriyananda — The Vedantic Architecture
 
-> **Logline:** A station master stands on an empty platform watching three different trains arrive and depart, and slowly we understand that he is the only thing in the film that never moves — and that he is what we are.
-> **Central recurring image:** An unmoving witness-light on a platform across which the whole world enters and leaves — the screen on which every state plays, equally undisturbed by all of them.
+> **Logline:** A station master stands on an empty platform watching three different trains arrive and depart, and slowly we understand that he is the only thing in the film that never moves — and that he is what we are.  
+> **Central recurring image:** An unmoving witness-light on a platform across which the whole world enters and leaves — the screen on which every state plays, equally undisturbed by all of them.  
 > **Runtime:** 30+ min · **Strand:** The Translated Voices
 
 ## Synopsis
@@ -21,14 +21,14 @@ A man searches a crowd for someone described only as "the one without a head." E
 The film gathers its images into one breath. A mouth opens on a low sustained tone that we feel in the chest (A), narrows and moves inward (U), closes and hums inside the skull (M) — and then stops. The held image is silence: the platform, the screen, the still pool, the unfilled space, all resting in the same quiet that was present before the sound and outlasts it. The express returns one last time — full, urgent, the same crowded world — and this time the camera does not strain to follow it. It rests with the watcher. The blue sky is shown plainly blue even as we understand it is colourless light scattered; the world does not vanish, it only stops being mistaken for the ground. **Closing image:** the platform at the exact moment between trains. No arrival. No departure. Only the watching, and the recognition — landing without a sentence — that the watching was never one of the trains.
 
 ## Visual Vocabulary
-**Palette:** Sun-bleached platform ochres and rail-steel greys for waking; a cooler, smoke-blue desaturation for the dream-train; near-monochrome for the blank platform; warm molten gold as the recurring accent that crosses every section. The cinema-screen white is the purest, most light-filled value in the film.
-**Motifs/textures:** Converging rails and vanishing point; heat-shimmer and wind-moved small objects; molten gold poured between moulds; the unfilled space where a face should resolve; a still reflecting pool; an empty white screen; the open-mouth-to-closed-mouth shape of a single chanted breath.
-**Image-system:** One unmoving point of attention against everything that comes and goes. Every section restates it — station master / gold / headless space / screen / silence — so the viewer's eye learns to find the witness and stop leaving with the content. Figure-and-ground is the whole grammar: late in the film the ground (the watcher, the screen, the silence) becomes figure without anything new entering the frame.
+**Palette:** Sun-bleached platform ochres and rail-steel greys for waking; a cooler, smoke-blue desaturation for the dream-train; near-monochrome for the blank platform; warm molten gold as the recurring accent that crosses every section. The cinema-screen white is the purest, most light-filled value in the film.  
+**Motifs/textures:** Converging rails and vanishing point; heat-shimmer and wind-moved small objects; molten gold poured between moulds; the unfilled space where a face should resolve; a still reflecting pool; an empty white screen; the open-mouth-to-closed-mouth shape of a single chanted breath.  
+**Image-system:** One unmoving point of attention against everything that comes and goes. Every section restates it — station master / gold / headless space / screen / silence — so the viewer's eye learns to find the witness and stop leaving with the content. Figure-and-ground is the whole grammar: late in the film the ground (the watcher, the screen, the silence) becomes figure without anything new entering the frame.  
 **Transitions:** Match-cuts on the act of staying still while content swaps — train dissolves to train to blank to screen across an unchanged foreground. Cuts timed to the departure of each train, never to its arrival, so the rhythm settles into what remains rather than what enters.
 
 ## Sound & Score
-**Tonal world:** The specific acoustics of waiting — distant rail-hum, wind across concrete, a tea-cup scraping, the great pressure-wave of an arriving express and the larger quiet after it leaves. Silence is treated as the loudest element; it is mixed to feel attended, not empty.
-**Music:** Minimal. A single sustained drone that opens (chest-low), narrows, and closes into a skull-hum, then resolves into unscored silence — the AUM architecture carried as sound design rather than melody. No devotional swell, no raga performance; the resonance lives in the body of the tone and the size of the silence after it.
+**Tonal world:** The specific acoustics of waiting — distant rail-hum, wind across concrete, a tea-cup scraping, the great pressure-wave of an arriving express and the larger quiet after it leaves. Silence is treated as the loudest element; it is mixed to feel attended, not empty.  
+**Music:** Minimal. A single sustained drone that opens (chest-low), narrows, and closes into a skull-hum, then resolves into unscored silence — the AUM architecture carried as sound design rather than melody. No devotional swell, no raga performance; the resonance lives in the body of the tone and the size of the silence after it.  
 **Narration:** Near-wordless. At most three or four sparse lines used as tuning forks, half-voiced, never explanatory — e.g. *"Was that there when this was present?"* / *"Look for the one without a head."* / *"I only see the gold."* No lecture, no scripture read aloud, no on-screen translation.
 
 ## Tone & Touchstones
@@ -47,9 +47,9 @@ The film gathers its images into one breath. A mouth opens on a low sustained to
 # SARVAPRIYANANDA: THE VEDANTIC ARCHITECTURE
 ## Consciousness Technology from the Precision Tradition
 
-> **Source Corpus**: 4 lectures by Swami Sarvapriyananda (Vedanta Society of New York / IIT Kanpur)
-> **Synthesis Type**: Classical Vedantic Architecture --- Consciousness Technology
-> **Recognition Status**: Deep Extraction
+> **Source Corpus**: 4 lectures by Swami Sarvapriyananda (Vedanta Society of New York / IIT Kanpur)  
+> **Synthesis Type**: Classical Vedantic Architecture --- Consciousness Technology  
+> **Recognition Status**: Deep Extraction  
 > **Lectures**: Mandukya Upanishad ("Who Am I?"), Karma (with Philip Goldberg), The Headless Way, Pure Consciousness and God
 
 ---

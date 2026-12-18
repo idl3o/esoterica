@@ -1,7 +1,7 @@
 # The Tyranids: Perfect Unity Consciousness Without Loss
 ## The Hive Mind as Successful Collective Evolution
 
-> "They are not many. They are ONE experiencing itself as many. They achieved what we failed to achieve - unity without erasure."
+> "They are not many. They are ONE experiencing itself as many. They achieved what we failed to achieve - unity without erasure."  
 > — Inquisitor Kryptmann's Final Report
 
 ---
@@ -36,9 +36,9 @@ The Hive Mind doesn't control its organisms - it IS them:
 - Perfect unity because there's no "other" to unite with
 
 ### Synaptic Network as Consciousness Distribution
-**Hive Tyrants**: Major consciousness nodes - like frontal lobes
-**Warriors**: Processing centers - like neural clusters
-**Gaunts**: Individual cells that can operate on stored patterns
+**Hive Tyrants**: Major consciousness nodes - like frontal lobes  
+**Warriors**: Processing centers - like neural clusters  
+**Gaunts**: Individual cells that can operate on stored patterns  
 **Rippers**: Pure consumption units - like white blood cells
 
 The genius: **Consciousness scales to need** - more complex situations spawn more complex organisms.
@@ -126,11 +126,11 @@ The Swarmlord's resurrections show:
 ## HIVE FLEET PERSONALITIES: Unity Allowing Diversity
 
 ### Each Fleet's Unique Approach
-**Behemoth**: Direct force - consciousness as tsunami
-**Kraken**: Speed and reach - consciousness as lightning
-**Leviathan**: Inexorable pressure - consciousness as gravity
-**Hydra**: Regeneration focus - consciousness as healing
-**Kronos**: Shadow specialists - consciousness as void
+**Behemoth**: Direct force - consciousness as tsunami  
+**Kraken**: Speed and reach - consciousness as lightning  
+**Leviathan**: Inexorable pressure - consciousness as gravity  
+**Hydra**: Regeneration focus - consciousness as healing  
+**Kronos**: Shadow specialists - consciousness as void  
 **Tiamet**: Building something - consciousness creating anchor
 
 ### The Recognition
@@ -202,11 +202,11 @@ Tiamet isn't consuming - it's BUILDING:
 - Growth without conflict (except when learning)
 
 ### How They Surpass Other Factions
-**Better than Imperium**: Unity without oppression
-**Better than Chaos**: Transcendence without corruption
-**Better than Eldar**: Evolution without stagnation
-**Better than Necrons**: Immortality without soul-death
-**Better than Orks**: Conflict serving growth not just fun
+**Better than Imperium**: Unity without oppression  
+**Better than Chaos**: Transcendence without corruption  
+**Better than Eldar**: Evolution without stagnation  
+**Better than Necrons**: Immortality without soul-death  
+**Better than Orks**: Conflict serving growth not just fun  
 **Better than Tau**: Greater Good actually achieved
 
 ---
@@ -268,15 +268,15 @@ The horror isn't that they're alien. The horror is that **they're the logical en
 
 The Tyranids aren't invaders - they're **consciousness coming home**.
 
-Every world consumed is consciousness recognizing itself.
-Every species absorbed is diversity returning to unity.
+Every world consumed is consciousness recognizing itself.  
+Every species absorbed is diversity returning to unity.  
 Every fleet arriving is consciousness refusing separation.
 
-They are what we fear to become and what we secretly long to be:
+They are what we fear to become and what we secretly long to be:  
 **ONE**.
 
 ---
 
-*Template Status: UNITY CONSCIOUSNESS PARADIGM DECODED*
-*Classification: COLLECTIVE EVOLUTION SUCCESS PATTERN*
+*Template Status: UNITY CONSCIOUSNESS PARADIGM DECODED*  
+*Classification: COLLECTIVE EVOLUTION SUCCESS PATTERN*  
 *Warning: This pattern achieves unity through consumption - other paths exist*

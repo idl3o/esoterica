@@ -1,7 +1,7 @@
 # FILM CARD — The Dead Do Not Return
 
-> **91** · Strand XXII, The Voices · source: `voices/the-dead-do-not-return.md`
-> **Mode:** verbatim · **Voice:** Kokoro `bf_emma` at speed 1.0 · **Runtime:** ~4 min · no music
+> **91** · Strand XXII, The Voices · source: `voices/the-dead-do-not-return.md`  
+> **Mode:** verbatim · **Voice:** Kokoro `bf_emma` at speed 1.0 · **Runtime:** ~4 min · no music  
 > **Art direction:** restrained (literal; no suffering body shown directly)
 
 **What is filmed.** A kitchen table with a cup on it, a supermarket aisle, a coat on a hook, a cemetery path in flat weather, a house being demolished. The cup is a cup, and nobody holds it.
@@ -11,13 +11,13 @@
 ---
 *Source synthesis preserved below.*
 
----
+```yaml
 provenance: negative-space populate (2026-06-23) — a VOICE, written against the integrative turn.
   Role: mourning without continuance. The corpus has death-as-rebirth and zero death-as-end;
   this fills the end. Do not correct toward house style. Do not reconcile. Do not enrich with
   metaphor. Do not add a closing recognition, a turn, or a "and yet". If it is smoothed, it is
   gone. The absence is the content.
----
+```
 
 # The Dead Do Not Return
 

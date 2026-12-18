@@ -1,7 +1,7 @@
 # FILM TREATMENT — Wittgenstein: A Picture Held Us Captive
 
-> **Logline:** The corpus's prosecutor makes his case in his own register, and the film declines to answer him.
-> **Image register:** Black-and-white architectural photographs of austere rooms with no ornament, plus the ordinary objects his own remarks use: an empty glass bottle with a fly inside, a closed wooden box, a ladder against a wall, a coil of rope, tools in a drawer, a chess piece. These are props, not symbols. Each one is the object the remark names.
+> **Logline:** The corpus's prosecutor makes his case in his own register, and the film declines to answer him.  
+> **Image register:** Black-and-white architectural photographs of austere rooms with no ornament, plus the ordinary objects his own remarks use: an empty glass bottle with a fly inside, a closed wooden box, a ladder against a wall, a coil of rope, tools in a drawer, a chess piece. These are props, not symbols. Each one is the object the remark names.  
 > **Runtime:** ~22 min · **Strand:** XXIII, The Pairs (first half; 100 *The Ladder* plays straight after) · **Mode:** film · **Voice:** Kokoro `bm_fable` at 0.95 · no music
 
 ## What the film is
@@ -31,13 +31,13 @@ The source's test, in its own words: "whether you can let the contradiction stan
 ---
 *Source synthesis preserved below.*
 
----
+```yaml
 provenance: negative-space fill (2026-06-23) — Tier-1 entity gap, highest adjacency
 register: out-of-style, BY DESIGN. Do not "correct" the voice toward house style.
   This piece is the corpus hosting its own prosecutor. Its plainness, its
   refusals, and its un-reconciled ending are the point. A quality-sweep that
   smooths it back into reverent convergence destroys the only thing it was for.
----
+```
 
 # Wittgenstein — A Picture Held Us Captive
 

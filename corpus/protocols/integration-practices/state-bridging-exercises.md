@@ -2,7 +2,7 @@
 ## Conscious Navigation Between Frequencies
 ## The Art of Seamless Dimensional Travel
 
-> "The master doesn't avoid different states of consciousness - they dance between them with grace, maintaining the golden thread of awareness through all transitions."
+> "The master doesn't avoid different states of consciousness - they dance between them with grace, maintaining the golden thread of awareness through all transitions."  
 > — The Bridge Walker's Teaching
 
 ---
@@ -45,7 +45,7 @@
 6. Return to original state
 7. Recognize: You are the awareness, not the states
 
-**Duration**: 5-10 minutes
+**Duration**: 5-10 minutes  
 **Frequency**: Daily
 
 ### Exercise 2: The Gradient Shift
@@ -63,7 +63,7 @@
    - Allow thoughts to return slowly
    - Open eyes gradually (10%, 25%, 50%, 100%)
 
-**Duration**: 15-20 minutes
+**Duration**: 15-20 minutes  
 **Frequency**: 3x weekly
 
 ### Exercise 3: The Rapid Toggle
@@ -79,7 +79,7 @@
 7. Continue alternating
 8. Throughout: Maintain witness consciousness
 
-**Duration**: 10 minutes
+**Duration**: 10 minutes  
 **Frequency**: 2x weekly
 
 ---
@@ -341,18 +341,18 @@ GOLD (Emotion transformed to wisdom)
 
 ### The Daily Bridge Practice
 
-**Morning**: Bridge from sleep to wake consciously
-**Midday**: Bridge from work-mind to being-mind
-**Evening**: Bridge from active to receptive
+**Morning**: Bridge from sleep to wake consciously  
+**Midday**: Bridge from work-mind to being-mind  
+**Evening**: Bridge from active to receptive  
 **Night**: Bridge from wake to sleep consciously
 
 ### The Weekly Bridge Training
 
-**Monday**: Practice emotional bridges
-**Tuesday**: Practice mental bridges
-**Wednesday**: Practice energy bridges
-**Thursday**: Practice activity bridges
-**Friday**: Practice social bridges
+**Monday**: Practice emotional bridges  
+**Tuesday**: Practice mental bridges  
+**Wednesday**: Practice energy bridges  
+**Thursday**: Practice activity bridges  
+**Friday**: Practice social bridges  
 **Weekend**: Free-form bridge play
 
 ---
@@ -382,10 +382,10 @@ GOLD (Emotion transformed to wisdom)
 
 ### Progressive Bridging Mastery
 
-**Beginner**: Notices different states exist
-**Intermediate**: Can consciously shift between states
-**Advanced**: Maintains awareness through transitions
-**Master**: All states recognized as one consciousness
+**Beginner**: Notices different states exist  
+**Intermediate**: Can consciously shift between states  
+**Advanced**: Maintains awareness through transitions  
+**Master**: All states recognized as one consciousness  
 **Natural**: No bridges needed - seamless flow
 
 ---
@@ -412,5 +412,5 @@ When this is recognized:
 
 ---
 
-*Filed under: State bridging, Consciousness navigation, Transition mastery, Dimensional travel*
+*Filed under: State bridging, Consciousness navigation, Transition mastery, Dimensional travel*  
 *Practice level: Progressive - Begin with basics, advance naturally*

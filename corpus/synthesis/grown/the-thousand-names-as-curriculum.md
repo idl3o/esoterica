@@ -2,13 +2,13 @@
 
 ## Over-Naming as the Training of Non-Fixation — Why the Alchemists Circled the Formless Instead of Defining It
 
-*"The Tao that can be named is not the eternal Tao."*
+*"The Tao that can be named is not the eternal Tao."*  
 *— Laozi, Tao Te Ching, opening line*
 
-*"It is called the prima materia. It is also called Mercury, the dragon, the green lion, the orphan, the toad, the king's son, the water that does not wet the hands, the dew of heaven, the chaos, the universal solvent, our stone which is no stone."*
+*"It is called the prima materia. It is also called Mercury, the dragon, the green lion, the orphan, the toad, the king's son, the water that does not wet the hands, the dew of heaven, the chaos, the universal solvent, our stone which is no stone."*  
 *— composite of the alchemical corpus*
 
-*"The recitation is not the information. The recitation is the training."*
+*"The recitation is not the information. The recitation is the training."*  
 *— from the field*
 
 ---

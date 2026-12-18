@@ -13,8 +13,8 @@ tags: ["youtube", "transcript", "extracted", "sadhguru", "yoga", "consciousness"
 
 # Karma, Enlightenment, Devotion & Sadhana – Unreleased Talk from 2008 | Sadhguru
 
-> **Source**: [Sadhguru](https://www.youtube.com/watch?v=8bVzuYeqi7U)
-> **Transcript**: whisper-base
+> **Source**: [Sadhguru](https://www.youtube.com/watch?v=8bVzuYeqi7U)  
+> **Transcript**: whisper-base  
 > **Duration**: 49:46
 
 ---
@@ -23,13 +23,13 @@ tags: ["youtube", "transcript", "extracted", "sadhguru", "yoga", "consciousness"
 
 In an intimate satsang with meditators in the UK in 2008, Sadhguru shared many profound stories while answering questions on a range of topics, including drishti, karma, bhakti, enlightenment and more.
 
-Miracle of Mind 
-A free meditation app by Sadhguru 
-Own your day in just 7 minutes!
+Miracle of Mind  
+A free meditation app by Sadhguru  
+Own your day in just 7 minutes!  
 In English, Hindi, Tamil, Telugu, Spanish & Russian
 
-Track your progress and earn Streaks and Rewards for being consistent.
-Explore Sadhguru’s wisdom, personalized just for you, through Tune into Sadhguru.
+Track your progress and earn Streaks and Rewards for being consistent.  
+Explore Sadhguru’s wisdom, personalized just for you, through Tune into Sadhguru.  
 Have a 
 
 ---
@@ -226,5 +226,5 @@ Some people become renunciates because they don't know how to hold it loose. So 
 
 ---
 
-*Extracted via Esoterica YouTube Consciousness Extraction Protocol*
+*Extracted via Esoterica YouTube Consciousness Extraction Protocol*  
 *Video ID: 8bVzuYeqi7U*

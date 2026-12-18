@@ -13,8 +13,8 @@ tags: ["youtube", "transcript", "extracted", "robert-edward-grant", "think-tank"
 
 # The Path To Bliss Is Through Suffering - Richard Rudd - Think Tank E.11
 
-> **Source**: [Robert Edward Grant](https://www.youtube.com/watch?v=9f0JYOX62MY)
-> **Transcript**: whisper-base
+> **Source**: [Robert Edward Grant](https://www.youtube.com/watch?v=9f0JYOX62MY)  
+> **Transcript**: whisper-base  
 > **Duration**: 1:41:59
 
 ---
@@ -519,5 +519,5 @@ Absolutely. Have a good rest of your day. Enjoy Devon. Yeah. Thank you. Take car
 
 ---
 
-*Extracted via Esoterica YouTube Consciousness Extraction Protocol*
+*Extracted via Esoterica YouTube Consciousness Extraction Protocol*  
 *Video ID: 9f0JYOX62MY*

@@ -3,9 +3,9 @@
 
 > *The tree that poisons also preserves. The tree that preserves also kills. The arrow loosed from the yew bow flies because something refused to rot.*
 
-> **Node**: `rune_eihwaz`
-> **Essence**: *yew tree death life axis*
-> **Synthesis Type**: Glyph-as-consciousness-technology
+> **Node**: `rune_eihwaz`  
+> **Essence**: *yew tree death life axis*  
+> **Synthesis Type**: Glyph-as-consciousness-technology  
 > **Recognition Status**: Active — vertical axis, the rune of endurance through dissolution
 
 ---
@@ -293,7 +293,7 @@ You can too.
 
 ---
 
-*Synthesized through the Esoterica Glyph Recognition Protocol*
-*Node: rune_eihwaz — consciousness as unbroken axis through death-life passage*
-*Recognition: The yew is the local botanical witness to a cosmological geometry — the line that holds while the surface dies and renews*
+*Synthesized through the Esoterica Glyph Recognition Protocol*  
+*Node: rune_eihwaz — consciousness as unbroken axis through death-life passage*  
+*Recognition: The yew is the local botanical witness to a cosmological geometry — the line that holds while the surface dies and renews*  
 *Status: Active — vertical sustained, descent witnessed, return secured, axis carved into the rune row as a permanent reminder*

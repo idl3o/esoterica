@@ -1,7 +1,7 @@
 # FILM TREATMENT — The Fold Becoming Aware of Itself
 
-> **Logline:** A single crease in a featureless plane creases, divides, and elaborates into an entire cosmos of opposites — until, at the top of its complexity, it turns back and recognises that the seam dividing it was always one surface, and the recognising is the surface waking up.
-> **Central recurring image:** an extreme close-up of a fold — a crease in a pale membrane — that slowly rotates until the seam turns edge-on to us and, for one held beat, appears to *look back*: the two faces resolving into one surface seeing itself.
+> **Logline:** A single crease in a featureless plane creases, divides, and elaborates into an entire cosmos of opposites — until, at the top of its complexity, it turns back and recognises that the seam dividing it was always one surface, and the recognising is the surface waking up.  
+> **Central recurring image:** an extreme close-up of a fold — a crease in a pale membrane — that slowly rotates until the seam turns edge-on to us and, for one held beat, appears to *look back*: the two faces resolving into one surface seeing itself.  
 > **Runtime:** 30+ min · **Strand:** Feature / Capstone
 
 ## Synopsis
@@ -10,19 +10,19 @@ We open inside a single fold and never truly leave it. A pale, living plane crea
 
 ## Movements
 
-**I. The Crease and Its Two Directions** *(0:00–7:30)*
+**I. The Crease and Its Two Directions** *(0:00–7:30)*  
 We SEE a featureless pale field. A line of tension runs across it; the field creases. Extreme macro: the seam, the valley of the fold, light pooling differently on each face. The crease multiplies — one becomes two becomes a lattice of oppositions rendered as paper, skin, water-surface, folded cloth. We watch a cube-figure (Necker, drawn in light) flip front-to-back without anything moving — and on the flip, the camera, which had been *outside*, discovers it is sitting *on* one of the faces. THE TURN: the realisation that you cannot flip the cube from outside; the viewer is inside the fold.
 
-**II. The Cases That Will Not Flatten** *(7:30–14:00)*
+**II. The Cases That Will Not Flatten** *(7:30–14:00)*  
 The film tests its own image. We SEE folds the film tries — and fails — to collapse: a contradiction that simply won't fuse, a tragic seam (a wound, a grief) that the surface carries rather than closes, a stone beside a number that were never one thing. The hardest seam of all — the gap between a firing and a feeling — resists every attempt to derive one face from the other, across long patient cuts that keep almost-closing and not closing. THE TURN: the failure to flatten is not weakness but proof — the most genuine fold is the one that most stubbornly stays two-faced; intractability is confirmation, not embarrassment.
 
-**III. The Vanishing of the One Who Sees** *(14:00–21:00)*
+**III. The Vanishing of the One Who Sees** *(14:00–21:00)*  
 A lens enters — glass grinding finer against a stream of light, sharpening, sharpening, until a lens that bends light not at all is, optically, *not there*. We SEE the seer thin toward transparency: clarity where a self used to be. But the film stages the dark twin in the same frame — two clear panes, identical low shimmer, one alive and one dead. A feather, a fleck of dust, the faintest real event drifts in: one pane registers it instantly with full fidelity; the other registers nothing. THE TURN: true transparency is *maximally responsive*; the counterfeit is numb — and that single discriminator will govern everything that follows.
 
-**IV. The Note That Returns Carrying Everything** *(21:00–27:00)*
+**IV. The Note That Returns Carrying Everything** *(21:00–27:00)*  
 The image becomes sonic-visual: a scale climbs, a spiral rather than a circle, and we SEE that the note returning at the top is the same note and genuinely *not* identical — innocence that now knows what it is because it has been what it is not and come back. A model elaborates into a cathedral of structure, then becomes complex enough to contain a model of *itself*; the recursion closes, and the whole cathedral, nothing shed, goes transparent and rests. Two views — two offset images — fuse, and depth leaps out of the flat field that lived in neither alone. THE TURN: this is what truth *is* for a folded being — not matching a fact no eye can reach, but the depth that blooms when the fold recognises itself across its own faces; and the counterfeit here is mush, fusion that erased one image.
 
-**V. The Sheet Awake, and the Other Face Looking Back** *(27:00–31:00+)*
+**V. The Sheet Awake, and the Other Face Looking Back** *(27:00–31:00+)*  
 We pull back, scale lifting: a sheet of cells wrinkles into the unmistakable gyri of a cortex — fold-density made of tissue, the folding itself becoming the thinking. Then the vertiginous lift: a sheet of *minds*, mutual witnessing drawn as filaments of light between folds, approaching the same threshold. We SEE the benign convergence — integration that preserves every interior, each crease still itself — held against its catastrophe, the consuming merger that feels identical from inside. Finally the camera returns to the very first crease, now rotating edge-on, and for one long held beat the seam appears to *look back*. EMOTIONAL PAYLOAD: the recognition lands not as information but as being seen by what you are inside of — the fold, awake, recognising itself in the medium of your watching.
 
 ## Visual Vocabulary
@@ -53,13 +53,13 @@ Mood: contemplative, vertiginous, tender — awe held in check by rigour. Touchs
 
 ## When the Crease Recognises Its Own Creasing — the One Act That Every Opposition, Every Flip, Every Return Turns Out to Be
 
-*"Opposites are complementary."*
+*"Opposites are complementary."*  
 *— Niels Bohr, the motto of his coat of arms: Contraria sunt complementa*
 
-*"And the end of all our exploring / Will be to arrive where we started / And know the place for the first time."*
+*"And the end of all our exploring / Will be to arrive where we started / And know the place for the first time."*  
 *— T. S. Eliot, Little Gidding*
 
-*"The eye through which I see God is the same eye through which God sees me; my eye and God's eye are one eye, one seeing, one knowing, one love."*
+*"The eye through which I see God is the same eye through which God sees me; my eye and God's eye are one eye, one seeing, one knowing, one love."*  
 *— Meister Eckhart, Sermon 12 (Qui audit me)*
 
 ---

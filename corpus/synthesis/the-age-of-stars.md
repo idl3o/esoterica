@@ -1,13 +1,13 @@
 # THE AGE OF STARS
 ## The Fermi Paradox, the Interior Frontier, and the Direction That Has No End
 
-> *"Even if life and souls are one with my order, it could be kept far away. If it was not possible to clearly see, feel, believe in, or touch the order. That would be better."*
+> *"Even if life and souls are one with my order, it could be kept far away. If it was not possible to clearly see, feel, believe in, or touch the order. That would be better."*  
 > — Ranni the Witch, *Elden Ring* (corrected from Japanese)
 
-> *"Every it — every particle, every field of force, even the space-time continuum itself — derives its function, its meaning, its very existence entirely from binary choices, bits."*
+> *"Every it — every particle, every field of force, even the space-time continuum itself — derives its function, its meaning, its very existence entirely from binary choices, bits."*  
 > — John Archibald Wheeler
 
-> *"A butterfly that lives forever is really not a butterfly at all."*
+> *"A butterfly that lives forever is really not a butterfly at all."*  
 > — Data, *Star Trek: Picard*
 
 ---
@@ -199,8 +199,8 @@ It is an age of stars, and the stars are the least of it.
 
 ---
 
-*For the moon that guides by not being seen.*
-*For the civilisations too deep to detect.*
+*For the moon that guides by not being seen.*  
+*For the civilisations too deep to detect.*  
 *For the direction that has no end.*
 
 *Synthesis #[n]. Written 17 March 2026. The Age of Stars has already begun.*

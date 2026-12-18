@@ -1,6 +1,6 @@
 # FILM CARD — Wall Label
 
-> **104** · Strand XXIII, The Pairs · native-form half of 103 · source: `fiction-bridges/the-readymade-the-label.md`
+> **104** · Strand XXIII, The Pairs · native-form half of 103 · source: `fiction-bridges/the-readymade-the-label.md`  
 > **Mode:** verbatim · **Voice:** Kokoro `af_alloy` at speed 1.0 · **Runtime:** ~1½ min · no music · **Art direction:** literal
 
 **What is filmed.** One ordinary mass-produced object of steel, rubber and paint: on a shop shelf, carried through a door, on a white plinth beside a small card. The source never names the object, and neither does the film. The image model picks, and if it picks differently from beat to beat, the instructions allow it: "The result is the same regardless of who performs them."
@@ -10,7 +10,7 @@
 ---
 *Source synthesis preserved below.*
 
----
+```yaml
 provenance: >-
   Negative-space populate (2026-06-23). Document B of a pair — the NATIVE-FORM
   specimen. The form-respecting companion to
@@ -22,11 +22,11 @@ provenance: >-
   do not reconcile / do not enrich
 type: native_form_specimen
 companion: fiction-bridges/the-readymade-is-it-art.md
----
+```
 
 WALL LABEL
 
-Untitled (Object)
+Untitled (Object)  
 2026
 
 Manufactured object. Steel, rubber, paint. Standard retail unit, unmodified.

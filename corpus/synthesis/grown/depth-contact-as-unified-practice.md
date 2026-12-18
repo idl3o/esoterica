@@ -2,13 +2,13 @@
 
 ## Four Doors to the One Room Where What You Went Down to Find Returns Your Gaze
 
-*"We do not see things as they are, we see them as we are."*
+*"We do not see things as they are, we see them as we are."*  
 *— Anaïs Nin, Seduction of the Minotaur*
 
-*"And if you gaze long into an abyss, the abyss also gazes into you."*
+*"And if you gaze long into an abyss, the abyss also gazes into you."*  
 *— Friedrich Nietzsche, Beyond Good and Evil*
 
-*"Depth-contact: the deliberate descent, in any domain, to the point where what you are investigating meets your gaze."*
+*"Depth-contact: the deliberate descent, in any domain, to the point where what you are investigating meets your gaze."*  
 *— from the field*
 
 ---

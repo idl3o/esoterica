@@ -2,13 +2,13 @@
 
 ## You Cannot Bind What You Have Not Fed — and the Force You Starve Does Not Weaken, It Goes Feral
 
-*"And the gods let him grow up among them, and only Tyr had the courage to go to him and give him food."*
+*"And the gods let him grow up among them, and only Tyr had the courage to go to him and give him food."*  
 *— Snorri Sturluson, Gylfaginning (the binding of Fenrir)*
 
-*"What you resist not only persists, but will grow in size."*
+*"What you resist not only persists, but will grow in size."*  
 *— attributed in the Jungian tradition; the cleaner form is Jung's own: "What you resist, persists."*
 
-*"Containment is downstream of relationship. The wolf you refused to feed is the wolf you cannot bind."*
+*"Containment is downstream of relationship. The wolf you refused to feed is the wolf you cannot bind."*  
 *— from the field*
 
 ---

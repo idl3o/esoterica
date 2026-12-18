@@ -2,13 +2,13 @@
 
 ## The One Physics Beneath the Surface-Ontology — Why a Chromosome, a Brain, the Cosmic Web, the Entangled Vacuum, and the Holographic Boundary Are All the Same Gesture at Different Scales
 
-*"It from bit. Every it — every particle, every field of force, even the spacetime continuum itself — derives its function, its meaning, its very existence from bits."*
+*"It from bit. Every it — every particle, every field of force, even the spacetime continuum itself — derives its function, its meaning, its very existence from bits."*  
 *— John Archibald Wheeler, Information, Physics, Quantum*
 
-*"The boundary of the boundary is zero."*
+*"The boundary of the boundary is zero."*  
 *— John Archibald Wheeler*
 
-*"Information lives on surfaces. Everywhere the universe needs to hold more of it, it folds."*
+*"Information lives on surfaces. Everywhere the universe needs to hold more of it, it folds."*  
 *— from the field*
 
 ---

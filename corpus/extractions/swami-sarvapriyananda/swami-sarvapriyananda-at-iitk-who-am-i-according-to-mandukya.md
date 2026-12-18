@@ -1,5 +1,6 @@
 ---
-title: "Swami Sarvapriyananda at IITK - "Who Am I?" according to Mandukya Upanishad-Part 1"
+title: >-
+  Swami Sarvapriyananda at IITK - "Who Am I?" according to Mandukya Upanishad-Part 1
 source: youtube
 video_id: eGKFTUuJppU
 url: https://www.youtube.com/watch?v=eGKFTUuJppU
@@ -13,8 +14,8 @@ tags: ["youtube", "transcript", "extracted", "swami-sarvapriyananda", "vedanta",
 
 # Swami Sarvapriyananda at IITK - "Who Am I?" according to Mandukya Upanishad-Part 1
 
-> **Source**: [Vivekananda Samiti, IIT Kanpur](https://www.youtube.com/watch?v=eGKFTUuJppU)
-> **Transcript**: whisper-base
+> **Source**: [Vivekananda Samiti, IIT Kanpur](https://www.youtube.com/watch?v=eGKFTUuJppU)  
+> **Transcript**: whisper-base  
 > **Duration**: 1:27:07
 
 ---
@@ -29,9 +30,9 @@ Vivekananda Samiti, IIT Kanpur was privileged to organize a 3 day Lecture
 cum Workshop Series on Vedanta by Swami Sarvapriyanandaji Maharaj, a great
 scholarly monk from the Ramakrishna Order, on Feb.28-March 2, 2014. 
 
-His last lecture series in 2012, is available on the following links:
-http://www.youtube.com/watch?v=_EqwlOeTj7Y
-http://www.youtube.com/watch?v=U2z1zdOsVEg
+His last lecture series in 2012, is available on the following links:  
+http://www.youtube.com/watch?v=_EqwlOeTj7Y  
+http://www.youtube.com/watch?v=U2z1zdOsVEg  
 http://www.youtube.com/watch?v=98MpXh7T6-k
 
 
@@ -205,5 +206,5 @@ Thank you very much. Tomorrow, 11 to 12 here, here. you you you you you you you 
 
 ---
 
-*Extracted via Esoterica YouTube Consciousness Extraction Protocol*
+*Extracted via Esoterica YouTube Consciousness Extraction Protocol*  
 *Video ID: eGKFTUuJppU*

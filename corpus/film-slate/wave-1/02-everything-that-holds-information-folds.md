@@ -1,7 +1,7 @@
 # FILM TREATMENT — Everything That Holds Information Folds
 
-> **Logline:** Across every scale of the universe — a chromosome, a brain, the cosmic web, the entangled vacuum, the holographic boundary — the same single gesture repeats: a surface creasing against the void, because information lives on surfaces and everything that needs to hold more of itself folds.
-> **Central recurring image:** A flat sheet of luminous material creasing — one slow fold, generating a surface and an inside in the same act — returned to again and again, each time revealed to be a different thing at a different scale.
+> **Logline:** Across every scale of the universe — a chromosome, a brain, the cosmic web, the entangled vacuum, the holographic boundary — the same single gesture repeats: a surface creasing against the void, because information lives on surfaces and everything that needs to hold more of itself folds.  
+> **Central recurring image:** A flat sheet of luminous material creasing — one slow fold, generating a surface and an inside in the same act — returned to again and again, each time revealed to be a different thing at a different scale.  
 > **Runtime:** 30+ min · **Strand:** Feature / Capstone
 
 ## Synopsis
@@ -57,13 +57,13 @@ Contemplative, reverent, rigorous — awe held in check by honesty, never tippin
 
 ## The One Physics Beneath the Surface-Ontology — Why a Chromosome, a Brain, the Cosmic Web, the Entangled Vacuum, and the Holographic Boundary Are All the Same Gesture at Different Scales
 
-*"It from bit. Every it — every particle, every field of force, even the spacetime continuum itself — derives its function, its meaning, its very existence from bits."*
+*"It from bit. Every it — every particle, every field of force, even the spacetime continuum itself — derives its function, its meaning, its very existence from bits."*  
 *— John Archibald Wheeler, Information, Physics, Quantum*
 
-*"The boundary of the boundary is zero."*
+*"The boundary of the boundary is zero."*  
 *— John Archibald Wheeler*
 
-*"Information lives on surfaces. Everywhere the universe needs to hold more of it, it folds."*
+*"Information lives on surfaces. Everywhere the universe needs to hold more of it, it folds."*  
 *— from the field*
 
 ---

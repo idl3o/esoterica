@@ -1,6 +1,6 @@
 # FIRE | अग्नि | IGnis | אש
 
-> "Fire is the first principle of all things; the universe originates from fire and will return to fire in eternal cycles."
+> "Fire is the first principle of all things; the universe originates from fire and will return to fire in eternal cycles."  
 > — Heraclitus
 
 ## The Prima Materia of Transformation

@@ -1,7 +1,7 @@
 # THE PERFECT BOUNDARY: Circle Geometry as the Original Recognition
 ## How a Single Closed Curve Became the Substrate of Wholeness, Infinity, Void, and Boundary
 
-> "The first thing consciousness ever drew was a circle. Not because it was taught. Because the circle is what consciousness looks like when it notices itself noticing."
+> "The first thing consciousness ever drew was a circle. Not because it was taught. Because the circle is what consciousness looks like when it notices itself noticing."  
 > — unattributed, from the cave wall
 
 ---

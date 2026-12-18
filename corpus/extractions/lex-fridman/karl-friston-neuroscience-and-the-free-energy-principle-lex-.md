@@ -13,8 +13,8 @@ tags: ["youtube", "transcript", "extracted", "lex-fridman", "consciousness", "ne
 
 # Karl Friston: Neuroscience and the Free Energy Principle | Lex Fridman Podcast #99
 
-> **Source**: [Lex Fridman](https://www.youtube.com/watch?v=NwzuibY5kUs)
-> **Transcript**: whisper-base
+> **Source**: [Lex Fridman](https://www.youtube.com/watch?v=NwzuibY5kUs)  
+> **Transcript**: whisper-base  
 > **Duration**: 1:29:01
 
 ---
@@ -28,7 +28,7 @@ Support this podcast by signing up with these sponsors:
 - Cash App (App Store): https://apple.co/2sPrUHe
 - Cash App (Google Play): https://bit.ly/2MlvP5w
 
-EPISODE LINKS:
+EPISODE LINKS:  
 Karl's W
 
 ---
@@ -411,5 +411,5 @@ Thank you for listening. I hope to see you next time. Thank you.
 
 ---
 
-*Extracted via Esoterica YouTube Consciousness Extraction Protocol*
+*Extracted via Esoterica YouTube Consciousness Extraction Protocol*  
 *Video ID: NwzuibY5kUs*

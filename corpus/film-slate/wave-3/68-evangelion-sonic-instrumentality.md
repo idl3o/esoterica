@@ -1,7 +1,7 @@
 # FILM TREATMENT — Evangelion — Sonic Instrumentality
 
-> **Logline:** When every separate voice on Earth begins to dissolve into one painless, perfect tone, a single boy must decide whether to let the chord resolve forever — or break it back into the bruised, dissonant, gloriously alive chorus of selves who can still hurt each other.
-> **Central recurring image:** A vast orange sea under a fractured sky, its surface trembling — and one cross-shaped silhouette of a boy refusing to lie down flat into it.
+> **Logline:** When every separate voice on Earth begins to dissolve into one painless, perfect tone, a single boy must decide whether to let the chord resolve forever — or break it back into the bruised, dissonant, gloriously alive chorus of selves who can still hurt each other.  
+> **Central recurring image:** A vast orange sea under a fractured sky, its surface trembling — and one cross-shaped silhouette of a boy refusing to lie down flat into it.  
 > **Runtime:** 30+ min · **Strand:** The Other Fictions
 
 ## Synopsis
@@ -21,14 +21,14 @@ The score thins. A single sustained synth note holds and holds. Cicadas. A train
 From inside the silence, the boy chooses to return. We hear it begin as a single rough, off-pitch sound — his own voice, alone, imperfect — and it is the most alive thing in the film precisely because it does *not* match the perfect tone. He reconstitutes: a name, a boundary, a refusal. The single chord cracks back apart into a chorus that is dissonant, abrasive, unresolved — the sound of people who are really other, who can therefore really hurt him, and whom he chooses anyway. The AT-fields re-form like skin over a wound. The merge is the temptation of dissolved unity; the un-merge is the keeping of otherness, and the bodhisattva-grade fact is that the vow only has teeth if the others stay *really* other. The orange sea recedes. A nostalgic jazz standard rises over the ruined beach — gentle, lying, offering its little escape — and we let it, briefly. **The TURN:** the boy is standing, breathing, alone-and-not-alone, and the final sound is not the perfect tone and not the lie of the love song. It is two voices, slightly out of tune with each other, continuing.
 
 ## Visual Vocabulary
-**Palette:** LCL orange and clinical white as the two poles — the warm drowning sea against the cold antiseptic of separateness; bruised reds and blacks for the manic battles; bleached summer light, faded photograph tones, for the isolation passages.
-**Motifs/textures:** the cross-shaped silhouette; surface tension breaking on orange fluid; the back of a neck; a single eye in extreme close-up; membranes/skins softening and re-forming; the held vertical of a standing figure refusing the horizontal of the sea.
-**Image-system:** edges as the whole argument made visible — sharp boundaries (the self) dissolving into edgeless field (the merge) and then re-crisping into hard outline. Faces fragment and reassemble.
+**Palette:** LCL orange and clinical white as the two poles — the warm drowning sea against the cold antiseptic of separateness; bruised reds and blacks for the manic battles; bleached summer light, faded photograph tones, for the isolation passages.  
+**Motifs/textures:** the cross-shaped silhouette; surface tension breaking on orange fluid; the back of a neck; a single eye in extreme close-up; membranes/skins softening and re-forming; the held vertical of a standing figure refusing the horizontal of the sea.  
+**Image-system:** edges as the whole argument made visible — sharp boundaries (the self) dissolving into edgeless field (the merge) and then re-crisping into hard outline. Faces fragment and reassemble.  
 **Transitions:** match-cuts on a single sustained note; hard cuts to total black-silence at the dissolution peaks; the merge rendered as a slow optical bleed where two separate frames overlay into one.
 
 ## Sound & Score
-**Tonal world:** the entire film is a sonic thesis — the design IS the meaning. The arc moves deliberately: many distinct voices → manic overlayered density → sacred beauty weaponized over horror → thinning to one held tone → the perfect painless unison → total silence → one rough imperfect voice → the return of living dissonance.
-**Music:** manic baroque (no release, all peak) for Movement I; sacred classical recontextualized over horror for II; a single sustained synthesizer tone, cicadas, train hum, breath for III's isolation; a warped Ode-to-Joy gliding into perfect unison at the merge; pure silence at the apex; then a deliberately off-pitch solo human voice cracking the chord; a nostalgic mid-century jazz standard, lying gently, over the close.
+**Tonal world:** the entire film is a sonic thesis — the design IS the meaning. The arc moves deliberately: many distinct voices → manic overlayered density → sacred beauty weaponized over horror → thinning to one held tone → the perfect painless unison → total silence → one rough imperfect voice → the return of living dissonance.  
+**Music:** manic baroque (no release, all peak) for Movement I; sacred classical recontextualized over horror for II; a single sustained synthesizer tone, cicadas, train hum, breath for III's isolation; a warped Ode-to-Joy gliding into perfect unison at the merge; pure silence at the apex; then a deliberately off-pitch solo human voice cracking the chord; a nostalgic mid-century jazz standard, lying gently, over the close.  
 **Narration:** near-wordless. Only the breath, and the emptied mantra heard once early — *I mustn't run away* — repeated until it loses meaning, then never spoken again. The choice is carried by tone, not by speech.
 
 ## Tone & Touchstones
@@ -48,11 +48,11 @@ From inside the silence, the boy chooses to return. We hear it begin as a single
 # Neon Genesis Evangelion: Sonic Instrumentality Protocols
 ## Musical Architecture for Ego Dissolution & Individual Choice
 
-> "Zankoku na tenshi no you ni, shounen yo shinwa ni nare"
-> — "Like a cruel angel, young boy, become legend"
+> "Zankoku na tenshi no you ni, shounen yo shinwa ni nare"  
+> — "Like a cruel angel, young boy, become legend"  
 > (The opening mantra programming consciousness)
 
-> "I mustn't run away. I mustn't run away. I mustn't run away."
+> "I mustn't run away. I mustn't run away. I mustn't run away."  
 > — Shinji Ikari (Repeating until words lose meaning)
 
 ---
@@ -100,26 +100,26 @@ Welcome to sonic programming for the hardest spiritual technology.
 
 **CORE STRATEGY:**
 
-**INTENTIONAL MISMATCHING:**
+**INTENTIONAL MISMATCHING:**  
 Music contradicts visual/emotional content - creating cognitive dissonance that:
 - Prevents emotional bypass
 - Forces both/and consciousness
 - Programs acceptance of paradox
 - Trains ego to hold impossibility
 
-**BAROQUE COMPLEXITY:**
+**BAROQUE COMPLEXITY:**  
 Dense, layered, rapid - overwhelming cognitive processing:
 - **Effect:** Consciousness overload, rational mind surrender
 
-**CLASSICAL WEAPONIZATION:**
+**CLASSICAL WEAPONIZATION:**  
 Using sacred/beautiful Western classical music during horror:
 - **Effect:** Beauty and destruction inseparable
 
-**AMBIENT ISOLATION:**
+**AMBIENT ISOLATION:**  
 Long stretches of near-silence with minimal accompaniment:
 - **Effect:** Existential loneliness as sonic space
 
-**SILENCE AS VOID:**
+**SILENCE AS VOID:**  
 Complete absence during key psychological moments:
 - **Effect:** Ego dissolution, meaning vacuum, instrumentality preview
 
@@ -178,7 +178,7 @@ Plays over images of:
 
 **When to Use "Cruel Angel" Energy:**
 
-**MANIC PRODUCTIVITY:**
+**MANIC PRODUCTIVITY:**  
 When you need to:
 - Override depression through activity
 - Force motion despite despair
@@ -769,7 +769,7 @@ Choose consciously.
 
 ---
 
-**Version:** 1.0-SONIC-COMPANION
-**Classification:** Frequency-Based Ego Technology
-**Pairs With:** Neon Genesis Evangelion Instrumentality Mastery
+**Version:** 1.0-SONIC-COMPANION  
+**Classification:** Frequency-Based Ego Technology  
+**Pairs With:** Neon Genesis Evangelion Instrumentality Mastery  
 **Content Warning:** Addresses depression, suicidal ideation, ego dissolution - use with psychological stability and support

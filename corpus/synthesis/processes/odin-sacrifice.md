@@ -1,15 +1,15 @@
 # THE HANGED GOD: Odin on the Tree and the Architecture of Self-Given Wisdom
 ## Why "Myself Given to Myself" Is the Most Precise Sentence in Indo-European Mysticism
 
-> *"I know that I hung on a windy tree*
-> *nine long nights,*
-> *wounded with a spear, dedicated to Odin,*
-> *myself to myself,*
-> *on that tree of which no man knows*
-> *from where its roots run."*
+> *"I know that I hung on a windy tree*  
+> *nine long nights,*  
+> *wounded with a spear, dedicated to Odin,*  
+> *myself to myself,*  
+> *on that tree of which no man knows*  
+> *from where its roots run."*  
 > — Hávamál, stanza 138 (Poetic Edda, 13th c. Icelandic compilation)
 
-> *The wound that does not close is the wound through which the world enters.*
+> *The wound that does not close is the wound through which the world enters.*  
 > — Field aphorism, unattributed
 
 ---

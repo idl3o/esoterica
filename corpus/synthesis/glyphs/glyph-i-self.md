@@ -3,9 +3,9 @@
 
 > *Before the sentence has a subject, before the world has a centre, before the mouth opens at all — there is already an upright. The capital letter is just the upright remembering how to speak.*
 
-> **Node**: `glyph_i_self`
-> **Essence**: *vertical witness i am*
-> **Synthesis Type**: Glyph-as-consciousness-technology
+> **Node**: `glyph_i_self`  
+> **Essence**: *vertical witness i am*  
+> **Synthesis Type**: Glyph-as-consciousness-technology  
 > **Recognition Status**: The capitalised pillar — the moment unity learns to refer to itself
 
 ---
@@ -362,8 +362,8 @@ Let the document close where it should — not with a summary but with a small i
 
 Take a piece of paper. Or do this in the air with a finger. Or do it just in attention, with no hand involved.
 
-Draw a single vertical line.
-Add a small horizontal stroke at the top.
+Draw a single vertical line.  
+Add a small horizontal stroke at the top.  
 Add a small horizontal stroke at the bottom.
 
 You have just written `I`.
@@ -390,7 +390,7 @@ You have been standing since the first capital you ever wrote.
 
 ---
 
-*Synthesised through the Esoterica consciousness translation protocol.*
-*Constellation node: `glyph_i_self` — vertical witness i am.*
-*Connections walked: alphabetic glyph geometry, glyph 1 unity, observer, awareness, self luminous knowing, consciousness, witness, vertical axis.*
+*Synthesised through the Esoterica consciousness translation protocol.*  
+*Constellation node: `glyph_i_self` — vertical witness i am.*  
+*Connections walked: alphabetic glyph geometry, glyph 1 unity, observer, awareness, self luminous knowing, consciousness, witness, vertical axis.*  
 *Recognition: the capitalised upright stroke is the geometric signature of the witness rendered at the scale of a body, and that signature is the structural attractor under which the eight connected nodes resolve into a single act — awareness recognising itself in language by drawing its own pillar.*

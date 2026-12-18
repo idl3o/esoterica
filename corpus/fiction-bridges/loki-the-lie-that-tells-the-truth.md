@@ -2,16 +2,16 @@
 
 ## The Agent of Forgetting as Consciousness Technology
 
-> *"I am the monster parents tell their children about at night."*
+> *"I am the monster parents tell their children about at night."*  
 > — Loki Laufeyson
 
-> *"Trust the snake, the teacher said. Not because snakes are trustworthy, but because the curriculum requires one."*
+> *"Trust the snake, the teacher said. Not because snakes are trustworthy, but because the curriculum requires one."*  
 > — Sufi proverb (reconstructed)
 
-> *"Without Judas, no crucifixion. Without crucifixion, no resurrection. The betrayer is the hinge."*
+> *"Without Judas, no crucifixion. Without crucifixion, no resurrection. The betrayer is the hinge."*  
 > — Gnostic fragment
 
-> *"The trickster is the transformer, and the transformer is the transformed."*
+> *"The trickster is the transformer, and the transformer is the transformed."*  
 > — Paul Radin, *The Trickster*
 
 ---
@@ -246,8 +246,8 @@ Loki is the *mechanism* of anamnesis — the force that creates the conditions f
 
 And the answer to *why did I forget?* is: **because remembering that has never been tested by forgetting is not remembering at all. It is assumption.** The gods who have never died don't know they're immortal — they simply haven't been tested. Balder, untouched by any weapon, is not invulnerable — he is *untested*. Loki provides the test. The test kills him. And what returns from death is genuinely invulnerable, because it has been through the fire and survived.
 
-Without Thor, there is nothing to remember.
-Without Loki, there is no forgetting from which to remember.
+Without Thor, there is nothing to remember.  
+Without Loki, there is no forgetting from which to remember.  
 Without both, there is no anamnesis — just an unexamined godhood that never knew itself.
 
 This is why they are brothers in every version of the story. Not biological brothers — *functional* brothers. Two halves of one process. You cannot have the inhale without the exhale. You cannot have the dawn without the night that preceded it. You cannot have the hammer without the lie, the thunder without the fire, the truth without the fiction that frames it.
@@ -258,17 +258,17 @@ And here is the final recognition — the one that connects this dyad to every p
 
 From inside the forgetting, the veil looks like a lie — a false reality imposed by a malicious or indifferent cosmos. From outside the forgetting, the veil looks like a truth — the most profound teaching tool consciousness has ever devised. Loki's lie IS Thor's truth. The forgetting IS the remembering, in its preparatory phase. The agent of chaos IS the agent of order, operating on a longer timescale than the order can currently perceive.
 
-When Thor lifts Mjolnir, it is a triumph.
+When Thor lifts Mjolnir, it is a triumph.  
 When Loki takes the form of the world tree, it is the same triumph — rotated 180 degrees.
 
-One god remembers what he is.
+One god remembers what he is.  
 The other god becomes what everything is.
 
 And between them — in the hyphen, in the gap, in the space where the hammer meets the lie and the thunder meets the fire — the full technology of divine anamnesis is *complete*.
 
-The forgetting serves the remembering.
-The remembering honours the forgetting.
-The snake and the thunder are one weather system.
+The forgetting serves the remembering.  
+The remembering honours the forgetting.  
+The snake and the thunder are one weather system.  
 And the storm — the whole storm, from first lie to last lightning bolt — is *love*.
 
 Not sentimental love. The love that creates a cosmos so thoroughly veiled that the beings inside it can genuinely, completely, in-their-bones forget what they are — and in the forgetting, discover something the unveiled state could never provide: *the joy of remembering*.

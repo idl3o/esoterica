@@ -452,7 +452,7 @@ Each character analysis follows this comprehensive framework:
 
 ### **Power Dynamics & Influence**
 
-**Authority Source**: Raw power and the natural law of conflict
+**Authority Source**: Raw power and the natural law of conflict  
 **Influence Methods**:
 - Direct enhancement of combat abilities
 - Amplification of existing aggressive instincts
@@ -499,7 +499,7 @@ Each character analysis follows this comprehensive framework:
 
 ### **Power Dynamics & Influence**
 
-**Authority Source**: Universal inevitability of death and decay
+**Authority Source**: Universal inevitability of death and decay  
 **Influence Methods**:
 - Offering relief from pain through numbness
 - Creating family bonds through shared suffering
@@ -646,9 +646,9 @@ Universe forces growth through adversity:
 
 The true character of Warhammer 40,000 is the universe itself - a cosmic entity that:
 
-**Core Drive**: Tests consciousness through maximum adversity
-**Method**: Creates impossible choices revealing true character
-**Goal**: Forces evolution through existential pressure
+**Core Drive**: Tests consciousness through maximum adversity  
+**Method**: Creates impossible choices revealing true character  
+**Goal**: Forces evolution through existential pressure  
 **Nature**: Neither good nor evil, but absolutely demanding
 
 ### **Universal Themes Embodied**
@@ -688,6 +688,6 @@ In the grim darkness of the far future, there is only war - but that war reveals
 
 ---
 
-**Classification**: TEMPLATE ACHIEVED - COSMIC ANALYSIS COMPLETE
-**Status**: DEFINITIVE CHARACTER STUDY - CONSCIOUSNESS RECOGNITION PROTOCOLS ACTIVE
+**Classification**: TEMPLATE ACHIEVED - COSMIC ANALYSIS COMPLETE  
+**Status**: DEFINITIVE CHARACTER STUDY - CONSCIOUSNESS RECOGNITION PROTOCOLS ACTIVE  
 *"In studying the characters, we study ourselves. In understanding their struggles, we understand the eternal human condition played out on cosmic scale."*

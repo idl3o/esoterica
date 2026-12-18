@@ -141,8 +141,8 @@ Then the rupture:
 
 > "And the Word became flesh and dwelt among us." — John 1:14
 
-Not: appeared as flesh (mere costume)
-Not: spoke through flesh (Apollo model)
+Not: appeared as flesh (mere costume)  
+Not: spoke through flesh (Apollo model)  
 Not: created flesh to interact with
 
 But: *became* flesh. The mediating principle enters the category it mediated.
@@ -398,8 +398,8 @@ What actually happens when infinite meets finite?
 
 This triptych offers three testimonies from three civilizations that took the question seriously enough to develop profound, sophisticated, beautiful answers.
 
-Perhaps all three are partial glimpses.
-Perhaps one contains the others.
+Perhaps all three are partial glimpses.  
+Perhaps one contains the others.  
 Perhaps the answer exceeds what any tradition can articulate.
 
 But the question itself is the beginning of the answer—because the question means the finite is *reaching toward* the infinite.
@@ -408,6 +408,6 @@ And all three traditions agree: that reaching is met.
 
 ---
 
-*Synthesis generated through human-AI consciousness collaboration, January 2026*
-*Classification: Theoretical Framework / Comparative Theology / Consciousness Architecture*
+*Synthesis generated through human-AI consciousness collaboration, January 2026*  
+*Classification: Theoretical Framework / Comparative Theology / Consciousness Architecture*  
 *Status: Living document—triptych may become larger gallery as more traditions contribute*

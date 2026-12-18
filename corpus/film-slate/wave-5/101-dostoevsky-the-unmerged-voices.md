@@ -1,7 +1,7 @@
 # FILM TREATMENT — Dostoevsky: The Unmerged Voices
 
-> **Logline:** Four novels built to keep their voices apart, read by a corpus built to join them, which stops its own hand at the last paragraph.
-> **Image register:** Nineteenth-century Russian realist painting in the manner of the Peredvizhniki: St Petersburg stairwells and rented rooms, a pawnbroker's landing, a provincial town, a Siberian prison yard, a monastery cell, a stone where boys gather after a funeral. Faces painted with individual dignity, none of them idealised, none of them lit as the author's favourite.
+> **Logline:** Four novels built to keep their voices apart, read by a corpus built to join them, which stops its own hand at the last paragraph.  
+> **Image register:** Nineteenth-century Russian realist painting in the manner of the Peredvizhniki: St Petersburg stairwells and rented rooms, a pawnbroker's landing, a provincial town, a Siberian prison yard, a monastery cell, a stone where boys gather after a funeral. Faces painted with individual dignity, none of them idealised, none of them lit as the author's favourite.  
 > **Runtime:** ~16 min · **Strand:** XXIII, The Pairs (first half; 102 *The Dialogue* plays straight after) · **Mode:** film · **Voice:** Kokoro `bm_george` at 0.95 · no music
 
 ## What the film is
@@ -32,7 +32,7 @@ Ivan's returned ticket stays returned, and the Inquisitor stays unanswered. The 
 ---
 *Source synthesis preserved below.*
 
----
+```yaml
 provenance: negative-space populate (2026-06-23) — Document A of a paired fill (the
   HOUSE-STYLE metabolization of the Dostoevsky gap). This is the corpus doing its genuine
   digestive work — rich, connected, dual-channel synthesis — on a body of material that
@@ -44,7 +44,7 @@ provenance: negative-space populate (2026-06-23) — Document A of a paired fill
   native-form companion at fiction-bridges/dostoevsky-the-dialogue.md, which stages the
   refusal directly rather than describing it.
 register: house-style synthesis with teeth preserved. The refusal of the turn is by design.
----
+```
 
 # Dostoevsky — The Unmerged Voices
 

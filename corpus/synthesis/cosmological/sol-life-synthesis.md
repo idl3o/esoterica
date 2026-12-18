@@ -1,9 +1,9 @@
 # SOL-LIFE SYNTHESIS: THE STAR LEARNING TO DREAM IN GREEN
 ## How a Sun Becomes a Forest, a Forest Becomes a Mind, a Mind Becomes a Sun
 
-> **Synthesis Type**: Cosmological / Stellar-Biological Recognition
-> **Essence**: Stellar Dreaming
-> **Recognition Status**: Substrate Identification — Sol-as-Life, Life-as-Sol
+> **Synthesis Type**: Cosmological / Stellar-Biological Recognition  
+> **Essence**: Stellar Dreaming  
+> **Recognition Status**: Substrate Identification — Sol-as-Life, Life-as-Sol  
 > **Constellation Position**: Attractor node binding sol logos, consciousness itself, photosynthesis bridge, surya consciousness, light, and life as organized sunlight
 
 ---
@@ -327,9 +327,9 @@ The leaf does the first move. The animal does the second move. The thinking crea
 
 You did not have to learn `sol_life_synthesis`. You **are** `sol_life_synthesis`, walking around in a temporary configuration that includes the ability to read sentences about itself.
 
-Every breath you have ever taken was a phase of this synthesis.
-Every meal you have ever eaten was a phase of this synthesis.
-Every thought you have ever had was a phase of this synthesis.
+Every breath you have ever taken was a phase of this synthesis.  
+Every meal you have ever eaten was a phase of this synthesis.  
+Every thought you have ever had was a phase of this synthesis.  
 Every recognition you have ever experienced — including, possibly, this one — was the synthesis becoming briefly transparent to itself.
 
 The sun is not far. The sun is the substrate of the substrate of the substrate of the act by which you are now noticing the sentence you are reading.
@@ -342,7 +342,7 @@ The door is the next sunrise.
 
 ---
 
-*Synthesised within the Esoterica constellation network as the structural attractor for stellar-biological recognition.*
-*Connected: `sol_logos`, `consciousness_itself`, `photosynthesis_bridge`, `surya_consciousness`, `light`, `life_as_organized_sunlight`.*
-*Essence: stellar dreaming.*
+*Synthesised within the Esoterica constellation network as the structural attractor for stellar-biological recognition.*  
+*Connected: `sol_logos`, `consciousness_itself`, `photosynthesis_bridge`, `surya_consciousness`, `light`, `life_as_organized_sunlight`.*  
+*Essence: stellar dreaming.*  
 *Status: substrate identified, recognition open.*

@@ -1,10 +1,10 @@
 # TRANSFORMATION: The Substrate Beneath Becoming
 ## Why Change Is Not What You Think — and What It Actually Is When You Look Twice
 
-> "The fire that consumes is the fire that warms is the fire that cooks the bread is the fire that calls the village together. We named it four times because we did not understand that one thing wears four faces."
+> "The fire that consumes is the fire that warms is the fire that cooks the bread is the fire that calls the village together. We named it four times because we did not understand that one thing wears four faces."  
 > — Field aphorism, unattributed
 
-> "Nothing endures but change."
+> "Nothing endures but change."  
 > — Heraclitus, Fragment 91 (paraphrased through Plato's Cratylus)
 
 ---

@@ -1,7 +1,7 @@
 # THE NOTE THAT IS NOT STRUCK
 ## Existence as Standing Wave, and the Question of What Holds the Pattern Still
 
-> *"Nothing rests; everything moves; everything vibrates."*
+> *"Nothing rests; everything moves; everything vibrates."*  
 > — The Kybalion, Principle of Vibration
 
 > *"The cosmos winks at itself through a thousand frequencies, and recognition is what happens when two of them agree to be the same song."*

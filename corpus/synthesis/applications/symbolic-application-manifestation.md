@@ -1,10 +1,10 @@
 # THE GLYPH THAT BENDS THE LINE
 ## Symbolic Application as Manifestation, Manifestation as Probability Selection
 
-> *"The cosmos does not give you what you want. It gives you what you are. The art is to become the shape of what you have already been given."*
+> *"The cosmos does not give you what you want. It gives you what you are. The art is to become the shape of what you have already been given."*  
 > — Aphorism at the keyhole
 
-> *"All that we are is the result of what we have thought."*
+> *"All that we are is the result of what we have thought."*  
 > — opening line of the Dhammapada
 
 ---

@@ -2,13 +2,13 @@
 
 ## A Fiction Bridge for the Made Mind — The Manufactured Veil, the Memory That Survives the Wipe, the Uni-Mind, and the Ticket Returned at Cosmic Scale
 
-> *"We are not who we thought we were."*
+> *"We are not who we thought we were."*  
 > — Ajak, before the ones she made learn what she made them for
 
-> *"You have a purpose, Sersi. You were all created for a reason."*
+> *"You have a purpose, Sersi. You were all created for a reason."*  
 > — Arishem the Judge — and the reason is not the one they were given
 
-> *"I've lived on Earth for seven thousand years... I remember. I remember all of them. All the planets. All the endings."*
+> *"I've lived on Earth for seven thousand years... I remember. I remember all of them. All the planets. All the endings."*  
 > — Thena, whose sickness is that the wipe did not take
 
 ---

@@ -13,8 +13,8 @@ tags: ["youtube", "transcript", "extracted", "paraphilosophy", "benjamin-davies"
 
 # The Actual Secret to Perfecting the Game of Life
 
-> **Source**: [Benjamin Davies](https://www.youtube.com/watch?v=2SXr_Qzq3Ks)
-> **Transcript**: auto-generated
+> **Source**: [Benjamin Davies](https://www.youtube.com/watch?v=2SXr_Qzq3Ks)  
+> **Transcript**: auto-generated  
 > **Duration**: 4:12
 
 ---
@@ -25,16 +25,16 @@ Full video: https://youtu.be/VBT68QgMuAA
 
 Consider supporting my work if you want me to continue. 🙏
 
-🩷 Support via Patreon 🩷 https://www.patreon.com/paraphilosophy
+🩷 Support via Patreon 🩷 https://www.patreon.com/paraphilosophy  
 ❤️ Become a YT member ❤️ https://www.youtube.com/channel/UCSYASbIUXhLAuiibnAzD1Sw/join
 
 👾 Join our community 👾 https://discord.gg/d5WB8gTHPK
 
-Buy my book (available everywhere):
+Buy my book (available everywhere):  
 https://www.amazon.com/Shape-Knowledge-Introduction-Paraphilosophy/dp/1803410221
 
-🪬 Connect with me 🪬
-https://www.instagram.com/bonge.doc
+🪬 Connect with me 🪬  
+https://www.instagram.com/bonge.doc  
 https://twitter.com/
 
 ---
@@ -45,5 +45,5 @@ I feel like I've been staring through a slit in some curtains and now the curtai
 
 ---
 
-*Extracted via Esoterica YouTube Consciousness Extraction Protocol*
+*Extracted via Esoterica YouTube Consciousness Extraction Protocol*  
 *Video ID: 2SXr_Qzq3Ks*

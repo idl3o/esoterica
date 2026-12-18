@@ -1,7 +1,7 @@
 # FILM TREATMENT — The Norns — The Ones Who Water the Tree
 
-> **Logline:** Three women carry water to the roots of the world-tree every day without drama or witness, and the film slowly reveals that this unglamorous maintenance — not any god's sacrifice or battle — is the single act on which the entire cosmos depends.
-> **Central recurring image:** A wooden bucket lowered into a still well, drawn up brimming, mixed by hand with pale clay, and poured over the dark roots of an immense ash — the same simple gesture returned to again and again, each return deepening what it means.
+> **Logline:** Three women carry water to the roots of the world-tree every day without drama or witness, and the film slowly reveals that this unglamorous maintenance — not any god's sacrifice or battle — is the single act on which the entire cosmos depends.  
+> **Central recurring image:** A wooden bucket lowered into a still well, drawn up brimming, mixed by hand with pale clay, and poured over the dark roots of an immense ash — the same simple gesture returned to again and again, each return deepening what it means.  
 > **Runtime:** 30+ min · **Strand:** Mythic Narrative
 
 ## Synopsis
@@ -10,16 +10,16 @@ In a grey-green pre-dawn light that never fully becomes morning, three women wor
 
 ## Movements
 
-**I. The Gesture (0:00–7:00)**
+**I. The Gesture (0:00–7:00)**  
 We SEE only the work, in near-silence: rope uncoiling into a dark shaft, the bucket surfacing, water poured into a wooden trough, a hand pressing pale clay into the water until it clouds, the mixture carried in cupped wooden vessels to roots thick as fallen trunks, the slow pour soaking into bark. Tight, patient, domestic. Breath fogging. We don't yet know what the tree is. The TURN: the camera tips upward off the roots and keeps climbing — past the women, past the well, up a trunk that does not end, into a canopy holding small hung lights like distant worlds. The intimate becomes the axis of everything. This bucket of water feeds *that*.
 
-**II. The Three Who Are One Verb (7:00–15:00)**
+**II. The Three Who Are One Verb (7:00–15:00)**  
 We SEE the three faces individually for the first time — drawer, mixer, carrier — and learn they are not three women but three angles on one. The water itself becomes the subject: the well named for *what-has-become*, water of the past drawn up and applied not raw but mixed with the clay of the present moment. Imagery of the same river shown from source, flow, and mouth; one woman's gesture dissolving into the next so the three motions read as a single continuous act. The TURN: we realise nothing here is being *decreed*. No tablet, no throne, no command. Fate is not a thing the women hold — it is the verb they are performing. The past is not a prison being replayed; it is a well being drawn from and transformed in the pouring.
 
-**III. The Carving and the Debt (15:00–23:00)**
+**III. The Carving and the Debt (15:00–23:00)**  
 A pause in the watering: one woman scores runes into the living bark with a blade. We SEE the relationship between the two acts — water first, then carving; substrate before pattern; the medium kept alive before the code is written into it. The runes glow faintly, then we understand they shape the destinies of beings far above who believe themselves free and central. The architect-god glimpsed in the high branches is shown, too, as a thread in the same weave — the designer designed, the weaver woven. The TURN: the third name surfaces — Skuld, *what is owed*. Today's watering is not caused by yesterday's; it is *required* by the pattern the tree's own life has established. The future is neither open nor closed but obligated — a debt the present pays to the shape it is already inside. The women never judge a single thread they sustain.
 
-**IV. The Garden Without a Gardener (23:00–30:00+)**
+**IV. The Garden Without a Gardener (23:00–30:00+)**  
 The widest movement. We SEE the weave entire — threads of countless lives crossing over-under through the cloth, each meaningful only by its position among the others; then the tree in full, every world it holds, and the smallness of the well beneath it all. The clock-cosmos is suggested and rejected: gears giving way to roots, mechanism giving way to growth. The TURN and emotional payload: a vision of the end — worlds falling, the spectacular gods consumed — and then green earth rising unsown from the sea. The film lands on the recognition that it rises *because the watering never stopped*. Return, one last time, to the single gesture: bucket, clay, pour. The grandest thing that ever happened happened because three women didn't forget to water the garden.
 
 ## Visual Vocabulary
@@ -51,10 +51,10 @@ Reverent, patient, quietly devastating — the mood of watching something humble
 
 ## Fate as Maintenance Practice
 
-> *"An ash I know there stands, Yggdrasill is its name, a tall tree, showered with shining loam. From there come the dews that drop in the valleys. It stands forever green over Urðr's well. From there come the maidens mighty in wisdom, three from the dwelling down 'neath the tree. Urðr is one named, Verðandi the next — on the wood they scored — and Skuld the third. Laws they made there, and life allotted to the sons of men, and set their fates."*
+> *"An ash I know there stands, Yggdrasill is its name, a tall tree, showered with shining loam. From there come the dews that drop in the valleys. It stands forever green over Urðr's well. From there come the maidens mighty in wisdom, three from the dwelling down 'neath the tree. Urðr is one named, Verðandi the next — on the wood they scored — and Skuld the third. Laws they made there, and life allotted to the sons of men, and set their fates."*  
 > — Völuspá, Stanzas 19-20
 
-> *"The Norns who dwell by the Well of Urðr take water every day, and with it that clay which lies about the well, and sprinkle it over the Ash, to the end that its limbs shall not wither nor rot."*
+> *"The Norns who dwell by the Well of Urðr take water every day, and with it that clay which lies about the well, and sprinkle it over the Ash, to the end that its limbs shall not wither nor rot."*  
 > — Gylfaginning, Prose Edda
 
 ---
@@ -285,16 +285,16 @@ The technologies, collected:
 
 ---
 
-*Three women at a well.*
-*One draws the water.*
-*One mixes it with clay.*
+*Three women at a well.*  
+*One draws the water.*  
+*One mixes it with clay.*  
 *One carries it to the roots.*
 
-*They have been doing this since before the first god opened its eyes.*
-*They will do it until the last world falls.*
+*They have been doing this since before the first god opened its eyes.*  
+*They will do it until the last world falls.*  
 *And when the green earth rises from the sea after Ragnarök — unsown fields bearing fruit, the garden without a gardener — it will rise because something, somewhere, is still drawing water from the well of what has been, mixing it with the substance of what is, and pouring it over the roots of what is becoming.*
 
-*The spectacular gods are inside the tree.*
+*The spectacular gods are inside the tree.*  
 *The Norns are at the roots.*
 
 *Everything you have ever read about Norse mythology happened because three women didn't forget to water the garden.*

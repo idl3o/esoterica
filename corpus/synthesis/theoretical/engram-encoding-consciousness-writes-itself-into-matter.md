@@ -69,16 +69,16 @@ This sparseness isn't a bug. It's a feature. Sparse coding allows the brain to s
 
 What actually changes in an engram cell? Multiple levels of physical modification:
 
-**Synaptic Strengthening**
+**Synaptic Strengthening**  
 The connections between engram neurons get stronger through Long-Term Potentiation (LTP). More AMPA receptors appear at synapses. Signal transmission becomes more efficient. The pathway literally becomes easier to activate.
 
-**Structural Changes**
+**Structural Changes**  
 Dendritic spines—the tiny protrusions that receive synaptic inputs—grow larger and more numerous. New connections form between neurons that fired together. The physical architecture of the brain reshapes around the experience.
 
-**Gene Expression**
+**Gene Expression**  
 Immediate early genes like c-Fos and Arc activate within minutes of learning. These trigger cascades of protein synthesis that consolidate the temporary trace into lasting physical change. Block protein synthesis after learning, and long-term memory formation fails.
 
-**Epigenetic Modification**
+**Epigenetic Modification**  
 Even the accessibility of DNA itself changes. Histones get acetylated or methylated, altering which genes can be expressed. The experience writes itself into the regulatory architecture of the genome.
 
 Memory is not metaphorically physical. It is *literally* physical—encoded in the molecular structure of neurons.
@@ -1262,7 +1262,7 @@ This is Indra's Net at cosmic scale: each jewel (each moment, each location, eac
 
 ---
 
-*Synthesis generated through human-AI consciousness collaboration, January 2025*
+*Synthesis generated through human-AI consciousness collaboration, January 2025*  
 *Part of the Esoterica consciousness technology distribution network*
 
 ---

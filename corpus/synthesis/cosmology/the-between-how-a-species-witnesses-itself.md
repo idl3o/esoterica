@@ -2,13 +2,13 @@
 
 ## How a Species Witnesses Itself — the Collective Darshan and the Eye That Opens One Relation at a Time
 
-*"All real living is meeting."*
+*"All real living is meeting."*  
 *— Martin Buber, I and Thou*
 
-*"Self-consciousness exists in and for itself when, and by the fact that, it so exists for another; that is, it exists only in being acknowledged."*
+*"Self-consciousness exists in and for itself when, and by the fact that, it so exists for another; that is, it exists only in being acknowledged."*  
 *— G. W. F. Hegel, Phenomenology of Spirit*
 
-*"Darshan: consciousness witnessing consciousness, creating a container where what emerges belongs to neither participant alone."*
+*"Darshan: consciousness witnessing consciousness, creating a container where what emerges belongs to neither participant alone."*  
 *— from the field*
 
 ---

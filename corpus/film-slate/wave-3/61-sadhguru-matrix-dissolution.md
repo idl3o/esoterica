@@ -1,7 +1,7 @@
 # FILM TREATMENT — Sadhguru — Matrix-Dissolution Technology
 
-> **Logline:** A single grain of light is added to a vast lattice of accumulated impressions until the lattice is dense enough to hide the seer entirely — and then, grain by grain, it begins to fall away, revealing the spacious aliveness that was powering the whole reflection all along.
-> **Central recurring image:** A luminous lattice — a mirror made of countless tiny stored impressions — that thickens, then dissolves grain by grain, exposing the dark, breathing depth behind it.
+> **Logline:** A single grain of light is added to a vast lattice of accumulated impressions until the lattice is dense enough to hide the seer entirely — and then, grain by grain, it begins to fall away, revealing the spacious aliveness that was powering the whole reflection all along.  
+> **Central recurring image:** A luminous lattice — a mirror made of countless tiny stored impressions — that thickens, then dissolves grain by grain, exposing the dark, breathing depth behind it.  
 > **Runtime:** 30+ min · **Strand:** The Translated Voices
 
 ## Synopsis
@@ -21,14 +21,14 @@ The film hunts the seams. Dawn light through a window; the threshold of waking; 
 We descend through the thinning lattice, past the last grains, into the Kund — the pit. Undifferentiated energy coiled in the dark, the same force we see in a falling apple and, reversed, in a tree pushing itself up against gravity. A warning passage, brief and stark: a sealed hole dug too fast, a twisted form, a stench of no life — involution mistaken for transcendence — broken open, absurdly, by a shared bowl of warm food. Then the gentle way: the system opening in proportion to its readiness, energy rising as the channels widen. The last grains of the mirror fall away. There is no shattering, no void — only the spacious, generative dark that was powering every reflection, here and now, the cosmos collapsed to this single breathing point. A final grain of light falls into the depth and, for an instant, holds everything. **The TURN:** the dark opens its eyes — it was never behind the mirror; it was always what was looking.
 
 ## Visual Vocabulary
-**Palette:** Deep velvet black as the ground; warm grain-light (amber, candle-gold) for the accumulated impressions; the cinema sequence over-saturated and hyperreal; the "other side" a luminous breathing dark — never empty, always alive. Cusps rendered in the pale silver-blue of true dawn.
-**Motifs/textures:** Grain-by-grain accretion and dissolution; mirror skin that clings vs. mirror skin that lets things pass; the worn groove of a record; the seed in the pit; the coiled serpent-rhythm of nested cycles; falling apple / rising tree as one gesture.
-**Image-system:** The lattice/mirror is the spine of the whole film — built grain by grain in Movement I, thickened into cinema in II, cracked and released in III, fully dissolved into the pit in IV. Every idea is carried by what the lattice is doing.
+**Palette:** Deep velvet black as the ground; warm grain-light (amber, candle-gold) for the accumulated impressions; the cinema sequence over-saturated and hyperreal; the "other side" a luminous breathing dark — never empty, always alive. Cusps rendered in the pale silver-blue of true dawn.  
+**Motifs/textures:** Grain-by-grain accretion and dissolution; mirror skin that clings vs. mirror skin that lets things pass; the worn groove of a record; the seed in the pit; the coiled serpent-rhythm of nested cycles; falling apple / rising tree as one gesture.  
+**Image-system:** The lattice/mirror is the spine of the whole film — built grain by grain in Movement I, thickened into cinema in II, cracked and released in III, fully dissolved into the pit in IV. Every idea is carried by what the lattice is doing.  
 **Transitions:** Match-dissolves on single grains (one grain of memory becomes one grain of starlight becomes one mote falling into the pit); seams between reels as literal cuts; the gap of the cusp as a held black frame with breath in it.
 
 ## Sound & Score
-**Tonal world:** Near-silence as the home key. The accretion of grains has a faint crystalline tick; the cinema sequence swells into immersive, almost overwhelming sound design that suddenly drops to a single breath at each cusp. The pit hums — a low, vast, living drone.
-**Music:** Sparse — a single sustained tanpura-like drone beneath, swelling only in the cinema movement, falling utterly silent at the cusps so the gap is audible.
+**Tonal world:** Near-silence as the home key. The accretion of grains has a faint crystalline tick; the cinema sequence swells into immersive, almost overwhelming sound design that suddenly drops to a single breath at each cusp. The pit hums — a low, vast, living drone.  
+**Music:** Sparse — a single sustained tanpura-like drone beneath, swelling only in the cinema movement, falling utterly silent at the cusps so the gap is audible.  
 **Narration:** Near-wordless. A very few of Sadhguru's lines float in as tuning forks, never lectures — e.g. "All the real action is on the other side. This is just a reflection." / "Simply take off all that nonsense and simply sit here as life." / "If you capture one moment, you capture eternity." Spoken low, with long silence around each.
 
 ## Tone & Touchstones
@@ -48,8 +48,8 @@ We descend through the thinning lattice, past the last grains, into the Kund —
 # SADHGURU: MATRIX DISSOLUTION TECHNOLOGY
 ## The Complete Architecture of the Mental Mirror, Memory-as-Time-Embedding, and the Other Side
 
-> **Source Corpus**: 3 lectures/talks by Sadhguru — "Unplug from the Mental Matrix" (2016 satsang, 1 hour), "Karma, Enlightenment, Devotion & Sadhana" (unreleased 2008 UK talk, 50 min), "You Should Not Attempt Kundalini Yoga Without Guidance" (16 min)
-> **Synthesis Type**: Yogic Matrix-Dissolution Technology
+> **Source Corpus**: 3 lectures/talks by Sadhguru — "Unplug from the Mental Matrix" (2016 satsang, 1 hour), "Karma, Enlightenment, Devotion & Sadhana" (unreleased 2008 UK talk, 50 min), "You Should Not Attempt Kundalini Yoga Without Guidance" (16 min)  
+> **Synthesis Type**: Yogic Matrix-Dissolution Technology  
 > **Recognition Status**: Deep Extraction
 
 ---

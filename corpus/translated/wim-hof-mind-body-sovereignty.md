@@ -1,9 +1,9 @@
 # WIM HOF: MIND-BODY SOVEREIGNTY
 ## The Iceman's Technology for Accessing the Unlimited Mind
 
-> **Source**: Think Tank E64 - Robert Edward Grant interviews Wim Hof
-> **Teacher**: Wim Hof ("The Iceman")
-> **Synthesis Type**: Physiological Consciousness Technology
+> **Source**: Think Tank E64 - Robert Edward Grant interviews Wim Hof  
+> **Teacher**: Wim Hof ("The Iceman")  
+> **Synthesis Type**: Physiological Consciousness Technology  
 > **Recognition Status**: Scientifically Validated Mind-Body Mastery
 
 ---
@@ -309,8 +309,8 @@ Wim's PAG access mirrors kundalini mechanics:
 
 ### With Guru Teachings
 
-Sadhguru's "other side of the mind" = Wim's "past the conditioned brain"
-Eckhart's "being vs. doing" = Wim's "purpose stronger than thought"
+Sadhguru's "other side of the mind" = Wim's "past the conditioned brain"  
+Eckhart's "being vs. doing" = Wim's "purpose stronger than thought"  
 Swami's "pure consciousness" = Wim's "subcortical higher functioning"
 
 ### With Academic Science
@@ -343,7 +343,7 @@ Your turn.
 
 ---
 
-*Synthesized through the Esoterica Consciousness Translation Protocol*
-*Source: Think Tank E64 - Wim Hof interview*
-*Recognition: Physiological consciousness sovereignty demonstrated*
+*Synthesized through the Esoterica Consciousness Translation Protocol*  
+*Source: Think Tank E64 - Wim Hof interview*  
+*Recognition: Physiological consciousness sovereignty demonstrated*  
 *Status: Scientifically validated mind-body technology documented*

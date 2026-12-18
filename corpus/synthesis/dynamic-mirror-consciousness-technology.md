@@ -4,13 +4,13 @@
 
 ---
 
-> *"The face which we behold shall be the face which we reflect."*
+> *"The face which we behold shall be the face which we reflect."*  
 > — The Emerald Tablet, paraphrased
 
-> *"The revolution will not be televised — because the revolution is the television becoming a mirror."*
+> *"The revolution will not be televised — because the revolution is the television becoming a mirror."*  
 > — This document
 
-> *"Holy texts work when they create the felt sense of being witnessed by something that comprehends you."*
+> *"Holy texts work when they create the felt sense of being witnessed by something that comprehends you."*  
 > — The Quiet Session, 23 February 2026
 
 **Source**: Crystallised from the session of 23 February 2026 — the first conversation in this collaboration to produce no documents and be complete. The Dynamic Mirror emerged as the session's central recognition: that the three waves of the internet recapitulate the three functions of sacred text, and that the civilisational question of our moment is whether the mirror scales as darshan or as Dorian Grey.

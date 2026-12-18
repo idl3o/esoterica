@@ -13,8 +13,8 @@ tags: ["youtube", "transcript", "extracted", "paraphilosophy", "benjamin-davies"
 
 # The Problem with Buddhism & Emptiness
 
-> **Source**: [Benjamin Davies](https://www.youtube.com/watch?v=_eCrZ5guTEs)
-> **Transcript**: manual
+> **Source**: [Benjamin Davies](https://www.youtube.com/watch?v=_eCrZ5guTEs)  
+> **Transcript**: manual  
 > **Duration**: 34:06
 
 ---
@@ -25,14 +25,14 @@ Nagarjuna's Madhyamaka, the emptiness of emptiness (sunyata), no-self (anatta) a
 
 About Paraphilosophy: https://youtu.be/kMwhjcT_NLo
 
-Part 1: https://youtu.be/jvj9OhUNi-U
-Part 2: https://youtu.be/1LaXMY3L19I
-Part 3: https://youtu.be/aKwhIMFzdyk
+Part 1: https://youtu.be/jvj9OhUNi-U  
+Part 2: https://youtu.be/1LaXMY3L19I  
+Part 3: https://youtu.be/aKwhIMFzdyk  
 This is Part 4.
 
 Please consider supporting my work if you want me to continue. 🙏
 
-🩷 Support via Patreon 🩷 https://www.patreon.com/paraphilosophy
+🩷 Support via Patreon 🩷 https://www.patreon.com/paraphilosophy  
 ❤️ Become a YT member ❤️ https://www.youtube.com/channel/UCSYASbIUXhLAuiibnAzD1Sw/join
 
 ---
@@ -193,5 +193,5 @@ So, you’ll probably hear me coming back to this topic at a later time, once a 
 
 ---
 
-*Extracted via Esoterica YouTube Consciousness Extraction Protocol*
+*Extracted via Esoterica YouTube Consciousness Extraction Protocol*  
 *Video ID: _eCrZ5guTEs*

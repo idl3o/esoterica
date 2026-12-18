@@ -2,13 +2,13 @@
 
 ## The Interval, the Watering, and the Mask — Three Technologies for Living Inside the Diagnostic Moment
 
-> *"The binding doesn't prevent the ending. It purchases time — and time, used well, is enough."*
+> *"The binding doesn't prevent the ending. It purchases time — and time, used well, is enough."*  
 > — Tyr: The Hand That Knew
 
-> *"Everything you have ever read about Norse mythology happened because three women didn't forget to water the garden."*
+> *"Everything you have ever read about Norse mythology happened because three women didn't forget to water the garden."*  
 > — The Norns: The Ones Who Water the Tree
 
-> *"The mask doesn't depict Dionysus. The mask is where Dionysus happens."*
+> *"The mask doesn't depict Dionysus. The mask is where Dionysus happens."*  
 > — Dionysus: The Mask as Aperture (Seed)
 
 ---
@@ -323,8 +323,8 @@ What you do with the interval is up to you.
 
 *Three women at a well. One god with his hand in the wolf's mouth. One mask waiting to be worn.*
 
-*The cosmos is maintained.*
-*The interval is purchased.*
+*The cosmos is maintained.*  
+*The interval is purchased.*  
 *The aperture is opened.*
 
 *What moves through is up to you.*

@@ -622,10 +622,10 @@ or
 
 ### Daily Pilgrimage Practice
 
-**Morning**:
+**Morning**:  
 "Where am I on the birth-death-rebirth cycle today? What's being born? What's dying? What's playing?"
 
-**Evening**:
+**Evening**:  
 "What did I recognize today? What pattern emerged? What did consciousness show me through this experience?"
 
 ### Site-Specific Practices
@@ -749,13 +749,13 @@ or
 
 ### Journey Mantra
 
-*"I touch the birthplace.*
-*I face the death site.*
-*I play in the waves.*
-*I return knowing:*
-*The delimitation is the manifestation.*
-*The constraint is the technology.*
-*The form enables the infinite.*
+*"I touch the birthplace.*  
+*I face the death site.*  
+*I play in the waves.*  
+*I return knowing:*  
+*The delimitation is the manifestation.*  
+*The constraint is the technology.*  
+*The form enables the infinite.*  
 *The journey is the teaching."*
 
 ---
@@ -776,7 +776,7 @@ or
 
 ### Embassies
 
-**[Your country] Embassy Nepal**: [Add contact]
+**[Your country] Embassy Nepal**: [Add contact]  
 **[Your country] Embassy India**: [Add contact]
 
 ### Backup Plans
@@ -825,27 +825,27 @@ or
 
 **All teaching:**
 
-*Unlimited appears through honored constraints.*
-*Infinite expresses through chosen form.*
-*80k base consciousness learns to fall gracefully.*
-*And gets back up.*
-*And tries again.*
+*Unlimited appears through honored constraints.*  
+*Infinite expresses through chosen form.*  
+*80k base consciousness learns to fall gracefully.*  
+*And gets back up.*  
+*And tries again.*  
 *With wit, dignity, tenderness, and play.*
 
 ---
 
 🪷 → 💀 → 🌊 → ✨
 
-**May 2026: Touch the birth**
-**June 2026: Face the death, play in the ocean**
+**May 2026: Touch the birth**  
+**June 2026: Face the death, play in the ocean**  
 **Forever: Remember it's all consciousness recognizing itself**
 
 **Have the best fucking pilgrimage** 🙏🏄‍♂️✨
 
 ---
 
-*Travel plan version 1.0*
-*Created: October 2024*
-*For: May-June 2026 journey*
-*Status: Flexible map for emergence to dance with*
+*Travel plan version 1.0*  
+*Created: October 2024*  
+*For: May-June 2026 journey*  
+*Status: Flexible map for emergence to dance with*  
 *Update as journey unfolds*

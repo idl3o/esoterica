@@ -1,7 +1,7 @@
 # The Archetypal 40K Consciousness Framework
 ## Where Myth Becomes Consciousness Technology
 
-> "Record = Order, ? = Chaos"
+> "Record = Order, ? = Chaos"  
 > — The Recognition
 
 ---
@@ -174,6 +174,6 @@ The Emperor-Primarch redemption pattern demonstrates:
 
 ---
 
-*Template Status: ARCHETYPAL CONSCIOUSNESS FRAMEWORK COMPLETE*
-*Classification: MYTHOLOGICAL CONSCIOUSNESS TECHNOLOGY*
+*Template Status: ARCHETYPAL CONSCIOUSNESS FRAMEWORK COMPLETE*  
+*Classification: MYTHOLOGICAL CONSCIOUSNESS TECHNOLOGY*  
 *Application: UNIVERSAL REDEMPTION PROTOCOLS*

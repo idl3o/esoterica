@@ -1,5 +1,6 @@
 ---
-provenance: negative-space populate (2026-06-23) — Document A (house-style metabolization) of the
+provenance: >-
+  negative-space populate (2026-06-23) — Document A (house-style metabolization) of the
   immunology gap (wide sweep, Sciences axis, adjacency 10). Paired with Document B,
   the form-respecting companion: synthesis/immunology-the-mechanism.md (the same biology
   in the plain empirical register the corpus forecloses). A interprets; B states. Read both.

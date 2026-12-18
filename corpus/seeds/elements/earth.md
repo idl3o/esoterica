@@ -1,7 +1,7 @@
 # EARTH: The Sacred Foundation
 ## The Body of God Remembering Itself
 
-> "In a handful of dust, I hold the history of the universe."
+> "In a handful of dust, I hold the history of the universe."  
 > — Ancient Hermetic saying
 
 ---

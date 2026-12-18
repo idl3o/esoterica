@@ -1,6 +1,6 @@
 # FILM CARD — The Dialogue
 
-> **102** · Strand XXIII, The Pairs · native-form half of 101 · source: `fiction-bridges/dostoevsky-the-dialogue.md`
+> **102** · Strand XXIII, The Pairs · native-form half of 101 · source: `fiction-bridges/dostoevsky-the-dialogue.md`  
 > **Mode:** verbatim · **Voices:** four Kokoro voices at speed 1.0 · **Runtime:** ~7 min · no music · **Art direction:** literal
 
 **Casting.** Stage directions `bf_isabella` · ALYOSHA `am_puck` · IVAN `am_eric` · PIOTR `am_onyx`. Each speech is its own paragraph, so every beat belongs to one speaker. `tools/voices_by_speaker.py` assigns the voices after the first render, then speech, assembly and captions re-run over the same images. The speakers' names stay in the narration, as in a read-through of a play. One narrator reading all three would turn a polyphonic specimen into what Bakhtin called monologic.
@@ -12,7 +12,7 @@
 ---
 *Source synthesis preserved below.*
 
----
+```yaml
 provenance: >
   Negative-space populate (2026-06-23) — Document B of a pair, the NATIVE-FORM
   specimen. Form-respecting companion to
@@ -23,7 +23,7 @@ provenance: >
   do not append commentary / do not resolve.
 form: unfinished dialogue (polyphonic specimen)
 sibling: fiction-bridges/dostoevsky-the-unmerged-voices.md
----
+```
 
 # The Dialogue
 

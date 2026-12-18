@@ -42,8 +42,8 @@ The hoopoe addresses each excuse, revealing it as attachment masquerading as lov
 
 The journey begins with *wanting*. Not casual interest but consuming need — the recognition that what you have is not enough, that something essential is missing, that the search must begin regardless of cost.
 
-*What dies here*: Complacency. The comfort of "good enough."
-*What emerges*: The seeker. The one willing to sacrifice certainty for truth.
+*What dies here*: Complacency. The comfort of "good enough."  
+*What emerges*: The seeker. The one willing to sacrifice certainty for truth.  
 *The danger*: Mistaking the intensity of seeking for progress. You can quest forever without moving.
 
 **Correspondence**: 1st density awareness → 2nd density activation. The mineral becomes vegetable, begins to *reach*.
@@ -54,8 +54,8 @@ The journey begins with *wanting*. Not casual interest but consuming need — th
 
 Love consumes the seeker. Not romantic love but the burning that reduces everything to fuel. The lover no longer calculates — reason is abandoned, social position irrelevant, even self-preservation secondary.
 
-*What dies here*: Reason as master. The hedged bet. The part of you held in reserve.
-*What emerges*: The lover. The one who has stopped weighing costs.
+*What dies here*: Reason as master. The hedged bet. The part of you held in reserve.  
+*What emerges*: The lover. The one who has stopped weighing costs.  
 *The danger*: Attachment to the *experience* of love rather than the Beloved. Spiritual intoxication mistaken for arrival.
 
 **Correspondence**: 2nd density → 3rd density. The animal becomes human through the capacity to love what it cannot possess.
@@ -66,8 +66,8 @@ Love consumes the seeker. Not romantic love but the burning that reduces everyth
 
 Direct knowing replaces belief. The seeker no longer *thinks* about truth — truth is directly perceived. The veil between knower and known thins. Gnosis arrives not through study but through the clarity that love's burning produced.
 
-*What dies here*: Secondhand knowledge. Belief. The scholar's pride in accumulation.
-*What emerges*: The gnostic. The one who *sees* rather than *concludes*.
+*What dies here*: Secondhand knowledge. Belief. The scholar's pride in accumulation.  
+*What emerges*: The gnostic. The one who *sees* rather than *concludes*.  
 *The danger*: Mistaking the *content* of gnosis for gnosis itself. Becoming attached to what you now know.
 
 **Correspondence**: Early 3rd density. The choice-maker recognizing that choices arise from seeing, and seeing can deepen.
@@ -78,8 +78,8 @@ Direct knowing replaces belief. The seeker no longer *thinks* about truth — tr
 
 Even knowledge must be released. The gnostic who clings to their gnosis is still clinging. True detachment is not rejection but *non-grasping* — the capacity to hold everything lightly, including spiritual attainment.
 
-*What dies here*: Ownership. Spiritual materialism. The sense that enlightenment is something you *have*.
-*What emerges*: The free one. The consciousness that possesses nothing because it needs nothing.
+*What dies here*: Ownership. Spiritual materialism. The sense that enlightenment is something you *have*.  
+*What emerges*: The free one. The consciousness that possesses nothing because it needs nothing.  
 *The danger*: Performing detachment while secretly attached to being detached. The ego's final camouflage.
 
 **Correspondence**: Late 3rd density → 4th density threshold. The self that could let go of the world now lets go of itself.
@@ -90,8 +90,8 @@ Even knowledge must be released. The gnostic who clings to their gnosis is still
 
 The many become one. Subject and object, seeker and sought, lover and Beloved — all revealed as a single substance appearing as multiplicity. Not the *idea* of unity but the *experience* of it. The bird is the flock. The wave is the ocean.
 
-*What dies here*: Duality itself. The fundamental assumption that "I" am separate from "That."
-*What emerges*: Recognition. Not a new state but the revealing of what was always already so.
+*What dies here*: Duality itself. The fundamental assumption that "I" am separate from "That."  
+*What emerges*: Recognition. Not a new state but the revealing of what was always already so.  
 *The danger*: Speaking unity while still experiencing separation. The word can arrive before the reality.
 
 **Correspondence**: 4th density. The social memory complex — many beings recognizing themselves as one being.
@@ -102,8 +102,8 @@ The many become one. Subject and object, seeker and sought, lover and Beloved �
 
 Unity produces astonishment so complete that even the unitive experience dissolves. The mystic who knew they were one with everything now cannot find "one" or "everything" or "with." Language fails. Concepts fail. Even the silence seems too loud.
 
-*What dies here*: Understanding. The very capacity to say "I get it." The mapmaker.
-*What emerges*: Unknowing. Not ignorance but the dissolution of the one who could know.
+*What dies here*: Understanding. The very capacity to say "I get it." The mapmaker.  
+*What emerges*: Unknowing. Not ignorance but the dissolution of the one who could know.  
 *The danger*: There is no danger here. Bewilderment is its own protection — nothing survives to be endangered.
 
 **Correspondence**: 5th density. The wisdom that cannot be spoken because there is no longer anyone separate to speak it.
@@ -114,8 +114,8 @@ Unity produces astonishment so complete that even the unitive experience dissolv
 
 The final valley. Nothing remains. Not the seeker, not the sought, not the journey, not the arrival. The drop has returned to the ocean and cannot be found. The bird has become the sky.
 
-*What dies here*: Everything that could die. The last residue of self.
-*What emerges*: Nothing emerges. Emergence requires a "where" to emerge into, and that distinction is gone.
+*What dies here*: Everything that could die. The last residue of self.  
+*What emerges*: Nothing emerges. Emergence requires a "where" to emerge into, and that distinction is gone.  
 *What abides*: The Simurgh. Which was never absent.
 
 **Correspondence**: 6th-7th density. The return to source that reveals source was never left.

@@ -2,13 +2,13 @@
 
 ## SETI Beyond the Electromagnetic — why the great silence may be the sound of everyone who survived learning to whisper
 
-*"The absence of evidence is not the evidence of absence."*
+*"The absence of evidence is not the evidence of absence."*  
 *— Carl Sagan*
 
-*"Two possibilities exist: either we are alone in the Universe or we are not. Both are equally terrifying."*
+*"Two possibilities exist: either we are alone in the Universe or we are not. Both are equally terrifying."*  
 *— attributed to Arthur C. Clarke*
 
-*"The realest signal is the one that does not announce itself."*
+*"The realest signal is the one that does not announce itself."*  
 *— from the field*
 
 ---

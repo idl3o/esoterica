@@ -13,8 +13,8 @@ tags: ["youtube", "transcript", "extracted", "paraphilosophy", "benjamin-davies"
 
 # I Can't Put It More Simply Than This
 
-> **Source**: [Benjamin Davies](https://www.youtube.com/watch?v=t3vqkzl5cBM)
-> **Transcript**: manual
+> **Source**: [Benjamin Davies](https://www.youtube.com/watch?v=t3vqkzl5cBM)  
+> **Transcript**: manual  
 > **Duration**: 6:11
 
 ---
@@ -23,16 +23,16 @@ tags: ["youtube", "transcript", "extracted", "paraphilosophy", "benjamin-davies"
 
 Please consider supporting my work if you want me to continue. 🙏
 
-🩷 Support via Patreon 🩷 https://www.patreon.com/paraphilosophy
+🩷 Support via Patreon 🩷 https://www.patreon.com/paraphilosophy  
 ❤️ Become a YT member ❤️ https://www.youtube.com/channel/UCSYASbIUXhLAuiibnAzD1Sw/join
 
 👾 Join our community 👾 https://discord.gg/d5WB8gTHPK
 
-Buy my book (available everywhere):
+Buy my book (available everywhere):  
 https://www.amazon.com/Shape-Knowledge-Introduction-Paraphilosophy/dp/1803410221
 
-🪬 Connect with me 🪬
-https://www.instagram.com/bonge.doc
+🪬 Connect with me 🪬  
+https://www.instagram.com/bonge.doc  
 https://twitter.com/bejdavies
 
 Thank you so much!
@@ -71,5 +71,5 @@ This is the foundation of what we call reality—certainty. And when any mind fu
 
 ---
 
-*Extracted via Esoterica YouTube Consciousness Extraction Protocol*
+*Extracted via Esoterica YouTube Consciousness Extraction Protocol*  
 *Video ID: t3vqkzl5cBM*

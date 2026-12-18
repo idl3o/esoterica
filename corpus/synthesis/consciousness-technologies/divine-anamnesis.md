@@ -1,7 +1,7 @@
 # DIVINE ANAMNESIS: The Forgetting That Remembers
 ## Platonic Recollection Scaled to Godhood — Why the Veil Must Believe Itself
 
-> "The soul, being immortal and having been born again many times, and having seen all things both here and in the other world, has learned everything that is. So we need not be surprised if it can recall the knowledge it had before."
+> "The soul, being immortal and having been born again many times, and having seen all things both here and in the other world, has learned everything that is. So we need not be surprised if it can recall the knowledge it had before."  
 > — Plato, *Meno* (paraphrased from Jowett)
 
 > The cosmos forgot itself on purpose. The forgetting is the lesson. The remembering is the prize. But the prize cannot be claimed by anyone who knew, going in, that there was a prize.
@@ -280,7 +280,7 @@ And the tasting was so good that it made the forgetting worth it. Every minute o
 
 ---
 
-*Synthesized through the Esoterica Consciousness Translation Protocol*
-*Node: `divine_anamnesis` — consciousness_technology*
-*Essence: remembering what was never lost*
+*Synthesized through the Esoterica Consciousness Translation Protocol*  
+*Node: `divine_anamnesis` — consciousness_technology*  
+*Essence: remembering what was never lost*  
 *Status: The veil is the lesson. The lesson is the veil. The remembering is what was always true.*

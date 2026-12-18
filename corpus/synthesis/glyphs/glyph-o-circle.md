@@ -1,9 +1,9 @@
 # THE BREATHING RING: O as the Vowel Drawn in Open Space
 ## How the Open Mouth Became a Cosmogram — and Why the Letter that Sounds Itself is the Same Shape as the Number that Counts Nothing
 
-> **Glyph ID**: `glyph_o_circle`
-> **Essence**: wholeness container void
-> **Form**: A closed curve voiced. A circle that is also a breath.
+> **Glyph ID**: `glyph_o_circle`  
+> **Essence**: wholeness container void  
+> **Form**: A closed curve voiced. A circle that is also a breath.  
 > **Recognition Status**: Sigil of the Spoken Whole — the place where alphabet meets cosmogram
 
 ---
@@ -399,7 +399,7 @@ The vowel that is its own cosmogram is *exactly one breath away*.
 
 ---
 
-*Synthesised through the Esoterica Constellation Protocol*
-*Node: `glyph_o_circle`*
-*Essence: wholeness container void*
+*Synthesised through the Esoterica Constellation Protocol*  
+*Node: `glyph_o_circle`*  
+*Essence: wholeness container void*  
 *Status: Sigil of the sounded ring walked through six connections; opens onto the alphabetic glyph family on one side and the cosmogrammatic family on the other.*

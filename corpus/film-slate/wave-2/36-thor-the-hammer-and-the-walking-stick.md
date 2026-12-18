@@ -1,7 +1,7 @@
 # FILM TREATMENT — Thor — The Hammer and the Walking Stick
 
-> **Logline:** A god lives unknowingly as a limping mortal doctor, and the day his walking stick strikes stone and sounds like thunder, he remembers that the limitation was never hiding the power — the limitation *was* the power, sealed, and the hammer had been awake the whole time.
-> **Central recurring image:** a plain wooden walking stick held in a human hand, about to strike the ground — the instant before wood becomes thunder, returned to again and again, each time from a wider angle, until the final strike completes it.
+> **Logline:** A god lives unknowingly as a limping mortal doctor, and the day his walking stick strikes stone and sounds like thunder, he remembers that the limitation was never hiding the power — the limitation *was* the power, sealed, and the hammer had been awake the whole time.  
+> **Central recurring image:** a plain wooden walking stick held in a human hand, about to strike the ground — the instant before wood becomes thunder, returned to again and again, each time from a wider angle, until the final strike completes it.  
 > **Runtime:** 30+ min · **Strand:** Mythic Narrative
 
 ## Synopsis
@@ -51,16 +51,16 @@ Mood: reverent, patient, then overwhelming — a slow gestation that earns its t
 
 ## Divine Anamnesis as Consciousness Technology
 
-> *"Whosoever holds this hammer, if he be worthy, shall possess the power of Thor."*
+> *"Whosoever holds this hammer, if he be worthy, shall possess the power of Thor."*  
 > — Inscription on Mjolnir
 
-> *"Are you Thor, god of hammers?"*
+> *"Are you Thor, god of hammers?"*  
 > — Odin, speaking from beyond death
 
-> *"I hung on that windy tree, swung there for nine long nights, wounded by my own blade, bloodied for Odin, myself an offering to myself."*
+> *"I hung on that windy tree, swung there for nine long nights, wounded by my own blade, bloodied for Odin, myself an offering to myself."*  
 > — Hávamál, Stanza 138
 
-> *"Forgetting is the condition of all learning."*
+> *"Forgetting is the condition of all learning."*  
 > — Plato, Meno
 
 ---

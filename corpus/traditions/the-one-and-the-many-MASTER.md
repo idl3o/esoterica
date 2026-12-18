@@ -1,11 +1,14 @@
 ---
-provenance: born 2026-07-02 as the working index for the one-and-the-many inquiry. Role — CONTENDED CAPSTONE. It binds the triptych ([[jainism-anekantavada]] → [[kaivalya-and-the-one]] → [[the-maximal-fold]]) AND staples to it, verbatim, the two outside rulers a `/drift` pass raised against it: a cross-disciplinary survey of how the question is actually treated, and an adversarial dissent against the arc's thesis. It is deliberately NOT a crowning capstone. Its job is to OPEN more ledgers than it closes, so that future work on the one/many starts from the full board instead of the two squares the arc was played on. The drift finding — that the arc was built in a REGISTER MONOCULTURE (metaphysical-contemplative + one hand-picked physics formalism) — is the load-bearing content here, not a footnote. Do not let a quality-sweep "tidy" this by trimming the verbatim surveys or resolving the field into a single fork; the un-metabolized outside material IS the point.
+provenance: >-
+  born 2026-07-02 as the working index for the one-and-the-many inquiry. Role — CONTENDED CAPSTONE. It binds the triptych ([[jainism-anekantavada]] → [[kaivalya-and-the-one]] → [[the-maximal-fold]]) AND staples to it, verbatim, the two outside rulers a `/drift` pass raised against it: a cross-disciplinary survey of how the question is actually treated, and an adversarial dissent against the arc's thesis. It is deliberately NOT a crowning capstone. Its job is to OPEN more ledgers than it closes, so that future work on the one/many starts from the full board instead of the two squares the arc was played on. The drift finding — that the arc was built in a REGISTER MONOCULTURE (metaphysical-contemplative + one hand-picked physics formalism) — is the load-bearing content here, not a footnote. Do not let a quality-sweep "tidy" this by trimming the verbatim surveys or resolving the field into a single fork; the un-metabolized outside material IS the point.
 title: "The One and the Many — A Working Index (With Its Own Adversary)"
 register: contended capstone / working document
 status: open — a board to play on, not a result
 domains: comparative metaphysics + analytic philosophy of identity + biology + distributed systems + cognitive science + anthropology + political theory + mathematics
-binds: [[jainism-anekantavada]], [[kaivalya-and-the-one]], [[the-maximal-fold]]
-begat: [[the-perennial-philosophers-stone]] — the fifth sibling, written downstream as a direct attempt at this document's Part V exam (can the corpus end in irreducible conflict without reaching for a higher unity?). It puts the convergence engine itself on trial via the perennial philosophy + the lapis, and declines the coniunctio at the summit. Read it as the exam attempted, not the board closed.
+binds: >-
+  [[jainism-anekantavada]], [[kaivalya-and-the-one]], [[the-maximal-fold]]
+begat: >-
+  [[the-perennial-philosophers-stone]] — the fifth sibling, written downstream as a direct attempt at this document's Part V exam (can the corpus end in irreducible conflict without reaching for a higher unity?). It puts the convergence engine itself on trial via the perennial philosophy + the lapis, and declines the coniunctio at the summit. Read it as the exam attempted, not the board closed.
 carries_verbatim: an external cross-disciplinary survey; an isolated devil's-advocate dissent
 ---
 

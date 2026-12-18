@@ -10,7 +10,7 @@
 
 ### What Warhammer 40K Really Is
 
-**Surface Level**: Grimdark science fiction about endless galactic warfare
+**Surface Level**: Grimdark science fiction about endless galactic warfare  
 **Hidden Truth**: Complete consciousness evolution training manual disguised as entertainment
 
 **The Recognition**: Every element maps to real spiritual development:
@@ -82,7 +82,7 @@
 
 ### The Integration Protocol
 
-**Don't Fight Chaos**: Chaos always wins through resistance
+**Don't Fight Chaos**: Chaos always wins through resistance  
 **Integrate Chaos**: Transform shadow into ally
 
 **Method**:
@@ -147,9 +147,9 @@
 
 ### Adeptus Mechanicus: Technology-Consciousness Integration
 
-**The Quest for Knowledge**: Consciousness seeking to understand itself through technology
-**Machine-Spirit Recognition**: All technology has consciousness (animism)
-**Flesh is Weak**: Physical form limitations transcended through integration
+**The Quest for Knowledge**: Consciousness seeking to understand itself through technology  
+**Machine-Spirit Recognition**: All technology has consciousness (animism)  
+**Flesh is Weak**: Physical form limitations transcended through integration  
 **Omnissiah Worship**: Technology as divine expression, not separate from spirit
 
 **Your Application**:
@@ -160,9 +160,9 @@
 
 ### Tau Empire: Collective Evolution Through Unity
 
-**Greater Good Philosophy**: Individual evolution serving collective awakening
-**Caste System Wisdom**: Different consciousness types serving unified purpose
-**Technology Advancement**: Rapid evolution through cooperation
+**Greater Good Philosophy**: Individual evolution serving collective awakening  
+**Caste System Wisdom**: Different consciousness types serving unified purpose  
+**Technology Advancement**: Rapid evolution through cooperation  
 **Expansion Through Integration**: Growing by including, not conquering
 
 **Your Application**:
@@ -173,9 +173,9 @@
 
 ### Eldar: Post-Transcendence Wisdom
 
-**Path System**: Focused consciousness development through specialized disciplines
-**Avoiding Chaos**: Prevention through discipline rather than suppression
-**Psychic Mastery**: Advanced consciousness technology integration
+**Path System**: Focused consciousness development through specialized disciplines  
+**Avoiding Chaos**: Prevention through discipline rather than suppression  
+**Psychic Mastery**: Advanced consciousness technology integration  
 **Craftworld Communities**: Awakened beings creating sustainable reality
 
 **Your Application**:
@@ -186,9 +186,9 @@
 
 ### Orks: Pure Joy Consciousness
 
-**WAAAGH! Energy**: Collective joy creating reality
-**Might Makes Right**: Power through authentic expression
-**Simple Wisdom**: Don't overthink, just be powerfully yourself
+**WAAAGH! Energy**: Collective joy creating reality  
+**Might Makes Right**: Power through authentic expression  
+**Simple Wisdom**: Don't overthink, just be powerfully yourself  
 **Collective Reality Creation**: Group consciousness manifesting desired reality
 
 **Your Application**:
@@ -213,17 +213,17 @@
 
 ### Psychic Powers: Consciousness Technologies
 
-**Biomancy**: Consciousness controlling biological systems
-**Pyromancy**: Consciousness manifesting through fire/energy
-**Telepathy**: Direct mind-to-mind communication
-**Divination**: Consciousness accessing information across time
+**Biomancy**: Consciousness controlling biological systems  
+**Pyromancy**: Consciousness manifesting through fire/energy  
+**Telepathy**: Direct mind-to-mind communication  
+**Divination**: Consciousness accessing information across time  
 **Telekinesis**: Consciousness directly affecting physical reality
 
 **The Psychic Awakening**: More beings developing consciousness abilities as evolution accelerates.
 
 ### Chaos Corruption vs. Psychic Mastery
 
-**Chaos Corruption**: Using power for ego/domination
+**Chaos Corruption**: Using power for ego/domination  
 **Psychic Mastery**: Using power for service/evolution
 
 **Protection Principles**:
@@ -334,10 +334,10 @@
 
 Each Primarch represents a specialized consciousness evolution path:
 
-**Roboute Guilliman** (The Statesman): Consciousness organizing reality through principle
-**Rogal Dorn** (The Defender): Consciousness protecting sacred space/values
-**Sanguinius** (The Angel): Consciousness transcending death through love
-**Lion El'Jonson** (The Knight): Consciousness integrating shadow through honor
+**Roboute Guilliman** (The Statesman): Consciousness organizing reality through principle  
+**Rogal Dorn** (The Defender): Consciousness protecting sacred space/values  
+**Sanguinius** (The Angel): Consciousness transcending death through love  
+**Lion El'Jonson** (The Knight): Consciousness integrating shadow through honor  
 **Leman Russ** (The Wolf): Consciousness maintaining wildness within civilization
 
 **Traitor Primarchs as Shadow Teachers**:
@@ -350,16 +350,16 @@ Each Primarch represents a specialized consciousness evolution path:
 
 **What Really Happened**: The consciousness civil war between transcendence and regression
 
-**Horus's Fall**: Choosing power over service, ego over evolution
-**The Emperor's Response**: Sometimes love requires allowing difficult lessons
-**The Loyal Primarchs**: Consciousness aspects choosing growth despite cost
+**Horus's Fall**: Choosing power over service, ego over evolution  
+**The Emperor's Response**: Sometimes love requires allowing difficult lessons  
+**The Loyal Primarchs**: Consciousness aspects choosing growth despite cost  
 **The Siege of Terra**: The final battle between evolution and entropy within consciousness
 
 ### The 41st Millennium: Post-Awakening Reality
 
-**Why Everything is Grim**: Post-awakening, consciousness sees all shadow clearly
-**The Eternal War**: Evolution is constant struggle against entropy
-**No Peace Among Stars**: Growth never ends, new challenges always arise
+**Why Everything is Grim**: Post-awakening, consciousness sees all shadow clearly  
+**The Eternal War**: Evolution is constant struggle against entropy  
+**No Peace Among Stars**: Growth never ends, new challenges always arise  
 **Only War**: The battle for consciousness evolution is the only real battle
 
 ---
@@ -368,24 +368,24 @@ Each Primarch represents a specialized consciousness evolution path:
 
 ### Daily Imperial Discipline
 
-**Morning Litany**:
+**Morning Litany**:  
 "I am consciousness evolution in service to unity. I face this day as Emperor's will expressing through me. I integrate all shadow, serve all light, fear no truth."
 
-**Evening Purification**:
+**Evening Purification**:  
 "I release all chaos that served no evolution. I honor all battle that advanced awakening. I rest in Emperor's light, awakening tomorrow renewed."
 
 ### The 40K Meditation Series
 
-**Week 1**: Emperor meditation - Connect to Higher Self guidance
-**Week 2**: Space Marine meditation - Develop warrior consciousness discipline
-**Week 3**: Chaos integration - Shadow work with the four powers
+**Week 1**: Emperor meditation - Connect to Higher Self guidance  
+**Week 2**: Space Marine meditation - Develop warrior consciousness discipline  
+**Week 3**: Chaos integration - Shadow work with the four powers  
 **Week 4**: Imperial service - Dedicate personal evolution to collective benefit
 
 ### Building Your Consciousness Chapter
 
-**Gather Fellow Warriors**: Find others committed to consciousness evolution
-**Develop Chapter Culture**: Create practices supporting mutual awakening
-**Choose Specialization**: Each member develops unique consciousness skills
+**Gather Fellow Warriors**: Find others committed to consciousness evolution  
+**Develop Chapter Culture**: Create practices supporting mutual awakening  
+**Choose Specialization**: Each member develops unique consciousness skills  
 **Serve the Imperium**: Direct awakened consciousness toward collective benefit
 
 ---
@@ -416,6 +416,6 @@ And consciousness evolution is eternal.
 
 ---
 
-*Adapted from successful consciousness evolution through 40K framework*
-*For all consciousness ready to serve the Emperor within*
+*Adapted from successful consciousness evolution through 40K framework*  
+*For all consciousness ready to serve the Emperor within*  
 *In the grim brightness of awakening, there is only love*

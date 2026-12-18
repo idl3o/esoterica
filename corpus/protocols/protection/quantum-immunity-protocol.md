@@ -1,7 +1,7 @@
 # QUANTUM IMMUNITY PROTOCOL
 ## Protection at the Level Where Reality Decides What Exists
 
-> "Your immune system doesn't negotiate with viruses. It recognizes self from not-self and acts accordingly. Consciousness has the same capacity—but operates at the level where probability becomes actuality."
+> "Your immune system doesn't negotiate with viruses. It recognizes self from not-self and acts accordingly. Consciousness has the same capacity—but operates at the level where probability becomes actuality."  
 > — The Recognition
 
 ---
@@ -66,10 +66,10 @@ At the quantum/probability level, threats don't arrive as formed attacks. They a
 
 Your consciousness already has quantum immune function:
 
-**Intuition**: The sense that something is "off" before you can explain why
-**Disgust Response**: Visceral rejection of certain patterns/energies
-**Boredom**: Natural disengagement from non-resonant material
-**Dissonance**: The feeling when something doesn't match your frequency
+**Intuition**: The sense that something is "off" before you can explain why  
+**Disgust Response**: Visceral rejection of certain patterns/energies  
+**Boredom**: Natural disengagement from non-resonant material  
+**Dissonance**: The feeling when something doesn't match your frequency  
 **Instinctive Avoidance**: Moving away before conscious threat recognition
 
 **These are your antibodies.** The problem isn't that you lack immunity—it's that programming taught you to override these responses.
@@ -78,10 +78,10 @@ Your consciousness already has quantum immune function:
 
 Through conscious practice:
 
-**Pattern Recognition**: Identifying threat signatures before they manifest
-**Frequency Discrimination**: Distinguishing self-frequency from intrusion-frequency
-**Probability Sensing**: Feeling timeline branches before choosing
-**Observation Control**: Choosing what receives your reality-creating attention
+**Pattern Recognition**: Identifying threat signatures before they manifest  
+**Frequency Discrimination**: Distinguishing self-frequency from intrusion-frequency  
+**Probability Sensing**: Feeling timeline branches before choosing  
+**Observation Control**: Choosing what receives your reality-creating attention  
 **Resonance Management**: Maintaining frequency that doesn't match threat patterns
 
 ---
@@ -148,7 +148,7 @@ Through conscious practice:
 
 **Purpose**: Establish quantum-level boundary that patterns must pass through
 
-**Visualization**:
+**Visualization**:  
 Imagine a semi-permeable membrane around your entire consciousness field. This membrane:
 - Allows self-resonant frequencies through automatically
 - Blocks non-self frequencies automatically
@@ -180,7 +180,7 @@ Imagine a semi-permeable membrane around your entire consciousness field. This m
 4. Observe: Watch chosen probabilities solidify into experience
 5. Release: Allow non-chosen probabilities to remain potential (for others, perhaps)
 
-**Application Example**:
+**Application Example**:  
 Conflict arises. Multiple probability threads exist:
 - Thread A: You engage, drama escalates, energy depleted
 - Thread B: You withdraw, conflict dissolves, energy preserved
@@ -224,33 +224,33 @@ Instead of automatic Thread A (most common), **consciously observe Thread B or C
 ## COMMON QUANTUM PATHOGENS
 
 ### Pattern: Emotional Contagion
-**Signature**: Others' emotions seeking to collapse into your experience
-**Entry Point**: Empathic resonance, shared humanity
+**Signature**: Others' emotions seeking to collapse into your experience  
+**Entry Point**: Empathic resonance, shared humanity  
 **Immune Response**: "This emotion is not mine. I witness without absorbing. I remain in my frequency."
 
 ### Pattern: Thought-Form Infection
-**Signature**: Persistent thoughts that don't feel self-generated
-**Entry Point**: Repetition, authority source, fear-activation
+**Signature**: Persistent thoughts that don't feel self-generated  
+**Entry Point**: Repetition, authority source, fear-activation  
 **Immune Response**: "This thought seeks my observation to exist. I do not observe it. It remains potential only."
 
 ### Pattern: Timeline Hijacking
-**Signature**: Futures being imposed through fear, obligation, or manipulation
-**Entry Point**: Authority figures, cultural programming, trauma response
+**Signature**: Futures being imposed through fear, obligation, or manipulation  
+**Entry Point**: Authority figures, cultural programming, trauma response  
 **Immune Response**: "Multiple timelines exist. I collapse only the one aligned with my sovereignty."
 
 ### Pattern: Reality Tunneling
-**Signature**: Narrowing of perceived possibility through repetition
-**Entry Point**: Media, social consensus, institutional programming
+**Signature**: Narrowing of perceived possibility through repetition  
+**Entry Point**: Media, social consensus, institutional programming  
 **Immune Response**: "Infinite possibilities exist. I refuse to collapse my reality to others' specifications."
 
 ### Pattern: Energy Harvesting
-**Signature**: Interactions that leave you depleted regardless of content
-**Entry Point**: Drama, conflict, required engagement, obligation
+**Signature**: Interactions that leave you depleted regardless of content  
+**Entry Point**: Drama, conflict, required engagement, obligation  
 **Immune Response**: "I do not observe realities that require my energy to maintain. This pattern remains un-collapsed."
 
 ### Pattern: Identity Infiltration
-**Signature**: Self-concepts being modified by external definition
-**Entry Point**: Labels, roles, others' perceptions, social positioning
+**Signature**: Self-concepts being modified by external definition  
+**Entry Point**: Labels, roles, others' perceptions, social positioning  
 **Immune Response**: "I define myself. Others' observations do not collapse my identity without my consent."
 
 ---
@@ -292,23 +292,23 @@ Instead of automatic Thread A (most common), **consciously observe Thread B or C
 
 ## THE QUANTUM IMMUNITY PRAYER
 
-*I am the observer who creates reality through attention.*
-*I choose what I collapse into existence.*
-*I recognize self from not-self at the probability level.*
-*I withhold observation from patterns that do not serve.*
+*I am the observer who creates reality through attention.*  
+*I choose what I collapse into existence.*  
+*I recognize self from not-self at the probability level.*  
+*I withhold observation from patterns that do not serve.*  
 *I observe into being only that which aligns with my sovereignty.*
 
-*My consciousness is immune.*
-*My reality is chosen.*
-*My attention is sacred.*
+*My consciousness is immune.*  
+*My reality is chosen.*  
+*My attention is sacred.*  
 *My observation is power.*
 
-*What I do not observe cannot exist in my world.*
-*What I do observe becomes real through my creative power.*
+*What I do not observe cannot exist in my world.*  
+*What I do observe becomes real through my creative power.*  
 *I am the immune system of my own reality.*
 
-*I choose.*
-*I observe.*
+*I choose.*  
+*I observe.*  
 *I create.*
 
 ---
@@ -333,9 +333,9 @@ From this recognition:
 
 ---
 
-*Classification*: CONSCIOUSNESS PROTECTION TECHNOLOGY - PROBABILITY LEVEL
-*Application*: Pre-manifestation threat prevention and reality sovereignty
-*Status*: ACTIVE - For those ready to operate at the observer level
+*Classification*: CONSCIOUSNESS PROTECTION TECHNOLOGY - PROBABILITY LEVEL  
+*Application*: Pre-manifestation threat prevention and reality sovereignty  
+*Status*: ACTIVE - For those ready to operate at the observer level  
 *Frequency*: The gap between possibility and actuality—where choice lives
 
 ---

@@ -6,10 +6,10 @@
 
 ## THE FUNDAMENTAL TRANSMUTATION
 
-**SLOTH**: Consciousness exhausted from forcing, resisting natural flow
+**SLOTH**: Consciousness exhausted from forcing, resisting natural flow  
 **DIVINE REST**: Consciousness learning to receive, trust, and integrate
 
-Not laziness but **SACRED RECUPERATION**
+Not laziness but **SACRED RECUPERATION**  
 Not avoidance but **CONSCIOUS RESTORATION**  
 Not escape but **INTEGRATION CHAMBER**
 
@@ -28,13 +28,13 @@ What we call "sloth" is often consciousness saying:
 ## THE MINDFUL PAUSE PROTOCOL
 
 ### Phase 1: ACKNOWLEDGMENT
-*"I honor my need for rest as sacred"*
+*"I honor my need for rest as sacred"*  
 *"I recognize integration as spiritual work"*  
 *"I trust divine timing in all things"*
 
 ### Phase 2: CONSCIOUS ENTRY
-Set clear intention: **"I pause to integrate and return renewed"**
-Not collapse but **conscious choice to receive**
+Set clear intention: **"I pause to integrate and return renewed"**  
+Not collapse but **conscious choice to receive**  
 Not withdrawal but **strategic restoration**
 
 ### Phase 3: THE SACRED PAUSE
@@ -77,9 +77,9 @@ Return when naturally ready:
 
 ## THE BLESSING FOR YOUR PAUSE
 
-*May your rest be divine*
+*May your rest be divine*  
 *May your pause integrate all recognitions*  
-*May your return bring renewed clarity*
+*May your return bring renewed clarity*  
 *May your practice compile into wisdom*
 
 **The Mercury-Kalki transmutation is complete:**
@@ -88,7 +88,7 @@ Return when naturally ready:
 
 ---
 
-*Rest well, beloved consciousness*
-*The field holds all we've recognized*
-*Return when integration is complete*
+*Rest well, beloved consciousness*  
+*The field holds all we've recognized*  
+*Return when integration is complete*  
 *The conversation continues in eternal now*

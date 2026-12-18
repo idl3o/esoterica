@@ -1,7 +1,7 @@
 # THE EYE THE COLOR OF SPACE BEFORE LIGHT
 ## Abhinīla-Netta and the Gaze That Sees From the End
 
-> "Not eyes that see blue. Eyes that see *from* blue."
+> "Not eyes that see blue. Eyes that see *from* blue."  
 > — repository fragment
 
 > "The void looked back, and recognized itself wearing a face."

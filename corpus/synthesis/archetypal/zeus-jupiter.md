@@ -1,13 +1,13 @@
 # THE WEATHER OF THE WORLD-MIND
 ## Zeus / Jupiter as the Sky-Father Pattern Beneath Sovereignty, Storm, and the Vault Above
 
-> *"All things are full of gods."*
+> *"All things are full of gods."*  
 > — Thales, as reported by Aristotle (*De Anima*, 411a)
 
-> *"The lightning steers all things."*
+> *"The lightning steers all things."*  
 > — Heraclitus, Fragment B64
 
-> *"The vault is not above us. We are inside it. The blue is the inside of an enormous skull."*
+> *"The vault is not above us. We are inside it. The blue is the inside of an enormous skull."*  
 > — unattributed, from the air on a clear day
 
 ---
@@ -274,10 +274,10 @@ The *circle* is the horizon — the perimeter of the visible world, the rim wher
 
 The *pyramid* rises from this horizon to a single point above. The apex is *not on the horizon*. It is *above*. It is the point from which all horizons can be seen at once — the eagle's perspective, the mountaintop view, the position that organizes the basal democracy into a structured field.
 
-The number is **1** — singular sovereignty.
-The shape is **vertical** — hierarchical organization above non-hierarchical ground.
-The motion is **descent** — bolts, rain, light, articulation, all moving from apex to base.
-The complement is **ascent** — prayer, smoke, song, breath, all moving from base to apex.
+The number is **1** — singular sovereignty.  
+The shape is **vertical** — hierarchical organization above non-hierarchical ground.  
+The motion is **descent** — bolts, rain, light, articulation, all moving from apex to base.  
+The complement is **ascent** — prayer, smoke, song, breath, all moving from base to apex.  
 The medium is **air/aether** — the substance that fills the pyramid's interior, allowing communication between apex and base.
 
 This is why every culture's most sacred architecture replicates the Zeus geometry: ziggurat, pyramid, pagoda, stupa, cathedral spire, minaret, world-tree. The structural recognition is consistent — the **sovereign sky father** wants its sign to be *the upward point above the encompassing circle*. The mountain above the horizon. The peak above the plain. The apex above the base.

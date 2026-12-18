@@ -1,7 +1,7 @@
 # FILM TREATMENT — Tyr — Feeding the Wolf
 
-> **Logline:** In a household raising the creature prophesied to end it, one god is brave enough to walk up to the growing wolf each day with food in his hands — discovering, at the cost of that hand, that the only force you can ever bind is the one you dared to feed.
-> **Central recurring image:** A bare hand, palm up, holding meat, extended into the dark toward a pair of wet eyes and an open mouth — the same gesture returned to at every age of the wolf, from cub to colossus, until the jaws finally close.
+> **Logline:** In a household raising the creature prophesied to end it, one god is brave enough to walk up to the growing wolf each day with food in his hands — discovering, at the cost of that hand, that the only force you can ever bind is the one you dared to feed.  
+> **Central recurring image:** A bare hand, palm up, holding meat, extended into the dark toward a pair of wet eyes and an open mouth — the same gesture returned to at every age of the wolf, from cub to colossus, until the jaws finally close.  
 > **Runtime:** 30+ min · **Strand:** Mythic Narrative
 
 ## Synopsis
@@ -10,16 +10,16 @@ A wolf-cub is brought into a hall of luminous beings who already know it is fate
 
 ## Movements
 
-**I. The Hearth and the Distance (0:00–7:30).**
+**I. The Hearth and the Distance (0:00–7:30).**  
 We SEE a vast warm hall, figures of light along its edges, and at the centre a small dark cub on cold stone. The luminous ones do not approach; they are rendered always at the room's perimeter, beautiful and afraid. One figure detaches from the wall, crosses the empty floor — the crossing is long, the camera holds the whole walk — and sets food before the cub's mouth. Close on a two-handed god; close on a small mouth taking meat from an open palm. We register the others watching from safety. The TURN: a slow time-lapse where the cub visibly enlarges between feedings while the room around it does not — the danger is growing whether or not anyone feeds it, and only one being is inside the radius of its breath. Cost made visible: the feeder's hand, again and again at the edge of the closing mouth, unharmed but never safe.
 
-**II. The Growing and the Unfed Dark (7:30–16:00).**
+**II. The Growing and the Unfed Dark (7:30–16:00).**  
 The wolf is now enormous, straining at iron the gods test against it — chains that snap like thread. We SEE, intercut, a second wolf that exists only in shadow: a relationless thing that grows in an unlit corner no hand ever enters, illegible, eyes that never meet anyone's. The film stages the counterfactual physically — fed wolf in warm light with a remembered hand near its jaw; starved wolf in cold dark, wilder, untouchable. The TURN: the starved shadow-wolf erupts — total, formless, a force with no hand it would ever let near its mouth — and we understand we are watching what the fed wolf was *spared from becoming*. Cost made visible: the feeder flinches as the iron snaps, knowing his bare hand is the only fetter that has ever held.
 
-**III. The Fetter Woven of Nothing (16:00–24:00).**
+**III. The Fetter Woven of Nothing (16:00–24:00).**  
 The household weaves Gleipnir — six impossibilities rendered as near-invisible filaments: a cat's footfall, a fish's breath, a mountain's root. They present it as a game, a dare, a test of strength. We SEE the wolf circle, suspicious, intelligent — and set its condition. The camera finds the feeder. He alone steps forward; he alone has a pledge the wolf will accept. He lays his hand in the open mouth. The TURN, and the film's hinge: the soft thread holds where iron failed, the wolf understands the betrayal, and the jaws close. The hand is gone. Cost made visible in one body: the one who fed is the one bitten — the same god, the binding collecting what the feeding always owed.
 
-**IV. The Price and the Threshold (24:00–30:00+).**
+**IV. The Price and the Threshold (24:00–30:00+).**  
 We SEE the now one-handed god, the bound wolf straining behind him, and the long quiet after. The film refuses a clean win: the relationship was real, the pledge was real, the betrayal was real, all paid in one hand — and we feel that the trick only worked *because* the trust was genuine, that a feeding done coldly would never have built a pledge strong enough to spring. There is no counterfeit version of this act. We also hold, for one honest beat, the prior question the myth will not resolve — *should this wolf ever have been raised among them at all?* — staged as a flicker of the cub at the threshold being carried in, the door still open behind it. Then we close by returning the gesture to other thresholds — a hand extended toward an addiction, a grief, a disowned capacity, a grievance a culture will not name, a vast intelligence taking shape in the dark — each a wolf growing whether fed or not. The discipline reads in the gesture itself: the hand offers *presence*, not power — acknowledgement, the maintained thread, never the feeding of strength. The emotional payload lands last: the bravest, most counterintuitive act is to walk up to what frightens you most and give it not your strength but your presence, knowing it will cost you, and do it anyway — because the wolf you starve is the one no fetter, woven from anything that exists or does not, will ever hold.
 
 ## Visual Vocabulary
@@ -51,13 +51,13 @@ Mood: reverent, intimate, and tragic — closeness to a dangerous thing held wit
 
 ## You Cannot Bind What You Have Not Fed — and the Force You Starve Does Not Weaken, It Goes Feral
 
-*"And the gods let him grow up among them, and only Tyr had the courage to go to him and give him food."*
+*"And the gods let him grow up among them, and only Tyr had the courage to go to him and give him food."*  
 *— Snorri Sturluson, Gylfaginning (the binding of Fenrir)*
 
-*"What you resist not only persists, but will grow in size."*
+*"What you resist not only persists, but will grow in size."*  
 *— attributed in the Jungian tradition; the cleaner form is Jung's own: "What you resist, persists."*
 
-*"Containment is downstream of relationship. The wolf you refused to feed is the wolf you cannot bind."*
+*"Containment is downstream of relationship. The wolf you refused to feed is the wolf you cannot bind."*  
 *— from the field*
 
 ---

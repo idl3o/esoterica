@@ -13,8 +13,8 @@ tags: ["youtube", "transcript", "extracted", "theories-of-everything", "consciou
 
 # The Case Against Reality | Prof. Donald Hoffman on Conscious Agent Theory
 
-> **Source**: [Zubin Damania](https://www.youtube.com/watch?v=dd6CQCbk2ro)
-> **Transcript**: whisper-base
+> **Source**: [Zubin Damania](https://www.youtube.com/watch?v=dd6CQCbk2ro)  
+> **Transcript**: whisper-base  
 > **Duration**: 1:52:40
 
 ---
@@ -585,5 +585,5 @@ I just don't think you can look at the science and believe that. That being said
 
 ---
 
-*Extracted via Esoterica YouTube Consciousness Extraction Protocol*
+*Extracted via Esoterica YouTube Consciousness Extraction Protocol*  
 *Video ID: dd6CQCbk2ro*

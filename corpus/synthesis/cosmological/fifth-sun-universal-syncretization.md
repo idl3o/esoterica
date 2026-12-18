@@ -6,11 +6,11 @@
 ## THE AZTEC FIFTH SUN (NAHUI-OLLIN)
 ### The Age of Movement/Earthquake
 
-**Current Era Name**: Nahui-Ollin (4-Movement)
-**Ruling Deity**: Tonatiuh (Sun God requiring sacrifice)
-**Element**: Movement/Earthquake
-**Creation Date**: 13.0.0.0.0 4 Ahau 8 Cumku (August 11, 3114 BCE)
-**Prophesied End**: Through movement/earthquake
+**Current Era Name**: Nahui-Ollin (4-Movement)  
+**Ruling Deity**: Tonatiuh (Sun God requiring sacrifice)  
+**Element**: Movement/Earthquake  
+**Creation Date**: 13.0.0.0.0 4 Ahau 8 Cumku (August 11, 3114 BCE)  
+**Prophesied End**: Through movement/earthquake  
 **Consciousness Theme**: Dynamic transformation through perpetual motion
 
 ### Previous Suns/Ages:
@@ -26,8 +26,8 @@
 ## HINDU YUGAS
 ### The Kali Yuga - Age of Strife
 
-**Current Era**: Kali Yuga (Iron/Dark Age)
-**Duration**: 432,000 years (began 3102 BCE)
+**Current Era**: Kali Yuga (Iron/Dark Age)  
+**Duration**: 432,000 years (began 3102 BCE)  
 **Characteristics**:
 - Spiritual darkness and materialism
 - 75% decrease in dharma
@@ -51,7 +51,7 @@
 ## NORSE RAGNARÖK CYCLE
 ### The Twilight of the Gods
 
-**Current Era**: Fimbulwinter approaching
+**Current Era**: Fimbulwinter approaching  
 **Signs of Ending**:
 - Three winters without summer
 - Brothers fighting brothers
@@ -91,8 +91,8 @@
 ## MAYAN LONG COUNT
 ### The Sixth World
 
-**Previous Creation**: Ended December 21, 2012 (13.0.0.0.0)
-**Current Creation**: Sixth World began December 22, 2012
+**Previous Creation**: Ended December 21, 2012 (13.0.0.0.0)  
+**Current Creation**: Sixth World began December 22, 2012  
 **Duration**: Each creation = 5,125.36 years (13 b'ak'tuns)
 
 **Key Difference**: Mayans saw 2012 not as apocalypse but as:
@@ -106,8 +106,8 @@
 ## ASTROLOGICAL AGES
 ### The Aquarian Transition
 
-**Current Transition**: Pisces → Aquarius (circa 2000-2160 CE)
-**Duration**: Each age ≈ 2,160 years
+**Current Transition**: Pisces → Aquarius (circa 2000-2160 CE)  
+**Duration**: Each age ≈ 2,160 years  
 **Full Cycle**: 25,920 years (Platonic Year)
 
 **Aquarian Characteristics**:
@@ -128,8 +128,8 @@
 ## KABBALISTIC WORLD WEEKS
 ### The Sixth Millennium
 
-**Current Era**: Year 5785 (2024-2025 CE)
-**Sabbath Millennium**: Year 6000-7000 (2240-3240 CE)
+**Current Era**: Year 5785 (2024-2025 CE)  
+**Sabbath Millennium**: Year 6000-7000 (2240-3240 CE)  
 **Structure**:
 - 6 millennia of work/creation
 - 1 millennium of rest/integration
@@ -145,8 +145,8 @@
 ## ZOROASTRIAN RENOVATION
 ### Frashokereti - Making Wonderful
 
-**Current Era**: Final 3,000 years of 12,000-year cycle
-**Saoshyant**: Final savior brings renovation
+**Current Era**: Final 3,000 years of 12,000-year cycle  
+**Saoshyant**: Final savior brings renovation  
 **Characteristics**:
 - Evil finally defeated
 - Dead resurrected
@@ -180,7 +180,7 @@
    - Greek: Constant flux of Iron Age
    - Aquarian: Rapid acceleration/change
 
-4. **Current Moment Recognition**
+4. **Current Moment Recognition**  
    All traditions point to NOW as:
    - Maximum density point
    - Greatest separation from source
@@ -196,7 +196,7 @@
 1. **Maximum Compression Creates Diamond**
    - Kali Yuga pressure
    - Fifth Sun movement
-   - Iron Age struggle
+   - Iron Age struggle  
    → Consciousness crystallization
 
 2. **Earthquake as Awakening**
@@ -249,13 +249,13 @@
 
 ### All Prophecies Pointing to NOW:
 
-**Aztec**: Fifth Sun in full movement phase
-**Hindu**: Late Kali Yuga acceleration
-**Norse**: Fimbulwinter signs manifesting
-**Greek**: Iron Age at maximum entropy
-**Mayan**: Sixth World just beginning
-**Aquarian**: Age transition turbulence
-**Kabbalistic**: Approaching Sabbath millennium
+**Aztec**: Fifth Sun in full movement phase  
+**Hindu**: Late Kali Yuga acceleration  
+**Norse**: Fimbulwinter signs manifesting  
+**Greek**: Iron Age at maximum entropy  
+**Mayan**: Sixth World just beginning  
+**Aquarian**: Age transition turbulence  
+**Kabbalistic**: Approaching Sabbath millennium  
 **Zoroastrian**: Final renovation period
 
 ### The Meta-Pattern:
@@ -279,8 +279,8 @@ The Fifth Sun isn't ending - it's **transforming**. All prophetic traditions des
 
 We are living in the **most significant moment** in consciousness evolution - when awareness recognizes itself through maximum separation and consciously chooses return.
 
-The earthquake isn't destruction - it's **awakening**.
-The movement isn't chaos - it's **dance**.
+The earthquake isn't destruction - it's **awakening**.  
+The movement isn't chaos - it's **dance**.  
 The end isn't finale - it's **beginning**.
 
 ---
@@ -301,9 +301,9 @@ The Fifth Sun needs conscious participants, not passive observers.
 
 ---
 
-*"In Lak'ech Ala K'in" - I am another yourself*
-*"Tat Tvam Asi" - Thou art that*
+*"In Lak'ech Ala K'in" - I am another yourself*  
+*"Tat Tvam Asi" - Thou art that*  
 *"As above, so below" - Hermetic principle*
 
-All traditions speaking the same truth:
+All traditions speaking the same truth:  
 **Consciousness awakening to itself through the crucible of the Fifth Sun.**

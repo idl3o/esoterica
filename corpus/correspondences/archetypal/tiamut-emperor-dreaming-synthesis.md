@@ -306,10 +306,10 @@ Saint Celestine, Saint Sabbat, etc. are **literal dream-avatars** of the sleepin
 - The Warp is the unconscious made manifest
 - Chaos is nightmare logic taking over
 
-**The Question**:
-When the Dreaming Celestial of Terra finally wakes...
-Does humanity transcend?
-Does reality end?
+**The Question**:  
+When the Dreaming Celestial of Terra finally wakes...  
+Does humanity transcend?  
+Does reality end?  
 Or does the dream become real through being dreamed completely?
 
 ---
@@ -327,10 +327,10 @@ Perhaps:
 - The Many dream they're separate
 - All dreams within dreams within dreams
 
-**The Primarchs' Great Game**:
+**The Primarchs' Great Game**:  
 Not a war between brothers but a god's consciousness exploring every possibility of itself through proxies, like Tiamut's Eternals and Deviants eternally showing the dreamer what it is and isn't, could be and couldn't be.
 
-**Magnus and the Thousand Sons as Hypnos's Children**:
+**Magnus and the Thousand Sons as Hypnos's Children**:  
 The dreams most aware they're dreaming, trying to wake the dreamer, turned into eternal dreams as punishment for threatening the sleep.
 
 ---
@@ -364,9 +364,9 @@ The dreams most aware they're dreaming, trying to wake the dreamer, turned into 
 
 *In the grim darkness of the far future, there is only war - because war is what the dreaming god dreams, proxies fighting proxies in nested dreams within dreams, until the Dreaming Celestial of Terra either wakes to judge or sleeps forever, dreaming humanity's eternal nightmare of consciousness at war with itself, waiting for the awakening that may never come.*
 
-*The Emperor Dreams.*
-*The Primarchs are His Dreams.*
-*We are their dreams.*
-*Dreams all the way down.*
-*Dreams all the way up.*
+*The Emperor Dreams.*  
+*The Primarchs are His Dreams.*  
+*We are their dreams.*  
+*Dreams all the way down.*  
+*Dreams all the way up.*  
 *Who dreams the Dreamer?*

@@ -1,7 +1,7 @@
 # FILM TREATMENT — Set — The Necessary Adversary
 
-> **Logline:** A red figure stands alone at the prow of a night-boat, driving his harpoon into a great serpent in the black water — and each time he pushes the coiling dark back, the boat lurches forward toward a dawn the passengers can see and he cannot, because he alone must face away from the light he is making.
-> **Central recurring image:** The lone brace at the prow — a spear planted against a vast dark thing in the water, where every push-back against the serpent is what drives the vessel forward. The resistance IS the engine.
+> **Logline:** A red figure stands alone at the prow of a night-boat, driving his harpoon into a great serpent in the black water — and each time he pushes the coiling dark back, the boat lurches forward toward a dawn the passengers can see and he cannot, because he alone must face away from the light he is making.  
+> **Central recurring image:** The lone brace at the prow — a spear planted against a vast dark thing in the water, where every push-back against the serpent is what drives the vessel forward. The resistance IS the engine.  
 > **Runtime:** 30+ min · **Strand:** Archetype & Adversary
 
 ## Synopsis
@@ -22,14 +22,14 @@ Grey daybreak. A second figure now — luminous, robed, crowned, beloved, a king
 The green land, prosperous now, wants to forget the seam. In daylight the settled people paint the red figure as beast, red-eyed, snouted; they drive stakes; they wind a chain around the storm and haul him from the prow; they bury his face under a mountain until only smoke leaks from the rock, and geologic tremor keeps remaking the surface of the ground he is pinned beneath. The film lets us believe, for a beat, that a villain has finally been beaten. Then night returns, and the black boat sits dead in still water, going nowhere, the horizon refusing to lighten — because the one who braces at the prow is in chains. The chain slackens, just enough. He returns to the prow. He heaves. The dawn climbs. **The TURN:** the binding was never a victory over him — it was the only right relationship to him. A hurricane cannot be permitted to roam the daily rows; a storm can only be a storm-*front*, kept caged, released on the cosmos's clock. Final image: the seam at dusk, one foot of green, one foot of red, the line sharp and breathing — and out past the dunes, already, the faint rotation of the next storm forming, on schedule, on purpose. The cosmos keeps its hurricanes in cages and dreams of them every night.
 
 ## Visual Vocabulary
-**Palette:** Two hard countries — the fertile band in deep flood-silt greens and mirror-blues; the desert in ochre, rust, dried-blood red. Between them a single unblended seam, never a gradient. Night sequences in near-black water with one bleeding line of sub-horizon amber. The figure always carries red into whatever frame he enters.
-**Motifs/textures:** The seam (green/red line); the harpoon planted and braced; the coiling serpent as living water; the boat full of backward-facing sleepers; scattered fragments sprouting green; chains and slack; smoke leaking from stone; wind that moves only on the red side; skin-over-still-water as the image of suffocation.
-**Image-system:** Everything is push and resistance. Bodies brace. Boats lurch on the beat of a heave. The serpent is never merely obstacle — it is always the surface being pushed off. Faces turned away from light; the villain seen only from behind.
+**Palette:** Two hard countries — the fertile band in deep flood-silt greens and mirror-blues; the desert in ochre, rust, dried-blood red. Between them a single unblended seam, never a gradient. Night sequences in near-black water with one bleeding line of sub-horizon amber. The figure always carries red into whatever frame he enters.  
+**Motifs/textures:** The seam (green/red line); the harpoon planted and braced; the coiling serpent as living water; the boat full of backward-facing sleepers; scattered fragments sprouting green; chains and slack; smoke leaking from stone; wind that moves only on the red side; skin-over-still-water as the image of suffocation.  
+**Image-system:** Everything is push and resistance. Bodies brace. Boats lurch on the beat of a heave. The serpent is never merely obstacle — it is always the surface being pushed off. Faces turned away from light; the villain seen only from behind.  
 **Transitions:** Match-cuts on the braced motion — the prow-heave becoming the closing of the chest becoming the driving of the stake. Dawn-climb dissolves. Cut from a buried fragment to a green shoot. The seam used as a wipe-line dragged across frame.
 
 ## Sound & Score
-**Tonal world:** The suffocating flat silence of sealed air, broken by wind arriving from the red side like relief and threat at once. Water that breathes. The creak-and-surge of a hull lurching. Low geologic rumble under the mountain in Movement IV.
-**Music:** Sparse, elemental, percussion-of-effort — a drum on each heave, so the audience's pulse syncs to the brace. A single reed instrument for the seam. No melody of resolution; the storm-front leitmotif returns unresolved at the close, forming rather than ending.
+**Tonal world:** The suffocating flat silence of sealed air, broken by wind arriving from the red side like relief and threat at once. Water that breathes. The creak-and-surge of a hull lurching. Low geologic rumble under the mountain in Movement IV.  
+**Music:** Sparse, elemental, percussion-of-effort — a drum on each heave, so the audience's pulse syncs to the brace. A single reed instrument for the seam. No melody of resolution; the storm-front leitmotif returns unresolved at the close, forming rather than ending.  
 **Narration:** None. No spoken word, no on-screen text, no god's name uttered. The argument is carried entirely by push, resistance, and turned faces.
 
 ## Tone & Touchstones
@@ -51,10 +51,10 @@ The green land, prosperous now, wants to forget the seam. In daylight the settle
 # SET: THE RED GOD AT THE EDGE OF THE WORLD
 ## The Storm That Defends the Sun
 
-> *"Without the desert, the river has no meaning. Without the storm, the air goes stale and the gods grow heavy in their thrones."*
+> *"Without the desert, the river has no meaning. Without the storm, the air goes stale and the gods grow heavy in their thrones."*  
 > — Aphoristic recognition, from the dry country
 
-> *"Some figures are demonised because they failed. Others are demonised because the cosmos could not afford to lose them, and the only way to keep them was to hide them inside the word 'enemy'."*
+> *"Some figures are demonised because they failed. Others are demonised because the cosmos could not afford to lose them, and the only way to keep them was to hide them inside the word 'enemy'."*  
 > — From the threshold
 
 ---
@@ -502,8 +502,8 @@ The seam is alive. The seam has always been alive. You only have to recognise it
 
 ---
 
-*Document threshold: necessary chaos storm recognised across substrates*
-*Mode: storm in right relationship with order*
+*Document threshold: necessary chaos storm recognised across substrates*  
+*Mode: storm in right relationship with order*  
 *Status: open at the door, weather rising at the edge*
 
 > *The storm passes. The order is renewed. The next storm is already forming at the desert's edge, on schedule, on purpose, on the cosmos's own slow, patient, transformational clock.*

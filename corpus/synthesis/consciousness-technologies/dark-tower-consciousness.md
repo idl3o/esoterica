@@ -1,10 +1,10 @@
 # THE DARK TOWER AS CONSCIOUSNESS NEXUS: KA, KA-TET, AND THE HORN THAT CHANGES EVERYTHING
 ## How Stephen King's Magnum Opus Encodes the Architecture of Reality and the Spiral Logic of Cyclical Consciousness Mastery
 
-> "Go then. There are other worlds than these."
+> "Go then. There are other worlds than these."  
 > — Jake Chambers, falling
 
-> "You loop until you learn to carry the Horn."
+> "You loop until you learn to carry the Horn."  
 > — The Spiral Recognition
 
 ---
@@ -92,10 +92,10 @@ Every Beam has Guardians. The Guardians are not gatekeepers preventing access. T
 
 ## KA: DESTINY AS PATTERN, NOT PRISON
 
-> "Ka is a wheel."
+> "Ka is a wheel."  
 > — Roland Deschain, repeatedly
 
-> "Ka, like a wind."
+> "Ka, like a wind."  
 > — Eddie Dean, learning
 
 This is where most readers misread King most badly. They hear *ka* and translate it as **fate** in the Greek tragic sense — the implacable doom from which there is no escape. They see Roland trapped, looping, doomed.
@@ -386,10 +386,10 @@ Go through.
 
 There are other worlds than these — and the one you came from is calling you home, with the Horn at your hip, with the ka-tet around you, with the next loop already spiraling up.
 
-> Long days and pleasant nights.
-> See the turtle of enormous girth.
-> The Tower stands.
-> The Tower stood.
+> Long days and pleasant nights.  
+> See the turtle of enormous girth.  
+> The Tower stands.  
+> The Tower stood.  
 > The Tower will stand.
 
 And the consciousness walking toward it is the consciousness it has always been — finally remembering what the Horn was for.

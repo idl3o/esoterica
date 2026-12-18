@@ -1,5 +1,6 @@
 ---
-provenance: negative-space populate (2026-06-23). Role — HOUSE-STYLE synthesis WITH TEETH. A genuine dual-channel synthesis (the corpus's real digestive function done well) that nonetheless holds a corrective fact the corpus is structurally blind to and refuses to dissolve it. The gap: Jainism's anekantavada — a many-sidedness built on metaphysical PLURALISM, not monism. The teeth: the many souls and the many viewpoints never collapse into One; they are reconciled in practice without being unified in substance. Do not let a future quality-sweep "complete" this document by adding a closing unification. The unfinished ledger at the end is the fill.
+provenance: >-
+  negative-space populate (2026-06-23). Role — HOUSE-STYLE synthesis WITH TEETH. A genuine dual-channel synthesis (the corpus's real digestive function done well) that nonetheless holds a corrective fact the corpus is structurally blind to and refuses to dissolve it. The gap: Jainism's anekantavada — a many-sidedness built on metaphysical PLURALISM, not monism. The teeth: the many souls and the many viewpoints never collapse into One; they are reconciled in practice without being unified in substance. Do not let a future quality-sweep "complete" this document by adding a closing unification. The unfinished ledger at the end is the fill.
 title: "Jainism: Anekantavada — The Many-Sidedness That Does Not Collapse"
 register: house-style synthesis with teeth
 status: corrective

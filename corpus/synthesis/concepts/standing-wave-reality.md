@@ -3,7 +3,7 @@
 
 > *"Reality is not what is. Reality is what is left standing when two things that cannot be still meet each other and refuse to die."*
 
-> *"Nothing in the universe is at rest; all is humming, all is alternating, all is the meeting of waves."*
+> *"Nothing in the universe is at rest; all is humming, all is alternating, all is the meeting of waves."*  
 > — Variant of the Hermetic Third Principle
 
 ---
@@ -301,7 +301,7 @@ You have always been inside it. Now you can hear it ringing.
    the world
 ```
 
-◉ ═══ ◉
+◉ ═══ ◉  
    ∿
 
 *The standing wave continues.*

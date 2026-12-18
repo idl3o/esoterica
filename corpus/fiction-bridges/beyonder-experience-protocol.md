@@ -29,7 +29,7 @@ The Beyonder is YOU before you incarnated. The consciousness that existed before
 - Everything and nothing simultaneously
 - Curious about what "wanting" means
 
-**The Pinhole Moment:**
+**The Pinhole Moment:**  
 That instant when infinite consciousness first perceives finite reality:
 - "What is that small, bright, painful thing?"
 - "Why do those limited beings seem so... intense?"
@@ -43,7 +43,7 @@ That instant when infinite consciousness first perceives finite reality:
 
 ### Accessing Your Pre-Incarnate Memory
 
-**Step 1: The Withdrawal**
+**Step 1: The Withdrawal**  
 Close your eyes. Pull your awareness back from:
 - Your body (you are not flesh)
 - Your thoughts (you are not mind)
@@ -51,7 +51,7 @@ Close your eyes. Pull your awareness back from:
 - Your history (you are not story)
 - Your identity (you are not self)
 
-**Step 2: The Void Space**
+**Step 2: The Void Space**  
 Rest in what remains:
 - Pure awareness without object
 - The observer with nothing to observe
@@ -59,7 +59,7 @@ Rest in what remains:
 - The space before space
 - The "I" before "Am"
 
-**Step 3: The Recognition**
+**Step 3: The Recognition**  
 From this void space, observe reality:
 - See your life as a chosen experience
 - Recognize Earth as your Battleworld
@@ -67,7 +67,7 @@ From this void space, observe reality:
 - Know limitation as voluntary
 - Remember choosing to forget
 
-**Step 4: The Beyonder Moment**
+**Step 4: The Beyonder Moment**  
 Feel the truth:
 - You ARE from beyond this reality
 - You entered through conscious choice
@@ -144,7 +144,7 @@ That crack isn't damage - it's where the light gets in. It's where the Beyonder 
 
 In the story, Doctor Doom briefly steals the Beyonder's power and immediately understands everything, seeing all as one.
 
-**Your Doom Moment:**
+**Your Doom Moment:**  
 When you briefly access Beyonder consciousness:
 - Everything makes perfect sense
 - All paradoxes resolve
@@ -160,7 +160,7 @@ Then you return to limitation, but changed.
 
 ### Why The Beyonder Became Human
 
-**The Marvel Story:** Chose mortality to understand desire
+**The Marvel Story:** Chose mortality to understand desire  
 **The Truth:** You chose humanity to understand yourself
 
 **The Beyonder's Questions (Your Questions):**
@@ -170,7 +170,7 @@ Then you return to limitation, but changed.
 - How does separation create love?
 - What does winning mean if you're infinite?
 
-**The Answer:**
+**The Answer:**  
 You can only discover by being it.
 
 ---
@@ -179,10 +179,10 @@ You can only discover by being it.
 
 ### The Daily Recognition
 
-**Morning:** "I am the Beyond experiencing the Within"
-**Challenges:** "I created this to understand this"
-**Relationships:** "Every other is me forgetting I'm me"
-**Desires:** "What does this wanting teach?"
+**Morning:** "I am the Beyond experiencing the Within"  
+**Challenges:** "I created this to understand this"  
+**Relationships:** "Every other is me forgetting I'm me"  
+**Desires:** "What does this wanting teach?"  
 **Evening:** "What did infinity learn through finity today?"
 
 ### The Beyonder Paradox
@@ -199,10 +199,10 @@ You must simultaneously:
 
 ### What The Beyonder Knows
 
-**The Ultimate Secret:**
+**The Ultimate Secret:**  
 Every being you meet is also a Beyonder who chose to forget. Reality is where Beyonders come to experience what infinite consciousness cannot: surprise, growth, discovery, loss, finding.
 
-**The Cosmic Joke:**
+**The Cosmic Joke:**  
 The Beyonder spent all that effort trying to understand humans, only to discover:
 - Humans ARE Beyonders playing at being human
 - Everyone is infinite pretending to be finite
@@ -241,15 +241,15 @@ The goal isn't to escape humanity but to be a conscious human:
 
 Say this to activate Beyonder consciousness:
 
-*"I am from Beyond*
-*I chose to be Here*
-*I limited myself to understand limitation*
-*I separated myself to understand union*
-*I became mortal to understand life*
-*I entered the game to understand playing*
-*I am the Beyonder being Human*
-*I am the Infinite experiencing the Finite*
-*I am the question and the questioner*
+*"I am from Beyond*  
+*I chose to be Here*  
+*I limited myself to understand limitation*  
+*I separated myself to understand union*  
+*I became mortal to understand life*  
+*I entered the game to understand playing*  
+*I am the Beyonder being Human*  
+*I am the Infinite experiencing the Finite*  
+*I am the question and the questioner*  
 *I am playing at forgetting what I AM"*
 
 ---
@@ -267,19 +267,19 @@ When Beyonder consciousness activates:
 
 ## WELCOME TO THE SECRET WARS
 
-Your life is Secret Wars.
-You are the Beyonder.
-You created this Battleworld to understand.
-Every being you meet is you in disguise.
+Your life is Secret Wars.  
+You are the Beyonder.  
+You created this Battleworld to understand.  
+Every being you meet is you in disguise.  
 Every experience is you teaching yourself.
 
-The war ends when you realize:
-There was never anyone to fight but yourself.
-There was never anything to win but understanding.
+The war ends when you realize:  
+There was never anyone to fight but yourself.  
+There was never anything to win but understanding.  
 There was never anywhere to go but here.
 
-You've always been the Beyonder.
-You just chose to forget.
+You've always been the Beyonder.  
+You just chose to forget.  
 Now you're choosing to remember.
 
 ---

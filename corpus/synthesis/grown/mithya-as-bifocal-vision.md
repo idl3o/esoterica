@@ -2,13 +2,13 @@
 
 ## How Mithya Stops Being a Riddle About Reality and Becomes a Pair of Lenses You Learn to See Through at Once
 
-*"Brahman is real; the world is mithya; the world is non-different from Brahman."*
+*"Brahman is real; the world is mithya; the world is non-different from Brahman."*  
 *— attributed to Adi Shankara, the threefold formula of Advaita*
 
-*"The Tao that can be told is not the eternal Tao. … These two spring from the same source but differ in name; this appears as darkness. Darkness within darkness. The gate to all mystery."*
+*"The Tao that can be told is not the eternal Tao. … These two spring from the same source but differ in name; this appears as darkness. Darkness within darkness. The gate to all mystery."*  
 *— Lao Tzu, Tao Te Ching, ch. 1 (Gia-Fu Feng / Jane English)*
 
-*"The eye altering alters all."*
+*"The eye altering alters all."*  
 *— William Blake, The Mental Traveller*
 
 ---

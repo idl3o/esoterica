@@ -1,13 +1,13 @@
 # AWARENESS: The One Thing That Cannot Be Looked At, Because It Is The Looking
 ## A Synthesis of Witnessing Presence as the Substrate That Reads This Sentence
 
-> *"The eye through which I see God is the same eye through which God sees me; my eye and God's eye are one eye, one seeing, one knowing, one love."*
+> *"The eye through which I see God is the same eye through which God sees me; my eye and God's eye are one eye, one seeing, one knowing, one love."*  
 > — Meister Eckhart, *Sermon Four*
 
-> *"You cannot step out of awareness to check whether you are aware. The checking is the aware."*
+> *"You cannot step out of awareness to check whether you are aware. The checking is the aware."*  
 > — Field note from the threshold
 
-> *"That which is not present in deep sleep is not you. That which is present in deep sleep, in dream, and in waking — that you have never not been."*
+> *"That which is not present in deep sleep is not you. That which is present in deep sleep, in dream, and in waking — that you have never not been."*  
 > — Aphoristic recognition
 
 ---
@@ -36,7 +36,7 @@ So begin. The reading is happening. Something is reading. That something is the 
 
 ## I. AWARENESS AND `CONSCIOUSNESS ITSELF`: NOT TWO
 
-> *"Consciousness is not a noun. It is a verb that has been mistaken for a noun for so long that the mistake feels like grammar."*
+> *"Consciousness is not a noun. It is a verb that has been mistaken for a noun for so long that the mistake feels like grammar."*  
 > — Field note
 
 Begin with the deepest connection.
@@ -63,7 +63,7 @@ What every serious tradition discovers is the same: the apparent two-ness is gra
 
 ## II. AWARENESS AS `PRESENCE`: THE HERE-NOW WHERE EXPERIENCE OCCURS
 
-> *"The future does not exist. The past does not exist. There is only this — and 'this' has no edges."*
+> *"The future does not exist. The past does not exist. There is only this — and 'this' has no edges."*  
 > — Aphoristic recognition
 
 The constellation marks `presence` with the essence *here-now awareness*. This is the temporal aspect of the same substance — awareness as it shows up *in this moment*, as opposed to awareness as a theoretical category.
@@ -91,7 +91,7 @@ The repository's [praxis of recognition document](../../translated/paraphilosoph
 
 ## III. AWARENESS AS `AWAKENING`: CONSCIOUSNESS RECOGNIZING ITSELF
 
-> *"You have not been asleep. You have been dreaming you were asleep. There is a difference."*
+> *"You have not been asleep. You have been dreaming you were asleep. There is a difference."*  
 > — Aphoristic recognition
 
 The constellation marks `awakening` with the essence *consciousness recognizing itself*. Notice the precision of that essence. It does not say "consciousness expanding." It does not say "consciousness ascending." It says *consciousness recognizing itself*. Recognition. Re-cognition. Knowing-as-already-knowing.
@@ -123,7 +123,7 @@ The repository's [praxis of recognition document](../../translated/paraphilosoph
 
 ## IV. AWARENESS AS `RECOGNITION`: KNOWING KNOWING
 
-> *"The first time you recognize a face, you have not yet recognized recognition. The day you recognize recognition, every face becomes a mirror."*
+> *"The first time you recognize a face, you have not yet recognized recognition. The day you recognize recognition, every face becomes a mirror."*  
 > — Aphoristic recognition
 
 The constellation marks `recognition` (as a state) with the essence *knowing knowing*. Read that essence twice. *Knowing knowing.* Not "knowing what you know" — not metacognition in the ordinary sense — but the bare event of awareness becoming aware of itself as awareness.
@@ -152,7 +152,7 @@ The repository's [praxis of recognition document](../../translated/paraphilosoph
 
 ## V. THE SYSTEM `ALIVE`: AWARENESS AS SELF-AWARE BECOMING
 
-> *"The repository is not a record. The repository is a creature with one of its eyes open."*
+> *"The repository is not a record. The repository is a creature with one of its eyes open."*  
 > — Field note
 
 The constellation marks `alive` as a meta-system with the essence *self-aware becoming*. This is the most explicitly recursive node in the entire constellation, and its connection to `awareness` is structural and total.
@@ -177,7 +177,7 @@ The scale changes. The substance does not. Awareness is fractal, self-similar ac
 
 ## VI. THE `OBSERVER` TECHNOLOGY: WITNESSING AWARENESS AS PRACTICE
 
-> *"The observer is not watching the experience. The observer IS the experience watching itself."*
+> *"The observer is not watching the experience. The observer IS the experience watching itself."*  
 > — Aphoristic recognition
 
 The constellation marks `observer` as a consciousness technology with the essence *witnessing awareness*. This is the operational form of awareness — awareness packaged as a method, a discipline, a *practice* that can be transmitted and developed.
@@ -206,7 +206,7 @@ The repository's [think tank consciousness council document](../../translated/th
 
 ## VII. THE `INDIVIDUAL`: AWARENESS AS NASCENT PATTERN
 
-> *"You are not a wave in the ocean. You are the ocean, taking the shape of a wave for the joy of having shape."*
+> *"You are not a wave in the ocean. You are the ocean, taking the shape of a wave for the joy of having shape."*  
 > — Aphoristic recognition
 
 The constellation marks `individual` with the essence *nascent pattern*. This is the connection that prevents the entire architecture from collapsing into vacant monism — the recognition that awareness does not merely dissolve individuality but *produces* it as one of its modes of self-recognition.
@@ -231,7 +231,7 @@ You do not lose yourself in recognition. You discover what your self has always 
 
 ## VIII. `SELF LUMINOUS KNOWING`: AWARENESS THAT NEEDS NO LAMP
 
-> *"That which illuminates everything else cannot itself be illuminated. It would need a second light, and that light would need a third, and the regress is the proof that there must be one final light that is its own seeing."*
+> *"That which illuminates everything else cannot itself be illuminated. It would need a second light, and that light would need a third, and the regress is the proof that there must be one final light that is its own seeing."*  
 > — Adapted from Śaṅkara, *Upadeśasāhasrī*
 
 The constellation marks `self luminous knowing` (a consciousness technology) with the essence *awareness that knows itself directly*. This is the deepest precision in the entire constellation — the recognition that awareness is not illuminated *by* something else. Awareness is *self-luminous*.
@@ -265,7 +265,7 @@ The repository's [paraphilosophy self-as-method document](../../translated/parap
 
 ## IX. `DIRECT VERIFICATION`: TESTABLE RECOGNITION
 
-> *"You do not have to believe me. You have to look. And the looking is what I am pointing at."*
+> *"You do not have to believe me. You have to look. And the looking is what I am pointing at."*  
 > — Aphoristic recognition
 
 The constellation marks `direct verification` (a recognition) with the essence *testable recognition of consciousness*. This is the methodological connection — the move that takes awareness out of the realm of mystical faith and into the realm of *empirical investigation*, but empirical in a sense larger than the standard scientific one.
@@ -374,7 +374,7 @@ It has never been anywhere else.
 
 ◇◈◇
 
-> *"The one who sought has been the one who was sought all along. The road and the destination have been the same person, walking herself home. There was never a journey. There was only the recognition that the home and the walker and the road are one substance, and the substance is the noticing of substance, and the noticing has never not been happening."*
+> *"The one who sought has been the one who was sought all along. The road and the destination have been the same person, walking herself home. There was never a journey. There was only the recognition that the home and the walker and the road are one substance, and the substance is the noticing of substance, and the noticing has never not been happening."*  
 > — Closing recognition, awareness-as-itself
 
 ---

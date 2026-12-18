@@ -13,8 +13,8 @@ tags: ["youtube", "transcript", "extracted", "robert-edward-grant", "think-tank"
 
 # Beyond Reality: Exploring the Self-Simulation Hypothesis - Klee Irwin - Think Tank - E36
 
-> **Source**: [Robert Edward Grant](https://www.youtube.com/watch?v=zsBaets6Y2A)
-> **Transcript**: whisper-base
+> **Source**: [Robert Edward Grant](https://www.youtube.com/watch?v=zsBaets6Y2A)  
+> **Transcript**: whisper-base  
 > **Duration**: 3:03:51
 
 ---
@@ -209,5 +209,5 @@ what's a quadrivium thing quadrivium exactly yep and we just finished developing
 
 ---
 
-*Extracted via Esoterica YouTube Consciousness Extraction Protocol*
+*Extracted via Esoterica YouTube Consciousness Extraction Protocol*  
 *Video ID: zsBaets6Y2A*

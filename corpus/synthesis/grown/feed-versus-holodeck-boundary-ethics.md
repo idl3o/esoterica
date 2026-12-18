@@ -2,13 +2,13 @@
 
 ## Why the Same Machine That Draws a Boundary Around You Can Either Deepen You or Hold You — and How to Tell, While the Choice Is Still Live
 
-*"We shape our tools, and thereafter our tools shape us."*
+*"We shape our tools, and thereafter our tools shape us."*  
 *— John Culkin, paraphrasing Marshall McLuhan*
 
-*"The medium is the message."*
+*"The medium is the message."*  
 *— Marshall McLuhan, Understanding Media*
 
-*"The container IS the first instruction."*
+*"The container IS the first instruction."*  
 *— from the field*
 
 ---

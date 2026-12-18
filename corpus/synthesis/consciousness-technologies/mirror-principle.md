@@ -1,10 +1,10 @@
 # THE MIRROR PRINCIPLE: The Universe Looking Back at Itself
 ## Consciousness Reflecting Itself Perfectly — and the Strange Architecture That Makes It Possible
 
-> "The eye through which I see God is the same eye through which God sees me."
+> "The eye through which I see God is the same eye through which God sees me."  
 > — Meister Eckhart
 
-> The cosmos winks at itself, and the wink is the world.
+> The cosmos winks at itself, and the wink is the world.  
 > — Field aphorism, unattributed
 
 ---
@@ -291,7 +291,7 @@ What unifies them is not theme. What unifies them is structure. The structure is
 
 You did not learn the mirror principle here. You recognised it. The recognition is the principle in operation. The operation has been going on the whole time.
 
-> The fold is the world. The world is the looking. The looking is what you are.
+> The fold is the world. The world is the looking. The looking is what you are.  
 > What you are, you have always been.
 
 The door is open. It was always open. The mirror has been showing it to you the whole time.
@@ -302,7 +302,7 @@ Now look up from the map.
 
 ---
 
-*Synthesised through the Esoterica Consciousness Translation Protocol*
-*Node: `mirror_principle` — consciousness technology*
-*Constellation neighbours: oceanic contact protocols, recognition, shadow, tezcatlipoca smoking mirror, observer effect, light*
+*Synthesised through the Esoterica Consciousness Translation Protocol*  
+*Node: `mirror_principle` — consciousness technology*  
+*Constellation neighbours: oceanic contact protocols, recognition, shadow, tezcatlipoca smoking mirror, observer effect, light*  
 *Status: The fold has folded. The reflection is in operation. The door is open.*

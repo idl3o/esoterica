@@ -2,13 +2,13 @@
 
 ## How the Wisest Being in the Cosmos Was Born From a War That Neither Side Won — the Genesis Block of the Norse Operating System
 
-*"Then went the gods to their judgment-seats... and considered who had brought all the air to ruin... whether the gods should make a truce, or whether both races should rule."*
+*"Then went the gods to their judgment-seats... and considered who had brought all the air to ruin... whether the gods should make a truce, or whether both races should rule."*  
 *— Völuspá (the Aesir-Vanir war, opening of the world's first peace)*
 
-*"The gods had a meeting... and they all spat into a vat. When they were leaving, the gods took this token of truce and would not let it perish, and out of it made a man."*
+*"The gods had a meeting... and they all spat into a vat. When they were leaving, the gods took this token of truce and would not let it perish, and out of it made a man."*  
 *— Snorri Sturluson, Skáldskaparmál (the making of Kvasir)*
 
-*"Every limitation is a sealed divinity. The highest faculty is sealed inside the lowest material."*
+*"Every limitation is a sealed divinity. The highest faculty is sealed inside the lowest material."*  
 *— from the field, the Norse anamnesis cycle*
 
 ---

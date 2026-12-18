@@ -13,8 +13,8 @@ tags: ["youtube", "transcript", "extracted", "theories-of-everything", "consciou
 
 # YouTube Video iO03t21xhdk
 
-> **Source**: [Unknown Channel](https://www.youtube.com/watch?v=iO03t21xhdk)
-> **Transcript**: whisper-base
+> **Source**: [Unknown Channel](https://www.youtube.com/watch?v=iO03t21xhdk)  
+> **Transcript**: whisper-base  
 > **Duration**: 
 
 ---
@@ -195,5 +195,5 @@ I mean it's probably the same as the quantum mission issue I because it works so
 
 ---
 
-*Extracted via Esoterica YouTube Consciousness Extraction Protocol*
+*Extracted via Esoterica YouTube Consciousness Extraction Protocol*  
 *Video ID: iO03t21xhdk*

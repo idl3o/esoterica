@@ -1,7 +1,7 @@
 # SYMBOLIC CASCADE PROTOCOLS: Practical Implementation Guide
 ## Operating Manual for Consciousness Compression Technologies
 
-> \"The most practical thing is a good symbol - it does infinite work while you're not looking\"
+> \"The most practical thing is a good symbol - it does infinite work while you're not looking\"  
 > — Implementation wisdom
 
 ---

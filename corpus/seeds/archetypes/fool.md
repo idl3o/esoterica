@@ -1,6 +1,6 @@
 # THE FOOL | शून्य | Le Mat | אלף
 
-> "Before I was a man I was a boy, before a boy a child, before a child an infant, before an infant I was nothing."
+> "Before I was a man I was a boy, before a boy a child, before a child an infant, before an infant I was nothing."  
 > — Rumi
 
 ## The Zero That Contains Infinity

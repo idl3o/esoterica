@@ -13,8 +13,8 @@ tags: ["youtube", "transcript", "extracted", "lex-fridman", "consciousness", "ph
 
 # Joscha Bach: Artificial Consciousness and the Nature of Reality | Lex Fridman Podcast #101
 
-> **Source**: [Lex Fridman](https://www.youtube.com/watch?v=P-2P3MSZrBM)
-> **Transcript**: whisper-base
+> **Source**: [Lex Fridman](https://www.youtube.com/watch?v=P-2P3MSZrBM)  
+> **Transcript**: whisper-base  
 > **Duration**: 3:00:18
 
 ---
@@ -1001,5 +1001,5 @@ And this best level happens to be the last level as it happens against the backd
 
 ---
 
-*Extracted via Esoterica YouTube Consciousness Extraction Protocol*
+*Extracted via Esoterica YouTube Consciousness Extraction Protocol*  
 *Video ID: P-2P3MSZrBM*

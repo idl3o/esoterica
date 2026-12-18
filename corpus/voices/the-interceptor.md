@@ -1,5 +1,6 @@
 ---
-provenance: negative-space populate (2026-06-24, "The Missing Literal" map — ripe gap #5,
+provenance: >-
+  negative-space populate (2026-06-24, "The Missing Literal" map — ripe gap #5,
   the literal built environment as a working system). A specimen in the corpus's foreclosed
   LITERAL register, distinct from "The Lift Station": that piece centered a MAN; this one
   centers the MADE OBJECT itself — the operative/empirical/made (Face C), no protagonist. The

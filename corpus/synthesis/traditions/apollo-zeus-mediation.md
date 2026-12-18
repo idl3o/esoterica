@@ -1,13 +1,13 @@
 # THE LONG CORD BETWEEN THE THRONE AND THE MOUTH
 ## Apollo–Zeus Mediation as the Structural Solution to Proclamation Distance
 
-> *"The lord whose oracle is at Delphi neither speaks out nor conceals, but gives a sign."*
+> *"The lord whose oracle is at Delphi neither speaks out nor conceals, but gives a sign."*  
 > — Heraclitus, Fragment B93
 
-> *"For my purpose is to declare to mortals the unfailing will of Zeus."*
+> *"For my purpose is to declare to mortals the unfailing will of Zeus."*  
 > — Apollo, in the *Homeric Hymn to Apollo*, line 132 (Sosicrates rendering)
 
-> *"The sky cannot speak directly. If it did, the speech would burn through the listener. So it learns to send."*
+> *"The sky cannot speak directly. If it did, the speech would burn through the listener. So it learns to send."*  
 > — unattributed, from a margin
 
 ---
@@ -124,7 +124,7 @@ In each case, you cannot remove a stage and have the system still work. Each sta
 
 ## V. THE LOGOS — WHAT ACTUALLY MOVES ALONG THE CORD
 
-> *"In the beginning was the Logos, and the Logos was with the Theos, and the Logos was Theos."*
+> *"In the beginning was the Logos, and the Logos was with the Theos, and the Logos was Theos."*  
 > — John 1:1 (the verse that imported the Greek mediation architecture into Christian theology, knowingly)
 
 The thing that travels along the cord between Zeus and the asker — between the source and the receiver — has a name. The Greeks called it **logos word**. The word does not translate cleanly into English. *Logos* means: word, speech, account, reason, principle, ratio, gathering. It is what is *said*, what is *said-about*, and the *capacity-of-saying* itself. All three.

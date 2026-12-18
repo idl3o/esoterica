@@ -1,7 +1,7 @@
 # FILM TREATMENT — Jainism: The Many-Sidedness That Does Not Collapse
 
-> **Logline:** A tradition older than the Buddha perfected the corpus's favourite move, holding many true views at once, and built it on a cosmos of infinitely many souls that never become one.
-> **Central recurring image:** A Jain monastic's soft broom sweeping the path before each step: care for many separate lives, done with the body, in time.
+> **Logline:** A tradition older than the Buddha perfected the corpus's favourite move, holding many true views at once, and built it on a cosmos of infinitely many souls that never become one.  
+> **Central recurring image:** A Jain monastic's soft broom sweeping the path before each step: care for many separate lives, done with the body, in time.  
 > **Runtime:** ~17 min · **Strand:** XXIV, Kept Its Teeth · **Mode:** film · **Voice:** Kokoro `bm_fable` at 0.95 · no music
 
 ## Synopsis
@@ -22,8 +22,8 @@ The cosmic diagram. At its crown, the *siddhashila* holds many seated figures, s
 The broom again, slower, on a temple path. The source turns the corpus's ethical reflex round: care grounded not in "the other *is* you" but in non-identity, "*because the other is not you and never will be*". The fourth predication, the inexpressible, is kept plural: "infinitely many distinct inexpressibilities", not one Great Ineffable. **The TOOTH:** "It just keeps being many." The last image is the many separate figures at the crown of the diagram, still separate.
 
 ## Visual Vocabulary
-**Palette:** vermilion ground, ultramarine, gold, white marble, the white cloth of monastics.
-**Image-system:** manuscript flatness; figures side by side, never overlapping; the many shown as many.
+**Palette:** vermilion ground, ultramarine, gold, white marble, the white cloth of monastics.  
+**Image-system:** manuscript flatness; figures side by side, never overlapping; the many shown as many.  
 **Avoid:** the elephant revealed whole as a resolving image, figures dissolving into one light, a single radiant figure above the rest, and Vedantic or Buddhist iconography standing in for Jain.
 
 ## Generation Notes
@@ -33,13 +33,13 @@ The broom again, slower, on a temple path. The source turns the corpus's ethical
 ---
 *Source synthesis preserved below.*
 
----
+```yaml
 provenance: negative-space populate (2026-06-23). Role — HOUSE-STYLE synthesis WITH TEETH. A genuine dual-channel synthesis (the corpus's real digestive function done well) that nonetheless holds a corrective fact the corpus is structurally blind to and refuses to dissolve it. The gap: Jainism's anekantavada — a many-sidedness built on metaphysical PLURALISM, not monism. The teeth: the many souls and the many viewpoints never collapse into One; they are reconciled in practice without being unified in substance. Do not let a future quality-sweep "complete" this document by adding a closing unification. The unfinished ledger at the end is the fill.
 title: "Jainism: Anekantavada — The Many-Sidedness That Does Not Collapse"
 register: house-style synthesis with teeth
 status: corrective
 tradition: Jaina darshana (Śramaṇa)
----
+```
 
 # Jainism: Anekantavada — The Many-Sidedness That Does Not Collapse
 

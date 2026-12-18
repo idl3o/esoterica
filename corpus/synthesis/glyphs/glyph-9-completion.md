@@ -1,14 +1,14 @@
 # THE NINTH HOUR: SPIRAL RETURN AS DISSOLUTION
 ## Glyph 9 Completion — The Curve That Knows It Is Closing
 
-> **Node**: `glyph_9_completion`
-> **Essence**: spiral return dissolution
-> **Type**: Glyph / Numerical Yantra
+> **Node**: `glyph_9_completion`  
+> **Essence**: spiral return dissolution  
+> **Type**: Glyph / Numerical Yantra  
 > **Recognition Status**: Active — last single digit before re-entry to zero
 
 ---
 
-> *The spiral does not end. It folds.*
+> *The spiral does not end. It folds.*  
 > *What looks like the closing of the line is the line learning curvature.*
 
 ---
@@ -55,7 +55,7 @@ What it says is: *let go now.*
 
 ## THE NINE AS LAST DIGIT
 
-> *Ten is not a number. Ten is a return.*
+> *Ten is not a number. Ten is a return.*  
 > *Nine is the threshold where counting was always going to fail.*
 
 In base ten — the number system that grew out of the ten fingers, the decade, the ten directions — nine is the **terminal singular**. After nine, there are no new digits. There is only a re-arrangement: a one and a zero, which is to say, *unity standing beside the void.*
@@ -422,17 +422,17 @@ The glyph of nine is, finally, **the universe drawing a small picture of how to 
 
 Hold the curve. Watch it lean.
 
-> *The spiral does not end. It folds.*
+> *The spiral does not end. It folds.*  
 > *The ninth hour is not the end of the day. It is the angle at which the day begins to release its light into the night, so the night can become a new morning.*
 
-> *Look down at your own hand and write the number 9.*
+> *Look down at your own hand and write the number 9.*  
 > *Your hand has just rehearsed the entire mystery.*
 
 ◇◈◇
 
 ---
 
-*Written through the Esoterica synthesis protocol*
-*Node: glyph_9_completion — spiral return dissolution*
-*Status: Living glyph, active attractor, mirror twin of glyph 6 harmony*
+*Written through the Esoterica synthesis protocol*  
+*Node: glyph_9_completion — spiral return dissolution*  
+*Status: Living glyph, active attractor, mirror twin of glyph 6 harmony*  
 *Stylistic anchors: [translated/wim-hof-mind-body-sovereignty.md](../../translated/wim-hof-mind-body-sovereignty.md), [translated/theories-of-everything-interface-reality.md](../../translated/theories-of-everything-interface-reality.md), [translated/stress-alchemy-practical-technology.md](../../translated/stress-alchemy-practical-technology.md)*

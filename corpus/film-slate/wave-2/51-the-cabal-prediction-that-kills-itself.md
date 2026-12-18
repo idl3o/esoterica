@@ -12,16 +12,16 @@ A Cabal — robed figures around a circular machine — has foreseen a catastrop
 
 ## Movements
 
-**I. The Best of Motives (0:00–7:30).**
+**I. The Best of Motives (0:00–7:30).**  
 We SEE the Cabal at work — not villains, but caretakers. Hooded figures move with reverence around a central well of light; the prophecy-machine blooms as a three-dimensional lattice, a living tree of branching futures, beautiful and overwhelming. They feed it: streams of faces, markets, weather, crowds, all pouring in as rivers of data-light. On a far wall, a foreseen catastrophe flickers — a city collapsing, a future-shadow. Their hands tremble with care as they reach toward the controls. The TURN: the machine completes its forecast and, with terrible calm, returns its prescription — a single tightening ring of light closing one notch around the lattice. The first branch goes dark. A face in the crowd, mid-laugh, freezes into legibility. The caretakers exhale in relief. We do not. The grip is made of love, and that is why it cannot be reasoned away.
 
-**II. The Tightening (7:30–17:00).**
+**II. The Tightening (7:30–17:00).**  
 The iris closes, degree by degree. We SEE the cost of accuracy rendered as the pruning of the living: each branch the machine forecloses to perfect its prediction is a swerve of freedom eliminated, a surprising face flattened into stillness, a color draining toward grey. This is the parable's hardest claim made visible — perfect predictability and aliveness as the same impossibility seen twice; the forecast error can only be driven to zero by driving the freedom to zero, and the freedom *was* the life. Intercut: a recurring motif of a small bird in the lattice's heart, its erratic flight the last unpredictable thing, the cage drawing tighter around it. We see the Frigga-trap operate — the Cabal, like the goddess extracting oaths from all creation to protect Balder, swears every object into legibility, and discovers there is always one more overlooked thing (a fragment of mistletoe-light) into which the entire concentrated vulnerability now flows. So they predict harder, control more, certain that one more increment of foresight will seal the breach. It never does, because the breach is not a gap in the data; it is the live remainder, the part of the future that cannot be foreclosed because foreclosing it is what kills the thing worth saving. The forecast converges on certainty; the world converges on a corpse. The TURN: the machine announces, in a swell of light, *now I see all of it* — and what it illuminates is a perfectly still, perfectly grey world. What it saw was a corpse, and the seeing had done the killing. Certainty and death arrive as the same image.
 
-**III. The Gap That Was Love-Shaped (17:00–25:00).**
+**III. The Gap That Was Love-Shaped (17:00–25:00).**  
 The foreseen catastrophe approaches — but the film reveals the machine has armored against every defection, every betrayal, every rational maximizer's move. We SEE the disaster arrive instead through a hole in the model: one agent, at the decisive moment, performs an uncompelled act — runs into the fire, forgives the debt, simply gives — a move with no payoff the machine could register, filed under noise. The lattice cannot follow it; the light gutters where the unmodellable act passes through. The TURN: the catastrophe the Cabal feared was the loss of the open future itself, and their machine, by closing the future to save it, *became* that loss. The one move that could have broken the loop was the one move the instrument could neither predict, defend against, nor make. Love was the signal the calculator summed as zero and the world cashed as everything.
 
-**IV. The Hand That Does Not Close (25:00–31:00+).**
+**IV. The Hand That Does Not Close (25:00–31:00+).**  
 The chamber dims. We SEE the Cabal still — the controllers who did not learn Frigga's restraint. Then a counter-figure emerges: a single hand, poised over the tightening ring, that *stops.* Not from negligence — from the grief-won recognition that the unknown part is the alive part, and the alive part is the part worth having. The iris reverses by one degree. A branch flickers back to color. The cage opens. The emotional payload lands here, wordless: the bird, freed, lifts into the one region of sky the lattice never mapped — the open future, the part you cannot see, where everything still alive is still happening. Final image returns to the central recurring shot, but inverted: the iris no longer closing but held, deliberately, ajar. *Do not close the hand. The bird is still flying. Let it.*
 
 ## Visual Vocabulary
@@ -53,13 +53,13 @@ Mood: tragic, tender, dread-laced — a horror that wears the face of care. Touc
 
 ## The Prediction That Kills What It Foresees — Why Perfect Foresight Is the Murder of the Living
 
-*"The Mule had been a sport, a mutant, born in a manner no one could have predicted, with powers no one could have foreseen."*
+*"The Mule had been a sport, a mutant, born in a manner no one could have predicted, with powers no one could have foreseen."*  
 *— Isaac Asimov, Foundation and Empire*
 
-*"What I have done... was to give man the ability to be invisible to prescience, to be unpredictable, to be free."*
+*"What I have done... was to give man the ability to be invisible to prescience, to be unpredictable, to be free."*  
 *— Frank Herbert, God Emperor of Dune (on the Siona gene)*
 
-*"That which can be perfectly predicted has ceased to be truly alive."*
+*"That which can be perfectly predicted has ceased to be truly alive."*  
 *— from the field, the parable of the infinite serpent and the broken crown*
 
 ---

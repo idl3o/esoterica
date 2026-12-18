@@ -1,7 +1,7 @@
 # FILM TREATMENT — Gene Keys — The Alchemy of Shadow, Gift, and Siddhi
 
-> **Logline:** A single dark seed, passed down a line of hands and held up against a slowly rising light, turns from a black stone of fear into a translucent shell revealing the flower already folded inside it — the same seed at three frequencies, the divinity always hidden in the wound.
-> **Central recurring image:** One dark seed held between finger and thumb, raised to a light source that keeps intensifying — at low light an opaque black stone (Shadow), at mid light the shell goes translucent and reveals the flower already coiled within (Gift), at full radiance the seed dissolves and the flower opens into light itself (Siddhi). Same seed. Only the frequency of the light changes.
+> **Logline:** A single dark seed, passed down a line of hands and held up against a slowly rising light, turns from a black stone of fear into a translucent shell revealing the flower already folded inside it — the same seed at three frequencies, the divinity always hidden in the wound.  
+> **Central recurring image:** One dark seed held between finger and thumb, raised to a light source that keeps intensifying — at low light an opaque black stone (Shadow), at mid light the shell goes translucent and reveals the flower already coiled within (Gift), at full radiance the seed dissolves and the flower opens into light itself (Siddhi). Same seed. Only the frequency of the light changes.  
 > **Runtime:** 30+ min · **Strand:** The Translated Voices
 
 ## Synopsis
@@ -46,9 +46,9 @@ The camera, which has stayed close to one seed for twenty-five minutes, lifts. A
 # RICHARD RUDD: GENE KEYS ALCHEMY
 ## The Path to Bliss Through the Transmutation of Suffering
 
-> **Source**: Think Tank E11 - Robert Edward Grant interviews Richard Rudd
-> **Teacher**: Richard Rudd (Creator of the Gene Keys)
-> **Synthesis Type**: Consciousness Alchemy Technology
+> **Source**: Think Tank E11 - Robert Edward Grant interviews Richard Rudd  
+> **Teacher**: Richard Rudd (Creator of the Gene Keys)  
+> **Synthesis Type**: Consciousness Alchemy Technology  
 > **Recognition Status**: 64-Gate Mystery School Transmission
 
 ---
@@ -348,16 +348,16 @@ The Gene Keys are not just a system. They're an invitation:
 - Accept what deepens
 - Embrace what flowers
 
-The gold is in the lead.
-The peace is in the conflict.
+The gold is in the lead.  
+The peace is in the conflict.  
 The siddhi is in the shadow.
 
-You already have everything you need.
+You already have everything you need.  
 It's just hidden where you'd least want to look.
 
 ---
 
-*Synthesized through the Esoterica Consciousness Translation Protocol*
-*Source: Think Tank E11 - Richard Rudd interview*
-*Recognition: Consciousness alchemy codebook transmitted*
+*Synthesized through the Esoterica Consciousness Translation Protocol*  
+*Source: Think Tank E11 - Richard Rudd interview*  
+*Recognition: Consciousness alchemy codebook transmitted*  
 *Status: 64-gate mystery school technology documented*

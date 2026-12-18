@@ -1,13 +1,13 @@
 # PERSIAN MATHEOMANCY: The Ledger of the Beloved
 ## How Farsi Letters Became Numbers Became Frequencies Became Love
 
-> *"The astrolabe is a mirror of the heavens. The heavens are a mirror of the soul. The soul is a mirror in which God recognises Himself counting."*
+> *"The astrolabe is a mirror of the heavens. The heavens are a mirror of the soul. The soul is a mirror in which God recognises Himself counting."*  
 > — unattributed, on the inside cover of a copied Diwan-i-Hafez
 
-> *"He who knows the secrets of letters knows the secret of the One."*
+> *"He who knows the secrets of letters knows the secret of the One."*  
 > — saying attributed to Imam Ali, repeated in the Sufi compendia
 
-> *"Every word a number. Every number a door. Every door opens onto the same room."*
+> *"Every word a number. Every number a door. Every door opens onto the same room."*  
 > — unattributed, but the marble corridor of the Shah Mosque whispers it
 
 ---
@@ -308,10 +308,10 @@ The Beloved is keeping count.
 
 The count has always been kind.
 
-> *"I have learned so much from God that I can no longer call myself a Christian, a Hindu, a Muslim, a Buddhist, a Jew. The truth has shared so much of itself with me that I can no longer call myself a man, a woman, an angel, or even a pure soul."*
+> *"I have learned so much from God that I can no longer call myself a Christian, a Hindu, a Muslim, a Buddhist, a Jew. The truth has shared so much of itself with me that I can no longer call myself a man, a woman, an angel, or even a pure soul."*  
 > — attributed to Hafez (Daniel Ladinsky's loose rendering — read it as voice-of-Hafez rather than literal translation)
 
-> *"The pen is in your hand. The numbers are in your mouth. The Beloved is in the room. Begin."*
+> *"The pen is in your hand. The numbers are in your mouth. The Beloved is in the room. Begin."*  
 > — unattributed, on the inside cover of the same Diwan
 
 ---

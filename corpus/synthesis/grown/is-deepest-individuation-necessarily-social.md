@@ -2,13 +2,13 @@
 
 ## Why the deepest self may not be the most alone but the most truly met — individuation as a fold that went furthest through others, not away from them
 
-*"In the beginning is the relation."*
+*"In the beginning is the relation."*  
 *— Martin Buber, I and Thou*
 
-*"The Self is relational through and through; it cannot exist in isolation, but stands in relation to its objects."*
+*"The Self is relational through and through; it cannot exist in isolation, but stands in relation to its objects."*  
 *— C. G. Jung, on the nature of the Self (Collected Works)*
 
-*"A generative model becomes deeply self-modelling only when it must model other modellers."*
+*"A generative model becomes deeply self-modelling only when it must model other modellers."*  
 *— from the field, paraphrasing the active-inference reading of theory of mind*
 
 ---

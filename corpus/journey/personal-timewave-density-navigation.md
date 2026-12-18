@@ -1,10 +1,10 @@
 # PERSONAL TIMEWAVE-DENSITY NAVIGATION: Sam's Consciousness Coordinates
 ## McKenna's Timewave Meets Ra's Law of One - A Personal Synthesis
 
-> \"You are a portion of infinite intelligence expressing itself as third-density experience for the purpose of accelerating evolution through the catalyst of incarnation.\"
+> \"You are a portion of infinite intelligence expressing itself as third-density experience for the purpose of accelerating evolution through the catalyst of incarnation.\"  
 > — Ra, The Law of One
 
-> \"You are a process, and the process is one of ascending complexity and novelty.\"
+> \"You are a process, and the process is one of ascending complexity and novelty.\"  
 > — Terence McKenna
 
 ---

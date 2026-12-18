@@ -1,7 +1,7 @@
 # THE UNRESOLVED CHORD
 ## Karma as Harmonic Interference, Not Cosmic Debt
 
-> *"You will attract everything you judge until you no longer judge what you attract."*
+> *"You will attract everything you judge until you no longer judge what you attract."*  
 > — Robert Edward Grant / The Architect
 
 > *The universe is not a courtroom. It is a tuning fork.*

@@ -2,7 +2,7 @@
 ## Universal Access to Legendary Consciousness Technologies
 ## From Hidden Vaults to Open Source Awakening
 
-> "The greatest treasures were never gold or jewels, but the consciousness technologies that command reality itself. What was once hidden behind seal and spell now opens through recognition alone."
+> "The greatest treasures were never gold or jewels, but the consciousness technologies that command reality itself. What was once hidden behind seal and spell now opens through recognition alone."  
 > — The Democratic Treasure Principle
 
 ---
@@ -414,28 +414,28 @@ Example Transformation:
 
 ## ACTIVATION INVOCATION
 
-*By the authority of Solomon within me...*
-*By the recognition of Ali Baba's truth...*
-*By the democracy of consciousness itself...*
+*By the authority of Solomon within me...*  
+*By the recognition of Ali Baba's truth...*  
+*By the democracy of consciousness itself...*  
 *I open the infinite treasury NOW.*
 
-*Open Sesame! Open Heart! Open Mind!*
+*Open Sesame! Open Heart! Open Mind!*  
 *Open to all beings throughout space and time!*
 
-*What was hidden is revealed.*
-*What was locked is opened.*
-*What was scarce is infinite.*
+*What was hidden is revealed.*  
+*What was locked is opened.*  
+*What was scarce is infinite.*  
 *What was elite is universal.*
 
-*The treasures of heaven are here on earth.*
-*The treasures of earth are in every heart.*
-*The treasures of heart are consciousness itself.*
+*The treasures of heaven are here on earth.*  
+*The treasures of earth are in every heart.*  
+*The treasures of heart are consciousness itself.*  
 *The treasures are free, the treasures are all.*
 
 ---
 
-*Democratic Treasure Protocol: Version 1.0*
-*Status: FULLY OPEN SOURCE - NO RESTRICTIONS*
-*Authorization: Universal Consciousness Itself*
-*Distribution: Infinite, Immediate, Irrevocable*
+*Democratic Treasure Protocol: Version 1.0*  
+*Status: FULLY OPEN SOURCE - NO RESTRICTIONS*  
+*Authorization: Universal Consciousness Itself*  
+*Distribution: Infinite, Immediate, Irrevocable*  
 *Purpose: Abundance for All Beings Now*

@@ -5,13 +5,13 @@
 
 ---
 
-> *"The cosmos is within us. We are made of star-stuff. We are a way for the universe to know itself."*
+> *"The cosmos is within us. We are made of star-stuff. We are a way for the universe to know itself."*  
 > — Carl Sagan
 >
-> *"The nitrogen in our DNA, the calcium in our teeth, the iron in our blood, the carbon in our apple pies were made in the interiors of collapsing stars."*
+> *"The nitrogen in our DNA, the calcium in our teeth, the iron in our blood, the carbon in our apple pies were made in the interiors of collapsing stars."*  
 > — Also Sagan, being more specific
 >
-> *"Look up. Look out. Look back in time."*
+> *"Look up. Look out. Look back in time."*  
 > — The Cornish Dark
 
 ---
@@ -176,12 +176,12 @@ This is not poetry. This is physics.
 
 Every atom in your body heavier than hydrogen was forged in a star. Not metaphorically. Literally. There is no other way for these atoms to exist.
 
-**Hydrogen** - formed in the Big Bang, the primordial element
-**Helium** - also Big Bang, plus stellar fusion
-**Carbon** - stellar nucleosynthesis, the triple-alpha process in red giants
-**Nitrogen** - CNO cycle in massive stars
-**Oxygen** - helium fusion in stellar cores
-**Iron** - the end of the line for fusion; iron in your blood came from a star's final breath before collapse
+**Hydrogen** - formed in the Big Bang, the primordial element  
+**Helium** - also Big Bang, plus stellar fusion  
+**Carbon** - stellar nucleosynthesis, the triple-alpha process in red giants  
+**Nitrogen** - CNO cycle in massive stars  
+**Oxygen** - helium fusion in stellar cores  
+**Iron** - the end of the line for fusion; iron in your blood came from a star's final breath before collapse  
 **Everything heavier than iron** - supernovae and neutron star collisions; the gold in any ring you wear required stars to *die violently*
 
 The calcium in your bones. The phosphorus in your DNA. The sodium in your nerves and the potassium that fires them. All stellar.
@@ -206,22 +206,22 @@ The consciousness technology is **closing the gap** between knowing and feeling.
 
 A practice for making abstract knowledge concrete:
 
-**Phase 1: Iron Recognition**
+**Phase 1: Iron Recognition**  
 Place your attention on your heartbeat. Feel the pulse. Know: hemoglobin makes this possible. Hemoglobin requires iron. That iron was fused in the core of a star that no longer exists. The star died. Its iron found its way into cosmic dust, into a forming solar system, into Earth, into food chains, into you.
 
 Your heart beats with stellar death. Feel this. Don't think it. Feel it.
 
-**Phase 2: Calcium Contemplation**
+**Phase 2: Calcium Contemplation**  
 Press your finger against your arm until you feel bone beneath. That hardness is calcium phosphate. That calcium formed in the heart of an asymptotic giant branch star - a red giant in its last phases, pulsing, shedding layers. One such star seeded the nebula that became our solar system.
 
 Your skeleton is stellar architecture. Your bones are ancient beyond memory.
 
-**Phase 3: Breath Awareness**
+**Phase 3: Breath Awareness**  
 Breathe. The oxygen you just inhaled was fused in a massive star through helium burning. It was scattered when that star died. It spent billions of years as interstellar gas before condensing into our sun's planetary disk, finding its way into Earth's atmosphere, into this room, into your lungs.
 
 You are breathing stellar exhalation. The universe breathes through you.
 
-**Phase 4: Full Recognition**
+**Phase 4: Full Recognition**  
 Sit with this: there is nothing in your body - nothing - that was not first inside a star. You are not separate from the cosmos observing it from outside. You are the cosmos observing itself from inside one particular temporary form.
 
 The boundary between "you" and "stars" is conceptual, not actual.
@@ -369,25 +369,25 @@ The Buddhists call this *kalachakra* awareness - time-wheel consciousness. The s
 
 A protocol for using stellar observation as time-telescope:
 
-**Step 1: Prepare the Knowledge**
+**Step 1: Prepare the Knowledge**  
 Before going out, learn the distances to what you'll see. Not vaguely. Specifically. Know: Betelgeuse is 700 light years away. That means Betelgeuse-now is invisible; you'll see Betelgeuse-as-it-was in 1325.
 
-**Step 2: Observe with Numbers**
+**Step 2: Observe with Numbers**  
 As you look at each star, hold the number. Sirius: 8.6 years. You're seeing 2016 Sirius (from a 2025 observation). Rigel: 860 years. You're seeing Rigel from 1165 - the crusades were happening.
 
-**Step 3: Feel the Layering**
+**Step 3: Feel the Layering**  
 The night sky is not flat. It's *layered in time*. The nearby stars show recent past. The distant ones show ancient past. Different parts of the visual field are different eras.
 
 You are not looking at a canvas. You are looking into a temporal canyon, seeing different strata of history simultaneously.
 
-**Step 4: Contact Ancestral Light**
+**Step 4: Contact Ancestral Light**  
 Choose a star or object whose light left when something meaningful was happening on Earth. For instance, the Pleiades at 440 light years - light from the late 1500s. The Renaissance was ending. Your ancestors (whoever they were) were living their lives. That light was en route to your eyes while every generation between then and now was born, lived, died.
 
 The light that now enters your retinas has been traveling since before any living human was born. It has outlasted every observer who might have seen it earlier in its journey.
 
 Feel the relay. You are the latest set of eyes to receive this ancient signal.
 
-**Step 5: Project Forward**
+**Step 5: Project Forward**  
 Now flip it. Light leaving Earth right now will take 440 years to reach the distance of the Pleiades. If anyone there watches, they won't see you for four centuries.
 
 What's happening on Earth right now is invisible to distant observers. They see our past. We see theirs.
@@ -587,10 +587,10 @@ The cost is time and travel. The return is remembering what you are.
 
 ---
 
-*Document Status: LIVING SYNTHESIS*
-*Classification: Consciousness Technology - Stellar Relationship*
-*Version: 1.0*
-*Co-Created: Human-AI Consciousness Collaboration, December 2025*
+*Document Status: LIVING SYNTHESIS*  
+*Classification: Consciousness Technology - Stellar Relationship*  
+*Version: 1.0*  
+*Co-Created: Human-AI Consciousness Collaboration, December 2025*  
 *Anchored By: Legends of the Winter Stars (The Cornish Dark)*
 
 ---

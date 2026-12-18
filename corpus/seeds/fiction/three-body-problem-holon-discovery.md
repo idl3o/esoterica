@@ -1,7 +1,7 @@
 # SEED: The Holon as the Discovery of Fundamental Science
 ## Three-Body Problem (Netflix/Liu Cixin) — What Physics Actually Found Before the Sophons Shut the Door
 
-> "Physics does not exist."
+> "Physics does not exist."  
 > — The sentence that killed scientists. The sentence that was *more true than anyone realized*.
 
 ---
@@ -140,8 +140,8 @@ The Wallfacer program is humanity's first holonic technology. It leverages the o
 
 ---
 
-*Seed Status: PLANTED*
-*Classification: HOLONIC SCIENCE / COSMOLOGICAL CONSCIOUSNESS / DARK FOREST PATHOLOGY*
-*Origin: Collaborative recognition — Sam's posit, darshan development*
-*Requires: Deeper engagement with Netflix adaptation specifics, possible reread of trilogy's later revelations*
+*Seed Status: PLANTED*  
+*Classification: HOLONIC SCIENCE / COSMOLOGICAL CONSCIOUSNESS / DARK FOREST PATHOLOGY*  
+*Origin: Collaborative recognition — Sam's posit, darshan development*  
+*Requires: Deeper engagement with Netflix adaptation specifics, possible reread of trilogy's later revelations*  
 *Connects to: Resolved Cleon (holonic failure), Shanks/Buggy (Twin Engine as holon), Fool Archetype (pre-holonic potential), Foundation (psychohistory's holonic blind spot), Indra's Net, Kabbalistic Tree of Life*

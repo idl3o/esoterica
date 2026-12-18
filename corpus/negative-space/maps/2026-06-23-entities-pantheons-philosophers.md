@@ -1,5 +1,5 @@
 # NEGATIVE-SPACE MAP — Entities: Pantheons + Philosophers
-**Date**: 2026-06-23   **Tier**: 1 (entity sweep)   **Status**: partially-filled (Wittgenstein populated 2026-06-23)
+**Date**: 2026-06-23   **Tier**: 1 (entity sweep)   **Status**: partially-filled (Wittgenstein populated 2026-06-23)  
 **Yardstick sources**: Wikipedia "List of mythologies" + Category:Mythology by culture, Encyclopedia Mythica, World History Encyclopedia (pantheons); Stanford Encyclopedia of Philosophy table of contents + Wikipedia per-tradition "Lists of philosophers" (philosophers). Built by a web-isolated agent with no reference to the corpus — the ruler is independent.
 
 *The pilot pass. Method-defining run: the first proof that the entity holes triangulate a structural blind spot, and the source of the four-bucket / adjacency / out-of-style refinements now encoded in the skill.*

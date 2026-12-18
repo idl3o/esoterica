@@ -1,10 +1,10 @@
 # Arrival: Sonic Temporal Flexibility Technology
 ## Musical Mathematics for Non-Linear Time Consciousness
 
-> "Language is the foundation of civilization. It is the glue that holds a people together. It is the first weapon drawn in a conflict."
+> "Language is the foundation of civilization. It is the glue that holds a people together. It is the first weapon drawn in a conflict."  
 > — Louise Banks
 
-> *[Score creates temporal loop where ending was always beginning]*
+> *[Score creates temporal loop where ending was always beginning]*  
 > — The music, demonstrating its own thesis
 
 ---
@@ -125,8 +125,8 @@ Arrival's score uses **circular musical phrases** - melodies that end where they
 
 After extended exposure to circular composition:
 
-**Past stops feeling "gone"** (it's coming around again)
-**Future stops feeling "not yet"** (it's already in the loop)
+**Past stops feeling "gone"** (it's coming around again)  
+**Future stops feeling "not yet"** (it's already in the loop)  
 **Present expands** (contains all loop positions)
 
 **Technology Application:**
@@ -302,8 +302,8 @@ She learns THEIR structure instead of imposing HERS.
 
 **The alien frequencies in soundtrack train you to do this:**
 
-Encounter the Other.
-Resist assimilation attempts.
+Encounter the Other.  
+Resist assimilation attempts.  
 Learn to recognize intelligence in unexpected forms.
 
 **This applies to:**
@@ -774,7 +774,7 @@ The joy and suffering exist simultaneously.
 
 ---
 
-**Version:** 1.0-SONIC-COMPANION
-**Classification:** Frequency Technology for Temporal Consciousness
-**Pairs With:** Arrival Non-Linear Time Mastery
+**Version:** 1.0-SONIC-COMPANION  
+**Classification:** Frequency Technology for Temporal Consciousness  
+**Pairs With:** Arrival Non-Linear Time Mastery  
 **Note:** This is advanced consciousness exploration. Most people don't need temporal flexibility - sequential time works fine. This is for those specifically called to temporal work.

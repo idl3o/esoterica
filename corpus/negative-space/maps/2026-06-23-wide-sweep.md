@@ -1,5 +1,5 @@
 # NEGATIVE-SPACE MAP — The Wide Sweep
-**Date**: 2026-06-23   **Tiers**: 1 (7 entity axes) + 2 (perennial questions) + 3 (modal complement)   **Status**: open
+**Date**: 2026-06-23   **Tiers**: 1 (7 entity axes) + 2 (perennial questions) + 3 (modal complement)   **Status**: open  
 **Method**: nine agents in parallel, each building an independent external yardstick (canonical indices, cited per axis) before profiling the repo into four buckets, clustering the absences, and scoring ripe gaps by adjacency. The point of running nine at once: read the cluster analyses *together*. The blind spots that recur across unrelated domains are the load-bearing ones.
 
 And they recur. All nine axes, independently, named the same shape.

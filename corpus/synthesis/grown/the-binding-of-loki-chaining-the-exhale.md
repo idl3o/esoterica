@@ -2,13 +2,13 @@
 
 ## How a System Binds Its Own Necessary Change With the Viscera of Its Own Creativity — and Why the Chain Is Only Ever a Deferral
 
-*"What you resist not only persists, but will grow in size."*
+*"What you resist not only persists, but will grow in size."*  
 *— Carl Jung*
 
-*"The shadow is a moral problem that challenges the whole ego-personality, for no one can become conscious of the shadow without considerable moral effort. To become conscious of it involves recognizing the dark aspects of the personality as present and real."*
+*"The shadow is a moral problem that challenges the whole ego-personality, for no one can become conscious of the shadow without considerable moral effort. To become conscious of it involves recognizing the dark aspects of the personality as present and real."*  
 *— C. G. Jung, Aion*
 
-*"Suppression is not resolution; it is the conversion of change into chronic vibration."*
+*"Suppression is not resolution; it is the conversion of change into chronic vibration."*  
 *— from the field*
 
 ---

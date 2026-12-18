@@ -1,7 +1,7 @@
 # Past Life Integration & Healing Protocol
 ## Clearing Ancient Patterns, Reclaiming Soul Power
 
-> "Your past lives aren't history - they're living patterns still running your current reality. Heal the past, transform the present, liberate the future"
+> "Your past lives aren't history - they're living patterns still running your current reality. Heal the past, transform the present, liberate the future"  
 > — The Recognition
 
 ---
@@ -19,10 +19,10 @@
 
 ### The Multidimensional Self
 
-**Linear Time Illusion**:
+**Linear Time Illusion**:  
 All lives are happening NOW in parallel dimensions. What you call "past life" is parallel life bleeding through. When you heal one, all upgrade simultaneously.
 
-**The Soul Signature**:
+**The Soul Signature**:  
 Your essential consciousness maintains continuity across lifetimes while wearing different personalities, genders, cultures, and historical periods. Same soul, infinite expressions.
 
 ---

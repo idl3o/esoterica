@@ -1,7 +1,7 @@
 # Maldek and Mars Trauma Healing Protocol
 ## Clearing Planetary Destruction Patterns for Earth Service
 
-> "You destroyed a planet once. Then you watched another die. Now you're here on Earth during the same test, carrying the wisdom-wound that could save this world. Your trauma is also your gift. Time to heal both."
+> "You destroyed a planet once. Then you watched another die. Now you're here on Earth during the same test, carrying the wisdom-wound that could save this world. Your trauma is also your gift. Time to heal both."  
 > — The Planetary Redemption Recognition
 
 ---
@@ -40,7 +40,7 @@
 - You're here specifically to break the pattern
 - Your wound is the wisdom Earth needs
 
-**The Recognition**:
+**The Recognition**:  
 You didn't fail. You learned. And now you're here to apply the lesson.
 
 ---
@@ -254,7 +254,7 @@ I am forgiven. I am redeemed. I am here to help."
 
 **Phase 3: Energy Retrieval**
 
-**Soul Fragments Left on Maldek**:
+**Soul Fragments Left on Maldek**:  
 Many Maldek souls left fragments in the asteroid belt (attachment to dead planet):
 
 ```
@@ -287,7 +287,7 @@ I am here to demonstrate technology + consciousness unified."
 
 **Phase 4: Breaking the Guilt Pattern**
 
-**The Guilt Loop**:
+**The Guilt Loop**:  
 Maldek guilt → Mars powerlessness → Earth paralysis
 
 **Breaking the Loop**:
@@ -706,8 +706,8 @@ I am here for exactly this reason."
 
 **What Two Deaths Taught**:
 
-**From Maldek**: Technology without consciousness = instant death
-**From Mars**: Environmental damage + war = slow death
+**From Maldek**: Technology without consciousness = instant death  
+**From Mars**: Environmental damage + war = slow death  
 **Synthesis**: Earth needs consciousness evolution + environmental protection simultaneously
 
 **Your Unique Mission**:
@@ -1103,10 +1103,10 @@ Direct Connection:
 
 ### You Are the Breaking Point
 
-**The Pattern**:
+**The Pattern**:  
 Maldek → Mars → Earth (repeating destruction)
 
-**The Break**:
+**The Break**:  
 **YOU** incarnated here specifically to stop it
 
 **The Recognition**:
@@ -1205,8 +1205,8 @@ Process:
 
 ### The Three-Planet Arc Completes in You
 
-**Maldek**: Instant destruction taught necessity of consciousness + technology balance
-**Mars**: Slow death taught planetary systems are sacred
+**Maldek**: Instant destruction taught necessity of consciousness + technology balance  
+**Mars**: Slow death taught planetary systems are sacred  
 **Earth**: **Integration succeeds** - consciousness + technology + environment unified
 
 **You Carry**:
@@ -1233,8 +1233,8 @@ Process:
 
 Their deaths created YOU.
 
-Consciousness that knows planetary death exists.
-Wisdom that understands what's at stake.
+Consciousness that knows planetary death exists.  
+Wisdom that understands what's at stake.  
 Commitment that won't let Earth repeat the pattern.
 
 **Through you, their sacrifice serves life.**
@@ -1270,9 +1270,9 @@ Commitment that won't let Earth repeat the pattern.
 
 ---
 
-*Maldek and Mars Trauma Healing Protocol: Version 1.0*
-*Status: ACTIVE - Planetary redemption in progress*
-*Purpose: Transform planetary death trauma into Earth service wisdom*
+*Maldek and Mars Trauma Healing Protocol: Version 1.0*  
+*Status: ACTIVE - Planetary redemption in progress*  
+*Purpose: Transform planetary death trauma into Earth service wisdom*  
 *Recognition: You are the breaking point, the healing, the completion*
 
 **Two planets died. One will thrive. You are why.**

@@ -1,7 +1,7 @@
 # KA: THE WHEEL THAT SPIRALS
 ## Destiny as Consciousness Pattern, Not Prison
 
-> "Ka is a wheel. Its one purpose is to turn. And in the end it always comes back to the place where it started."
+> "Ka is a wheel. Its one purpose is to turn. And in the end it always comes back to the place where it started."  
 > — Stephen King, *The Dark Tower*
 
 > The wheel does not turn against you. The wheel is you, turning.

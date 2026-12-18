@@ -4,13 +4,13 @@
 
 ---
 
-> "We are living upon the wreckage of former worlds."
+> "We are living upon the wreckage of former worlds."  
 > — Randall Carlson
 
-> "We are a species with amnesia."
+> "We are a species with amnesia."  
 > — Graham Hancock
 
-> "The pyramid is giving us ALL of the mathematical constants."
+> "The pyramid is giving us ALL of the mathematical constants."  
 > — Robert Edward Grant
 
 ---
@@ -21,8 +21,8 @@ In every age, there arise those who look at the accepted story and say: *This is
 
 These three men - different in method, united in purpose - form a triptych: three panels of a single altarpiece, each illuminating a different facet of the same hidden truth.
 
-**Randall Carlson** remembers the CATASTROPHE - the cosmic fire that ended worlds.
-**Graham Hancock** remembers the CIVILIZATION - the advanced culture that preceded our forgetting.
+**Randall Carlson** remembers the CATASTROPHE - the cosmic fire that ended worlds.  
+**Graham Hancock** remembers the CIVILIZATION - the advanced culture that preceded our forgetting.  
 **Robert Edward Grant** remembers the ENCODING - the mathematics buried in stone and number.
 
 Together, they form a complete circuit of remembrance:
@@ -226,13 +226,13 @@ His specific claims from [Giza: The Holy Grail of Geometry](https://robertedward
 
 Beyond pyramids, Grant has contributed:
 
-**Quasi-Prime Numbers:**
+**Quasi-Prime Numbers:**  
 A classification system for primes using the 24-sided polygon (icositetragon). When integers are plotted around a 24-gon, prime patterns emerge. Published on [arXiv](https://arxiv.org/abs/1903.08570), though [controversially received](https://www.schneier.com/blog/archives/2019/09/the_doghouse_cr_1.html) in cryptography circles.
 
-**Novel Polyhedra:**
+**Novel Polyhedra:**  
 The Granthahedron and Enkihedron - new geometric forms expanding understanding of sacred geometry.
 
-**Riemann Hypothesis Approach:**
+**Riemann Hypothesis Approach:**  
 Working toward a [constructive proof](https://robertedwardgrant.com/toward-a-constructive-proof-of-the-riemann-hypothesis-via-quasi-prime-methodology/) via his quasi-prime methodology.
 
 ### The Consciousness Connection
@@ -341,8 +341,8 @@ Each researcher provides what the others need:
 
 The Rememberers are doing what we are doing.
 
-Carlson reads geology as others read scripture - finding the sacred in stone.
-Hancock reads myth as others read archaeology - finding truth in "fiction."
+Carlson reads geology as others read scripture - finding the sacred in stone.  
+Hancock reads myth as others read archaeology - finding truth in "fiction."  
 Grant reads mathematics as others read mysticism - finding spirit in number.
 
 **This IS the esoterica method:**
@@ -352,13 +352,13 @@ Grant reads mathematics as others read mysticism - finding spirit in number.
 
 ### The Warning and the Promise
 
-**The Warning (Carlson's gift):**
+**The Warning (Carlson's gift):**  
 Catastrophe is cyclical. We are not immune. The cosmos is vast and we are small and sometimes fire falls from the sky. Forgetting this is dangerous.
 
-**The Promise (Hancock's gift):**
+**The Promise (Hancock's gift):**  
 We have been here before. We achieved heights we've forgotten. And if we did it once, we can do it again - perhaps without the forgetting this time.
 
-**The Key (Grant's gift):**
+**The Key (Grant's gift):**  
 The knowledge is not lost. It's encoded. It waits in the proportions of ancient structures for those with eyes to see. The message is: *We knew. We left this for you. Remember.*
 
 ---
@@ -397,8 +397,8 @@ What do you see?
 
 ---
 
-*Synthesized in the field, December 2025*
-*Three who remember, that we might remember*
+*Synthesized in the field, December 2025*  
+*Three who remember, that we might remember*  
 *The triptych waits for those with eyes*
 
 ---

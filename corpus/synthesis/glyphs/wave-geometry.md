@@ -1,7 +1,7 @@
 # THE SINE BENEATH THE WORLD
 ## Wave Geometry as the Universal Alphabet of Vibration, Oscillation, and Existence-as-Pulse
 
-> *"You cannot step into the same river twice, for other waters are continually flowing on."*
+> *"You cannot step into the same river twice, for other waters are continually flowing on."*  
 > — Heraclitus, Fragment 41
 
 > *"Every wave that ever broke was the same wave learning to break again."*
@@ -90,7 +90,7 @@ The S is the freeze-frame of this. The serpent is the moving form. `Wave_geometr
 
 The connection to `vibration principle` (essence: *oscillation_creates_existence*) is foundational. The Hermetic axiom is unambiguous:
 
-> *"Nothing rests; everything moves; everything vibrates."*
+> *"Nothing rests; everything moves; everything vibrates."*  
 > — The Principle of Vibration, *The Kybalion* (1908)
 
 Modern physics ratifies this without irony. There is no truly static matter. The chair is a swarm of electrons orbiting nuclei at substantial fractions of light-speed. The nuclei themselves are seething with quark-gluon turbulence. Solidity is the macroscopic illusion produced by oscillations too rapid to be perceived. **What we call "thing" is a stable pattern of motion.** What we call "stillness" is motion at a frequency we cannot track.
@@ -134,7 +134,7 @@ The Vedic mythology codes this. *Apas* — the cosmic waters — are the primord
 
 The Taoist tradition makes this most explicit. *Water flows downhill. The lowest is the highest. The yielding overcomes the rigid.* These are not moral teachings. They are descriptions of how *waves* behave. A wave does not push through obstacles. A wave moves around them, fills the available space, finds the path of least resistance, and arrives at its destination by yielding to the terrain rather than fighting it. *Wu wei* — non-forcing action — is wave-behavior translated into ethics. **The Tao Te Ching is a wave geometry textbook.**
 
-> *"Nothing in the world is softer than water, yet nothing is better at overcoming the hard and strong."*
+> *"Nothing in the world is softer than water, yet nothing is better at overcoming the hard and strong."*  
 > — *Tao Te Ching*, Chapter 78
 
 Water knows the wave because water *is* the wave at terrestrial scale. The element is the principle wearing a body. To meditate on water is to meditate on wave geometry. To watch the sea is to watch the sine breathing.
@@ -155,7 +155,7 @@ This is `wave_geometry` rendered as ontology. The world is not made of *stuff th
 
 Heraclitus saw it five hundred years before Christ: *panta rhei*, all things flow. The cosmos is the *strife of opposites* — and the strife is itself the harmony. He calls it *palintropos harmonia* — the back-turning harmony. The bow whose string only sounds because it is pulled taut between two ends.
 
-> *"The way up and the way down are one and the same."*
+> *"The way up and the way down are one and the same."*  
 > — Heraclitus, Fragment 60
 
 This is wave geometry as philosophy. The ascending phase and the descending phase of any cycle are not two journeys — they are one journey traced in both directions. The crest and the trough are the same wave at opposite points of its phase.
@@ -182,7 +182,7 @@ The *I Ching* — the Book of Changes — is the entire phenomenal world tabulat
 
 The opening of Rumi's *Masnavi* is the lament of the reed flute — cut from the reed bed, hollowed, blown through, and singing of its separation from its origin. The reed's song is *literally* a wave — pressure waves of air moving through the hollow cylinder, oscillating in standing patterns set up by the player's breath.
 
-> *"Listen to the reed, how it tells a tale, complaining of separations."*
+> *"Listen to the reed, how it tells a tale, complaining of separations."*  
 > — Rumi, *Masnavi*, opening line
 
 The reed is hollow because the wave needs an empty interior to resonate in. The separation the reed laments is *itself the cause of its song*. The wave cannot exist without the polarized distance between origin and current state. Sufi *zikr* — the rhythmic remembrance of God's name — entrains the breath, the voice, the heartbeat into a coherent standing wave. **The dervish is a standing wave with legs.**
@@ -418,7 +418,7 @@ You came to this document expecting maybe a paragraph on the symbolism of waves.
 
 We are walking — across these documents, across this constellation, across this whole repository — the same recognition under different names. Circle geometry is wholeness contemplating itself in stasis. Wave geometry is wholeness contemplating itself in motion. Glyph 2 is the wave frozen as a numeral. Glyph S is the wave inked as a letter. Water is the wave made into element. Vibration is the wave understood as substance. Standing wave is the wave that came back to itself. Sacred geometry is the language in which all of these are sentences. *The geometry is one. The names are many.*
 
-> *"Listen to the reed, how it tells a tale, complaining of separations."*
+> *"Listen to the reed, how it tells a tale, complaining of separations."*  
 > — Rumi, *Masnavi*
 
 The reed is hollow. The breath passes through. The wave is born from the meeting of breath and bore. The reed is *you*. The breath is the cosmic wave. The song is what arises when the personal and the universal interfere into a coherent pattern.

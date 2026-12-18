@@ -2,13 +2,13 @@
 
 ## How the Hole in the Number Line Turned Out to Be the Operation the Universe Runs
 
-*"From the One came Two, from Two came Three, and from Three came the ten thousand things."*
+*"From the One came Two, from Two came Three, and from Three came the ten thousand things."*  
 *— Laozi, Tao Te Ching, ch. 42*
 
-*"He withdrew Himself from Himself, into Himself, leaving a vacated space — and into that emptiness He sent a single ray."*
+*"He withdrew Himself from Himself, into Himself, leaving a vacated space — and into that emptiness He sent a single ray."*  
 *— a paraphrase of the Lurianic doctrine of tzimtzum (Isaac Luria, as transmitted by Chaim Vital)*
 
-*"The void is not empty. It is undecided — and the world is its decisions."*
+*"The void is not empty. It is undecided — and the world is its decisions."*  
 *— from the field*
 
 ---

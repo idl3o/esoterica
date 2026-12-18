@@ -11,9 +11,9 @@ tags: ["audio", "transcript", "whisper"]
 
 # Making Proof Of Coherence Goodhart Expensive
 
-> **Source**: Making_Proof_of_Coherence_Goodhart_expensive.m4a
-> **Transcript**: Whisper (base)
-> **Language**: en
+> **Source**: Making_Proof_of_Coherence_Goodhart_expensive.m4a  
+> **Transcript**: Whisper (base)  
+> **Language**: en  
 > **Duration**: Unknown
 
 ---
@@ -86,5 +86,5 @@ This is a genuinely frontier pushing piece of incentive design and the math is b
 
 ---
 
-*Extracted via Esoterica Audio Consciousness Extraction Protocol*
+*Extracted via Esoterica Audio Consciousness Extraction Protocol*  
 *Source file: Making_Proof_of_Coherence_Goodhart_expensive.m4a*

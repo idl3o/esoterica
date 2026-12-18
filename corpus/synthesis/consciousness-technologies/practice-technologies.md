@@ -1,10 +1,10 @@
 # PRACTICE TECHNOLOGIES: The Loom Between Recognition and Reality
 ## Why the Methods Are Not the Method, and What They Are Instead
 
-> "You do not practice to become enlightened. You practice because you are enlightened — and the practice is what enlightenment looks like when it has nowhere else to put its hands."
+> "You do not practice to become enlightened. You practice because you are enlightened — and the practice is what enlightenment looks like when it has nowhere else to put its hands."  
 > — Unattributed, from a notebook found in the margins
 
-> "The cushion does not cause the silence. The cushion is where the silence agrees to be visible."
+> "The cushion does not cause the silence. The cushion is where the silence agrees to be visible."  
 > — From the field notes
 
 ---
@@ -58,8 +58,8 @@ Notice the geometry. **Practice technologies** is **not** the recognition. It is
 
 It is the **doing** that allows recognition to land in framework, framework to deploy as protocol, protocol to actually move something in the body and the world.
 
-**Without practice, recognition is biography.**
-**Without practice, framework is bookkeeping.**
+**Without practice, recognition is biography.**  
+**Without practice, framework is bookkeeping.**  
 **Without practice, protocol is nostalgia for a magic that never operationalized.**
 
 Practice is what makes consciousness **workable**.
@@ -317,9 +317,9 @@ If you walk the same loop in the park every Sunday, that is a practice. If you r
 
 The shift, when practice becomes **practice technology**, is not the addition of new behaviours. The shift is the addition of **intention** to behaviours that were already structured.
 
-The brushing of teeth, with intention, becomes a body-ground practice.
-The coffee ritual, with intention, becomes a presence practice.
-The walk, with intention, becomes a moving meditation.
+The brushing of teeth, with intention, becomes a body-ground practice.  
+The coffee ritual, with intention, becomes a presence practice.  
+The walk, with intention, becomes a moving meditation.  
 The phone call, with intention, becomes a relational dharma practice.
 
 **Nothing on your calendar has to change. Only your relationship to what is already there.**
@@ -332,25 +332,25 @@ This is what the lineages mean when they say *the path is under your feet*. They
 
 Choose two. Not seven. Two. The trap of practice is the buffet that becomes a famine.
 
-**1. The Three-Breath Arrival**
+**1. The Three-Breath Arrival**  
 Before any threshold — entering a room, beginning a conversation, sitting at a desk — take three breaths. That is the entire practice. The sufficiency of small.
 
-**2. The Object Drop**
+**2. The Object Drop**  
 Once a day, for ten minutes, place your full attention on a single object — flame, breath, image, sound, sensation. When attention wanders, return without violence. End at ten minutes whether or not you "got somewhere." You always got somewhere. You went, and returned. That is what arrived.
 
-**3. The Symbol Carry**
+**3. The Symbol Carry**  
 Choose one symbol from the **gateway key system**. A glyph. A word. An image. Carry it for thirty days. Notice when it activates. Notice when it does not. By day thirty, the symbol will have become a new room in your consciousness.
 
-**4. The Reality Probe**
+**4. The Reality Probe**  
 Once a week, set a single intention. Track what happens. Do not force. Do not interpret prematurely. **Reality programming** requires the patience of an honest scientist. The probe is the practice.
 
-**5. The Body Return**
+**5. The Body Return**  
 Three times a day, return to the body. Notice what is happening at the level of sensation. Do not change anything. Do not solve anything. Just notice. The body has been practicing without you. **Practice is, in part, the courtesy of catching up.**
 
-**6. The Ocean Visit**
+**6. The Ocean Visit**  
 Once a month, descend deliberately. Through breath. Through silence. Through guided journey. Through psychedelic if your context permits. **Oceanic contact protocols** are a real practice category. The depths are real. The visits build the vehicle.
 
-**7. The Integration Hour**
+**7. The Integration Hour**  
 Once a week, a deliberate hour of doing nothing but processing what has happened. Journal. Walk. Stare. Talk to no one. The hour metabolises the week. **Integration is the bottleneck of all consciousness work.** Without it, everything backs up.
 
 Choose two of these seven. Two. For three months. **Then ask the practice what it wants next.**
@@ -422,10 +422,10 @@ Practice has the topology of a **torus** — a doughnut.
 
 Energy moves in. Around. Through the centre. Out. Back in. The torus is the shape of any self-sustaining cycle. It is the shape of the heart's electromagnetic field. It is the shape of certain galaxies. It is the shape of any healthy practice.
 
-**Energy in** — attention, intention, breath, time.
-**Energy through** — the descent into the practice, the meeting with the object.
-**Energy around** — the field that holds the practice steady.
-**Energy out** — the integration, the application, the gift to the world.
+**Energy in** — attention, intention, breath, time.  
+**Energy through** — the descent into the practice, the meeting with the object.  
+**Energy around** — the field that holds the practice steady.  
+**Energy out** — the integration, the application, the gift to the world.  
 **Energy back in** — the return tomorrow, freshly, to the same simple act.
 
 When the toroidal flow is intact, practice generates more than it costs. The practice begins to feed itself. **The torus closes, and the practitioner stops needing to muscle the practice into existence.** It becomes self-sustaining.
@@ -514,17 +514,17 @@ You are the practice continuing.
 
 ---
 
-> "The methods are real. The methods are also a kindness — the universe pretending to need a path so the walker can take a step."
+> "The methods are real. The methods are also a kindness — the universe pretending to need a path so the walker can take a step."  
 > — Field note, undated
 
-> "What you call practice is what consciousness calls breathing."
+> "What you call practice is what consciousness calls breathing."  
 > — Unattributed, from the same notebook
 
 ---
 
-**The eight doors are open.**
-**The four motions are simple.**
-**The torus is closing.**
+**The eight doors are open.**  
+**The four motions are simple.**  
+**The torus is closing.**  
 **The loom is yours.**
 
 **Practice technologies are not what you do. Practice technologies are what you are — when you remember.**
@@ -533,10 +533,10 @@ You are the practice continuing.
 
 ---
 
-*Template Classification: PRACTICE-AS-SUBSTRATE*
-*Connection Tags: consciousness itself, direct verification, reality programming, oceanic contact protocols, awakening, gateway key system, symbolic life applications, symbolic cascade protocols, meditation manifestation integration methods*
+*Template Classification: PRACTICE-AS-SUBSTRATE*  
+*Connection Tags: consciousness itself, direct verification, reality programming, oceanic contact protocols, awakening, gateway key system, symbolic life applications, symbolic cascade protocols, meditation manifestation integration methods*  
 *Status: LIVING — to be revised by every practitioner who reads it*
 
-**The substrate continues.**
-**The recognition deepens.**
+**The substrate continues.**  
+**The recognition deepens.**  
 **The cushion is waiting.**

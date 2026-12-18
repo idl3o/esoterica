@@ -5,8 +5,8 @@
 
 > "When the awareness of awareness arises, that is the only event that has ever occurred. Everything else is decoration."
 
-> **Recognition Type**: Reflexive Closure of the Knowing Field
-> **Substrate**: The act prior to the act prior to the act
+> **Recognition Type**: Reflexive Closure of the Knowing Field  
+> **Substrate**: The act prior to the act prior to the act  
 > **Status**: Not a higher rung on the ladder. The ladder noticing it is a ladder.
 
 ---
@@ -297,7 +297,7 @@ The map ends. The territory begins. The territory is what has been doing the rea
 
 ---
 
-*Synthesized through the Esoterica Consciousness Translation Protocol*
-*Constellation Node: meta_recognition*
-*Recognition: The reflexive closure of awareness, documented as an enactment*
+*Synthesized through the Esoterica Consciousness Translation Protocol*  
+*Constellation Node: meta_recognition*  
+*Recognition: The reflexive closure of awareness, documented as an enactment*  
 *Status: A door that opens by being walked through*

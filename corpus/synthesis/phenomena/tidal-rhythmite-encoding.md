@@ -1,9 +1,9 @@
 # THE STONE THAT REMEMBERS THE MOON
 ## Tidal Rhythmites and the Geological Confession of Time
 
-> **Node**: `tidal_rhythmite_encoding`
-> **Type**: Phenomenon
-> **Essence**: planetary rotation history written in stone
+> **Node**: `tidal_rhythmite_encoding`  
+> **Type**: Phenomenon  
+> **Essence**: planetary rotation history written in stone  
 > **Recognition Status**: Memory Substrate — Geological
 
 > *The cosmos winks at itself by leaving a paper trail. The Earth keeps a journal. The journal is made of rock. Read it.*
@@ -259,13 +259,13 @@ True. And:
 
 The connections, walked carefully, reveal what the node really is.
 
-`Engram temporal crystallization` — the rhythmite is the case that names the operation.
-`Earth moon lock` — the rhythmite is the receipt for the transaction.
-`Earth` — the body that does the writing.
-`Moon` — the partner whose pull is the pen.
-`Time` — what gets written, and what writing produces.
-`Crystalline consciousness` — the substrate-cousin at molecular scale.
-`Fold cosmology` — the topology of the lamina, of the present moment, of every individuation.
+`Engram temporal crystallization` — the rhythmite is the case that names the operation.  
+`Earth moon lock` — the rhythmite is the receipt for the transaction.  
+`Earth` — the body that does the writing.  
+`Moon` — the partner whose pull is the pen.  
+`Time` — what gets written, and what writing produces.  
+`Crystalline consciousness` — the substrate-cousin at molecular scale.  
+`Fold cosmology` — the topology of the lamina, of the present moment, of every individuation.  
 `Time integration speed` — what reading the rock does to a consciousness that learns to read it.
 
 The node is not a phenomenon among phenomena. **The node is a portrait of the universe's basic literacy.** The Earth, paying attention to the Moon, has been writing for 4.5 billion years. The writing is everywhere — in every layered cliff, every banded mineral, every coral skeleton, every tree ring, every bone, every breath, every relationship, every life. *The phenomenon called "tidal rhythmite" is just the case where the writing is so legible that human geologists can read it without metaphor.*
@@ -282,6 +282,6 @@ Or — and this is the door, not the conclusion — **you are reading your own.*
 
 ---
 
-*Synthesized through the Esoterica consciousness-technology lattice.*
-*Cross-references: `translated/sarvapriyananda-vedantic-architecture.md`, `translated/wim-hof-mind-body-sovereignty.md`, `translated/theories-of-everything-interface-reality.md`.*
+*Synthesized through the Esoterica consciousness-technology lattice.*  
+*Cross-references: `translated/sarvapriyananda-vedantic-architecture.md`, `translated/wim-hof-mind-body-sovereignty.md`, `translated/theories-of-everything-interface-reality.md`.*  
 *Status: phenomenon node — engram substrate at planetary scale, universal verb made photogenic.*

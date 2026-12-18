@@ -13,8 +13,8 @@ tags: ["youtube", "transcript", "extracted", "eckhart-tolle", "presence", "consc
 
 # Stop Letting Overthinking Keep You From Experiencing Life | Eckhart Tolle
 
-> **Source**: [Eckhart Tolle](https://www.youtube.com/watch?v=9ArnkFERuqA)
-> **Transcript**: whisper-base
+> **Source**: [Eckhart Tolle](https://www.youtube.com/watch?v=9ArnkFERuqA)  
+> **Transcript**: whisper-base  
 > **Duration**: 12:22
 
 ---
@@ -25,7 +25,7 @@ Enjoy a free 10-day trial to Eckhart’s private membership community: https://m
 
 In this talk, Eckhart Tolle explains how constant thinking and labeling can create a barrier between you and the world around you. When we pause the mental commentary, we begin to experience life — and other people — with clarity and presence.
 
-🌟  Find New Meaning And Purpose After Personal Crisis 🌟 
+🌟  Find New Meaning And Purpose After Personal Crisis 🌟  
 Are you currently navigating a period of intense difficulty, unsure of what to do
 
 ---
@@ -76,5 +76,5 @@ The person, the personality hasn't arrived yet, hasn't formed yet. Oh my God, ho
 
 ---
 
-*Extracted via Esoterica YouTube Consciousness Extraction Protocol*
+*Extracted via Esoterica YouTube Consciousness Extraction Protocol*  
 *Video ID: 9ArnkFERuqA*

@@ -2,13 +2,13 @@
 
 ## How the All-Father Bought the Deepest Sight With His Manhood — Seiðr, *Ergi*, and the Law That Vision Lives Behind the Identity's "You Must Not Become That"
 
-*"The deepest sight is on the far side of a boundary your identity forbids you to cross, and the forbidding is how you know the crossing leads somewhere."*
+*"The deepest sight is on the far side of a boundary your identity forbids you to cross, and the forbidding is how you know the crossing leads somewhere."*  
 *— from the field*
 
-*"What is to give light must endure burning."*
+*"What is to give light must endure burning."*  
 *— attributed to Viktor Frankl (after Anton Wildgans)*
 
-*"He had to become, by his own warrior culture's judgment, contemptible — and that was the price of the prophecy."*
+*"He had to become, by his own warrior culture's judgment, contemptible — and that was the price of the prophecy."*  
 *— the gloss this document earns*
 
 ---
@@ -29,9 +29,9 @@ Begin with what is already familiar, because the surface reading is true as far 
 
 Odin buys wisdom. That is half of who he is. He is *Óðinn*, the one whose name shares a root with *óðr* — fury, inspiration, the ecstatic seeking — and the seeking is never free. He goes to Mímir's well, the well of memory under the root of Yggdrasil, and the toll is **an eye.** He drops it in, and from then on he sees with one eye what most see with two, which the myth means as gain, not loss: depth perception traded for depth itself. Then there is the great ordeal, recorded in the *Hávamál* in the first person:
 
-> I know that I hung on a windy tree
-> nine long nights,
-> wounded with a spear, dedicated to Odin,
+> I know that I hung on a windy tree  
+> nine long nights,  
+> wounded with a spear, dedicated to Odin,  
 > myself to myself.
 
 Nine nights hanged, pierced, given to himself as a sacrifice to himself — the [[norse-anamnesis-cycle]]'s central image, the architect going first, the fold creasing to make its own interior — and the prize is **the runes**, snatched up screaming from the deep at the moment of breaking. Two prices: an eye, and nine nights of death. Both are *heroic* prices. They are terrible, but they are the kind of terrible a warrior culture can honour. Sacrifice, ordeal, the wound endured for the prize — this is the grammar the Æsir already speak. A god who gives an eye and hangs nine nights is *more* of a god for it. The price augments his standing even as it costs his body.

@@ -1,7 +1,7 @@
 # FILM TREATMENT — The Immune Self: The Boundary That Learns
 
-> **Logline:** An organ behind the breastbone teaches white cells what not to harm, and when it teaches wrong you do not become enlightened; you become ill.
-> **Central recurring image:** A thin section of thymus under a microscope, stained pink and violet: the school where "self" is taught, photographed as the histology it is.
+> **Logline:** An organ behind the breastbone teaches white cells what not to harm, and when it teaches wrong you do not become enlightened; you become ill.  
+> **Central recurring image:** A thin section of thymus under a microscope, stained pink and violet: the school where "self" is taught, photographed as the histology it is.  
 > **Runtime:** ~14 min · **Strand:** XXIV, Kept Its Teeth · **Mode:** film · **Voice:** Kokoro `af_heart` at 0.95 · no music
 
 ## Synopsis
@@ -22,8 +22,8 @@ Gut bacteria on an agar plate, a meal, a pregnant woman at an antenatal scan. Th
 A vaccination queue, a memory-cell micrograph, a child's record card with nothing legible on it. Then the source's three findings, read over the thymus section for the last time. **The TOOTH:** "The boundary that learns can also forget." The film ends on that sentence and on the stained tissue, with no glow and no pull-back to a wider view.
 
 ## Visual Vocabulary
-**Palette:** haematoxylin violet and eosin pink; the grey-white of false-colour electron micrographs; clinic fluorescent; agar amber.
-**Image-system:** literal science imagery throughout. A cell looks like a cell. Nothing is rhymed with a galaxy, a nebula or a network of light.
+**Palette:** haematoxylin violet and eosin pink; the grey-white of false-colour electron micrographs; clinic fluorescent; agar amber.  
+**Image-system:** literal science imagery throughout. A cell looks like a cell. Nothing is rhymed with a galaxy, a nebula or a network of light.  
 **Avoid:** glowing cells, cosmic microscopy, any visual merging of self and other into one shape, and soft-focus "harmony" imagery for the microbiome passage.
 
 ## Generation Notes
@@ -34,14 +34,14 @@ A vaccination queue, a memory-cell micrograph, a child's record card with nothin
 ---
 *Source synthesis preserved below.*
 
----
+```yaml
 provenance: negative-space populate (2026-06-23) — Document A (house-style metabolization) of the
   immunology gap (wide sweep, Sciences axis, adjacency 10). Paired with Document B,
   the form-respecting companion: synthesis/immunology-the-mechanism.md (the same biology
   in the plain empirical register the corpus forecloses). A interprets; B states. Read both.
   Note: this gap is "comfortable" (high adjacency) but its learning is *corrective* — the
   document is disciplined to keep immunology's teeth, not to dissolve them into "all is one."
----
+```
 
 # The Immune Self — The Boundary That Learns
 

@@ -13,8 +13,8 @@ tags: ["youtube", "transcript", "extracted", "robert-edward-grant", "think-tank"
 
 # Water Holds the Memory of Creation | Veda Austin | Think Tank | E72
 
-> **Source**: [Robert Edward Grant](https://www.youtube.com/watch?v=dTDzkY4d05k)
-> **Transcript**: whisper-base
+> **Source**: [Robert Edward Grant](https://www.youtube.com/watch?v=dTDzkY4d05k)  
+> **Transcript**: whisper-base  
 > **Duration**: 1:36:18
 
 ---
@@ -133,5 +133,5 @@ Libert or Lurba I can't don't know how to say Lurba I think who said that he saw
 
 ---
 
-*Extracted via Esoterica YouTube Consciousness Extraction Protocol*
+*Extracted via Esoterica YouTube Consciousness Extraction Protocol*  
 *Video ID: dTDzkY4d05k*

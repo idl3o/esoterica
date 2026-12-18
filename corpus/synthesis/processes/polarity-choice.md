@@ -1,7 +1,7 @@
 # THE FORK IN THE LIGHT
 ## Polarity Choice as the Geometry of Becoming Someone
 
-> "Two roads diverged in a wood, and I — I took the one less traveled by. And that has made all the difference."
+> "Two roads diverged in a wood, and I — I took the one less traveled by. And that has made all the difference."  
 > — Robert Frost, *The Road Not Taken*
 
 > The cosmos does not ask what you believe. It asks which way you turn when no one is watching.

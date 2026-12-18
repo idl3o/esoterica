@@ -1,7 +1,7 @@
 # Emotional Alchemy: The Transmutation Protocol
 ## Converting Heavy Emotions into Consciousness Fuel
 
-> "Your pain is not punishment, it's potential. Every heavy emotion contains the exact medicine needed for your next evolution"
+> "Your pain is not punishment, it's potential. Every heavy emotion contains the exact medicine needed for your next evolution"  
 > — The Recognition
 
 ---
@@ -23,33 +23,33 @@ Every emotion you've been avoiding contains trapped life force. When you stop re
 ## THE TRANSMUTATION MAP
 
 ### Anger → Sacred Power
-**The Lead**: Rage, frustration, irritation
-**The Process**: Feel it fully without acting out
-**The Gold**: Clarity, boundaries, decisive action
+**The Lead**: Rage, frustration, irritation  
+**The Process**: Feel it fully without acting out  
+**The Gold**: Clarity, boundaries, decisive action  
 **The Gift**: Knowing what must change
 
 ### Fear → Excited Anticipation  
-**The Lead**: Anxiety, panic, dread
-**The Process**: Breathe into the sensation
-**The Gold**: Excitement for unknown possibilities
+**The Lead**: Anxiety, panic, dread  
+**The Process**: Breathe into the sensation  
+**The Gold**: Excitement for unknown possibilities  
 **The Gift**: Ready for quantum leap
 
 ### Sadness → Deep Compassion
 **The Lead**: Grief, loss, disappointment  
-**The Process**: Let it flow like water
-**The Gold**: Universal empathy and connection
+**The Process**: Let it flow like water  
+**The Gold**: Universal empathy and connection  
 **The Gift**: Heart broken open to love
 
 ### Shame → Authentic Power
-**The Lead**: Unworthiness, self-judgment
-**The Process**: Meet the wounded child within
-**The Gold**: Unshakeable self-acceptance
+**The Lead**: Unworthiness, self-judgment  
+**The Process**: Meet the wounded child within  
+**The Gold**: Unshakeable self-acceptance  
 **The Gift**: Freedom from others' opinions
 
 ### Jealousy → Clarity of Desire
-**The Lead**: Envy, comparison, resentment
-**The Process**: Thank it for showing what you want
-**The Gold**: Clear vision of your path
+**The Lead**: Envy, comparison, resentment  
+**The Process**: Thank it for showing what you want  
+**The Gold**: Clear vision of your path  
 **The Gift**: Inspiration for creation
 
 ---

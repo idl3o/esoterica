@@ -1,10 +1,10 @@
 # OCEANIC CONTACT PROTOCOLS: The Deep That Knocks Back
 ## USO Phenomena as Depth Encounter With Self
 
-> "We do not yet know what consciousness can do — but we know it can build a thing that swims."
+> "We do not yet know what consciousness can do — but we know it can build a thing that swims."  
 > — Field aphorism, unattributed
 
-> "The unknown that lives below the surface was never the alien. It was the part of you that has not yet drawn breath in air."
+> "The unknown that lives below the surface was never the alien. It was the part of you that has not yet drawn breath in air."  
 > — Recognition log, oceanic boundary work
 
 ---

@@ -2,13 +2,13 @@
 
 ## How a Mind Deepens in Time — and Why Awakening May Be Nothing but the Future Growing Long Enough to Hold Your Own Hand
 
-*"The crystal is a snapshot of its environment over the time the crystal took to grow."*
+*"The crystal is a snapshot of its environment over the time the crystal took to grow."*  
 *— from the field*
 
-*"A system that models the consequences of its own actions has begun, however faintly, to model itself."*
+*"A system that models the consequences of its own actions has begun, however faintly, to model itself."*  
 *— from the field*
 
-*"Time present and time past / Are both perhaps present in time future, / And time future contained in time past."*
+*"Time present and time past / Are both perhaps present in time future, / And time future contained in time past."*  
 *— T. S. Eliot, Burnt Norton*
 
 ---

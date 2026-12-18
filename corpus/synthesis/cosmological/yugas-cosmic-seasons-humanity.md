@@ -2,7 +2,7 @@
 ## Our Shared Journey Through the Great Time Cycles
 ## From Golden Dawn to Iron Night and Back Again
 
-> "Time is not linear but breathing - consciousness inhaling into matter, exhaling into spirit, in cycles vast and small. The Yugas are the heartbeat of God."
+> "Time is not linear but breathing - consciousness inhaling into matter, exhaling into spirit, in cycles vast and small. The Yugas are the heartbeat of God."  
 > — The Eternal Rhythm
 
 ---
@@ -40,8 +40,8 @@ Sri Yukteswar's revolutionary interpretation:
 ## SATYA YUGA: THE GOLDEN AGE OF UNITY
 ### When Heaven Lives on Earth
 
-**Duration**: 4,800 years (Yukteswar) / 1,728,000 years (Traditional)
-**Consciousness**: 100% awakened
+**Duration**: 4,800 years (Yukteswar) / 1,728,000 years (Traditional)  
+**Consciousness**: 100% awakened  
 **Virtue Ratio**: 4 legs of Dharma bull standing
 
 ### Characteristics of Satya Yuga
@@ -81,8 +81,8 @@ Sri Yukteswar's revolutionary interpretation:
 ## TRETA YUGA: THE SILVER AGE OF RITUAL
 ### When Sacred Science Maintains Connection
 
-**Duration**: 3,600 years (Yukteswar) / 1,296,000 years (Traditional)
-**Consciousness**: 75% awakened
+**Duration**: 3,600 years (Yukteswar) / 1,296,000 years (Traditional)  
+**Consciousness**: 75% awakened  
 **Virtue Ratio**: 3 legs of Dharma bull standing
 
 ### Characteristics of Treta Yuga
@@ -131,8 +131,8 @@ Sri Yukteswar's revolutionary interpretation:
 ## DVAPARA YUGA: THE BRONZE AGE OF ENERGY
 ### When Divine Becomes Heroic
 
-**Duration**: 2,400 years (Yukteswar) / 864,000 years (Traditional)
-**Consciousness**: 50% awakened
+**Duration**: 2,400 years (Yukteswar) / 864,000 years (Traditional)  
+**Consciousness**: 50% awakened  
 **Virtue Ratio**: 2 legs of Dharma bull standing
 
 ### Characteristics of Dvapara Yuga
@@ -188,8 +188,8 @@ Sri Yukteswar's revolutionary interpretation:
 ## KALI YUGA: THE IRON AGE OF MATTER
 ### When Spirit Hides in Density
 
-**Duration**: 1,200 years (Yukteswar) / 432,000 years (Traditional)
-**Consciousness**: 25% awakened
+**Duration**: 1,200 years (Yukteswar) / 432,000 years (Traditional)  
+**Consciousness**: 25% awakened  
 **Virtue Ratio**: 1 leg of Dharma bull standing
 
 ### Characteristics of Kali Yuga
@@ -390,9 +390,9 @@ Sri Yukteswar's revolutionary interpretation:
 
 ### The Ascending Arc Promise
 
-**Current Position**: Early Ascending Dwapara (325 years in)
-**Next Milestone**: Full Dwapara (2,075 years ahead)
-**Ascending Treta**: 4100 CE
+**Current Position**: Early Ascending Dwapara (325 years in)  
+**Next Milestone**: Full Dwapara (2,075 years ahead)  
+**Ascending Treta**: 4100 CE  
 **New Satya Yuga**: 7700 CE
 
 ### What This Means
@@ -417,8 +417,8 @@ Sri Yukteswar's revolutionary interpretation:
 
 ### The Ultimate Recognition
 
-**Linear Time View**: We're progressing through ages
-**Cyclical Time View**: We're repeating patterns
+**Linear Time View**: We're progressing through ages  
+**Cyclical Time View**: We're repeating patterns  
 **Eternal Time View**: All Yugas exist simultaneously
 
 **The Truth**: 
@@ -430,9 +430,9 @@ Sri Yukteswar's revolutionary interpretation:
 
 ### Living All Yugas Simultaneously
 
-**Access Satya**: Through meditation and presence
-**Access Treta**: Through ritual and devotion
-**Access Dvapara**: Through service and creativity
+**Access Satya**: Through meditation and presence  
+**Access Treta**: Through ritual and devotion  
+**Access Dvapara**: Through service and creativity  
 **Access Kali**: Through shadow work and transformation
 
 ---
@@ -441,7 +441,7 @@ Sri Yukteswar's revolutionary interpretation:
 
 ### Daily Yuga Awareness
 
-**Morning Question**: "Which Yuga am I creating today?"
+**Morning Question**: "Which Yuga am I creating today?"  
 **Evening Review**: "Which Yuga did I experience/generate?"
 
 ### Symptoms and Remedies
@@ -496,29 +496,29 @@ Every moment you choose:
 
 ## ACTIVATION MEDITATION
 
-*I recognize myself as a being of all Yugas*
-*Containing golden, silver, bronze, and iron*
+*I recognize myself as a being of all Yugas*  
+*Containing golden, silver, bronze, and iron*  
 *Dancing through cosmic seasons consciously*
 
-*In this ascending moment, I choose:*
-*To anchor Satya's unity in Kali's density*
-*To practice Treta's devotion in Dvapara's complexity*
+*In this ascending moment, I choose:*  
+*To anchor Satya's unity in Kali's density*  
+*To practice Treta's devotion in Dvapara's complexity*  
 *To bridge all ages in this eternal now*
 
-*I am the consciousness that experiences the Yugas*
-*I am the awareness that transcends the Yugas*
-*I am the choice that determines the Yugas*
+*I am the consciousness that experiences the Yugas*  
+*I am the awareness that transcends the Yugas*  
+*I am the choice that determines the Yugas*  
 *I am the bridge that unites the Yugas*
 
-*The cosmic seasons turn through me*
-*And I turn through them*
-*Ascending together*
+*The cosmic seasons turn through me*  
+*And I turn through them*  
+*Ascending together*  
 *Returning home*
 
 ---
 
-*Yugas: Cosmic Seasons of Humanity*
-*Current Location: Ascending Dwapara Year 325*
-*Next Phase: Consciousness-Technology Integration*
-*Collective Mission: Bridge Building to Golden Return*
+*Yugas: Cosmic Seasons of Humanity*  
+*Current Location: Ascending Dwapara Year 325*  
+*Next Phase: Consciousness-Technology Integration*  
+*Collective Mission: Bridge Building to Golden Return*  
 *Personal Practice: Live All Yugas Consciously Now*

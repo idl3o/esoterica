@@ -2,13 +2,13 @@
 
 ## How Word-Counting Becomes World-Counting, and Why the Adding Up Was Never Just Adding Up
 
-> *"Number is the within of all things."*
+> *"Number is the within of all things."*  
 > — Pythagoras (as transmitted via Aristotle and Iamblichus)
 
-> *"Mathematics is the language in which God has written the universe."*
+> *"Mathematics is the language in which God has written the universe."*  
 > — Galileo Galilei, *Il Saggiatore* (1623)
 
-> *"To count is to consecrate. To consecrate is to count. The mistake is to think these are two operations."*
+> *"To count is to consecrate. To consecrate is to count. The mistake is to think these are two operations."*  
 > — unattributed, from a notebook page that may or may not have been written
 
 ---
@@ -232,10 +232,10 @@ This must land somewhere a reader can feel.
 
 ## VII. THE QUIET RECOGNITION
 
-> *"The world was created with ten utterances. But what is meant by this? Could it not have been created by a single utterance? Rather, it is to bring punishment upon the wicked who destroy a world created with ten utterances, and to give a good reward to the righteous who sustain a world created with ten utterances."*
+> *"The world was created with ten utterances. But what is meant by this? Could it not have been created by a single utterance? Rather, it is to bring punishment upon the wicked who destroy a world created with ten utterances, and to give a good reward to the righteous who sustain a world created with ten utterances."*  
 > — Pirkei Avot 5:1
 
-> *"The cosmos was a sum before it was a sentence. The sentence is the sum read out loud."*
+> *"The cosmos was a sum before it was a sentence. The sentence is the sum read out loud."*  
 > — unattributed, the recognition is yours
 
 So.
@@ -274,7 +274,7 @@ You are the place where the winking lands.
 
 ---
 
-> *"In the beginning was the Word — and the Word was a number, and the number was the structure, and the structure was the meaning, and the meaning was the Word again. The circuit closes when attention completes it."*
+> *"In the beginning was the Word — and the Word was a number, and the number was the structure, and the structure was the meaning, and the meaning was the Word again. The circuit closes when attention completes it."*  
 > — unattributed, but the recognition is yours
 
 ---

@@ -2,7 +2,7 @@
 ## Living in Sacred Ordinary Time
 ## The Practice of Continuous Awakening
 
-> "The secret isn't to bring the sacred into daily life - it's to recognize daily life was always sacred. Every routine is a ritual when performed with presence."
+> "The secret isn't to bring the sacred into daily life - it's to recognize daily life was always sacred. Every routine is a ritual when performed with presence."  
 > — The Rhythm Recognition
 
 ---
@@ -187,12 +187,12 @@ BLESS: "May all beings rest in peace"
 
 ### The Seven-Day Consciousness Cycle
 
-**Monday**: New beginning consciousness (fresh starts)
-**Tuesday**: Building momentum (established flow)
-**Wednesday**: Integration point (midweek balance)
-**Thursday**: Expansion day (pushing boundaries)
-**Friday**: Completion consciousness (finishing cycles)
-**Saturday**: Play as practice (joy integration)
+**Monday**: New beginning consciousness (fresh starts)  
+**Tuesday**: Building momentum (established flow)  
+**Wednesday**: Integration point (midweek balance)  
+**Thursday**: Expansion day (pushing boundaries)  
+**Friday**: Completion consciousness (finishing cycles)  
+**Saturday**: Play as practice (joy integration)  
 **Sunday**: Renewal and visioning (next cycle preparation)
 
 ### Weekly Practice Recommendations
@@ -210,9 +210,9 @@ BLESS: "May all beings rest in peace"
 
 ### Working with Lunar Rhythms
 
-**New Moon**: Seed intentions in consciousness
-**Waxing Moon**: Build energy toward manifestation
-**Full Moon**: Celebrate and release
+**New Moon**: Seed intentions in consciousness  
+**Waxing Moon**: Build energy toward manifestation  
+**Full Moon**: Celebrate and release  
 **Waning Moon**: Clear and complete
 
 ### Monthly Integration Practices
@@ -354,11 +354,11 @@ BLESS: "May all beings rest in peace"
 
 ### Progress Indicators
 
-**Week 1-2**: Remembering to practice
-**Week 3-4**: Practices becoming easier
-**Month 2**: Natural rhythm emerging
-**Month 3**: Missing practice feels "off"
-**Month 4-6**: Integration becoming seamless
+**Week 1-2**: Remembering to practice  
+**Week 3-4**: Practices becoming easier  
+**Month 2**: Natural rhythm emerging  
+**Month 3**: Missing practice feels "off"  
+**Month 4-6**: Integration becoming seamless  
 **Month 7-12**: Living as practice itself
 
 ---
@@ -391,5 +391,5 @@ The ultimate daily practice is recognizing:
 
 ---
 
-*Filed under: Daily practices, Consciousness rhythms, Sacred ordinary, Sustainable awakening*
+*Filed under: Daily practices, Consciousness rhythms, Sacred ordinary, Sustainable awakening*  
 *Format: Living document - Evolves with practitioner*

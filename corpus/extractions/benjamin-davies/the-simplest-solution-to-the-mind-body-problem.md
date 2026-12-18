@@ -13,8 +13,8 @@ tags: ["youtube", "transcript", "extracted", "paraphilosophy", "benjamin-davies"
 
 # The Simplest Solution to the Mind-Body Problem
 
-> **Source**: [Benjamin Davies](https://www.youtube.com/watch?v=_4SIx5vBOlI)
-> **Transcript**: manual
+> **Source**: [Benjamin Davies](https://www.youtube.com/watch?v=_4SIx5vBOlI)  
+> **Transcript**: manual  
 > **Duration**: 6:13
 
 ---
@@ -23,12 +23,12 @@ tags: ["youtube", "transcript", "extracted", "paraphilosophy", "benjamin-davies"
 
 On the complementarity, interdependence, nonduality, and unity of opposites such as everything and nothing, presence and absence, fullness and emptiness, positive and negative, subject and object, mind and matter.
 
-Part 1: https://youtu.be/s-xm4zcQLjk
+Part 1: https://youtu.be/s-xm4zcQLjk  
 Part 3: https://youtu.be/C1kk3aIGNMc
 
 Consider supporting my work if you want me to continue. 🙏
 
-🩷 Support via Patreon 🩷 https://www.patreon.com/paraphilosophy
+🩷 Support via Patreon 🩷 https://www.patreon.com/paraphilosophy  
 ❤️ Become a YT member ❤️ https://www.youtube.com/channel/UCSYASbIUXhLAuiibnAzD1Sw/join
 
 
@@ -67,5 +67,5 @@ And if every thing is coupled with its negation, then every thing must also be n
 
 ---
 
-*Extracted via Esoterica YouTube Consciousness Extraction Protocol*
+*Extracted via Esoterica YouTube Consciousness Extraction Protocol*  
 *Video ID: _4SIx5vBOlI*

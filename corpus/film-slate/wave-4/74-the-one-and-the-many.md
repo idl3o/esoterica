@@ -1,7 +1,7 @@
 # FILM TREATMENT — The One and the Many
 
-> **Logline:** A pair of hands folds a single sheet of dough onto itself until every cross-section reveals a countless many that is still, unmistakably, one continuous fold — and then, at the summit of the wave, the hands refuse to bake it into a loaf or scatter it into crumbs, holding the oldest question open in the palm.
-> **Central recurring image:** A pair of flour-dusted hands folding a single sheet of dough over onto itself — each fold doubling the leaves without ever cutting the sheet — so that any knife drawn through it shows a countless, distinct many that remains one unbroken surface.
+> **Logline:** A pair of hands folds a single sheet of dough onto itself until every cross-section reveals a countless many that is still, unmistakably, one continuous fold — and then, at the summit of the wave, the hands refuse to bake it into a loaf or scatter it into crumbs, holding the oldest question open in the palm.  
+> **Central recurring image:** A pair of flour-dusted hands folding a single sheet of dough over onto itself — each fold doubling the leaves without ever cutting the sheet — so that any knife drawn through it shows a countless, distinct many that remains one unbroken surface.  
 > **Runtime:** 30+ min · **Strand:** The Summit
 
 ## Synopsis
@@ -22,14 +22,14 @@ The single table becomes many tables. Five pairs of hands, five surfaces, the *s
 The dough rests in the palm, suspended mid-fold, neither finished nor abandoned. The camera finds its truest cross-section: a face of the sheet where the eye genuinely cannot decide — one continuous surface, or a countless multiplicity of leaves, and the folding is the single act that makes it inseparably both. Backlight passes through the translucent strata: one light, many leaves, and no way to say whether the light is divided or the leaves are joined. The hands are still now, flour settling, breath slowing — but they do not let go and they do not press flat. **The TURN:** the refusal ripens from a withholding into a stance. What looked like failure to answer reveals itself as the answer's actual shape — the fork held open not as a shrug but as a live, load-bearing posture, a board still in play. The camera pulls slowly back and the floured table widens past the single working square into a vast, dim surface stretching out of frame in every direction — the arc a small bright corner of it, the rest waiting, unplayed, for the next pair of hands.
 
 ## Visual Vocabulary
-**Palette:** Warm flour-whites and dough-greys against deep kitchen shadow; a single low tungsten warmth like light through a doorway; the translucent gold of backlit strata in the final movement; nothing saturated, nothing digital — everything the color of grain, skin, and shadow.
-**Motifs/textures:** Flour dust suspended in a light-shaft; the give of dough under a thumb; the clean geometry of laminated cross-sections; two identical spheres; a knife's slow parting of layers; hands entering and leaving frame; a dial-like turn of the wrist changing the fold's tension.
-**Image-system:** Everything is the fold — stretch and overlay, the one operation. The One is the unfolded plenum; the many are the leaves; the dial is the tension of the hand; the wider board is the widening table. No image outside the kitchen; the abstract question never leaves the surface of the dough.
+**Palette:** Warm flour-whites and dough-greys against deep kitchen shadow; a single low tungsten warmth like light through a doorway; the translucent gold of backlit strata in the final movement; nothing saturated, nothing digital — everything the color of grain, skin, and shadow.  
+**Motifs/textures:** Flour dust suspended in a light-shaft; the give of dough under a thumb; the clean geometry of laminated cross-sections; two identical spheres; a knife's slow parting of layers; hands entering and leaving frame; a dial-like turn of the wrist changing the fold's tension.  
+**Image-system:** Everything is the fold — stretch and overlay, the one operation. The One is the unfolded plenum; the many are the leaves; the dial is the tension of the hand; the wider board is the widening table. No image outside the kitchen; the abstract question never leaves the surface of the dough.  
 **Transitions:** Match-cuts on the fold gesture across scales and hands; dissolves that pass through the flour-shaft; the recurring slow knife-draw as a chapter break; a final continuous pull-back that never cuts.
 
 ## Sound & Score
-**Tonal world:** The intimate close-mic'd sounds of the craft — the tacky pull of dough, the whisper of flour, the soft percussion of folding, breath. A room tone so present it becomes music. Silence used as an active ingredient, not an absence.
-**Music:** A single sustained drone that slowly reveals interior voices (one-becoming-many in the score itself, mirroring the dough), built from bowed strings and a low breathing organ; it approaches resolution into a chord at the oven-threshold and deliberately withholds it, resting on an unresolved suspension through the final image.
+**Tonal world:** The intimate close-mic'd sounds of the craft — the tacky pull of dough, the whisper of flour, the soft percussion of folding, breath. A room tone so present it becomes music. Silence used as an active ingredient, not an absence.  
+**Music:** A single sustained drone that slowly reveals interior voices (one-becoming-many in the score itself, mirroring the dough), built from bowed strings and a low breathing organ; it approaches resolution into a chord at the oven-threshold and deliberately withholds it, resting on an unresolved suspension through the final image.  
 **Narration:** None. No words, no titles, no named frameworks. The dough carries the argument entire.
 
 ## Tone & Touchstones
@@ -48,7 +48,7 @@ The dough rests in the palm, suspended mid-fold, neither finished nor abandoned.
 ---
 *Source synthesis preserved below.*
 
----
+```yaml
 provenance: born 2026-07-02 as the working index for the one-and-the-many inquiry. Role — CONTENDED CAPSTONE. It binds the triptych ([[jainism-anekantavada]] → [[kaivalya-and-the-one]] → [[the-maximal-fold]]) AND staples to it, verbatim, the two outside rulers a `/drift` pass raised against it: a cross-disciplinary survey of how the question is actually treated, and an adversarial dissent against the arc's thesis. It is deliberately NOT a crowning capstone. Its job is to OPEN more ledgers than it closes, so that future work on the one/many starts from the full board instead of the two squares the arc was played on. The drift finding — that the arc was built in a REGISTER MONOCULTURE (metaphysical-contemplative + one hand-picked physics formalism) — is the load-bearing content here, not a footnote. Do not let a quality-sweep "tidy" this by trimming the verbatim surveys or resolving the field into a single fork; the un-metabolized outside material IS the point.
 title: "The One and the Many — A Working Index (With Its Own Adversary)"
 register: contended capstone / working document
@@ -57,7 +57,7 @@ domains: comparative metaphysics + analytic philosophy of identity + biology + d
 binds: [[jainism-anekantavada]], [[kaivalya-and-the-one]], [[the-maximal-fold]]
 begat: [[the-perennial-philosophers-stone]] — the fifth sibling, written downstream as a direct attempt at this document's Part V exam (can the corpus end in irreducible conflict without reaching for a higher unity?). It puts the convergence engine itself on trial via the perennial philosophy + the lapis, and declines the coniunctio at the summit. Read it as the exam attempted, not the board closed.
 carries_verbatim: an external cross-disciplinary survey; an isolated devil's-advocate dissent
----
+```
 
 # The One and the Many — A Working Index (With Its Own Adversary)
 

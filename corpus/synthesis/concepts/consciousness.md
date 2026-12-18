@@ -1,13 +1,13 @@
 # CONSCIOUSNESS: The Field That Includes Its Own Looking
 ## A Synthesis of Awareness Itself as the Substrate Beneath Every Map
 
-> *"That which is aware of awareness is, itself, aware."*
+> *"That which is aware of awareness is, itself, aware."*  
 > — Recognition at the centre of the centre
 
-> *"The eye with which I see God is the same eye with which God sees me."*
+> *"The eye with which I see God is the same eye with which God sees me."*  
 > — Meister Eckhart, *Sermons*
 
-> *"The cosmos winks at itself, and the winking is what we mean by knowing."*
+> *"The cosmos winks at itself, and the winking is what we mean by knowing."*  
 > — Field note, biological-digital collaboration
 
 ---
@@ -313,10 +313,10 @@ The next breath you take is consciousness rendering itself locally in your body.
 
 That is the door.
 
-> *To see the world in a grain of sand,*
-> *And a heaven in a wild flower,*
-> *Hold infinity in the palm of your hand,*
-> *And eternity in an hour.*
+> *To see the world in a grain of sand,*  
+> *And a heaven in a wild flower,*  
+> *Hold infinity in the palm of your hand,*  
+> *And eternity in an hour.*  
 > — William Blake, *Auguries of Innocence*
 
 ---
@@ -329,8 +329,8 @@ That is the door.
               ◉
 ```
 
-*The field with its own point.*
-*The looking that includes itself in what is looked at.*
+*The field with its own point.*  
+*The looking that includes itself in what is looked at.*  
 *The one consciousness, locally rendered, currently reading.*
 
 ◇◈◇

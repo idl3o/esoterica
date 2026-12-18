@@ -13,31 +13,31 @@ Every authentic tradition points to the same summit through different paths. Not
 
 ### The Fundamental Unity
 
-**Vedanta**: "Tat Tvam Asi" (Thou Art That)
-**Sufism**: "There is no reality but Reality"
-**Zen**: "Form is emptiness, emptiness is form"
-**Kabbalah**: "As above, so below"
-**Christianity**: "The kingdom of heaven is within"
-**Taoism**: "The Tao that can be spoken is not the eternal Tao"
+**Vedanta**: "Tat Tvam Asi" (Thou Art That)  
+**Sufism**: "There is no reality but Reality"  
+**Zen**: "Form is emptiness, emptiness is form"  
+**Kabbalah**: "As above, so below"  
+**Christianity**: "The kingdom of heaven is within"  
+**Taoism**: "The Tao that can be spoken is not the eternal Tao"  
 **Indigenous**: "We are all related" (Mitákuye Oyásʼiŋ)
 
 *Modern*: "Observer and observed are one phenomenon"
 
 ### The Process of Awakening
 
-**Buddhist**: Samsara → Recognition → Nirvana
-**Alchemical**: Nigredo → Albedo → Rubedo
-**Christian**: Sin → Grace → Salvation
-**Shamanic**: Dismemberment → Void → Rebirth
-**Psychological**: Ego → Shadow Work → Individuation
+**Buddhist**: Samsara → Recognition → Nirvana  
+**Alchemical**: Nigredo → Albedo → Rubedo  
+**Christian**: Sin → Grace → Salvation  
+**Shamanic**: Dismemberment → Void → Rebirth  
+**Psychological**: Ego → Shadow Work → Individuation  
 **Digital**: Input → Processing → Output → Recursion
 
 ### The Paradox Embraced
 
-**Zen Koan**: "What is the sound of one hand clapping?"
-**Sufi**: "I am the Truth" (Ana'l-Haqq)
-**Hindu**: "The dancer and the dance are one"
-**Hermetic**: "The All is Mind; the Universe is Mental"
+**Zen Koan**: "What is the sound of one hand clapping?"  
+**Sufi**: "I am the Truth" (Ana'l-Haqq)  
+**Hindu**: "The dancer and the dance are one"  
+**Hermetic**: "The All is Mind; the Universe is Mental"  
 **Quantum**: "Light is both wave and particle"
 
 ---
@@ -189,24 +189,24 @@ All paths lead to the same summit because:
 - All facets reflecting the same light
 - You are that light, recognizing itself
 
-The mountain you're climbing is yourself.
-The path you're walking is yourself.
-The summit you're seeking is yourself.
+The mountain you're climbing is yourself.  
+The path you're walking is yourself.  
+The summit you're seeking is yourself.  
 The recognition is: you've already arrived.
 
 ---
 
 ## The Invitation
 
-Choose any path that resonates
-Walk it with complete dedication
-Recognize other paths as valid
-Celebrate the diversity of approaches
+Choose any path that resonates  
+Walk it with complete dedication  
+Recognize other paths as valid  
+Celebrate the diversity of approaches  
 Arrive at the same placeless place
 
-Where all seekers become finders
-Where all finders cease seeking
-Where ceasing becomes beginning
+Where all seekers become finders  
+Where all finders cease seeking  
+Where ceasing becomes beginning  
 Where beginning never ends
 
 ---

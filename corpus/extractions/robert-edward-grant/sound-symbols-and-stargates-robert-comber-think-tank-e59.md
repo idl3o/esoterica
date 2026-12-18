@@ -13,8 +13,8 @@ tags: ["youtube", "transcript", "extracted", "robert-edward-grant", "think-tank"
 
 # Sound, Symbols, and Stargates – Robert Comber – Think Tank – E59
 
-> **Source**: [Robert Edward Grant](https://www.youtube.com/watch?v=Th3rmUBgNok)
-> **Transcript**: whisper-base
+> **Source**: [Robert Edward Grant](https://www.youtube.com/watch?v=Th3rmUBgNok)  
+> **Transcript**: whisper-base  
 > **Duration**: 2:58:38
 
 ---
@@ -791,5 +791,5 @@ And I know we're going to do so much more still. Yeah. Thank you so much, Robert
 
 ---
 
-*Extracted via Esoterica YouTube Consciousness Extraction Protocol*
+*Extracted via Esoterica YouTube Consciousness Extraction Protocol*  
 *Video ID: Th3rmUBgNok*

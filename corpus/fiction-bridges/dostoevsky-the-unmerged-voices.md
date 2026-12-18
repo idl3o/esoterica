@@ -1,5 +1,6 @@
 ---
-provenance: negative-space populate (2026-06-23) — Document A of a paired fill (the
+provenance: >-
+  negative-space populate (2026-06-23) — Document A of a paired fill (the
   HOUSE-STYLE metabolization of the Dostoevsky gap). This is the corpus doing its genuine
   digestive work — rich, connected, dual-channel synthesis — on a body of material that
   was selected precisely because it RESISTS the corpus's central move. The learning here is

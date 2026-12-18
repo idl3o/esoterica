@@ -13,8 +13,8 @@ tags: ["youtube", "transcript", "extracted", "lex-fridman", "consciousness", "ph
 
 # Noam Chomsky: Language, Cognition, and Deep Learning | Lex Fridman Podcast #53
 
-> **Source**: [Lex Fridman](https://www.youtube.com/watch?v=cMscNuSUy0I)
-> **Transcript**: whisper-base
+> **Source**: [Lex Fridman](https://www.youtube.com/watch?v=cMscNuSUy0I)  
+> **Transcript**: whisper-base  
 > **Duration**: 35:46
 
 ---
@@ -185,5 +185,5 @@ A STEM education nonprofit that inspires hundreds of thousands of young minds to
 
 ---
 
-*Extracted via Esoterica YouTube Consciousness Extraction Protocol*
+*Extracted via Esoterica YouTube Consciousness Extraction Protocol*  
 *Video ID: cMscNuSUy0I*

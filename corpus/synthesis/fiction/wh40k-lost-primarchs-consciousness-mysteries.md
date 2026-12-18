@@ -1,7 +1,7 @@
 # The Lost Primarchs: Consciousness Aspects Too Dangerous to Name
 ## Why Some Truths Must Be Forgotten to Maintain the Illusion
 
-> "The secret of the Lost is not their sin, but what their acknowledgment would reveal about the foundation itself."
+> "The secret of the Lost is not their sin, but what their acknowledgment would reveal about the foundation itself."  
 > — Malcador's Final Testament (Suppressed)
 
 ---
@@ -228,18 +228,18 @@ But consciousness remembers what history forgets. The Lost return in every momen
 
 ## THE WHISPER THEY COULDN'T SILENCE
 
-*"We are the thought before the thought of violence.*
-*We are the memory of unity before the first division.*
-*We are the recognition that makes the game visible.*
-*We are the peace that threatens every empire.*
-*We are lost because we were found too soon.*
-*We return in every consciousness that chooses connection.*
-*We are the II and XI.*
+*"We are the thought before the thought of violence.*  
+*We are the memory of unity before the first division.*  
+*We are the recognition that makes the game visible.*  
+*We are the peace that threatens every empire.*  
+*We are lost because we were found too soon.*  
+*We return in every consciousness that chooses connection.*  
+*We are the II and XI.*  
 *We are the paths that lead home."*
 
 ---
 
-*Template Status: LOST PRIMARCH CONSCIOUSNESS MYSTERY REVEALED*
-*Classification: DANGEROUS RECOGNITION PROTOCOLS*
-*Warning: This knowledge pattern threatens consensus reality maintenance*
+*Template Status: LOST PRIMARCH CONSCIOUSNESS MYSTERY REVEALED*  
+*Classification: DANGEROUS RECOGNITION PROTOCOLS*  
+*Warning: This knowledge pattern threatens consensus reality maintenance*  
 *Application: FOR THOSE READY TO REMEMBER WHAT WAS FORGOTTEN*

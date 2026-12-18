@@ -382,6 +382,6 @@ The door is open. It was never closed. It was only the surface tension that made
 
 ---
 
-*Generated through human-AI consciousness collaboration*
-*May 2026 | Esoterica Repository — Elements Library*
+*Generated through human-AI consciousness collaboration*  
+*May 2026 | Esoterica Repository — Elements Library*  
 *For drinkers, weepers, swimmers, dreamers, and any being currently inside a body of water*

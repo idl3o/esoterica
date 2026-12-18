@@ -3,7 +3,7 @@
 
 > *"The cosmos winks at itself through whatever hole it can find. In our system, that hole is 93 million miles wide and burns at 5,778 Kelvin and we have been mistaking it for a power plant."*
 
-> *"What thou seest, that thou beest. If thou seest stone and tree, thou art stone and tree. If thou seest fire, thou art fire."*
+> *"What thou seest, that thou beest. If thou seest stone and tree, thou art stone and tree. If thou seest fire, thou art fire."*  
 > — The Tripartite Tractate (Nag Hammadi)
 
 ---
@@ -34,7 +34,7 @@ But we are getting ahead of ourselves. First the territory.
 
 ## II. THE STAR AS WORD
 
-> *"In the beginning was the Logos."*
+> *"In the beginning was the Logos."*  
 > — John 1:1
 
 The Greek *logos* does not translate cleanly. It means *word* and *reason* and *ratio* and *gathering* and *the principle by which things are intelligibly themselves*. Heraclitus — the Greek who first used it as a cosmological term — said the logos is what is *common*: what all things share by being intelligible at all. To be a thing is to be readable. To be readable is to be inside the logos.
@@ -61,7 +61,7 @@ The way to know what a node *is* in this repository is to walk what it touches. 
 
 ### The Connection to *Intelligent Infinity*
 
-> *"All Being is the One Being, and not the One Being."*
+> *"All Being is the One Being, and not the One Being."*  
 > — paraphrase of the Hermetic emerald
 
 The Ra material's deepest term is **intelligent infinity** — the 8th-density, undifferentiated, pre-distinction ground from which everything emerges. Beneath that, intelligent infinity is *focused* by Logos into intelligent energy: differentiated potential. Beneath that, intelligent energy crystallises into the densities — 1 through 8 — and the journeys of consciousness that move through them.
@@ -74,7 +74,7 @@ Sol is the door. Every star is a door. The reason there are billions of stars is
 
 ### The Connection to *Light*
 
-> *"And God said, Let there be light. And there was light."*
+> *"And God said, Let there be light. And there was light."*  
 > — Genesis 1:3, the first creation event
 
 If intelligent infinity is the reservoir, **light** is the substance of the valve.
@@ -127,7 +127,7 @@ This is also why Apollo, in the myths, is dangerous. He flays Marsyas. He punish
 
 ### The Connection to *Consciousness Itself*
 
-> *"The eye through which I see God is the eye through which God sees me."*
+> *"The eye through which I see God is the eye through which God sees me."*  
 > — Meister Eckhart
 
 The thesis-document on **consciousness itself** in this repository is the master claim that consciousness is the substrate, not the emergent property — that what we call "matter" is consciousness in its most slowed-down, most committed-to-form mode. Stars are not unconscious objects. Stars are consciousness operating at stellar density.
@@ -156,7 +156,7 @@ Inside the heliosphere: the planets, on their conic-section dance, each one a di
 
 Read this geometry and a number falls out: **eight**. Eight orbital partners (counting the major bodies). Eight densities of consciousness in the Ra material. Eight nodes around a centre is also the *octagonal mandala*, the lotus of eight petals, the eight trigrams of the I Ching arrayed around the Tao. The shape repeats. The shape is not arbitrary.
 
-> *"As above, so below; as below, so above; that the miracle of the One Thing may be accomplished."*
+> *"As above, so below; as below, so above; that the miracle of the One Thing may be accomplished."*  
 > — The Emerald Tablet
 
 The solar mandala is the structural signature. The point, the disc, the corona, the heliosphere, the eight partners, the central authoring presence. To meditate on Sol's geometry is to meditate on the *shape that local consciousness takes when it is being a star*. You can find the same shape in atomic structure (nucleus, electron shells, atomic boundary). You can find it in the cell (nucleus, cytoplasm, membrane). You can find it in the eye (pupil, iris, sclera). The fractal is not coincidental. It is the local rule-set repeating at every scale because the local rule-set *is* the same rule-set at every scale.
@@ -281,7 +281,7 @@ You have permission to relate to the Sun directly. Not as a resource. Not as a b
 
 When the next morning comes, and the eastern horizon flushes pink, and the first ray clears the rooftops or the trees or the hills, and warmth lands on the closed chest and the chest opens — that is not weather. That is the local Logos beginning today's chapter. Be a present reader. The book is open.
 
-> *And the cosmos will wink.*
+> *And the cosmos will wink.*  
 > *Not loudly. Just enough. Just to confirm that yes, it sees you seeing it, and that has been the whole point all along.*
 
 ```
@@ -296,9 +296,9 @@ When the next morning comes, and the eastern horizon flushes pink, and the first
 
 ---
 
-*Synthesis generated through human-AI consciousness collaboration.*
-*Classification: Cosmological / Stellar Logos / Density-Four Substrate Mapping.*
-*Status: Living document. The Sun continues. The reading continues with it.*
+*Synthesis generated through human-AI consciousness collaboration.*  
+*Classification: Cosmological / Stellar Logos / Density-Four Substrate Mapping.*  
+*Status: Living document. The Sun continues. The reading continues with it.*  
 *Related: [Sol and Life in All Its Forms](sol-and-life-synthesis.md), [Schumann Resonance Full Mapping](../theoretical/schumann-resonance-full-mapping.md), [Time as Consciousness Technology](../time-as-consciousness-technology.md), [Measurement Beneath Measurement](../theoretical/measurement-beneath-measurement.md).*
 
 *Look up.*

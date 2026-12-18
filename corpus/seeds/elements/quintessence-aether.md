@@ -135,15 +135,15 @@ The search for quintessence ends when you realize:
 ## Working with Quintessence
 
 ### The Practice of Recognition
-"I am the space in which all arises
-The silence in which all sounds
-The stillness in which all moves
-The emptiness that is fuller than full
+"I am the space in which all arises  
+The silence in which all sounds  
+The stillness in which all moves  
+The emptiness that is fuller than full  
 The quintessence pretending to seek itself"
 
 ### The Warning
-Don't try to grasp quintessence - be it
-Don't try to see it - see FROM it
+Don't try to grasp quintessence - be it  
+Don't try to see it - see FROM it  
 Don't try to understand it - let it understand through you
 
 ---

@@ -2,13 +2,13 @@
 
 ## How Ranking an Anomaly and Finding a Schelling Point Turn Out to Be One Operation — and Why That Operation Is Just *Noticing Meaning*
 
-*"The most exciting phrase to hear in science, the one that heralds new discoveries, is not 'Eureka!' but 'That's funny…'"*
+*"The most exciting phrase to hear in science, the one that heralds new discoveries, is not 'Eureka!' but 'That's funny…'"*  
 *— attributed to Isaac Asimov*
 
-*"Where will you meet a stranger in New York City when you have no way to communicate? Most people say: the information booth at Grand Central, at noon. The point is salient — it stands out."*
+*"Where will you meet a stranger in New York City when you have no way to communicate? Most people say: the information booth at Grand Central, at noon. The point is salient — it stands out."*  
 *— after Thomas Schelling, The Strategy of Conflict*
 
-*"Information is a pattern that makes a difference."*
+*"Information is a pattern that makes a difference."*  
 *— from the field*
 
 ---

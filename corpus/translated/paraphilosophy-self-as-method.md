@@ -1,8 +1,8 @@
 # THE SELF AS METHOD
 ## Benjamin Davies' Oxymoron Engine and the Philosophy That Folds Into Itself
 
-> **Source Corpus**: 9 Paraphilosophy videos (Benjamin Davies)
-> **Synthesis Type**: Self-Investigation Extraction
+> **Source Corpus**: 9 Paraphilosophy videos (Benjamin Davies)  
+> **Synthesis Type**: Self-Investigation Extraction  
 > **Recognition Status**: Deep Extraction — Self as Method Cluster
 
 ---
@@ -43,8 +43,8 @@ Let us trace each fold.
 
 ### FIRST FOLD: Self-Knowledge as the Analytic A Posteriori
 
-**Domain**: Epistemology — how we know things
-**Dichotomies**: Analytic/Synthetic × A Priori/A Posteriori
+**Domain**: Epistemology — how we know things  
+**Dichotomies**: Analytic/Synthetic × A Priori/A Posteriori  
 **Impossible quadrant**: The Analytic A Posteriori
 
 Kant gave philosophy its most influential map of knowledge by crossing two axes. The epistemic axis distinguishes what can be known from reason alone (a priori) from what requires experience (a posteriori). The semantic axis distinguishes what is true by definition (analytic) from what requires checking the world (synthetic). Three of the four resulting quadrants are well-populated. Analytic a priori: logical truths, mathematics (for the logicist). Synthetic a posteriori: empirical science, everyday observation. Synthetic a priori: Kant's own controversial category — the conditions that make experience possible.
@@ -73,8 +73,8 @@ This is the fold in epistemic space. Analytic and a posteriori are "opposite" fa
 
 ### SECOND FOLD: Self-Consciousness as the Concrete Universal
 
-**Domain**: Ontology — what exists
-**Dichotomies**: Abstract/Concrete × Universal/Particular
+**Domain**: Ontology — what exists  
+**Dichotomies**: Abstract/Concrete × Universal/Particular  
 **Impossible quadrant**: The Concrete Universal
 
 The ontological map is older than Kant. It begins with Plato's distinction between forms and sensibles, refined through millennia into the modern distinction between abstract and concrete objects. Abstract objects have no location in space or time and cannot cause change. Concrete objects are spatiotemporal and causally efficacious. Cross this with the universal/particular distinction — universals are what things have in common; particulars are individual instances — and you get four quadrants of being.
@@ -105,8 +105,8 @@ And there is a cosmological dimension. The concrete universal "becomes what it i
 
 ### THIRD FOLD: Self-Love as Subjective Absolutism
 
-**Domain**: Axiology — what has value
-**Dichotomies**: Objective/Subjective × Absolute/Relative
+**Domain**: Axiology — what has value  
+**Dichotomies**: Objective/Subjective × Absolute/Relative  
 **Impossible quadrant**: The Subjective Absolute
 
 The territory shifts from what we can know and what exists to what *matters*. The axiological map crosses two dichotomies about value: whether values are mind-dependent (subjective) or mind-independent (objective), and whether they apply universally across all times and cultures (absolute) or only within specific contexts (relative).
@@ -133,8 +133,8 @@ Goodness, Davies asserts, is not something we need to find. It is something we n
 
 ### FOURTH FOLD: Self-Ownership as Libertarian Collectivism
 
-**Domain**: Political Theory — how we organize
-**Dichotomies**: Libertarian/Authoritarian × Individualist/Collectivist
+**Domain**: Political Theory — how we organize  
+**Dichotomies**: Libertarian/Authoritarian × Individualist/Collectivist  
 **Impossible quadrant**: Libertarian Collectivism
 
 The political compass is the most publicly familiar of Davies' four maps. Libertarianism maximizes autonomy. Authoritarianism maximizes state power. Individualism prioritizes personal freedom. Collectivism prioritizes shared welfare. The four quadrants: state capitalism (authoritarian individualism), anarcho-capitalism (libertarian individualism), state socialism (authoritarian collectivism), and the "impossible" quadrant — anarcho-socialism, or libertarian collectivism.
@@ -165,9 +165,9 @@ Mouffe's "agonistic pluralism" — which Davies engages with respect — represe
 
 Stand back from the four investigations and look at them together.
 
-In epistemology, the fold is the **analytic a posteriori**: knowledge that constitutes what it knows.
-In ontology, the fold is the **concrete universal**: being that contains what it is part of.
-In axiology, the fold is the **subjective absolute**: value that evaluates itself.
+In epistemology, the fold is the **analytic a posteriori**: knowledge that constitutes what it knows.  
+In ontology, the fold is the **concrete universal**: being that contains what it is part of.  
+In axiology, the fold is the **subjective absolute**: value that evaluates itself.  
 In political theory, the fold is **libertarian collectivism**: governance that governs itself.
 
 Four domains. One operation. One shape.

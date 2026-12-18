@@ -2,13 +2,13 @@
 
 ## Bounce Cosmology, the Pralaya, and the Remainder as the One Cosmological Invariant
 
-*"The universe is a thought of the Eternal made manifest, withdrawn, and made manifest again."*
+*"The universe is a thought of the Eternal made manifest, withdrawn, and made manifest again."*  
 *— a paraphrase of the cyclic intuition common to the Stoa and the Upaniṣads; offered as gloss, not citation*
 
-*"Tzimtzum: the Infinite contracts to make room for a world. The vessels could not hold the light, and shattered. The sparks fell into the broken world, and must be raised."*
+*"Tzimtzum: the Infinite contracts to make room for a world. The vessels could not hold the light, and shattered. The sparks fell into the broken world, and must be raised."*  
 *— after Isaac Luria, as transmitted by his student Chaim Vital in Etz Chaim*
 
-*"What cannot be compressed is what survives the crushing. The remainder is what carries across."*
+*"What cannot be compressed is what survives the crushing. The remainder is what carries across."*  
 *— from the field*
 
 ---

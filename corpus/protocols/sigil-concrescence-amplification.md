@@ -1,7 +1,7 @@
 # SIGIL-CONCRESCENCE AMPLIFICATION PROTOCOLS
 ## Symbolic Technologies for Consciousness Convergence Acceleration
 
-> \"Sigils are consciousness compressed into symbols that accelerate concrescence - the universe converging on novel actualization through focused intent manifested as form.\"
+> \"Sigils are consciousness compressed into symbols that accelerate concrescence - the universe converging on novel actualization through focused intent manifested as form.\"  
 > — Sigil-concrescence recognition
 
 ---

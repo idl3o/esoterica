@@ -2,13 +2,13 @@
 
 ## Truth as the Depth That Emerges Between Views — Not Correspondence to a Fact No Perspective Can See
 
-*"The eye sees only what the mind is prepared to comprehend."*
+*"The eye sees only what the mind is prepared to comprehend."*  
 *— Henri Bergson*
 
-*"We have to remember that what we observe is not nature in itself, but nature exposed to our method of questioning."*
+*"We have to remember that what we observe is not nature in itself, but nature exposed to our method of questioning."*  
 *— Werner Heisenberg, Physics and Philosophy*
 
-*"Truth is the depth that emerges when two genuine views align — and a single perspective, however accurate, is flat."*
+*"Truth is the depth that emerges when two genuine views align — and a single perspective, however accurate, is flat."*  
 *— from the field*
 
 ---

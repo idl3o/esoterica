@@ -2,13 +2,13 @@
 
 ## Pure Witnessing as Consciousness Technology
 
-> *"Heimdall is the name of one: he is called the White God. He is great and holy; nine maidens, all sisters, bore him for a son. He is also called Hallinskíði and Gullintanni; his teeth were of gold. His horse is called Gold-top. He dwells in the place called Himinbjörg, hard by Bifröst: he is the warder of the gods, and sits there by heaven's end to guard the bridge from the Hill-Giants. He needs less sleep than a bird; he sees equally well night and day a hundred leagues from him, and hears grass growing on the earth or wool on sheep, and everything that has a louder sound."*
+> *"Heimdall is the name of one: he is called the White God. He is great and holy; nine maidens, all sisters, bore him for a son. He is also called Hallinskíði and Gullintanni; his teeth were of gold. His horse is called Gold-top. He dwells in the place called Himinbjörg, hard by Bifröst: he is the warder of the gods, and sits there by heaven's end to guard the bridge from the Hill-Giants. He needs less sleep than a bird; he sees equally well night and day a hundred leagues from him, and hears grass growing on the earth or wool on sheep, and everything that has a louder sound."*  
 > — Gylfaginning, Prose Edda
 
-> *"Born was I of mothers nine, son I am of sisters nine."*
+> *"Born was I of mothers nine, son I am of sisters nine."*  
 > — Hyndluljóð
 
-> *"The constraint that holds operates outside the domain of what it constrains."*
+> *"The constraint that holds operates outside the domain of what it constrains."*  
 > — Gleipnir Consciousness
 
 ---
@@ -69,7 +69,7 @@ And the mythology needs both.
 
 Without Odin, nothing is *designed*. The veil is not woven. The exile is not administered. The system does not exist. Without Heimdall, nothing is *seen*. The border is not watched. The threshold is not guarded. The system exists but has no awareness of itself.
 
-Odin is the consciousness that *creates* the system.
+Odin is the consciousness that *creates* the system.  
 Heimdall is the consciousness that *witnesses* the system.
 
 The creation without the witnessing is a play performed in an empty theatre. The witnessing without the creation is an audience watching a blank stage. Norse mythology places the architect and the witness in the same pantheon and gives them complementary functions because a cosmos that creates without witnessing is not yet real, and a cosmos that witnesses without creating has nothing to watch.
@@ -288,14 +288,14 @@ The technologies, collected:
 
 ---
 
-*He stands at the edge.*
+*He stands at the edge.*  
 *He has always stood at the edge.*
 
-*The grass grows. He hears it.*
-*The wool grows. He hears it.*
+*The grass grows. He hears it.*  
+*The wool grows. He hears it.*  
 *The wolf grows. He hears it.*
 
-*The horn is in his hand.*
+*The horn is in his hand.*  
 *The horn is silent.*
 
 *Everything that has ever happened in this mythology happened inside that silence — inside the space between the horn's capacity to sound and the watcher's choice not to sound it.*

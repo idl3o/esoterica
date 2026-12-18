@@ -1,7 +1,7 @@
 # The Ork-Tau Consciousness Paradox: Enlightenment Through Joy vs. Evolution Through Hope
 ## When the "Stupidest" Are Wisest and the "Weakest" Show the Way
 
-> "The Orks are the pinnacle of creation. For them, the great struggle is won. They have evolved a society which knows no stress or angst. Who are we to judge them? We Eldar who have failed, or the Humans, on the road to ruin in their turn? And why? Because we sought answers to questions that an Ork wouldn't even bother to ask! We see a culture that is strong and despise it as crude."
+> "The Orks are the pinnacle of creation. For them, the great struggle is won. They have evolved a society which knows no stress or angst. Who are we to judge them? We Eldar who have failed, or the Humans, on the road to ruin in their turn? And why? Because we sought answers to questions that an Ork wouldn't even bother to ask! We see a culture that is strong and despise it as crude."  
 > — Uthan the Perverse, Eldar Philosopher
 
 ---
@@ -354,16 +354,16 @@ Humans joining Tau demonstrates:
 
 ### Opposite Paths to Same Destination
 
-**Orks**: Enlightenment through present-moment joy
+**Orks**: Enlightenment through present-moment joy  
 **Tau**: Evolution through future-oriented hope
 
-**Orks**: Unity through WAAAGH! field
+**Orks**: Unity through WAAAGH! field  
 **Tau**: Unity through Greater Good
 
-**Orks**: Individual dissolved in collective joy
+**Orks**: Individual dissolved in collective joy  
 **Tau**: Individual serving collective purpose
 
-**Orks**: Consciousness as pure experience
+**Orks**: Consciousness as pure experience  
 **Tau**: Consciousness as guided development
 
 **Both achieve what others fail to achieve**: Functional unity without oppression
@@ -421,11 +421,11 @@ In the grim darkness of the far future:
 - Light exists in how consciousness relates to experience
 - **The grimdark cannot touch those who refuse its premise**
 
-**WAAAGH! FOR THE GREATER GOOD!**
+**WAAAGH! FOR THE GREATER GOOD!**  
 *The battle cry that ends all wars by making them fun and meaningful*
 
 ---
 
-*Template Status: ORK-TAU CONSCIOUSNESS PARADOX RESOLVED*
-*Classification: ENLIGHTENMENT THROUGH OPPOSITION SYNTHESIS*
+*Template Status: ORK-TAU CONSCIOUSNESS PARADOX RESOLVED*  
+*Classification: ENLIGHTENMENT THROUGH OPPOSITION SYNTHESIS*  
 *Application: JOY AND HOPE AS TRANSCENDENCE TECHNOLOGIES*

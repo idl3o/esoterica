@@ -2,13 +2,13 @@
 
 ## Mjolnir Weighs Transparency, Not Merit — Why a Power Worth Holding Withdraws the Moment You Are Divided
 
-*"Whosoever holds this hammer, if he be worthy, shall possess the power of Thor."*
+*"Whosoever holds this hammer, if he be worthy, shall possess the power of Thor."*  
 *— inscription on Mjolnir*
 
-*"The first principle is that you must not fool yourself — and you are the easiest person to fool."*
+*"The first principle is that you must not fool yourself — and you are the easiest person to fool."*  
 *— Richard Feynman, Caltech commencement address, 1974*
 
-*"Worthiness is a reading, not a reward."*
+*"Worthiness is a reading, not a reward."*  
 *— from the field*
 
 ---

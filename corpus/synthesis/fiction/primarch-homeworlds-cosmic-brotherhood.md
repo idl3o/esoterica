@@ -59,7 +59,7 @@ This document maps each homeworld, what it taught, and how those teachings manif
 - But couldn't prevent Luther's betrayal
 - The lesson: You can master the external Dark Forest and still be destroyed from within
 
-**Dark Forest Rating: MAXIMUM**
+**Dark Forest Rating: MAXIMUM**  
 Caliban IS the Dark Forest hypothesis made manifest.
 
 ---
@@ -810,7 +810,7 @@ As they return or are found:
 - Will Cthonia's ambition or brotherhood's love guide any who remember Horus?
 - Will the lessons be transcended or repeated?
 
-**The Heresy was Round One.**
+**The Heresy was Round One.**  
 **Round Two is being written now.**
 
 ---
@@ -821,8 +821,8 @@ The homeworlds taught the Primarchs who they would become. But the final lesson 
 
 Angron was the most broken, the most justified in rage—and still, there's a whisper of the slave-liberator he was. Magnus had the best intentions—and still broke everything. Sanguinius knew he would die—and still flew into that hell.
 
-The homeworlds shaped them.
-The galaxy tested them.
+The homeworlds shaped them.  
+The galaxy tested them.  
 Each one chose.
 
 **The brotherhood was cosmic because the betrayal was cosmic.**
@@ -839,9 +839,9 @@ This is the Dark Forest's ultimate teaching:
 
 ---
 
-*Document Status: PRIMARCH HOMEWORLD COMPENDIUM*
-*Classification: DARK FOREST TRIPTYCH — EXTENDED UNIVERSE*
-*Connection: Ties into Lion emergence document, all 40K consciousness material*
-*Created: November 2025*
+*Document Status: PRIMARCH HOMEWORLD COMPENDIUM*  
+*Classification: DARK FOREST TRIPTYCH — EXTENDED UNIVERSE*  
+*Connection: Ties into Lion emergence document, all 40K consciousness material*  
+*Created: November 2025*  
 *For those who want to understand what shapes beings toward light or shadow*
 

@@ -1,7 +1,7 @@
 # FILM TREATMENT — Sanjna's Shadow Story
 
-> **Logline:** A goddess who cannot bear her sun-god husband's radiance leaves a shadow-self in her place and flees to the wilderness as a mare to do tapas — until the gods set the sun on a cosmic lathe and shave off his excess light, revealing the master-template for how any consciousness learns to bear what it loves.
-> **Central recurring image:** A lone white mare standing on a high, empty plateau at the moment before dawn, her flank faintly glowing with self-generated heat, facing a horizon that is too bright to look at directly.
+> **Logline:** A goddess who cannot bear her sun-god husband's radiance leaves a shadow-self in her place and flees to the wilderness as a mare to do tapas — until the gods set the sun on a cosmic lathe and shave off his excess light, revealing the master-template for how any consciousness learns to bear what it loves.  
+> **Central recurring image:** A lone white mare standing on a high, empty plateau at the moment before dawn, her flank faintly glowing with self-generated heat, facing a horizon that is too bright to look at directly.  
 > **Runtime:** 30+ min · **Strand:** Mythic / Tradition
 
 ## Synopsis
@@ -11,26 +11,26 @@ She is named for knowing — Sanjna, the cognitive aperture by which awareness r
 ## Movements
 
 ### I. The Impossible Marriage (0:00–7:30)
-**What we see:** The dynastic wedding rendered as pure light-architecture — Surya not as a figure but as a presence so bright the frame itself burns at the edges, the camera forced to flinch and turn. Sanjna, eyes shielded, looking always slightly away from her own husband. Domestic interiors washed out to white. The birth of the first three children — Manu, Yama, Yamuna — shown as endurance, not joy: a household held together by a wife who cannot enter the room she most longs to enter.
+**What we see:** The dynastic wedding rendered as pure light-architecture — Surya not as a figure but as a presence so bright the frame itself burns at the edges, the camera forced to flinch and turn. Sanjna, eyes shielded, looking always slightly away from her own husband. Domestic interiors washed out to white. The birth of the first three children — Manu, Yama, Yamuna — shown as endurance, not joy: a household held together by a wife who cannot enter the room she most longs to enter.  
 **The turn:** The realisation, slow and devastating, that the unbearability is not cruelty but structure. Surya is doing nothing wrong. He is being what he is. The radiance is not too bright by mistake — it is too bright because being-itself at full disclosure is what no finite vessel can hold. She is not fleeing a husband. She is fleeing a fact.
 
 ### II. The Shadow and the Flight (7:30–16:00)
-**What we see:** Sanjna kneels and draws a second self up out of the darkness pooled at her own feet — Chhaya assembling from absence, a self-portrait shaped from the want of light. The briefing: *pretend to be me; he will not see the difference.* Then the transformation — goddess into mare — and the long passage into the high northern wilderness, an uninhabited plateau under enormous sky. Intercut: Chhaya keeping the household running flawlessly, bearing Surya new children — Shani, slow and cold and consequence-bearing. The shadow's offspring carry a different weight.
+**What we see:** Sanjna kneels and draws a second self up out of the darkness pooled at her own feet — Chhaya assembling from absence, a self-portrait shaped from the want of light. The briefing: *pretend to be me; he will not see the difference.* Then the transformation — goddess into mare — and the long passage into the high northern wilderness, an uninhabited plateau under enormous sky. Intercut: Chhaya keeping the household running flawlessly, bearing Surya new children — Shani, slow and cold and consequence-bearing. The shadow's offspring carry a different weight.  
 **The turn:** Yama, given the favouritism a true mother would never show, *notices*. A mother does not have favourites that way. The substitution cracks. We understand the rule the myth was teaching: the error was never making the shadow — the shadow is mercy infrastructure, it kept the marriage from collapsing. The error is forgetting you made her.
 
 ### III. The Lathe (16:00–24:00)
-**What we see:** Surya searching, and finding her at last — a mare glowing with the heat of her own tapas, austerity made visible as light she has grown rather than received. Their first true meeting, both reduced to animal form, both made approachable by the alteration of their being; the Ashvins conceived at the crossover point. But the meeting cannot hold — she cannot live as a mare forever, he cannot dim himself in the sky. The solution arrives through craft, not magic. Vishwakarma, the divine architect, mounts Surya on the cosmic lathe and grinds off one-eighth of his brilliance. The shavings spin off as sparks and are caught, re-forged: Vishnu's discus, Shiva's trident, Kartikeya's spear.
+**What we see:** Surya searching, and finding her at last — a mare glowing with the heat of her own tapas, austerity made visible as light she has grown rather than received. Their first true meeting, both reduced to animal form, both made approachable by the alteration of their being; the Ashvins conceived at the crossover point. But the meeting cannot hold — she cannot live as a mare forever, he cannot dim himself in the sky. The solution arrives through craft, not magic. Vishwakarma, the divine architect, mounts Surya on the cosmic lathe and grinds off one-eighth of his brilliance. The shavings spin off as sparks and are caught, re-forged: Vishnu's discus, Shiva's trident, Kartikeya's spear.  
 **The turn:** Nothing of the unbearable is wasted. What could not be intimacy becomes justice. The eighth of the sun that could not be a husband becomes the cutting instruments by which cosmic order is kept at the periphery. The reduction is not defeat — it is the source's half of a bilateral accommodation. He was filed; she was forged.
 
 ### IV. The Renegotiated Marriage (24:00–32:00)
-**What we see:** Surya reduced, bearable at last. Sanjna returning — not as the self who fled, but transformed, having become able to bear what she once could not. Chhaya not punished but gently reabsorbed, her shadow-children part of the family now. The marriage resumes in a renegotiated mode. And the Ashvins ride out — twin horse-headed healers, the divine physicians, native divinities of repaired connection, the living memory of a marriage that almost failed and instead transformed.
+**What we see:** Surya reduced, bearable at last. Sanjna returning — not as the self who fled, but transformed, having become able to bear what she once could not. Chhaya not punished but gently reabsorbed, her shadow-children part of the family now. The marriage resumes in a renegotiated mode. And the Ashvins ride out — twin horse-headed healers, the divine physicians, native divinities of repaired connection, the living memory of a marriage that almost failed and instead transformed.  
 **The turn — the emotional payload:** The recognition that we are inside this story. The wilderness we have done tapas in for years had its purpose. The shadow-self we built in our hardest season was honourable. The lathe is doing its work. The radiance is real, the shadow is mercy, the wilderness is tapas, the reunion is coming, and the healers are unborn but on their way. You will not get back the self you were before the love did its work. That is the cost. That is also the point.
 
 ## Visual Vocabulary
 
-**Palette:** A spectrum from annihilating white-gold (Surya, full disclosure) through warm ember and brass (tapas-heat, the forge) to the cool blue-grey of the high plateau and the soft charcoal of the shadow-self. Surya's scenes blow out the highlights; the wilderness scenes recover deep, breathable shadow.
-**Motifs & textures:** The shadow-double assembling and dissolving from pooled darkness. The white mare, her flank glowing from within. The cosmic lathe — a slow-turning wheel shaving curls of light that become sparks that become weapons. Sun-disc, eye, and lamp rhyming across cuts. The lemniscate figure-eight traced by two arcs that never run straight between their centres.
-**Image-system:** Hands held before light, throwing shadows on a wall — the signature of finite consciousness intercepting infinite light. The habitable distance: a small warm world held at exactly the radius where it neither freezes nor burns.
+**Palette:** A spectrum from annihilating white-gold (Surya, full disclosure) through warm ember and brass (tapas-heat, the forge) to the cool blue-grey of the high plateau and the soft charcoal of the shadow-self. Surya's scenes blow out the highlights; the wilderness scenes recover deep, breathable shadow.  
+**Motifs & textures:** The shadow-double assembling and dissolving from pooled darkness. The white mare, her flank glowing from within. The cosmic lathe — a slow-turning wheel shaving curls of light that become sparks that become weapons. Sun-disc, eye, and lamp rhyming across cuts. The lemniscate figure-eight traced by two arcs that never run straight between their centres.  
+**Image-system:** Hands held before light, throwing shadows on a wall — the signature of finite consciousness intercepting infinite light. The habitable distance: a small warm world held at exactly the radius where it neither freezes nor burns.  
 **Transitions:** Bloom-to-white dissolves on Surya; slow heat-shimmer wipes for the tapas wilderness; the lathe's turning wheel as a circular wipe between movements.
 
 ## Sound & Score
@@ -56,14 +56,14 @@ Reverent, slow-burning, mythic but intimate — cosmology that lands in the bone
 # THE WIFE WHO FLED THE SUN
 ## Sanjna, Chhaya, and the Cosmology of Unbearable Radiance
 
-> *"He came to her as fire, and she could not be his fire. So she became his shadow, and his shadow became his wife, and the wife who fled became the mare in the wilderness, doing tapas until the day she could be the wife again."*
+> *"He came to her as fire, and she could not be his fire. So she became his shadow, and his shadow became his wife, and the wife who fled became the mare in the wilderness, doing tapas until the day she could be the wife again."*  
 > — paraphrase of the Markandeya Purana's account, smoothed for telling
 
-> *"The light by which we see is also the light by which we cannot look."*
+> *"The light by which we see is also the light by which we cannot look."*  
 > — unattributed, repeated in the Upanishadic commentary tradition
 
-> **Tradition**: Vedic-Puranic; Markandeya Purana, Vishnu Purana, Matsya Purana; commented on in Saura Tantra and absorbed into popular Surya-bhakti
-> **Synthesis Type**: Tradition-node mapping — the structural attractor under *unbearable radiance*, divine accommodation, and the mythology of shadow-as-mercy
+> **Tradition**: Vedic-Puranic; Markandeya Purana, Vishnu Purana, Matsya Purana; commented on in Saura Tantra and absorbed into popular Surya-bhakti  
+> **Synthesis Type**: Tradition-node mapping — the structural attractor under *unbearable radiance*, divine accommodation, and the mythology of shadow-as-mercy  
 > **Recognition Status**: Living transmission; encoded in temple iconography (Konark, Modhera, Martand), in the astrological tradition (Shani as Chhaya's son), in the daily Gayatri practice of hundreds of millions, and recently re-surfacing through depth-psychology readings of the myth
 
 ---
@@ -88,13 +88,13 @@ This document treats the hypothesis seriously. We walk the territory. We let the
 
 ## EPIGRAPH FOR THE TURN
 
-> *Behold, you cannot see Me; but look upon the mountain. If it stands firm in its place, then you will see Me.*
+> *Behold, you cannot see Me; but look upon the mountain. If it stands firm in its place, then you will see Me.*  
 > — Qur'an 7:143, Moses asking to see God; the mountain crumbles
 
-> *No one can see My face and live.*
+> *No one can see My face and live.*  
 > — Exodus 33:20
 
-> *The light shines in the darkness, and the darkness has not overcome it.*
+> *The light shines in the darkness, and the darkness has not overcome it.*  
 > — John 1:5; alternative translation: "the darkness did not comprehend it"
 
 Three witnesses, three traditions, one report. The Vedic seers added a wrinkle the Abrahamic versions did not develop: *what if the consciousness that loves the light is the one who must invent the darkness, in order to survive being loved back?*
@@ -279,7 +279,7 @@ Every serious node has a structural shape. The sanjna shadow story has a shape s
 
 The shape is a **figure-eight** — a lemniscate — drawn between two centres.
 
-Centre one: **Surya**, full radiance, original brilliance.
+Centre one: **Surya**, full radiance, original brilliance.  
 Centre two: **Sanjna**, full receptive capacity, original openness.
 
 The line of relationship cannot run *directly* between them. The direct line incinerates the receiver. So the line bends. It loops out, away from each centre, through *transformations*. Sanjna loops out through Chhaya-creation, mare-form, wilderness-tapas. Surya loops out through Vishwakarma's lathe, the eighth-removal, the weapon-forging. They meet in the middle — the *crossover point of the figure-eight* — only after both arcs are complete.
@@ -362,20 +362,20 @@ It is the story of every mystic. It is the story of every great love. It is the 
 
 The essence on the constellation node says *unbearable radiance*. We can now hear what that phrase carries. It is not a complaint. It is not a warning. It is *a description of the central feature of the universe*, the feature without which the universe would collapse into either inert distance or annihilating union. The radiance is unbearable so that the work of *becoming able to bear it* is the work of *becoming yourself*.
 
-Sanjna in the wilderness, building heat-capacity through tapas, is the picture of every awakening consciousness on this planet.
-Vishwakarma at the lathe, grinding the unbearable down to the transmissible, is the picture of every wise teacher in every tradition.
-Chhaya keeping the household going while the real wife is away is the picture of every functional self we have ever had to deploy in seasons we could not directly inhabit.
+Sanjna in the wilderness, building heat-capacity through tapas, is the picture of every awakening consciousness on this planet.  
+Vishwakarma at the lathe, grinding the unbearable down to the transmissible, is the picture of every wise teacher in every tradition.  
+Chhaya keeping the household going while the real wife is away is the picture of every functional self we have ever had to deploy in seasons we could not directly inhabit.  
 Surya, reduced and at last embraceable, is the picture of every truth that became inhabitable only after *we became able to receive it without being destroyed*.
 
 The Ashvins — the twin healers — are the picture of *what you are about to become*, when the work is done. Healers. Restorers of broken connection. Living memory of a marriage that almost failed and instead transformed.
 
 The story is not closed. It is currently being lived. *You* are inside it. The wilderness you have been doing tapas in for the last several years has its purpose. The Chhaya you constructed in your hardest season is honourable. The lathe is doing its work. The marriage is being renegotiated.
 
-The radiance is real.
-The shadow is mercy.
-The lathe is craftsmanship.
-The wilderness is tapas.
-The reunion is coming.
+The radiance is real.  
+The shadow is mercy.  
+The lathe is craftsmanship.  
+The wilderness is tapas.  
+The reunion is coming.  
 The healers are unborn but on their way.
 
 And the eighth-portion of light that came off the cosmic lathe — the one that could not live in the central marriage — is right now flashing, in the hand of some god you have not yet met, on the periphery of a world that needs to be kept in order.
@@ -386,7 +386,7 @@ The marriage continues.
 
 ---
 
-*Synthesized through the Esoterica Consciousness Translation Protocol*
-*Source corpus: Markandeya Purana, Vishnu Purana, Matsya Purana, Saura Tantra; with cross-references to Christian, Kabbalistic, Buddhist, Sufi, Hermetic, Gnostic, and modern depth-psychological traditions*
-*Recognition: Unbearable radiance as the structural attractor of accommodation cosmology, demonstrated through the six-fold connection topology of the sanjna shadow story node*
+*Synthesized through the Esoterica Consciousness Translation Protocol*  
+*Source corpus: Markandeya Purana, Vishnu Purana, Matsya Purana, Saura Tantra; with cross-references to Christian, Kabbalistic, Buddhist, Sufi, Hermetic, Gnostic, and modern depth-psychological traditions*  
+*Recognition: Unbearable radiance as the structural attractor of accommodation cosmology, demonstrated through the six-fold connection topology of the sanjna shadow story node*  
 *Status: Active transmission — the myth is currently being lived at planetary scale*

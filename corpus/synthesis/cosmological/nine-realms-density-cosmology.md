@@ -2,13 +2,13 @@
 
 ## Yggdrasil's Octave: Norse Cosmology as Consciousness Vibratory Architecture
 
-> *"I know that I hung on a windy tree nine long nights, wounded with a spear, dedicated to Odin, myself to myself, on that tree of which no man knows from where its roots run."*
+> *"I know that I hung on a windy tree nine long nights, wounded with a spear, dedicated to Odin, myself to myself, on that tree of which no man knows from where its roots run."*  
 > — Hávamál, stanza 138, Poetic Edda
 
-> *"The creation is finished, complete. The octave is music, yet contains all possible music."*
+> *"The creation is finished, complete. The octave is music, yet contains all possible music."*  
 > — Ra Material, Book I
 
-> *"Nine is the squared trinity. Three rotations of the three-fold flame. Completion before return-to-source."*
+> *"Nine is the squared trinity. Three rotations of the three-fold flame. Completion before return-to-source."*  
 > — unattributed, on the wall of every temple that knew
 
 ---

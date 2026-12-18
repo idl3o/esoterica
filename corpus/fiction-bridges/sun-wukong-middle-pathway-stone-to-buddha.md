@@ -1,13 +1,13 @@
 # SUN WUKONG: The Stone That Never Left the Palm
 ## A Fiction Bridge for the Middle Pathway Between Source and Furthest Emanation
 
-> "I am the Great Sage Equal to Heaven. My name is known in the upper world, and my fame reaches the lower regions."
+> "I am the Great Sage Equal to Heaven. My name is known in the upper world, and my fame reaches the lower regions."  
 > — A rock, insisting
 
-> "How far can you go? Show me."
+> "How far can you go? Show me."  
 > — What Buddha actually asked
 
-> "The middle way is not a position. It is the road that exists because there is somewhere to come from and somewhere to arrive."
+> "The middle way is not a position. It is the road that exists because there is somewhere to come from and somewhere to arrive."  
 > — What the Journey taught by being long
 
 ---

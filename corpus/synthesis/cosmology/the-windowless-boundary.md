@@ -2,13 +2,13 @@
 
 ## Why Monads Have No Windows, and What That Has to Do with Everything
 
-*"The monads have no windows through which anything could come in or go out."*
+*"The monads have no windows through which anything could come in or go out."*  
 *— Leibniz, Monadology, §7*
 
-*"If there were no boundaries, there would be nothing."*
+*"If there were no boundaries, there would be nothing."*  
 *— Karl Friston*
 
-*"The maximum information in a finite region is proportional to its boundary surface."*
+*"The maximum information in a finite region is proportional to its boundary surface."*  
 *— Jacob Bekenstein*
 
 ---
@@ -182,5 +182,5 @@ The identity has since been tested at the one place it can be counted. [[the-sta
 
 ---
 
-*Synthesis arising from constellation convergence, 2 April 2026*
+*Synthesis arising from constellation convergence, 2 April 2026*  
 *The boundary that means is the meaning that bounds*

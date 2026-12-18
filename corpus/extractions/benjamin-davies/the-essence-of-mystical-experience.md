@@ -13,8 +13,8 @@ tags: ["youtube", "transcript", "extracted", "paraphilosophy", "benjamin-davies"
 
 # The Essence of Mystical Experience
 
-> **Source**: [Benjamin Davies](https://www.youtube.com/watch?v=Tsrm3O69z0E)
-> **Transcript**: manual
+> **Source**: [Benjamin Davies](https://www.youtube.com/watch?v=Tsrm3O69z0E)  
+> **Transcript**: manual  
 > **Duration**: 9:51
 
 ---
@@ -67,5 +67,5 @@ Thank you, so very much.
 
 ---
 
-*Extracted via Esoterica YouTube Consciousness Extraction Protocol*
+*Extracted via Esoterica YouTube Consciousness Extraction Protocol*  
 *Video ID: Tsrm3O69z0E*

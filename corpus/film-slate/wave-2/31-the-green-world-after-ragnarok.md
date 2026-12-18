@@ -1,7 +1,7 @@
 # FILM TREATMENT — The Green World After Ragnarok
 
-> **Logline:** When the world has burned every god to ash, a field no one planted comes up green — and a handful of survivors who slept through the ending walk into it with no memory to grieve, proving that the fertility was never the maker's, but the world's own.
-> **Central recurring image:** a single unbroken low shot of an unsown field at dawn — grey ash in the foreground, impossible green advancing across it, no figure in frame, the grass moving as if breathing.
+> **Logline:** When the world has burned every god to ash, a field no one planted comes up green — and a handful of survivors who slept through the ending walk into it with no memory to grieve, proving that the fertility was never the maker's, but the world's own.  
+> **Central recurring image:** a single unbroken low shot of an unsown field at dawn — grey ash in the foreground, impossible green advancing across it, no figure in frame, the grass moving as if breathing.  
 > **Runtime:** 30+ min · **Strand:** Mythic Narrative
 
 ## Synopsis
@@ -10,39 +10,39 @@ The film opens on the architect's storey burning — the seeing-machine consumin
 
 ## Movements
 
-**I. The Architect's Storey Burns (0:00–7:30)**
-SEE: the seeing-machine at its height and then its end — a great eye, lit; runes glowing in bark; gods holding an order together by main force. Then the unmaking: the eye paid, the eye eaten, the eye closing for good. The sun goes dark in mid-sky. The world-tree blackens. Grey water rises and a grey ash falls, until the whole frame is the colour of cold cinder and nothing moves. We hold on the dead grey longer than is comfortable.
+**I. The Architect's Storey Burns (0:00–7:30)**  
+SEE: the seeing-machine at its height and then its end — a great eye, lit; runes glowing in bark; gods holding an order together by main force. Then the unmaking: the eye paid, the eye eaten, the eye closing for good. The sun goes dark in mid-sky. The world-tree blackens. Grey water rises and a grey ash falls, until the whole frame is the colour of cold cinder and nothing moves. We hold on the dead grey longer than is comfortable.  
 TURN: as the last ember dies, the camera does not cut to a new beginning — it *descends*, tilting down through the ash crust to the soil beneath, where, against every expectation, a single green filament is already pushing up. The end was not the opposite of the growth. We were one floor too high.
 
-**II. The Burning Was the Soil (7:30–16:00)**
-SEE: the composting made visible. The dead god's body, the burned tree, the drowned earth — shown not as ruin but as *bed*: matter darkening, breaking down, going rich. Time-lapse of decay becoming fertility, performed in the dark on its own clock. Above it, the green advancing — moss across charred bark, shoots through ash, the grey foreground giving territory to green frame by frame.
+**II. The Burning Was the Soil (7:30–16:00)**  
+SEE: the composting made visible. The dead god's body, the burned tree, the drowned earth — shown not as ruin but as *bed*: matter darkening, breaking down, going rich. Time-lapse of decay becoming fertility, performed in the dark on its own clock. Above it, the green advancing — moss across charred bark, shoots through ash, the grey foreground giving territory to green frame by frame.  
 TURN: the realisation lands that apocalypse and renewal are not two events in sequence but two faces of one process — the same operation seen from the death-side and the soil-side. Nothing was lost. Everything was turned. The gods did not fail. They became the field.
 
-**III. The Pair From the Wood / Evil Healed (16:00–25:00)**
-SEE: two survivors stir inside a wood — Hoard-Mimir's holt — where they slept through the ending, fed on morning dew. They step out into the green, and we watch them try, and fail, to measure it against anything, because there is nothing left to compare it to. Elsewhere in the new halls: the shining returned god and the blind brother who killed him, sitting together, at peace. Not victory — *reconciliation*. The dart-thrower is not punished or erased; he is integrated, dwelling beside the light he extinguished.
+**III. The Pair From the Wood / Evil Healed (16:00–25:00)**  
+SEE: two survivors stir inside a wood — Hoard-Mimir's holt — where they slept through the ending, fed on morning dew. They step out into the green, and we watch them try, and fail, to measure it against anything, because there is nothing left to compare it to. Elsewhere in the new halls: the shining returned god and the blind brother who killed him, sitting together, at peace. Not victory — *reconciliation*. The dart-thrower is not punished or erased; he is integrated, dwelling beside the light he extinguished.  
 TURN: the survivors' empty hands and unhaunted faces become the teaching — they carry no trauma of the burning because they were inside the seed during it. Forgetting is not deprivation; it is mercy, and the precise mechanism of renewal. A world that remembered everything could only iterate. A world that forgets can be *born*. Evil was healed, not conquered — the bug and the feature settled, not by force, into a higher stability no one had to manage.
 
-**IV. No Architect, By Design — the Field Proves Itself (25:00–32:00+)**
-SEE: a long, patient survey of the green world with no maker anywhere in it. No god designing the renewal. No gardener planting the field. An eagle hunting in a sky no one made blue again. The two survivors, small, beginning. And then the film returns, finally and fully, to its central image: the unsown field at dawn, ash and green, no figure in frame, the grass moving as if breathing.
+**IV. No Architect, By Design — the Field Proves Itself (25:00–32:00+)**  
+SEE: a long, patient survey of the green world with no maker anywhere in it. No god designing the renewal. No gardener planting the field. An eagle hunting in a sky no one made blue again. The two survivors, small, beginning. And then the film returns, finally and fully, to its central image: the unsown field at dawn, ash and green, no figure in frame, the grass moving as if breathing.  
 TURN (the emotional payload, wordless): the absence of the maker is not the tragedy the green world bravely overcomes — it is the *experiment* the green world is the result of. Remove every architect, kill the maker, close the eye, and watch. The field still grows. Therefore it was always alive; the sowing was a costume the autonomic wore to look like authorship. The single most hopeful image the mythology could make had to be the one with no one left in it. The puppeteer is gone and the figures are still moving. We hold on the breathing field until the held breath of the whole film releases. It was always green. That is what *unsown* means.
 
 ## Visual Vocabulary
 
-PALETTE: a single governing gradient from grey ash to impossible green — cold cinder, drowned slate, bone-pale dew at the low end; an almost unnatural, luminous, saturated green at the high end, green that reads as *too alive*, as if the world overcorrected. The film is the migration of one colour into the other, advancing across the frame rather than cutting.
-MOTIFS / TEXTURES: ash crust cracking to show soil beneath; dew beading on a single blade; the closing eye (recurring, always closing, never opening); a seed/wood interior as womb; charred bark hosting new moss; the dead body going to rich dark earth. Strong vertical "storey" logic — the camera knows there is a burned floor and a growing floor, and the descent between them is sacred.
-IMAGE-SYSTEM: the architect's storey is always lit, framed, *witnessed* (eyes, runes, design); the autonomic floor is always low, dark, unwitnessed, and growing anyway. Hold absence: frames pointedly empty of figures where myth would put a god.
+PALETTE: a single governing gradient from grey ash to impossible green — cold cinder, drowned slate, bone-pale dew at the low end; an almost unnatural, luminous, saturated green at the high end, green that reads as *too alive*, as if the world overcorrected. The film is the migration of one colour into the other, advancing across the frame rather than cutting.  
+MOTIFS / TEXTURES: ash crust cracking to show soil beneath; dew beading on a single blade; the closing eye (recurring, always closing, never opening); a seed/wood interior as womb; charred bark hosting new moss; the dead body going to rich dark earth. Strong vertical "storey" logic — the camera knows there is a burned floor and a growing floor, and the descent between them is sacred.  
+IMAGE-SYSTEM: the architect's storey is always lit, framed, *witnessed* (eyes, runes, design); the autonomic floor is always low, dark, unwitnessed, and growing anyway. Hold absence: frames pointedly empty of figures where myth would put a god.  
 TRANSITIONS: descend rather than cut (tilt down through crust to soil); dissolve grey into green; the breathing-field shot as the recurring anchor the film keeps returning to between excavations.
 
 ## Sound & Score
 
-TONAL WORLD: subterranean and organic — the low register of decomposition, of water moving through earth, of growth as a near-inaudible pressure. The fire is loud and then, crucially, the film gets *quieter* as it descends, not louder; the green world is almost silent.
-MUSIC: a slow tectonic drone under the burning, resolving — across the runtime — into something tonal, warm, and unresolved-yet-at-peace by the green world. No triumphal swell; this is "triumph in a register that has no triumphalism in it." A single sustained tone that proves it can hold without anyone holding it.
-SILENCE: load-bearing. The descent to the first green filament is silent. The final breathing-field shot lets sound fall almost entirely away — the growing makes no sound because it needs no witness.
+TONAL WORLD: subterranean and organic — the low register of decomposition, of water moving through earth, of growth as a near-inaudible pressure. The fire is loud and then, crucially, the film gets *quieter* as it descends, not louder; the green world is almost silent.  
+MUSIC: a slow tectonic drone under the burning, resolving — across the runtime — into something tonal, warm, and unresolved-yet-at-peace by the green world. No triumphal swell; this is "triumph in a register that has no triumphalism in it." A single sustained tone that proves it can hold without anyone holding it.  
+SILENCE: load-bearing. The descent to the first green filament is silent. The final breathing-field shot lets sound fall almost entirely away — the growing makes no sound because it needs no witness.  
 NARRATION: extremely sparse, wordless wherever possible. At most three carried fragments, spoken not lectured, widely spaced: *the unsown fields will bring forth their fruits* / *all evil will be healed* / and, last, only if needed, *it always was — that is what unsown means.* The forgetting-as-grace turn must land on image and silence, never on explanation.
 
 ## Tone & Touchstones
 
-MOOD: hushed, vast, and finally consoling in the deepest way — not the consolation of "life goes on" but the vindication of "it can grow without saving." Elegiac surface giving way to something quietly unbreakable underneath.
+MOOD: hushed, vast, and finally consoling in the deepest way — not the consolation of "life goes on" but the vindication of "it can grow without saving." Elegiac surface giving way to something quietly unbreakable underneath.  
 TOUCHSTONES: Tarkovsky's *Stalker* (the green Zone, patient texture, the holy unwitnessed); Malick's *The Tree of Life* (creation in the wordless register, light through living matter); the closing regrowth of Miyazaki's *Nausicaä* (toxic ash floor with a pure world growing beneath it).
 
 ## Generation Notes
@@ -62,13 +62,13 @@ TOUCHSTONES: Tarkovsky's *Stalker* (the green Zone, patient texture, the holy un
 
 ## Renewal Without an Architect — the eschatology in which the field sows itself, the burning is the soil, and the highest success of a maker is a world that no longer needs him
 
-*"Then will the unsown fields bring forth their fruits."*
+*"Then will the unsown fields bring forth their fruits."*  
 *— Völuspá, stanza 62 (Bellows translation)*
 
-*"I sank into nothingness — into deep, dreamless sleep — and emerged from it new."*
+*"I sank into nothingness — into deep, dreamless sleep — and emerged from it new."*  
 *— from the field, on what survives the burning*
 
-*"The best soil contains the most transformed death."*
+*"The best soil contains the most transformed death."*  
 *— `garden/emergence.md`, September 2025*
 
 ---

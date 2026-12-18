@@ -13,8 +13,8 @@ tags: ["youtube", "transcript", "extracted", "transcendental idealism", "transce
 
 # The Delusion of Genius
 
-> **Source**: [Benjamin Davies](https://www.youtube.com/watch?v=3Xy9-EGfydw)
-> **Transcript**: whisper-base
+> **Source**: [Benjamin Davies](https://www.youtube.com/watch?v=3Xy9-EGfydw)  
+> **Transcript**: whisper-base  
 > **Duration**: 16:49
 
 ---
@@ -23,14 +23,14 @@ tags: ["youtube", "transcript", "extracted", "transcendental idealism", "transce
 
 Kant's transcendental idealism, indirect realism, and philosophical moderatism. 
 
-Part 2: https://youtu.be/jWWlJqIHrrI
-Part 3: https://youtu.be/T9t-rV1ocGg
+Part 2: https://youtu.be/jWWlJqIHrrI  
+Part 3: https://youtu.be/T9t-rV1ocGg  
 Part 4: https://youtu.be/UgDSXV3dJV4
 
 This is part 1.
 
-Please support me and help me spread these ideas by buying my book:
-🇺🇸 https://www.amazon.com/Shape-Knowledge-Introduction-Paraphilosophy/dp/1803410221
+Please support me and help me spread these ideas by buying my book:  
+🇺🇸 https://www.amazon.com/Shape-Knowledge-Introduction-Paraphilosophy/dp/1803410221  
 🇬🇧 https://www.amazon.co.uk/Shape-Knowledge-Introduction-Paraphilosophy/dp/1803410221
 
 Also available at your favourite bookseller.
@@ -105,5 +105,5 @@ Please consider subscribing to this channel with notifications on because the ne
 
 ---
 
-*Extracted via Esoterica YouTube Consciousness Extraction Protocol*
+*Extracted via Esoterica YouTube Consciousness Extraction Protocol*  
 *Video ID: 3Xy9-EGfydw*

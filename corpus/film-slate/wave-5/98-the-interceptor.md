@@ -1,6 +1,6 @@
 # FILM CARD — The Interceptor
 
-> **98** · Strand XXII, The Voices · source: `voices/the-interceptor.md`
+> **98** · Strand XXII, The Voices · source: `voices/the-interceptor.md`  
 > **Mode:** verbatim · **Voice:** Kokoro `bm_daniel` at speed 1.0 · **Runtime:** ~4 min · no music
 > **Art direction:** literal · **no people in frame**
 
@@ -11,7 +11,7 @@
 ---
 *Source synthesis preserved below.*
 
----
+```yaml
 provenance: negative-space populate (2026-06-24, "The Missing Literal" map — ripe gap #5,
   the literal built environment as a working system). A specimen in the corpus's foreclosed
   LITERAL register, distinct from "The Lift Station": that piece centered a MAN; this one
@@ -21,7 +21,7 @@ provenance: negative-space populate (2026-06-24, "The Missing Literal" map — r
   declining the "underground cathedral / sacred infrastructure / the city is a body" reflex
   once and then withholding it. Do NOT add the body-metaphor. Do NOT reconcile it to
   "infrastructure as insight." The absence of the turn is the point.
----
+```
 
 # The Interceptor
 

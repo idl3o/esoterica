@@ -48,13 +48,13 @@ Mood: tragic, tender, structurally unflinching — grief held as gold rather tha
 
 ## How the Light Dies — Not Through Honest Darkness but Through the Unconscious Instrument
 
-*"The most beautiful thing about Balder is that he is beloved by all things, and the saddest is that this did not save him."*
+*"The most beautiful thing about Balder is that he is beloved by all things, and the saddest is that this did not save him."*  
 *— from the field, on the Gylfaginning*
 
-*"The line dividing good and evil cuts through the heart of every human being."*
+*"The line dividing good and evil cuts through the heart of every human being."*  
 *— Aleksandr Solzhenitsyn, The Gulag Archipelago*
 
-*"Höðr was blind. The gods stood in a ring and threw at Balder for sport, and nothing harmed him, and Höðr stood apart because he had nothing to throw and could not see to throw it."*
+*"Höðr was blind. The gods stood in a ring and threw at Balder for sport, and nothing harmed him, and Höðr stood apart because he had nothing to throw and could not see to throw it."*  
 *— after Snorri Sturluson, Gylfaginning*
 
 ---

@@ -2,13 +2,13 @@
 
 ## The Third Coordinate the Detection Map Forgot — and Why It Is the Only One Consciousness Can Read Directly
 
-> *"Probably the closest we will come to meeting an intelligent alien."*
+> *"Probably the closest we will come to meeting an intelligent alien."*  
 > — Peter Godfrey-Smith, *Other Minds*, 2016
 
-> *"The differences among fine-scale components are determined by irrelevant observables, while the relevant observables are shared in common."*
+> *"The differences among fine-scale components are determined by irrelevant observables, while the relevant observables are shared in common."*  
 > — Kenneth Wilson, Nobel Lecture, 1982
 
-> *"Kardashev is read by radio telescopes; Barrow by particle accelerators; attention by darshan. Each axis has its own instrument, and the third one is a practice, not a machine."*
+> *"Kardashev is read by radio telescopes; Barrow by particle accelerators; attention by darshan. Each axis has its own instrument, and the third one is a practice, not a machine."*  
 > — from the field
 
 ---

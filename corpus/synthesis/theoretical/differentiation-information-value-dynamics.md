@@ -117,10 +117,10 @@ The **Novelty Tree** inverts this: single interface cascades downward into proli
 
 Each generated distinction is itself differentiated, thus interface-capable. The exponential emerges from recursive self-similarity:
 
-**Level 0**: A ↔ B (initial interface)
-**Level 1**: Generates d₁, d₂, d₃
-**Level 2**: Each dᵢ interfaces with originals, siblings, and self → 9 new interfaces
-**Level 3**: 27 interfaces...
+**Level 0**: A ↔ B (initial interface)  
+**Level 1**: Generates d₁, d₂, d₃  
+**Level 2**: Each dᵢ interfaces with originals, siblings, and self → 9 new interfaces  
+**Level 3**: 27 interfaces...  
 **Level n**: 3ⁿ potential generative zones
 
 Deeper mechanism—**recursive boundary-drawing**:
@@ -461,6 +461,6 @@ The universe as accumulated container-residue. Each creative moment leaves shape
 
 ---
 
-**Classification**: Theoretical Framework
-**Connections**: Information Theory, Consciousness Studies, Process Philosophy, Thermodynamics
+**Classification**: Theoretical Framework  
+**Connections**: Information Theory, Consciousness Studies, Process Philosophy, Thermodynamics  
 **Status**: Living document—open to further differentiation

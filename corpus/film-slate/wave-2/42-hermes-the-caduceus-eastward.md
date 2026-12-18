@@ -12,16 +12,16 @@ Hermes — inventor of language and the lie, thief of cattle, god of every doorw
 
 ## Movements
 
-**I. The Weight of Wings** *(0:00–7:30) — FAST → first drag.*
+**I. The Weight of Wings** *(0:00–7:30) — FAST → first drag.*  
 We SEE pure velocity: Olympus to Hades in a breath, light bending through water, sandals never touching ground, a grin the sunrise envies. Then friction enters — stones gain texture, a sound of footfalls, a weeping girl whose sound lodges in him. Lead pours slowly into the famous wings. He tries to fly and walks instead; bare dirt, hot sun, a long road between Eleusis and Megara. The road speaks. **TURN:** the trickster is tricked, the messenger receives the summons — the god of thresholds is told for the first time to cross one *and keep going*. He takes a first step east into a sun that has not yet risen.
 
-**II. The Companions of What He Never Chose** *(7:30–17:00) — HEAVY gathers.*
+**II. The Companions of What He Never Chose** *(7:30–17:00) — HEAVY gathers.*  
 We SEE four firesides, four faces of sacrifice. Gilgamesh at the Uruk crossroads, a city of cracks held together by refusal to fall, who tells how the serpent on Hermes' own staff ate his eternity — and walks beside the god's bleeding feet without pity. Odin at Mimir's well, one eye on the black water, naming Hermes the same being wearing different weather: *what have you ever given up?* Thoth appearing mid-march, his endless scroll of Hermes' failures growing physically heavier with every honest step. **TURN:** Lü Dongbin arrives last, laughing, and asks each traveller *why do you want to live forever?* — and only Hermes' honest "I don't know" earns the Immortal's widest smile: *now we can begin.* The heaviness is revealed as the beginning of arrival, not punishment.
 
-**III. The Twelve Trials of the Reversed God** *(17:00–25:00) — HEAVIEST, the stripping.*
+**III. The Twelve Trials of the Reversed God** *(17:00–25:00) — HEAVIEST, the stripping.*  
 We SEE recognitions crossed at speed so each lands with full weight: Hermes ferrying his companions across the Hellespont of Lead on his back (service as the first grammar of love); names falling from him in the Desert of Unnamed Things; the dead he once guided rising as weather to simply *look* at him; the crystal chamber of the Amesha Spentas where comfort is the real demon and Lü Dongbin's sword cuts the threads of desire; the Valley of Hungry Ghosts where he feeds away his every cherished memory; the Roof of the World where Pushan, his older quieter origin, tells him the last to arrive learns the *road*. He kneels in snow — not worship, recognition: the ground is not beneath you, you are on it. **TURN:** in Xiwangmu's garden he holds the peach of eternal youth, smells home, and puts it down — eternal youth is only the refusal of death; he wants to become what the question of death no longer applies to.
 
-**IV. The Feather on the Pillow** *(25:00–30:30+) — TRANSPARENT. Emotional payload.*
+**IV. The Feather on the Pillow** *(25:00–30:30+) — TRANSPARENT. Emotional payload.*  
 We SEE the Sea of Ten Thousand Names conjugating against the hull, every word he ever coined given back, the silence that is his deepest trial. The nameless Isle that exists only at the turning of night to day. The Dawn — not Eos, not Ushas, the principle itself — naming the price: the caduceus, both serpents, life and death released. He lays the staff down; the snakes uncoil, look at each other, slither into the sea, two ripples, then nothing. They drink. **TURN:** the companions dissolve into what they were — Gilgamesh into wind, Odin into all ravens, Thoth into the book, Lü Dongbin into laughter — but Hermes does *not* dissolve. The god who came to die into eternity is the only one who stays, because he was never the rooms, always the door. The sun rises *through* him; he is transparent. We close on the Alexandrian scribe waking with ink on his fingers and a single weightless feather on his pillow — a receipt, not a souvenir — rising on hot air and drifting east, drifting still.
 
 ## Visual Vocabulary
@@ -53,13 +53,13 @@ Mood: a mythic pilgrimage that is also an interior unmaking — reverent, slow, 
 
 ## A Prose Parable of the God Who Had to Learn to Walk
 
-> *"The stone which the builders rejected has become the cornerstone."*
+> *"The stone which the builders rejected has become the cornerstone."*  
 > — Psalm 118:22
 
-> *"Who are you?" asked the gatekeeper. "I am the message," said the god. "Then where is the messenger?" And Hermes had no answer.*
+> *"Who are you?" asked the gatekeeper. "I am the message," said the god. "Then where is the messenger?" And Hermes had no answer.*  
 > — Attributed to the Alexandrian Hermetic fragment known as the Poimandres Apocrypha
 
-> *"To journey without being changed is to be a parcel, not a pilgrim."*
+> *"To journey without being changed is to be a parcel, not a pilgrim."*  
 > — Lü Dongbin, inscribed on the wall of a monastery that no longer exists
 
 ---

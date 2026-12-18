@@ -13,8 +13,8 @@ tags: ["youtube", "transcript", "extracted", "robert-edward-grant", "think-tank"
 
 # Mastering Your Mind and Body – Wim Hof – Think Tank - E64
 
-> **Source**: [Robert Edward Grant](https://www.youtube.com/watch?v=ral9Nx6R9Mc)
-> **Transcript**: whisper-base
+> **Source**: [Robert Edward Grant](https://www.youtube.com/watch?v=ral9Nx6R9Mc)  
+> **Transcript**: whisper-base  
 > **Duration**: 1:14:50
 
 ---
@@ -327,5 +327,5 @@ And I look forward to seeing you again very soon on a big adventure in Egypt and
 
 ---
 
-*Extracted via Esoterica YouTube Consciousness Extraction Protocol*
+*Extracted via Esoterica YouTube Consciousness Extraction Protocol*  
 *Video ID: ral9Nx6R9Mc*

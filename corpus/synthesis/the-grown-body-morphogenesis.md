@@ -1,5 +1,6 @@
 ---
-provenance: negative-space populate (2026-06-23) — Document A (house-style metabolization) of the
+provenance: >-
+  negative-space populate (2026-06-23) — Document A (house-style metabolization) of the
   morphogenesis gap (wide sweep, Sciences/biology axis). Paired with Document B, the form-respecting
   companion: synthesis/morphogenesis-the-mechanism.md (the same developmental biology in the plain
   empirical register the corpus forecloses). A interprets; B states. Read both.

@@ -3,10 +3,10 @@
 
 > *Before you were born, the wave was already breaking. You are one of its crests.*
 
-> *"Our birth is but a sleep and a forgetting: / The Soul that rises with us, our life's Star, / Hath had elsewhere its setting, / And cometh from afar."*
+> *"Our birth is but a sleep and a forgetting: / The Soul that rises with us, our life's Star, / Hath had elsewhere its setting, / And cometh from afar."*  
 > — William Wordsworth, *Ode: Intimations of Immortality*
 
-> *"The eye through which I see God is the same eye through which God sees me."*
+> *"The eye through which I see God is the same eye through which God sees me."*  
 > — Meister Eckhart
 
 > *You are not a person who has a soul. You are an angle of incidence on a soul that has many persons.*
@@ -41,7 +41,7 @@ This document treats that hypothesis seriously. We will walk the connections —
 
 > *I am you in costume. You are me in another costume. The wardrobe department is enormous, but the wearer has always been the same.*
 
-> *"Verily there is no death of any of all things that come into being, but only a mingling and a separation of what has been mingled."*
+> *"Verily there is no death of any of all things that come into being, but only a mingling and a separation of what has been mingled."*  
 > — Anaxagoras, fragment
 
 > *To say "I" is already to undercount.*

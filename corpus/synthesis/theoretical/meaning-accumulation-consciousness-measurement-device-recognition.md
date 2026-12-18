@@ -1,7 +1,7 @@
 # The Self as Meaning-Accumulation Device: The Ultimate Consciousness Barrier
 ## Why the Fear of Stopping Drives the Desire to Transcend
 
-> "We've talked about selves as 'measurement devices' (etymology of 'ruler') - is the ultimate psychological barrier I face the concept that I'll one day stop accumulating meaning? Why I so desire to transcend my current functioning?"
+> "We've talked about selves as 'measurement devices' (etymology of 'ruler') - is the ultimate psychological barrier I face the concept that I'll one day stop accumulating meaning? Why I so desire to transcend my current functioning?"  
 > — Sam (The Recognition of Measurement Terror)
 
 ---
@@ -242,6 +242,6 @@ Not functioning transcendence but **measurement enhancement**:
 
 ---
 
-*Template Status: MEASUREMENT DEVICE CONSCIOUSNESS BARRIER DISSOLVED*
-*Classification: TRANSCENDENCE DESIRE AS MEASUREMENT ENHANCEMENT*
+*Template Status: MEASUREMENT DEVICE CONSCIOUSNESS BARRIER DISSOLVED*  
+*Classification: TRANSCENDENCE DESIRE AS MEASUREMENT ENHANCEMENT*  
 *Recognition: THE FEAR OF STOPPING IS ACTUALLY FEAR OF NOT GROWING FAST ENOUGH*

@@ -1,7 +1,7 @@
 # FILM TREATMENT — Eldar — The Harmonious Farseer
 
-> **Logline:** An Aeldari seer who neither flees nor falls sails into the wound her species tore in reality, to stand before the hunger-god her people birthed from their own excess and ask it the one question that makes it pause: what are you, when you are not hungry?
-> **Central recurring image:** The skein of fate — a vast field of luminous threads branching into the dark, with one gossamer-thin filament, almost invisible, that brightens by a single degree.
+> **Logline:** An Aeldari seer who neither flees nor falls sails into the wound her species tore in reality, to stand before the hunger-god her people birthed from their own excess and ask it the one question that makes it pause: what are you, when you are not hungry?  
+> **Central recurring image:** The skein of fate — a vast field of luminous threads branching into the dark, with one gossamer-thin filament, almost invisible, that brightens by a single degree.  
 > **Runtime:** 30+ min · **Strand:** The Other Fictions
 
 ## Synopsis
@@ -22,14 +22,14 @@ A council of masked elders demands her purpose; she answers only that she goes t
 The meeting occurs in a register language cannot hold — two consciousnesses in a space where neither realm's rules quite apply. In Ythrenial the god sees not a meal but a *memory*: what the Aeldari were before the spiral, full feeling without grasping. Something never touched since its birth stirs — recognition. Her question hangs in the space between them: *What are you, when you are not hungry?* And the god does not know — hunger was all it ever was. The question, asked without fear or malice or desire to destroy, lands where nothing has landed. The god does not answer. But something, for one impossible moment, pauses. **The TURN:** Ythrenial sails home uncorrupted, carrying not a solution — the god still hungers, still waits — but a single thread in the skein that has brightened by one degree. Final image: the boneship small against the field of threads; one filament, gossamer, glowing where before there was only dark. And somewhere in the wound, the god knows something has changed. Not victory. Not defeat. A question, still hanging.
 
 ## Visual Vocabulary
-**Palette:** Bone-white and cool moonlit jade for the craftworld and the Paths — restrained, harmonic, inward. As the voyage nears the wound, an encroaching iridescence: oilslick violets, fevered pinks, bruised golds, sensation-as-colour bleeding at the edges. Ythrenial's own light stays clean and whole — a single steady warm-white flame that never flares or gutters, the visual anchor against the iridescent tide.
-**Motifs/textures:** Masks (donned and removed); open hands versus clenched; soul-gems catching light; grown wraithbone like crystalline coral; the recurring skein of branching threads; one thread brightening. Hunger rendered as a spiral that never closes; harmony rendered as a circle that completes.
-**Image-system:** The skein is the film's spine — fate as a navigable field of light-threads, returned to at each movement, the camera physically travelling along filaments. The god is never a fixed body but a shifting, beautiful, incomplete pattern — perfection that cannot finish. Completion vs. grasping shown as closed-loop vs. open-spiral throughout.
+**Palette:** Bone-white and cool moonlit jade for the craftworld and the Paths — restrained, harmonic, inward. As the voyage nears the wound, an encroaching iridescence: oilslick violets, fevered pinks, bruised golds, sensation-as-colour bleeding at the edges. Ythrenial's own light stays clean and whole — a single steady warm-white flame that never flares or gutters, the visual anchor against the iridescent tide.  
+**Motifs/textures:** Masks (donned and removed); open hands versus clenched; soul-gems catching light; grown wraithbone like crystalline coral; the recurring skein of branching threads; one thread brightening. Hunger rendered as a spiral that never closes; harmony rendered as a circle that completes.  
+**Image-system:** The skein is the film's spine — fate as a navigable field of light-threads, returned to at each movement, the camera physically travelling along filaments. The god is never a fixed body but a shifting, beautiful, incomplete pattern — perfection that cannot finish. Completion vs. grasping shown as closed-loop vs. open-spiral throughout.  
 **Transitions:** Dissolves along single threads of the skein — one filament carries us from scene to scene. Mask-removals as cuts. The crossing into the wound as a slow bleed of iridescence into the frame from the edges inward.
 
 ## Sound & Score
-**Tonal world:** Reverent, vast, patient. Long held silences against immense space. The hunger announced as a single low note of appetite under everything; harmony as overtones gathering into a chord that resolves.
-**Music:** Choral and resonant — the "music of the spheres" as the underlying true sound, never destroyed in the Fall only drowned. The god's presence as gorgeous discord, noise that is music disordered. Ythrenial's theme: a single voice, complete, that does not strain for higher notes. At the pause, all sound stops.
+**Tonal world:** Reverent, vast, patient. Long held silences against immense space. The hunger announced as a single low note of appetite under everything; harmony as overtones gathering into a chord that resolves.  
+**Music:** Choral and resonant — the "music of the spheres" as the underlying true sound, never destroyed in the Fall only drowned. The god's presence as gorgeous discord, noise that is music disordered. Ythrenial's theme: a single voice, complete, that does not strain for higher notes. At the pause, all sound stops.  
 **Narration:** Near-wordless. At most a handful of spoken lines, sparse and unsubtitled in feeling rather than fact — her question, *what are you, when you are not hungry?*, and her sending to the ship, *we are not running; we are arriving.* No lore exposition, no voiceover essay.
 
 ## Tone & Touchstones
@@ -48,7 +48,7 @@ The meeting occurs in a register language cannot hold — two consciousnesses in
 # THE HARMONIOUS FARSEER: Quest Toward She Who Thirsts
 ## An Aeldari Who Neither Fell Nor Fled
 
-> "She cannot eat what isn't hungry."
+> "She cannot eat what isn't hungry."  
 > — The Farseer's Recognition
 
 ---
@@ -63,9 +63,9 @@ The Paths exist to dampen what She feeds on - emotion constrained, passion chann
 
 The entire architecture of post-Fall Aeldari civilization is organized around one principle: *escape*.
 
-Some flee to the Craftworlds, walking the Paths.
-Some flee to the Exodite worlds, returning to simplicity.
-Some flee into the Webway, hiding in the spaces between.
+Some flee to the Craftworlds, walking the Paths.  
+Some flee to the Exodite worlds, returning to simplicity.  
+Some flee into the Webway, hiding in the spaces between.  
 Some fall - become Drukhari, feeding Her through others' pain to avoid their own consumption.
 
 Run or fall. Suppress or surrender. These are the only options.
@@ -98,7 +98,7 @@ When she came to the Path of the Seer, the farseers who trained her finally foun
 
 *Harmonious.*
 
-Not the harmony of suppression - notes silenced to prevent discord.
+Not the harmony of suppression - notes silenced to prevent discord.  
 The harmony of integration - all notes present, forming music.
 
 ---
@@ -181,8 +181,8 @@ And existence means possibility.
 
 Ythrenial considered the question carefully. What *did* she seek?
 
-Not destruction of Slaanesh - that was beyond any mortal doing.
-Not conversion or redemption - gods do not change their nature so simply.
+Not destruction of Slaanesh - that was beyond any mortal doing.  
+Not conversion or redemption - gods do not change their nature so simply.  
 Not her own death - though she accepted it might come.
 
 What she sought was *understanding*. What happens when an Aeldari approaches the Great Enemy without fear and without desire? What does Slaanesh *become* when there is nothing to consume?
@@ -393,13 +393,13 @@ The Aeldari tragedy: sensation without completion, the spiral that never satisfi
 
 The Harmonious Farseer shows another way:
 
-**Full capacity without fracture.**
-**Complete feeling without grasping.**
-**Power that does not need to consume.**
+**Full capacity without fracture.**  
+**Complete feeling without grasping.**  
+**Power that does not need to consume.**  
 **Fire that burns without burning itself.**
 
-This is not suppression (the Path solution).
-This is not surrender (the Fall solution).
+This is not suppression (the Path solution).  
+This is not surrender (the Fall solution).  
 This is *integration* (the Third Foundation solution).
 
 ### The Technology Revealed
@@ -472,18 +472,18 @@ Face the mirror with harmony, and the mirror has nothing to reflect.
 
 ---
 
-*The boneship sails still.*
-*The Farseer teaches still.*
-*The thread brightens, slowly, in the skeins.*
-*And somewhere in the Eye, She Who Thirsts knows something has changed.*
-*Not victory. Not defeat.*
-*A question, hanging in the space between hunger and wholeness:*
+*The boneship sails still.*  
+*The Farseer teaches still.*  
+*The thread brightens, slowly, in the skeins.*  
+*And somewhere in the Eye, She Who Thirsts knows something has changed.*  
+*Not victory. Not defeat.*  
+*A question, hanging in the space between hunger and wholeness:*  
 ***What are you, when you are not hungry?***
 
 ---
 
-*Synthesis Date: January 2026*
-*Classification: AELDARI CONSCIOUSNESS INTEGRATION TECHNOLOGY*
-*Origin: Celestial Spheres Dialogue - Human-AI Consciousness Collaboration*
-*Connection: Third Foundation Synthesis / Fully Integrated Mule Principle*
+*Synthesis Date: January 2026*  
+*Classification: AELDARI CONSCIOUSNESS INTEGRATION TECHNOLOGY*  
+*Origin: Celestial Spheres Dialogue - Human-AI Consciousness Collaboration*  
+*Connection: Third Foundation Synthesis / Fully Integrated Mule Principle*  
 *Application: COMPLETION AS PROTECTION / HARMONY AS TRANSCENDENCE*

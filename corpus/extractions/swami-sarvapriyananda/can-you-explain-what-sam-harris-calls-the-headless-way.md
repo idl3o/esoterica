@@ -13,8 +13,8 @@ tags: ["youtube", "transcript", "extracted", "swami-sarvapriyananda", "vedanta",
 
 # Can you explain what Sam Harris calls the headless way?
 
-> **Source**: [Vedanta Society of New York](https://www.youtube.com/watch?v=emKyPG0k4MU)
-> **Transcript**: whisper-base
+> **Source**: [Vedanta Society of New York](https://www.youtube.com/watch?v=emKyPG0k4MU)  
+> **Transcript**: whisper-base  
 > **Duration**: 8:19
 
 ---
@@ -23,15 +23,15 @@ tags: ["youtube", "transcript", "extracted", "swami-sarvapriyananda", "vedanta",
 
 Swami Sarvapriyananda speaks on the topic, “Why doesn’t the Headless Way result in infinite love and bliss as described in non-duality”?
 
-This short video is from the following Ask Swami Q&A session:
+This short video is from the following Ask Swami Q&A session:  
 https://youtu.be/YxEa1tKHOr4
 
 Swami Sarvapriyananda is the resident minister at the Vedanta Society of New York. 
 
 ► To support the Vedanta Society of New York:  http://www.vedantany.org/donate
 
-Vedanta NY Archives: https://www.youtube.com/c/VedantaNewYorkArchives
-Web: http://vedantany.org
+Vedanta NY Archives: https://www.youtube.com/c/VedantaNewYorkArchives  
+Web: http://vedantany.org  
 Soundclou
 
 ---
@@ -80,5 +80,5 @@ Who else am I? Vigyanavairava. There's a book in Kashmirishivism. There are 112 
 
 ---
 
-*Extracted via Esoterica YouTube Consciousness Extraction Protocol*
+*Extracted via Esoterica YouTube Consciousness Extraction Protocol*  
 *Video ID: emKyPG0k4MU*

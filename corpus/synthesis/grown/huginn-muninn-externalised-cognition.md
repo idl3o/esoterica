@@ -2,13 +2,13 @@
 
 ## Why a God of Wisdom Sends His Thought and Memory Out of His Body Each Dawn — and Why He Fears More for the One That Brings Things Back
 
-*"Huginn and Muninn fly each day over the wide world; I fear for Huginn that he may not return, but more do I fear for Muninn."*
+*"Huginn and Muninn fly each day over the wide world; I fear for Huginn that he may not return, but more do I fear for Muninn."*  
 *— Odin, Grímnismál, the Poetic Edda (stanza 20)*
 
-*"The mind extends into the world. The boundary of the cognitive system is not the skull, nor even the skin."*
+*"The mind extends into the world. The boundary of the cognitive system is not the skull, nor even the skin."*  
 *— Andy Clark and David Chalmers, "The Extended Mind" (1998), paraphrased from the thesis*
 
-*"A mind can always think a new thought. What is forgotten cannot be re-thought into being."*
+*"A mind can always think a new thought. What is forgotten cannot be re-thought into being."*  
 *— from the field*
 
 ---

@@ -1,7 +1,7 @@
 # FILM TREATMENT — The Scattering
 
-> **Logline:** An immortal king who has guarded the world's last seed behind seven doors for a thousand years learns that the only way to keep it is to lose it, and walks out into a bare field to bury it and never look back.
-> **Central recurring image:** A weathered hand pressing a single pale seed into dark, open earth — the same gesture returned to in the vault (refused) and the field (completed), and finally inverted as roots take a body up into a tree.
+> **Logline:** An immortal king who has guarded the world's last seed behind seven doors for a thousand years learns that the only way to keep it is to lose it, and walks out into a bare field to bury it and never look back.  
+> **Central recurring image:** A weathered hand pressing a single pale seed into dark, open earth — the same gesture returned to in the vault (refused) and the field (completed), and finally inverted as roots take a body up into a tree.  
 > **Runtime:** 30+ min · **Strand:** The Book of Gaps (Parable)
 
 ## Synopsis
@@ -10,16 +10,16 @@ In a palace lit by torchlight and tallow, an ancient king descends nightly throu
 
 ## Movements
 
-**I. The Keeping** *(0:00–9:00)*
+**I. The Keeping** *(0:00–9:00)*  
 We SEE the architecture of holding: torchlight crawling down stone stairs, seven doors unlocking in sequence, a thousand small rituals of the lock and the lamp. The king's hands, very old, lifting the lid of a bone box to look at a seed he has looked at ten thousand times. Time compresses — the same descent repeated across seasons we glimpse only through the high window's changing light, while below nothing changes at all. The vault is immaculate, sealed, eternal. We feel the pride of *nothing taken* curdle, slowly, into the airlessness of a tomb. **The TURN:** the king mouths, alone in the dark, *I have lost nothing* — and the camera holds on the seed until its perfect wholeness begins to look like a held breath that will never be released.
 
-**II. The Gardener** *(9:00–18:00)*
+**II. The Gardener** *(9:00–18:00)*  
 We SEE a door opened upward for once — an old woman admitted because she seems to want nothing, her root-hands, her unhurried gaze. The two of them descend together; for the first time another set of eyes is in the vault. She looks at the seed for a long, unbearable time and says it is dead, and *that is how she knows*. The film lets the dialogue breathe in near-darkness, faces half-lit. She names the thing gardeners know and kings forget: the box is the death, not the burying; the splitting open is not loss but the beginning that perfect keeping has forbidden. **The TURN:** the king says, "Then I will not be in it." She answers, "You will be *all* of it — but not anywhere it could be kept." We see the words land in his face like soil closing over something. The emotional payload here is grief that has not yet learned it is also release.
 
-**III. The Field** *(18:00–26:00)*
+**III. The Field** *(18:00–26:00)*  
 Morning. We SEE the king walk out of the palace alone, the bone box in his hands, the people watching, not understanding. The palace shrinks behind him until it is small in front of nothing. He reaches a wide field of plain dark earth where wind moves the grass freely — the most open image in the film after the most enclosed. The seed lies in his palm: last of its kind, perfect, whole, *his*. The single decisive action of the whole film: he kneels, pushes the seed into the soil with his thumb, covers it, presses the earth flat, stands, brushes off his hands. **The TURN — and the heart of the film:** he turns and walks away. He does not mark the spot. He builds no fence, posts no guard, does not return at dawn to see if it sprouted. The camera stays on the unmarked ground as his footsteps recede; the act of *not looking back* is staged as the bravest thing a man can do.
 
-**IV. The Forest** *(26:00–32:00+)*
+**IV. The Forest** *(26:00–32:00+)*  
 We SEE the scattering complete itself beyond him: the palace given away, the seven doors standing open, the empty bone box left in grass, the king walking out as a wanderer with nothing in his hands, telling the story to strangers who plant other seeds in other fields and forget where they heard it. Then a leap across centuries and oceans. A forest, on the far side of the world from where he died, full of light and fruit. People who have never heard of any king eat fruit that contains all fruits, plant seeds they do not guard, and bury their dead under young trees. **The TURN / payload:** we watch roots take a body up into leaf and fruit and the seeds birds carry off — the burying gesture from Movement III inverted into rising — and no one finds it sad, because they were never taught that to be scattered is to be lost. The final image is the canopy moving in wind: the seed, completed, in a place that cannot keep it.
 
 ## Visual Vocabulary

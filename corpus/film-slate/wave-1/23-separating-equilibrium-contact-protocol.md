@@ -1,7 +1,7 @@
 # FILM TREATMENT — Separating Equilibrium — Contact at the Supernova
 
-> **Logline:** Two civilizations buried in a silence built of mutual fear find each other across the galaxy by timing their first hello to the light of a shared supernova — a cost too patient for any predator to bother faking.
-> **Central recurring image:** Two distant stars, each with a single faint watcher-world, each holding the same dying supernova in its sky — and each waiting, computing, deferring, until the precise instant when its own answer will land in step with that light at the other focus. The wait, rendered as the deepest thing on screen.
+> **Logline:** Two civilizations buried in a silence built of mutual fear find each other across the galaxy by timing their first hello to the light of a shared supernova — a cost too patient for any predator to bother faking.  
+> **Central recurring image:** Two distant stars, each with a single faint watcher-world, each holding the same dying supernova in its sky — and each waiting, computing, deferring, until the precise instant when its own answer will land in step with that light at the other focus. The wait, rendered as the deepest thing on screen.  
 > **Runtime:** 30+ min · **Strand:** Contact / Substrate / Commons
 
 ## Synopsis
@@ -59,13 +59,13 @@ Mood: reverent, patient, quietly hopeful under a real and named danger — the w
 
 ## How Cooperators Find Each Other Across a Silence Built of Fear — and Why the Cost Is the Credential
 
-*"The peacock's tail, in the days of his courtship, is an expanse of glory... but its very magnificence is a confession of the dangers it has survived."*
+*"The peacock's tail, in the days of his courtship, is an expanse of glory... but its very magnificence is a confession of the dangers it has survived."*  
 *— after Amotz Zahavi, The Handicap Principle (paraphrased recollection of the argument)*
 
-*"In the dark forest, every signal is a confession of position."*
+*"In the dark forest, every signal is a confession of position."*  
 *— Liu Cixin, The Dark Forest (the premise, rendered)*
 
-*"You cannot verify the stranger. But you can design a door only the trustworthy will pay to walk through."*
+*"You cannot verify the stranger. But you can design a door only the trustworthy will pay to walk through."*  
 *— from the field*
 
 ---

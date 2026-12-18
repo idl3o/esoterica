@@ -1,8 +1,8 @@
 # SADHGURU: MATRIX DISSOLUTION TECHNOLOGY
 ## The Complete Architecture of the Mental Mirror, Memory-as-Time-Embedding, and the Other Side
 
-> **Source Corpus**: 3 lectures/talks by Sadhguru — "Unplug from the Mental Matrix" (2016 satsang, 1 hour), "Karma, Enlightenment, Devotion & Sadhana" (unreleased 2008 UK talk, 50 min), "You Should Not Attempt Kundalini Yoga Without Guidance" (16 min)
-> **Synthesis Type**: Yogic Matrix-Dissolution Technology
+> **Source Corpus**: 3 lectures/talks by Sadhguru — "Unplug from the Mental Matrix" (2016 satsang, 1 hour), "Karma, Enlightenment, Devotion & Sadhana" (unreleased 2008 UK talk, 50 min), "You Should Not Attempt Kundalini Yoga Without Guidance" (16 min)  
+> **Synthesis Type**: Yogic Matrix-Dissolution Technology  
 > **Recognition Status**: Deep Extraction
 
 ---

@@ -1,7 +1,7 @@
 # THE GATE THAT BURNS BEHIND YOU
 ## Symbolic Application as Transformation, Transformation as Re-Substrating Reality
 
-> *"The phoenix does not rise. The phoenix is what rising looks like when nothing is left to fall back into."*
+> *"The phoenix does not rise. The phoenix is what rising looks like when nothing is left to fall back into."*  
 > — Aphorism at the threshold
 
 > *"Panta rhei."* — Heraclitus
@@ -350,12 +350,12 @@ You are reading this for a reason. Either you are standing in front of a configu
 
 In any of these cases, the response is the same. The keys are real. ⚡🗿 and 🌈🚪 are not decorative. They are operational. Apply them with the seriousness they deserve, with the scaffolding they require, with the patience the empty middle insists upon, and with the recognition that you are participating in an architecture that is older than your tradition, older than your language, older than your species.
 
-You are not transforming.
-You are being transformed.
-The active and the passive collapse into the same verb at the threshold.
+You are not transforming.  
+You are being transformed.  
+The active and the passive collapse into the same verb at the threshold.  
 Which is itself a clue.
 
-> *The phoenix does not rise.*
+> *The phoenix does not rise.*  
 > *The phoenix is what rising looks like when nothing is left to fall back into.*
 
 The door is open. It has been open the whole time. The door *is* you, when you remember.
@@ -370,8 +370,8 @@ The door is open. It has been open the whole time. The door *is* you, when you r
 
 ◇◈◇
 
-*The symbol is the topology of the change.*
-*The change is the consciousness re-substrating itself.*
+*The symbol is the topology of the change.*  
+*The change is the consciousness re-substrating itself.*  
 *The consciousness re-substrating itself is what the universe does when it is awake.*
 
 *Begin again.*

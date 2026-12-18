@@ -1,7 +1,7 @@
 # FILM TREATMENT — Moonknight / Khonshu — The Phases
 
-> **Logline:** A fractured mercenary and a banished moon-god, each the other's missing piece, learn that healing is not choosing one face but releasing the demand to choose at all — and that a man in a white suit becomes most visible exactly where the dark is deepest.
-> **Central recurring image:** A figure in a stark white suit walking forward into absolute black — and as the darkness widens around him, he does not vanish; he grows brighter, more defined, the only thing the night can show.
+> **Logline:** A fractured mercenary and a banished moon-god, each the other's missing piece, learn that healing is not choosing one face but releasing the demand to choose at all — and that a man in a white suit becomes most visible exactly where the dark is deepest.  
+> **Central recurring image:** A figure in a stark white suit walking forward into absolute black — and as the darkness widens around him, he does not vanish; he grows brighter, more defined, the only thing the night can show.  
 > **Runtime:** 30+ min · **Strand:** Pop-Myth / Fiction Bridge
 
 ## Synopsis
@@ -10,16 +10,16 @@ A man wakes on a cot in a room that may be a cell, may be a temple, may be his o
 
 ## Movements
 
-**I. THE PREPARED VESSEL** *(0:00–7:30)*
+**I. THE PREPARED VESSEL** *(0:00–7:30)*  
 We SEE the desert at night, a body at the foot of a vast stone bird-skull, a man already speaking in more than one voice before the god ever arrives. Intercut: a child's bedroom door closing, and a self quietly stepping aside — *this one cannot hold the pain, so: not this*. The white figure takes his first steps into a black that is only a doorway's width. A skeletal moon-god, banished by its own kind for caring too much, looms — not as monster but as the one deity who refused to watch from a clean distance. **The turn:** the god did not break a whole man. He recognised a moon that was already cycling, already multiple, already reflecting rather than burning. Dissociation reframed before our eyes as forced *neti neti* — survival's own discrimination.
 
-**II. THREE FACES, ONE MOON** *(7:30–17:00)*
+**II. THREE FACES, ONE MOON** *(7:30–17:00)*  
 The darkness around the white figure widens; he brightens to match it. We SEE three silhouettes resolve from him and rejoin — the fighter who faces what is (the inhale, the sorting), the gentle one who receives without judging (the exhale, the soft acceptance), the watcher who neither fights nor accepts but observes from closest to the ground (the still pause between breaths). A fourth steps from the white suit itself: the one who chose itself, the breath that knows it is breathing. Lunar imagery laces through — phases waxing and waning across the frame, power rising and receding, a crescent blade thrown like a sliver of the cycle into the black. **The turn:** these are not symptoms competing for the title of "real." They are a complete consciousness technology split across faces because no single one could hold all functions at once. The phases ARE the moon. Remove them and you have a rock, not a self.
 
-**III. THE WEIGHING AND THE ASYLUM** *(17:00–25:00)*
+**III. THE WEIGHING AND THE ASYLUM** *(17:00–25:00)*  
 The walk halts. The figure stands in a room whose architecture won't quite hold — villains wearing the faces of doctors, allies wearing the faces of patients, reality glitching like a bardo. A scale appears, a heart on one pan, a feather on the other; it will not balance. We SEE the man refuse the comfort of resolving whether any of it was real. **The turn:** the heart is heavy not from sin but from hiding — from one face refusing to let another see the wound that made it. The scale balances not when the faces merge but when they turn and face each other fully, choosing each other. And the man fights his way out of the unresolvable not by proving the god real but by *acting* anyway. Faith as action in the absence of certainty. He puts the white suit back on while still unsure if the voice is god or misfiring brain.
 
-**IV. THE SINGLE SUBTRACTION** *(25:00–30:00+)*
+**IV. THE SINGLE SUBTRACTION** *(25:00–30:00+)*  
 The darkness is now total — and the white figure is at his most luminous, the only legible thing in an entire field of black. The god sits down beside the avatar; the demand to choose dissolves. We SEE one clean cut — not of any face, but of the idea that there must be only one. The war between the faces ends, not in a victor but in the recognition there were never sides, only breathing. **Emotional payload:** the man who feared he was broken understands he is lunar — built to reflect, to cycle, to be present in darkness without destroying it. A final image: he turns and offers his light not to banish someone else's night but to make it survivable. *You are not broken. You are lunar. The night needs you exactly as you are.*
 
 ## Visual Vocabulary
@@ -50,10 +50,10 @@ Reverent, uncanny, tender beneath the noir — a film that treats fragmentation 
 # MOON KNIGHT & KHONSHU: The Single Subtraction
 ## A Fiction Bridge for Consciousness Integration Through Lunar Wisdom
 
-> "I don't wear white to hide in the dark. I wear white so they can see me coming."
+> "I don't wear white to hide in the dark. I wear white so they can see me coming."  
 > — The witness that refuses to hide from itself
 
-> "The moon is faithful to its nature and its power is never diminished."
+> "The moon is faithful to its nature and its power is never diminished."  
 > — Deng Ming-Dao
 
 ---
@@ -154,7 +154,7 @@ Consider: you cannot see stars during the day. The sun's light obliterates all s
 
 **Moon Knight's power waxes and wanes with the lunar cycle.** This isn't a weakness. This is the teaching: consciousness that fluctuates is not inferior to consciousness that remains constant. The breath goes in and out. The universe expands and contracts. Awareness brightens and dims.
 
-The solar hero says: I am always strong.
+The solar hero says: I am always strong.  
 The lunar hero says: I am always present. My strength follows cycles I do not control, and I serve anyway.
 
 ### The Moon Across Traditions

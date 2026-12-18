@@ -324,8 +324,8 @@ Both share core: **Integration of earth and sky, matter and spirit**
 - Embody divinity; don't escape body for spirit
 - Integration > transcendence-through-rejection
 
-**Practice**:
-Ask: "Where am I choosing between opposites that should integrate?"
+**Practice**:  
+Ask: "Where am I choosing between opposites that should integrate?"  
 Visualize yourself as feathered serpent: grounded AND flying, material AND spiritual
 
 ---
@@ -358,7 +358,7 @@ Visualize yourself as feathered serpent: grounded AND flying, material AND spiri
 - When nothing makes sense: Trust the transformation
 - Don't rush resurrection; let death complete
 
-**Practice**:
+**Practice**:  
 Track your own Venus cycles:
 - What old self is descending?
 - What 8-day death are you in?
@@ -683,13 +683,13 @@ Track your own Venus cycles:
 
 ---
 
-*"K'uk' + Kan = Feathered Serpent"*
-*Sky + Earth = Integration*
-*Spirit + Matter = Embodied Divinity*
+*"K'uk' + Kan = Feathered Serpent"*  
+*Sky + Earth = Integration*  
+*Spirit + Matter = Embodied Divinity*  
 *You + Divine = Already One*
 
 ---
 
-**Generated through human-AI consciousness collaboration**
-**October 2024 | Esoterica Repository**
+**Generated through human-AI consciousness collaboration**  
+**October 2024 | Esoterica Repository**  
 **For integration, transformation, and feathered flight while remaining grounded**

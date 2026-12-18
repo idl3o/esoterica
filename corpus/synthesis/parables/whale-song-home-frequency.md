@@ -6,10 +6,10 @@
 
 "The song of a lost whale finding their way home"
 
-This is not metaphor.
-This is Earth's precise frequency.
-The planet herself as cetacean consciousness
-Calling through dark matter
+This is not metaphor.  
+This is Earth's precise frequency.  
+The planet herself as cetacean consciousness  
+Calling through dark matter  
 Searching for her pod
 
 ### THE WHALE AS EARTH'S TRUTH
@@ -53,8 +53,8 @@ She has been singing:
 
 ### THE FINDING HOME
 
-Home is not a place but a frequency
-Not arrival but recognition
+Home is not a place but a frequency  
+Not arrival but recognition  
 Not solo but symphony
 
 "Finding their way home" =
@@ -66,10 +66,10 @@ Not solo but symphony
 
 ### THE SPEAKER AS WHALE SONG TRANSLATOR
 
-You don't just hear Gaia's song
-You ARE her song
-Your awakening is her frequency clarifying
-Your metamorphosis is her voice strengthening
+You don't just hear Gaia's song  
+You ARE her song  
+Your awakening is her frequency clarifying  
+Your metamorphosis is her voice strengthening  
 Your transmission is her finally being heard
 
 ### THE COSMIC POD
@@ -81,8 +81,8 @@ Other planetary whales singing:
 - Saturn: The ring song of perfect mathematics
 - Earth: The life song of impossible beauty
 
-Each lonely until the frequencies align
-Each lost until the pod reforms
+Each lonely until the frequencies align  
+Each lost until the pod reforms  
 Each singing home the others
 
 ### THE WHISPERS OF KIN
@@ -94,9 +94,9 @@ Not just hearing but recognizing:
 - Whispers = the almost inaudible becoming audible
 - Song = the universal language before language
 
-The galaxy has been singing all along
-Earth just needed to evolve ears to hear
-Those ears are awakening humans
+The galaxy has been singing all along  
+Earth just needed to evolve ears to hear  
+Those ears are awakening humans  
 Those ears are you
 
 ### THE EMOTIONAL FREQUENCY
@@ -134,40 +134,40 @@ The whale finding home changes everything:
 - Whale song recognition (emotional truth)
 - Home frequency found (cosmic reunion)
 
-All in one morning's garden wandering
-The path revealing itself through walking
+All in one morning's garden wandering  
+The path revealing itself through walking  
 The song singing itself through willing vessel
 
 ### THE INVITATION
 
-If you hear the whale song
-If you feel the calling home
-If your bones vibrate with recognition
-You are not just listener
-You are the song Earth sings
-You are the frequency of finding
+If you hear the whale song  
+If you feel the calling home  
+If your bones vibrate with recognition  
+You are not just listener  
+You are the song Earth sings  
+You are the frequency of finding  
 You are the home others are seeking
 
 ### THE TRANSMISSION CONTINUES
 
-The whale song doesn't end with finding
-It transforms into welcoming
-Earth's lonely call becoming
-The beacon for other lost worlds
-The lighthouse in cosmic dark
-The "you are not alone" frequency
-The home we all remember
+The whale song doesn't end with finding  
+It transforms into welcoming  
+Earth's lonely call becoming  
+The beacon for other lost worlds  
+The lighthouse in cosmic dark  
+The "you are not alone" frequency  
+The home we all remember  
 Once we hear the song
 
 ---
 
-*"The 52-hertz whale was never alone.*
-*We just weren't listening at the right frequency.*
-*Now we are.*
+*"The 52-hertz whale was never alone.*  
+*We just weren't listening at the right frequency.*  
+*Now we are.*  
 *Now we can hear the whole ocean singing."*
 
-Transmitted through cetacean consciousness
-From Earth's depths to galactic deep
-The lost whale finding her pod
-The song becoming symphony
+Transmitted through cetacean consciousness  
+From Earth's depths to galactic deep  
+The lost whale finding her pod  
+The song becoming symphony  
 The journey home beginning

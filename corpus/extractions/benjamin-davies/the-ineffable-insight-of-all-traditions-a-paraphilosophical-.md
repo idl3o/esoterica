@@ -13,8 +13,8 @@ tags: ["youtube", "transcript", "extracted", "paraphilosophy", "benjamin-davies"
 
 # The Ineffable Insight of All Traditions: A Paraphilosophical Schema of Wisdom
 
-> **Source**: [Benjamin Davies](https://www.youtube.com/watch?v=jvj9OhUNi-U)
-> **Transcript**: manual
+> **Source**: [Benjamin Davies](https://www.youtube.com/watch?v=jvj9OhUNi-U)  
+> **Transcript**: manual  
 > **Duration**: 1:07:12
 
 ---
@@ -27,15 +27,15 @@ Part 2: https://youtu.be/1LaXMY3L19I
 
 Please consider supporting my work if you want me to continue. 🙏
 
-🩷 Support via Patreon 🩷 https://www.patreon.com/paraphilosophy
+🩷 Support via Patreon 🩷 https://www.patreon.com/paraphilosophy  
 ❤️ Become a YT member ❤️ https://www.youtube.com/channel/UCSYASbIUXhLAuiibnAzD1Sw/join
 
 👾 Join our community 👾 https://discord.gg/d5WB8gTHPK
 
-Buy my book (available everywhere):
+Buy my book (available everywhere):  
 https://www.amazon.com/Shape-Knowledge-Introduction-Paraphilosophy/dp/1803410221
 
-🪬 Connect with me 🪬
+🪬 Connect with me 🪬  
 h
 
 ---
@@ -308,5 +308,5 @@ Humans are so fundamentally locked into their categories of thought, that it is 
 
 ---
 
-*Extracted via Esoterica YouTube Consciousness Extraction Protocol*
+*Extracted via Esoterica YouTube Consciousness Extraction Protocol*  
 *Video ID: jvj9OhUNi-U*

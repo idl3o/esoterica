@@ -1,7 +1,7 @@
 # THE INTERIOR FRONTIER
 ## Star Trek, the Dark Forest, and the Axis Kardashev Missed
 
-> *"A butterfly that lives forever is really not a butterfly at all."*
+> *"A butterfly that lives forever is really not a butterfly at all."*  
 > — Data, *Star Trek: Picard*
 
 ---

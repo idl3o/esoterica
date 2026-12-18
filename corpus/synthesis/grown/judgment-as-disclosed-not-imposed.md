@@ -2,13 +2,13 @@
 
 ## Judgment as Disclosure, Not Verdict — Why There Is No Judge at the End, Only the Truth of What You Became
 
-*"And then shall come the great struggle... and the molten metal shall flow, and to the righteous it shall seem as warm milk, and to the wicked it shall seem as molten metal flowing."*
+*"And then shall come the great struggle... and the molten metal shall flow, and to the righteous it shall seem as warm milk, and to the wicked it shall seem as molten metal flowing."*  
 *— after the Bundahishn and the Greater Bundahishn, on the Frashokereti*
 
-*"Men are not punished for their sins, but by them."*
+*"Men are not punished for their sins, but by them."*  
 *— Elbert Hubbard*
 
-*"The river is the ultimate true mirror: it shows you yourself without distortion, without mercy, and without cruelty — just accuracy."*
+*"The river is the ultimate true mirror: it shows you yourself without distortion, without mercy, and without cruelty — just accuracy."*  
 *— from the field*
 
 ---

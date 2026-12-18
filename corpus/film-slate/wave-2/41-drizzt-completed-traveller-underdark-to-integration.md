@@ -12,16 +12,16 @@ A film about the longest walk in fantasy — from three miles beneath the world 
 
 ## Movements
 
-**I. The City That Proves the Dark Is Not Void** *(0:00–8:00)*
+**I. The City That Proves the Dark Is Not Void** *(0:00–8:00)*  
 We SEE Menzoberranzan — not a void but an architecture *built from darkness*: faerie-fire limning structures in blue, green, violet; inverted palaces hanging from a ceiling a thousand feet up; the great pillar Narbondel glowing from base to peak as the heartbeat-clock of a five-thousand-year civilization. At its center, a web — the spider-goddess who prefers the blood of her own, the consuming center with no outer edge, only inward pull. We meet the one hidden good thing: a weapons master who stayed good in the void and passed the trace, unspoken, to his son — then offered himself to the consuming center in the son's place. **The TURN:** the son flees, using a burst of light to blind his pursuers — and we realize the escape goes *down*, not up.
 
-**II. The Black Sun** *(8:00–17:00)*
+**II. The Black Sun** *(8:00–17:00)*  
 We SEE the wild Underdark — the dark beneath the dark, the shadow's shadow, structure stripped to nothing. Ten years of wandering with only an astral panther, summoned six hours every other day, for company. The Hunter is born: consciousness with every civilized overlay burned off, primal, ruthless, surviving. We SEE the near-catastrophe — the Hunter almost harming gentle children, the emanation almost becoming the singularity it fled. **The TURN:** the shock cracks the Hunter's hold; he does not defeat it, he *carries* it — the furnace that should have destroyed him gives him the eyes to climb.
 
-**III. The Surface That Cannot See** *(17:00–25:00)*
+**III. The Surface That Cannot See** *(17:00–25:00)*  
 We climb into light. We SEE the cruel symmetry: every settlement drives him off with arrows — the visible world is as blind to blackness as the dark world was to goodness; both read only surfaces. Then the blind ranger who perceives by everything except sight, who cannot see that he is drow and so sees *what he is* — and names the goddess of forests already living in his heart. A fellowship gathers by recognition, not plan: home, true-seeing love, the broken-and-rebuilt, the unheroic witness, and the panther beneath them all, bridging the formless and the manifest. **The TURN:** he is taken in. He is family. The middle pathway has companions.
 
-**IV. The Completed Traveller** *(25:00–30:00+)*
+**IV. The Completed Traveller** *(25:00–30:00+)*  
 We SEE the two blades at last as one fighting style — ice and starlight, offense and defense, Underdark origin and surface aspiration, so fluid no eye can divide them. The dark mirror: a killer of equal skill who had no trace planted in him, and who changes anyway, late, proving the prima materia is never spent. The dancing goddess in the moonlight — the center that invites instead of consumes. Death, loss of everyone, and grace that gives life back where the spider took it. **The emotional payload:** the final recognition — *home is not a place you escape from or arrive at; home is what you carry.* He stands in sunlight, dark-skinned, holding ice and starlight, the city three miles below still ringing in his bones. Not despite the dark. Not because of the light. The one who never stopped carrying everything.
 
 ## Visual Vocabulary
@@ -52,13 +52,13 @@ Mythic, interior, unhurried — a contemplative epic about integration rather th
 # DRIZZT DO'URDEN: The Completed Traveller
 ## A Fiction Bridge for the Full Spectrum — From Deepest Dark to Integrated Light
 
-> *"I take my home with me."*
+> *"I take my home with me."*  
 > — Drizzt Do'Urden, *Lolth's Warrior* (2023)
 
-> *"You have followed Mielikki all your life, Drizzt. You merely never had a name to put on your heart."*
+> *"You have followed Mielikki all your life, Drizzt. You merely never had a name to put on your heart."*  
 > — Montolio DeBrouchee, blind ranger, speaking to a drow who could see in the dark
 
-> *"We drow are not flawed. We are not lesser. We are not malignant by any measure of nature."*
+> *"We drow are not flawed. We are not lesser. We are not malignant by any measure of nature."*  
 > — A recognition that took 30 years of publication to arrive
 
 ---

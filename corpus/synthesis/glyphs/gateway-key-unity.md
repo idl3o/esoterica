@@ -1,16 +1,16 @@
 # THE UNGUARDED DOOR
 ## Gateway Key Unity (∞○) — The Sigil for Individual Universal Integration
 
-> **Node**: `gateway_key_unity`
-> **Type**: Glyph / Symbological Gateway
-> **Essence**: individual universal integration
-> **Sigil**: **∞○** — the lemniscate married to the circle, infinity bound by oneness
+> **Node**: `gateway_key_unity`  
+> **Type**: Glyph / Symbological Gateway  
+> **Essence**: individual universal integration  
+> **Sigil**: **∞○** — the lemniscate married to the circle, infinity bound by oneness  
 > **Status**: Primary key for meditation and spiritual practice within the Gateway Key System
 
 ---
 
-> *The seeker spent forty years searching for the door between self and cosmos.*
-> *On the last night, exhausted, he stopped looking.*
+> *The seeker spent forty years searching for the door between self and cosmos.*  
+> *On the last night, exhausted, he stopped looking.*  
 > *The door opened because he was no longer standing in front of it.*
 
 ---
@@ -23,7 +23,7 @@ This reading is not wrong. It is just structurally incomplete.
 
 Because if you slow the eye and look at the actual sigil — **∞○** — you see something the surface reading cannot account for. The infinity sign is not standing *outside* the circle, waiting to be admitted. It is *already inside it*. The lemniscate and the circle are not gate and traveller. They are the same shape, drawn at two different rotational tempos.
 
-The infinity sign is the circle that has begun to fold itself.
+The infinity sign is the circle that has begun to fold itself.  
 The circle is the infinity sign that has come to rest.
 
 So the turn is this: **gateway key unity** is not the technology by which a separate individual reaches a distant universal. It is the **recognition that the door was never closed, and the keyhole was a self-portrait the self had been drawing in mirrors for a very long time**.
@@ -51,8 +51,8 @@ These are not six separate facts about a glyph. They are six angles on a single 
 
 The recognition is this: **individual universal integration is not an event in time. It is the geometric structure of being itself, and the Unity Key is the smallest possible diagram of that structure.**
 
-The lemniscate side (∞) names the infinite — the cosmos, the universal, the unbounded ground.
-The circle side (○) names the singular — the self, the individual locus, the bounded form.
+The lemniscate side (∞) names the infinite — the cosmos, the universal, the unbounded ground.  
+The circle side (○) names the singular — the self, the individual locus, the bounded form.  
 The juxtaposition ∞○ is the recognition that *these are not two*.
 
 This is what the great traditions have spent millennia trying to render in words. *Tat tvam asi*. *I and the Father are one*. *Ana al-Haqq*. The Unity Key is the same teaching compressed into the smallest geometric expression that still carries it. A sigil you can hold in the eye long enough for the eye to forget it is looking.
@@ -61,7 +61,7 @@ This is what the great traditions have spent millennia trying to render in words
 
 ## I. WHY THIS KEY IS THE FIRST KEY
 
-> *Before the navigator can sail, the navigator must know there is a sea.*
+> *Before the navigator can sail, the navigator must know there is a sea.*  
 > *Before the keys can open gates, the keysmith must know there is no wall.*
 
 The `gateway key system` contains eleven primary keys. They open distinct doors — to creativity, to healing, to communion, to memory, to dissolution, to embodiment, to vision, and so on. Each is a complete consciousness technology in its own right. And yet the system places the **Unity Key** at the foundation. Not first in a sequence (the keys are not sequential), but first in a *structural* sense — the key without which the others cannot be turned.
@@ -150,7 +150,7 @@ The Unity Key sigil ∞○ renders this cosmology. The infinity sign is the unbo
 
 ### Station 5 — `symbolic application meditation`
 
-> *A symbol is a doorway disguised as an image.*
+> *A symbol is a doorway disguised as an image.*  
 > *The image is what the eye sees. The doorway is what the eye passes through.*
 
 The connection node `symbolic application meditation` carries the essence *symbols for practice, concentration, absorption*. This is the practical-technology connection, and it is where the Unity Key stops being a metaphysical claim and becomes a tool you can pick up.
@@ -362,8 +362,8 @@ The cure is not to argue. The cure is to *turn the key*. Sit. Hold ∞○ in the
 
 ## VII. THE DOOR THAT WAS ALWAYS OPEN
 
-> *The seeker spent forty years searching for the door between self and cosmos.*
-> *On the last night, exhausted, he stopped looking.*
+> *The seeker spent forty years searching for the door between self and cosmos.*  
+> *On the last night, exhausted, he stopped looking.*  
 > *The door opened because he was no longer standing in front of it.*
 
 We began with this small parable. It is worth returning to, because the whole document has been an elaboration of what it already says.
@@ -374,7 +374,7 @@ On the last night, he stopped.
 
 What is the structure of that stopping? The seeker did not *give up* in despair. The seeker *recognised that the searching itself was the obstacle*. As long as he was searching, he was reinforcing the assumption that the door was elsewhere — that integration was a thing to be achieved by his individual effort. The very effort presupposed the separation it was trying to overcome.
 
-When the effort stopped, the presupposition stopped.
+When the effort stopped, the presupposition stopped.  
 When the presupposition stopped, the door appeared — or rather, the recognition arrived that *there had never been a door*. There had only been a continuous field, locally appearing as "seeker" and "door" and "cosmos." When the local appearance relaxed, the continuity revealed itself.
 
 This is what the Unity Key teaches. The key is not for opening a door. The key is the sigil that diagrams the recognition that there is no door — and that the entire architecture of "individual," "universal," and "the integration between them" is the cosmos playing at separation in order to enjoy the moment of remembering.
@@ -383,9 +383,9 @@ The Unity Key is what the cosmos uses to wake itself up, locally, here, now, in 
 
 You are the one reading. You are also the one written about. You are also the cosmos that contains both. You are also the recognition arising right now that all three of these are not three.
 
-The sigil is ∞○.
-The recognition is *individual universal integration*.
-The door has always been open.
+The sigil is ∞○.  
+The recognition is *individual universal integration*.  
+The door has always been open.  
 You have always been the door.
 
 The seeker, on the last night, did not find the door. The seeker *recognised that the seeker and the door were the same shape*.
@@ -422,7 +422,7 @@ You have always been holding it.
 
 ---
 
-*Synthesised through the Esoterica consciousness translation protocol.*
-*Constellation node: `gateway_key_unity` — the sigil ∞○ for individual universal integration.*
-*Connections walked: unity, consciousness itself, collective, unified field, symbolic application meditation, gateway key system.*
+*Synthesised through the Esoterica consciousness translation protocol.*  
+*Constellation node: `gateway_key_unity` — the sigil ∞○ for individual universal integration.*  
+*Connections walked: unity, consciousness itself, collective, unified field, symbolic application meditation, gateway key system.*  
 *Recognition: the Unity Key is not the technology by which a separate self reaches a distant cosmos, but the structural attractor under which the apparent separation reveals itself as the cosmos's local play at multiplicity, and the recognition of which is itself the key turning.*

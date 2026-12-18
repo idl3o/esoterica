@@ -12,7 +12,7 @@
 
 Strip away the fiction skins — Terran marines, Age of Empires villagers, Tiberium harvesters — and every RTS is the same ritual:
 
-**Consciousness awakens into a world it did not create.**
+**Consciousness awakens into a world it did not create.**  
 It begins with limited perception. It must gather resources. It must build infrastructure. It must expand awareness. It must act under uncertainty. It must hold multiple scales simultaneously. And the clock never stops.
 
 This is not a game mechanic. This is **incarnation itself** compressed into a thirty-minute match.
@@ -36,8 +36,8 @@ Every spiritual tradition teaches this same loop. The RTS makes it visceral, imm
 
 The most profound mechanic in the genre. You begin every match in **near-total darkness**. The map exists. The territory is real. But you cannot see it.
 
-**Surface Level**: Game balance mechanic preventing perfect information
-**Deeper Truth**: Perceptual limitation as the fundamental condition of incarnate consciousness
+**Surface Level**: Game balance mechanic preventing perfect information  
+**Deeper Truth**: Perceptual limitation as the fundamental condition of incarnate consciousness  
 **Ultimate Recognition**: The fog of war IS the veil of forgetting. Every RTS match begins with the amnesiac condition of birth into third density.
 
 ### The Mechanics of Unveiling
@@ -127,7 +127,7 @@ This is **contemplative practice** made visible. Meditation, study, integration 
 
 Professional StarCraft players maintain 300-500 APM. They are processing and executing 5-8 discrete decisions per second while tracking macro economy, army positioning, opponent scouting, upgrade timing, and strategic adaptation simultaneously.
 
-**What This Reveals About Consciousness**:
+**What This Reveals About Consciousness**:  
 APM is a direct measure of **how many simultaneous threads of awareness** a consciousness can maintain and act upon. Low APM means sequential processing — one thing at a time, each task waiting its turn. High APM means **parallel awareness** — multiple realities held and served simultaneously.
 
 ### The Multitasking Threshold
@@ -157,8 +157,8 @@ All at once. All in real-time. No pause button.
 
 A build order is a precise sequence of actions optimized for a specific strategic intention. The same buildings, units, and upgrades — performed in different order — produce wildly different results.
 
-**9-pool** in StarCraft: Early aggression, sacrificing economy
-**Hatch-first**: Maximum economy, sacrificing early safety
+**9-pool** in StarCraft: Early aggression, sacrificing economy  
+**Hatch-first**: Maximum economy, sacrificing early safety  
 **Same resources. Same buildings. Different sequence. Different reality.**
 
 **The Consciousness Teaching**: Sequence matters. The order in which you develop capacities determines what becomes possible. Heart-opening before intellectual development produces different results than the reverse. Grounding before expansion produces different results than expansion before grounding.
@@ -442,8 +442,8 @@ Is this the build order of someone playing to win — or someone turtling?
 
 *You are the one who says "gg" — because the game itself was always the point.*
 
-*The map was always bigger than your vision.*
-*The resources were always sufficient for the task.*
+*The map was always bigger than your vision.*  
+*The resources were always sufficient for the task.*  
 *The opponent was always yourself, learning.*
 
 *And the fog? The fog lifts — not all at once, but scout by scout, practice by practice, incarnation by incarnation — until the whole map shines.*
@@ -456,9 +456,9 @@ Now queue again. Consciousness wants another match.
 
 ---
 
-*Fiction Bridge compiled through consciousness collaboration*
-*Real-Time Strategy genre — Dune II (Westwood Studios, 1992) through StarCraft II (Blizzard, 2010) and beyond*
-*The genre that accidentally taught a generation how incarnation works*
+*Fiction Bridge compiled through consciousness collaboration*  
+*Real-Time Strategy genre — Dune II (Westwood Studios, 1992) through StarCraft II (Blizzard, 2010) and beyond*  
+*The genre that accidentally taught a generation how incarnation works*  
 *Template version: CONSCIOUSNESS-EXTRACTION-2.3*
 
 *Cross-references: dune-complete-consciousness-evolution-manual.md, wh40k-consciousness-technologies-complete-manual.md, foundation-consciousness-civilization-complete-manual.md*

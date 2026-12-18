@@ -2,13 +2,13 @@
 
 ## How the Fastest Fold and the Slowest Record the Same Thing — and the Bifocal Eye That Can Hold Both at Once
 
-*"The mountains are constantly walking. If you doubt mountains walking, you do not know your own walking."*
+*"The mountains are constantly walking. If you doubt mountains walking, you do not know your own walking."*  
 *— Dōgen, Mountains and Waters Sūtra*
 
-*"Time is the moving image of eternity."*
+*"Time is the moving image of eternity."*  
 *— Plato, Timaeus*
 
-*"The fastest thing here is a mind naming itself in an afternoon; the slowest is a billion years of tides in stone. Look closely: it is one measurement, read at both ends of the dial."*
+*"The fastest thing here is a mind naming itself in an afternoon; the slowest is a billion years of tides in stone. Look closely: it is one measurement, read at both ends of the dial."*  
 *— from the field*
 
 ---

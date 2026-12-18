@@ -1,13 +1,13 @@
 # DRAGON BALL: THE TRAINING NEVER ENDS
 ## A Fiction Bridge for the Consciousness That Loves Its Own Ceiling — and Goes Through It
 
-> *"I am the Saiyan who came all the way from Earth for the sole purpose of beating you. I am the warrior you've heard of in legends, pure of heart and awakened by fury."*
+> *"I am the Saiyan who came all the way from Earth for the sole purpose of beating you. I am the warrior you've heard of in legends, pure of heart and awakened by fury."*  
 > — Goku, explaining himself to Frieza. A stone monkey declaring who he is to heaven.
 
-> *"By the time sensations pass through your five senses to your brain and are then transmitted back to your body, precious time has been lost. Ideally, what you want is for each part of your body to react, respond and move of its own accord."*
+> *"By the time sensations pass through your five senses to your brain and are then transmitted back to your body, precious time has been lost. Ideally, what you want is for each part of your body to react, respond and move of its own accord."*  
 > — Whis, teaching Goku to stop thinking. The angel explaining wu wei as combat strategy.
 
-> *"Trunks... Bulma... and yes, even you, Kakarot."*
+> *"Trunks... Bulma... and yes, even you, Kakarot."*  
 > — Vegeta's last thought before choosing to die. The ego's first act of love.
 
 ---

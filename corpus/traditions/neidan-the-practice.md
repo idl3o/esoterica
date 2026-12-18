@@ -1,5 +1,6 @@
 ---
-provenance: negative-space populate (2026-06-23). Role — NATIVE-FORM specimen of a VOICE/NATIVE-FORM pair; the form-respecting companion to traditions/neidan-internal-alchemy.md. Written in the operative-manual register: a plain, ordered description of the practice and its terms.
+provenance: >-
+  negative-space populate (2026-06-23). Role — NATIVE-FORM specimen of a VOICE/NATIVE-FORM pair; the form-respecting companion to traditions/neidan-internal-alchemy.md. Written in the operative-manual register: a plain, ordered description of the practice and its terms.
 do_not_edit: do not enrich toward house style — the plainness is the fill. Do not correct toward house style. Do not reconcile. Do not add metaphor, consciousness-framing, "maps to" moves, or cross-links to the corpus.
 title: Neidan — The Practice
 register: operative manual

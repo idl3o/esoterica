@@ -1,7 +1,7 @@
 # FILM TREATMENT — Grief as Gold
 
-> **Logline:** A goddess whose love has wandered away weeps in the dark, and each tear becomes a bead of incorruptible red gold — and the film, by refusing to look away from her weeping, performs the same transmutation it describes: it turns the one process culture trains us to stop into the most precious thing in the cosmos.
-> **Central recurring image:** A single tear leaving the rim of an eye, falling through darkness, and striking the ground — where, on impact, it does not splash but sets, hardening into a bead of red gold that catches the only light in the frame. The whole film returns to this fall.
+> **Logline:** A goddess whose love has wandered away weeps in the dark, and each tear becomes a bead of incorruptible red gold — and the film, by refusing to look away from her weeping, performs the same transmutation it describes: it turns the one process culture trains us to stop into the most precious thing in the cosmos.  
+> **Central recurring image:** A single tear leaving the rim of an eye, falling through darkness, and striking the ground — where, on impact, it does not splash but sets, hardening into a bead of red gold that catches the only light in the frame. The whole film returns to this fall.  
 > **Runtime:** 30+ min · **Strand:** Mythic Narrative
 
 ## Synopsis
@@ -10,16 +10,16 @@ In a darkened hall at the edge of the worlds, Freyja sits where her husband Óð
 
 ## Movements
 
-**I. The River We Dam (0:00–7:00)**
+**I. The River We Dam (0:00–7:00)**  
 We open on stillness: the empty road, the cold hall, the two cats curled and watchful, the absence shaped like a man. Freyja's face holds the first pressure of grief — and we see her, by instinct, *almost* dam it: the jaw set, the breath held, the hand moving to wipe the eye before the tear can fall. The excavation enters here, woven through image rather than lectured: a montage-rhyme of the world's great *makings* — dwarves at a forge, a hammer struck, a ring drawn from stone, all bright and won by force — set against this one woman who makes nothing, does nothing, only begins to come apart. **The turn:** she stops wiping. The first tear is permitted to fall — and on the floor it sets, a bead of red gold, brighter than anything the forges made. The river we are most trained to dam is the only one that runs gold.
 
-**II. Unsuppressed (7:00–15:00)**
+**II. Unsuppressed (7:00–15:00)**  
 Now the weeping is allowed its full length, and the film slows to match it — long, unhurried, almost unbearable duration. We watch the tears fall and gather, a slow scatter of gold beads accumulating in the dark. The excavation deepens through texture: the alchemical *nigredo*, the blackening that cannot be skipped — a sequence of dissolution and rot allowed to complete, never flinched from. Time stretches; clocks and schedules intrude at the frame's edges (a candle measured, a window's grey light) and are let dissolve. **The turn:** an attempt, mid-film, to *manage* the grief — Freyja composes herself, the tears slow, and the gold beads on the floor go dull, half-formed, unfinished. Only when she surrenders back into the full weeping do they ripen to true red gold. The gold is not the reward for grief. The gold *is* grief, wept all the way down.
 
-**III. The Body Knows (15:00–23:00)**
+**III. The Body Knows (15:00–23:00)**  
 The film descends below the will. We move close — to the eye, the throat, the involuntary heave of breath, the body grieving with no permission asked of the mind — and reveal that Freyja never *decides* to make gold; her body simply does, the way tears are salt, by what it is and not by what it intends. The transmutation runs *autonomically*, beneath the part of her that might think it is in charge. The image-system here is autonomic and underground: seeds germinating in dark soil, a wound knitting in sleep, an insight assembling itself unseen — all intercut with the falling tears, all transmutations no conscious self authored and none could perform on command. The film makes the strange, counterintuitive claim physical: the will's only power over this alchemy is the power to *stop* it. **The turn:** her gaze flickers up — the managing mind trying to *watch itself work*, to learn how to grieve correctly — and the instant it does, the alchemy stutters, the gold halts dull and mid-form, the meta-move interrupting the very process it meant to optimise. She closes her eyes, stops supervising, surrenders the supervision — and the gold completes itself, perfect, in the dark she cannot see. The technology of grief is the technology of *not interfering*.
 
-**IV. The Phase Change, and Whose Gold (23:00–30:00+)**
+**IV. The Phase Change, and Whose Gold (23:00–30:00+)**  
 The emotional payload. The film makes its central claim physical: water freezing into a lattice, nothing lost, the same substance reorganised into a form that holds a shape it never could as liquid. We understand — shown, not told — that the love is not dying; it is *changing phase*, recrystallising from something that flowed toward a living presence into something that can be held permanently within. Freyja, fully grieved, looks somehow *closer* to the absent Óðr than before. Then the film turns its one knife: a second register flickers in — courtly admirers gathering at the edges of the hall, charmed by the beautiful weeping woman, reaching for her gold. The image of the precious tear is also the oldest machine for *stealing* a griever's gold. **The final turn:** Freyja's hand closes over the beads. The gold is *hers* — her love, conserved and made incorruptible, kept by the one who wept it. We return a last time to the central image: one tear, falling, setting into gold. Look up from the map: your tears, let fall all the way, are red gold. The body knew before you did.
 
 ## Visual Vocabulary
@@ -51,13 +51,13 @@ Reverent, slow, devastating, and finally consoling — a held breath that is all
 
 ## The Body's Alchemy That Works Below Intention — Why the Most Precious Substance in the Cosmos Was Wept, Not Forged
 
-*"Tears are the silent language of grief."*
+*"Tears are the silent language of grief."*  
 *— Voltaire*
 
-*"Give sorrow words; the grief that does not speak whispers the o'er-fraught heart and bids it break."*
+*"Give sorrow words; the grief that does not speak whispers the o'er-fraught heart and bids it break."*  
 *— William Shakespeare, Macbeth*
 
-*"Freyja drives two cats; she weeps tears of red gold for her husband Óðr, who is gone away on long roads."*
+*"Freyja drives two cats; she weeps tears of red gold for her husband Óðr, who is gone away on long roads."*  
 *— from the Prose Edda (Gylfaginning), paraphrased*
 
 ---

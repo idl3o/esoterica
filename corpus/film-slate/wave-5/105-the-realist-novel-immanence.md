@@ -1,7 +1,7 @@
 # FILM TREATMENT — The Realist Novel: Meaning That Stays Put
 
-> **Logline:** Four novelists show that a life can matter without meaning anything beyond itself, and the film keeps every image on the surface where they left it.
-> **Image register:** Nineteenth-century Realist painting of ordinary provincial and rural life: a land surveyor with his chain in an English field, a parlour, mowers in a hayfield, a railway platform, a seafront promenade with a woman and a small dog, an agricultural show with livestock pens, a churchyard. Daylight as it falls, figures at ordinary work, no allegory.
+> **Logline:** Four novelists show that a life can matter without meaning anything beyond itself, and the film keeps every image on the surface where they left it.  
+> **Image register:** Nineteenth-century Realist painting of ordinary provincial and rural life: a land surveyor with his chain in an English field, a parlour, mowers in a hayfield, a railway platform, a seafront promenade with a woman and a small dog, an agricultural show with livestock pens, a churchyard. Daylight as it falls, figures at ordinary work, no allegory.  
 > **Runtime:** ~15 min · **Strand:** XXIII, The Pairs (first half; 106 *The Vignette* plays straight after) · **Mode:** film · **Voice:** Kokoro `bf_emma` at 0.95 · no music
 
 ## What the film is
@@ -34,7 +34,7 @@ The source's last lines: "The hidden life rests in the unvisited tomb. No one co
 ---
 *Source synthesis preserved below.*
 
----
+```yaml
 provenance: >
   Negative-space populate (2026-06-23, Face D — the everyday/immanent the
   convergence-engine cannot see). DOCUMENT A of a pair: the house-style
@@ -49,7 +49,7 @@ type: fiction_bridge
 gap: "Face D — the immanent; meaning carried in ordinary life with no metaphysical scaffolding"
 refuses: "the integrative turn (do not end on 'and so the ordinary is secretly sacred')"
 date: 2026-06-23
----
+```
 
 # The Realist Novel: Meaning That Stays Put
 

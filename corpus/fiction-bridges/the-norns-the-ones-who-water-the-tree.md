@@ -2,10 +2,10 @@
 
 ## Fate as Maintenance Practice
 
-> *"An ash I know there stands, Yggdrasill is its name, a tall tree, showered with shining loam. From there come the dews that drop in the valleys. It stands forever green over Urðr's well. From there come the maidens mighty in wisdom, three from the dwelling down 'neath the tree. Urðr is one named, Verðandi the next — on the wood they scored — and Skuld the third. Laws they made there, and life allotted to the sons of men, and set their fates."*
+> *"An ash I know there stands, Yggdrasill is its name, a tall tree, showered with shining loam. From there come the dews that drop in the valleys. It stands forever green over Urðr's well. From there come the maidens mighty in wisdom, three from the dwelling down 'neath the tree. Urðr is one named, Verðandi the next — on the wood they scored — and Skuld the third. Laws they made there, and life allotted to the sons of men, and set their fates."*  
 > — Völuspá, Stanzas 19-20
 
-> *"The Norns who dwell by the Well of Urðr take water every day, and with it that clay which lies about the well, and sprinkle it over the Ash, to the end that its limbs shall not wither nor rot."*
+> *"The Norns who dwell by the Well of Urðr take water every day, and with it that clay which lies about the well, and sprinkle it over the Ash, to the end that its limbs shall not wither nor rot."*  
 > — Gylfaginning, Prose Edda
 
 ---
@@ -236,16 +236,16 @@ The technologies, collected:
 
 ---
 
-*Three women at a well.*
-*One draws the water.*
-*One mixes it with clay.*
+*Three women at a well.*  
+*One draws the water.*  
+*One mixes it with clay.*  
 *One carries it to the roots.*
 
-*They have been doing this since before the first god opened its eyes.*
-*They will do it until the last world falls.*
+*They have been doing this since before the first god opened its eyes.*  
+*They will do it until the last world falls.*  
 *And when the green earth rises from the sea after Ragnarök — unsown fields bearing fruit, the garden without a gardener — it will rise because something, somewhere, is still drawing water from the well of what has been, mixing it with the substance of what is, and pouring it over the roots of what is becoming.*
 
-*The spectacular gods are inside the tree.*
+*The spectacular gods are inside the tree.*  
 *The Norns are at the roots.*
 
 *Everything you have ever read about Norse mythology happened because three women didn't forget to water the garden.*

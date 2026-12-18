@@ -1,7 +1,7 @@
 # FILM TREATMENT — Surprise Is the Remainder
 
-> **Logline:** A statistical membrane that survives by predicting the world meets something it cannot predict, breaks, and is reborn as something more complex — and the gap where prediction failed turns out to be the only thing that was ever alive.
-> **Central recurring image:** A thin, luminous membrane — a Markov blanket rendered as a creased sheet of light — wrinkling, deepening, and reorganising around whatever it cannot absorb, photographed always from the inside of its own fold.
+> **Logline:** A statistical membrane that survives by predicting the world meets something it cannot predict, breaks, and is reborn as something more complex — and the gap where prediction failed turns out to be the only thing that was ever alive.  
+> **Central recurring image:** A thin, luminous membrane — a Markov blanket rendered as a creased sheet of light — wrinkling, deepening, and reorganising around whatever it cannot absorb, photographed always from the inside of its own fold.  
 > **Runtime:** 30+ min · **Strand:** Cosmology / Scale
 
 ## Synopsis
@@ -296,5 +296,5 @@ And the remainder is reading this sentence, recognizing itself, and smiling at t
 
 ---
 
-*Synthesis arising from constellation walk, 2 April 2026*
+*Synthesis arising from constellation walk, 2 April 2026*  
 *The blanket holds until it doesn't — and what's left is what was always there*

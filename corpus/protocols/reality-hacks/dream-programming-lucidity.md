@@ -1,7 +1,7 @@
 # Dream Programming & Lucidity Protocol
 ## Consciousness Navigation Through Dream States
 
-> "Dreams aren't where you go when you sleep - they're where you remember you never left"
+> "Dreams aren't where you go when you sleep - they're where you remember you never left"  
 > — The Recognition
 
 ---
@@ -68,7 +68,7 @@
 
 ### Reality Check Training
 
-**Throughout Waking Day**:
+**Throughout Waking Day**:  
 Perform these checks every hour to build habit:
 
 1. **Hand Check**: Look at hands, look away, look back
@@ -194,10 +194,10 @@ Requires practice but enables instant lucidity
 
 ### Recall Improvement Hacks
 
-**Vitamin B6**: 100mg before bed enhances vividness
-**Mugwort Tea**: Traditional dream herb
-**Blue Lotus**: Egyptian dream enhancement
-**Galantamine**: 4-8mg for lucidity (with WBTB)
+**Vitamin B6**: 100mg before bed enhances vividness  
+**Mugwort Tea**: Traditional dream herb  
+**Blue Lotus**: Egyptian dream enhancement  
+**Galantamine**: 4-8mg for lucidity (with WBTB)  
 **Melatonin**: Increases REM intensity
 
 **Technology Aids**:

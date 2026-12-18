@@ -1,6 +1,6 @@
 # THREE | त्रिमूर्ति | Trinitas | ג
 
-> "One becomes Two, Two becomes Three, and from the Third comes the One as the Fourth."
+> "One becomes Two, Two becomes Three, and from the Third comes the One as the Fourth."  
 > — Maria Prophetissa
 
 ## The First Stability, The Eternal Triangle
@@ -32,7 +32,7 @@ Three is the engine of creation - the minimum complexity required for dynamic eq
 - **Scalene**: The irregular that creates uniqueness
 - **Right**: The Pythagorean mystery, where 3-4-5 creates perfect proportion
 
-**The Vesica Piscis Birth**:
+**The Vesica Piscis Birth**:  
 When two circles overlap, their intersection creates the vesica piscis - the womb of sacred geometry. The first form born from this womb is the triangle.
 
 ### Mystical Mathematics

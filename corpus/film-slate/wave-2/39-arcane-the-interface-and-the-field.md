@@ -1,7 +1,7 @@
 # FILM TREATMENT — Arcane — The Interface and the Field
 
-> **Logline:** Two scientists build an instrument that reopens a city's channel to an invisible field — but because they build it without love, it births weapons instead of wonders, tearing a vertical city in two while two sisters break apart on the bridge between the worlds it split.
-> **Central recurring image:** two sisters facing each other on a narrow bridge, the city rising in gleaming spires above and sinking into chemtech smog below, magic shredding the boundary between them like light tearing cloth — the bridge battered, rebuilt, battered again, and still standing.
+> **Logline:** Two scientists build an instrument that reopens a city's channel to an invisible field — but because they build it without love, it births weapons instead of wonders, tearing a vertical city in two while two sisters break apart on the bridge between the worlds it split.  
+> **Central recurring image:** two sisters facing each other on a narrow bridge, the city rising in gleaming spires above and sinking into chemtech smog below, magic shredding the boundary between them like light tearing cloth — the bridge battered, rebuilt, battered again, and still standing.  
 > **Runtime:** 30+ min · **Strand:** Pop-Myth / Fiction Bridge
 
 ## Synopsis
@@ -10,16 +10,16 @@ A single principle rendered in architecture, then tested to destruction: *as abo
 
 ## Movements
 
-**I. As Above, So Below (0:00–7:30)**
+**I. As Above, So Below (0:00–7:30)**  
 We SEE the vertical city as a single organism cut in two: a slow vertical crane from gold light down through scaffolding, bridges, pipes, into green-lit smog — the same water, the same stone, two worlds that refuse to recognise each other. Two children on the bridge, parents falling in a failed uprising on the literal interface between above and below. One child carried up into adoption by the order; one carried down into adoption by the underworld. The bridge is where the wound is made. **The TURN:** the split is not the tragedy — splits are how the universe plays. The tragedy is seeded in the same frame: neither child will be able to hold what the other becomes.
 
-**II. The Instrument (7:30–16:00)**
+**II. The Instrument (7:30–16:00)**  
 Two builders find a way to channel the invisible field through scientific instrumentation — crystals catching arcane light, an interface between worlds rendered as reproducible, scalable power. We SEE the channel open: a glow that is genuinely beautiful, genuinely a window. But we also see the node-state of the builders — one builds from ambition, one from desperation, neither from love — and the glow curdles. Gates that fold space, a core that processes the field directly, sensitivity cranked past the housing's tolerance. **The TURN:** the instrument doesn't merely reveal the field; it changes the relationship between builder and field. Built without love, the interface produces weapons. The same light that could have been a wonder sharpens into an edge.
 
-**III. The Test Cases (16:00–24:00)**
+**III. The Test Cases (16:00–24:00)**  
 The film runs the city's figures as configurations of one operating system — love as kernel, play as runtime, correspondence as the filesystem — each a different output. Will without receptivity: a man who reads everyone perfectly only to use them, his axiom *power comes to those who will do anything to achieve it*, undone at last because love is higher-bandwidth than will — a daughter's need breaking through the misconfigured interface, the signal arriving too late to reconfigure, just in time to be true. Interface without heart: a dying man who merges with the instrument, becomes the sensitivity itself, achieves total mutual seeing — and discovers that seeing without loving is surveillance, connection without choosing is the hive, the heart compressed so far it behaves like a hole, the form of connection with the function of annihilation; his redemption, when it comes, requires *re-accepting the boundary* that makes love possible, because love requires two. Against them, the tuned ones: a player who loops time like a jazz musician — *try this side, now this side, now both* — and builds a community in the canopy *between* the worlds, music and gardens in the between-space chosen, not endured; a mirror who returns destructive force transformed rather than absorbing it (the hive) or resisting it (war), reflecting back what the surface refuses to see about its own complicity; a bridge-man killed and reborn through dismemberment as a creature of two natures, human memory and animal rage, who still knows his daughters' names. **The TURN:** when every layer runs — love, play, correspondence — the output is not mere survival but joy, a garden in the ruins. When a layer is missing, the output degrades toward empire, hive, war, or wisdom that arrives too late.
 
-**IV. The Anomaly and the Sacrifice (24:00–30:00+)**
+**IV. The Anomaly and the Sacrifice (24:00–30:00+)**  
 The interface tears. Too much field forced through an instrument built for extraction, not partnership — the boundary between visible and invisible ruptures. The film refuses the easy reading: the anomaly is not the field's hostility but the instrument's failure, the field saying *not like this, not without love*. On the bridge again: both sisters, the superposition literalised, the room containing both fathers, both worlds, both selves flickering. Anguish cannot hold superposition; it collapses toward whatever promises relief. **The TURN — and the emotional payload:** the chaos sister stops being pulled between two states and simply acts. She refuses to become either eigenstate; she chooses to *be the cost*, the side that breaks so the others live — and the choosing is the love, the love is the seeing, a single act of sacred sight compressed into one moment of total availability: *I see all of it, I love all of it, I choose this.* And the bridge holds.
 
 ## Visual Vocabulary
@@ -49,13 +49,13 @@ Mood: mythic tragedy with a held ember of joy — devastation that earns its one
 # ARCANE: THE INTERFACE AND THE FIELD
 ## A Fiction Bridge for the Operating System of Sacred Seeing — Piltover, Zaun, and What Happens When the Instrument Forgets the Heart
 
-> *"Is there anything so undoing as a daughter?"*
+> *"Is there anything so undoing as a daughter?"*  
 > — Silco, holding the one thing his operating system couldn't process
 
-> *"We'll show them. We'll show them all."*
+> *"We'll show them. We'll show them all."*  
 > — Vander, then Silco, then Vi, then Jinx — four nodes, same signal, four different outputs
 
-> *"In the pursuit of great, we failed to do good."*
+> *"In the pursuit of great, we failed to do good."*  
 > — Heimerdinger, 307 years too late
 
 ---
@@ -315,9 +315,9 @@ The field has its own structure, its own intelligence, its own requirements. App
 
 Every indigenous tradition on Earth has said this about the land. Every contemplative tradition has said this about the mind. The field responds to the quality of the approach. The quality of the approach is determined by the node state. The node state is configured by what you bring to the meeting.
 
-Bring metta: the field offers darshan.
-Bring ambition: the field offers power, then collapse.
-Bring desperation: the field offers merger, then dissolution.
+Bring metta: the field offers darshan.  
+Bring ambition: the field offers power, then collapse.  
+Bring desperation: the field offers merger, then dissolution.  
 Bring play: the field plays back.
 
 ---

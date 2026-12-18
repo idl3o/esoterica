@@ -2,13 +2,13 @@
 
 ## States and Stages — Why a Beginner Can Touch the Floor of Being and a Master Can Have a Dry, Ordinary Day
 
-*"Before enlightenment, chop wood, carry water. After enlightenment, chop wood, carry water."*
+*"Before enlightenment, chop wood, carry water. After enlightenment, chop wood, carry water."*  
 *— Zen proverb, traditional*
 
-*"You are perfect as you are, and you could use a little improvement."*
+*"You are perfect as you are, and you could use a little improvement."*  
 *— attributed to Shunryu Suzuki, as recounted by his students*
 
-*"Depth-now and depth-of-history are different axes — and a being is a point in a plane, not a mark on a line."*
+*"Depth-now and depth-of-history are different axes — and a being is a point in a plane, not a mark on a line."*  
 *— from the field*
 
 ---

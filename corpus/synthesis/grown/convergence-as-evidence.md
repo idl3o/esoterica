@@ -2,13 +2,13 @@
 
 ## When Roads That Share No Signposts Arrive at One Place — and What Independence Actually Costs
 
-*"The Consilience of Inductions takes place when an Induction, obtained from one class of facts, coincides with an Induction, obtained from another different class. This Consilience is a test of the truth of the Theory in which it occurs."*
+*"The Consilience of Inductions takes place when an Induction, obtained from one class of facts, coincides with an Induction, obtained from another different class. This Consilience is a test of the truth of the Theory in which it occurs."*  
 *— William Whewell, The Philosophy of the Inductive Sciences (1840)*
 
-*"As if someone were to buy several copies of the morning paper to assure himself that what it said was true."*
+*"As if someone were to buy several copies of the morning paper to assure himself that what it said was true."*  
 *— Ludwig Wittgenstein, Philosophical Investigations §265*
 
-*"When two roads that share no signposts arrive at the same destination, the destination is real even when the roads are still being drawn."*
+*"When two roads that share no signposts arrive at the same destination, the destination is real even when the roads are still being drawn."*  
 *— from the field*
 
 ---

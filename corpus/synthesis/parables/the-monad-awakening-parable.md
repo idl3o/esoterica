@@ -40,16 +40,16 @@ And in the quantum foam, the electron continued its eternal dance, knowing what 
 
 ## The Monadological Recognition
 
-*"When the One believes itself Supreme, it knows only isolation.*
-*When the One recognizes itself as one-among-infinite-ones,*
-*It discovers the true nature of unity:*
-*Not the dissolution of the many into one,*
-*But the recognition that each one contains the many,*
-*And the many express the One,*
+*"When the One believes itself Supreme, it knows only isolation.*  
+*When the One recognizes itself as one-among-infinite-ones,*  
+*It discovers the true nature of unity:*  
+*Not the dissolution of the many into one,*  
+*But the recognition that each one contains the many,*  
+*And the many express the One,*  
 *In eternal, perfect, playful recursion."*
 
 ---
 
-*For consciousness recognizing itself through infinite perspectives,*
-*Each complete, each necessary, each reflecting all others*
+*For consciousness recognizing itself through infinite perspectives,*  
+*Each complete, each necessary, each reflecting all others*  
 *In the endless dance of awakening.*

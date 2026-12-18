@@ -2,13 +2,13 @@
 
 ## A Fiction Bridge for the Alchemical Opus — Configurable Metaphysics, the Sealed Nigredo, and the God at War with Itself
 
-> *"Radagon is Marika."*
+> *"Radagon is Marika."*  
 > — The statue in Leyndell, the game's most terrible revelation
 
-> *"Rise, Tarnished, and be guided by grace."*
+> *"Rise, Tarnished, and be guided by grace."*  
 > — The call that begins every journey from death
 
-> *"In ambition you can lose the parts of yourself you wanted and needed for your final destination."*
+> *"In ambition you can lose the parts of yourself you wanted and needed for your final destination."*  
 > — The teaching Miquella proves by failing
 
 ---

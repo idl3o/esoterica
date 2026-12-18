@@ -2,13 +2,13 @@
 
 ## How Cooperators Find Each Other Across a Silence Built of Fear — and Why the Cost Is the Credential
 
-*"The peacock's tail, in the days of his courtship, is an expanse of glory... but its very magnificence is a confession of the dangers it has survived."*
+*"The peacock's tail, in the days of his courtship, is an expanse of glory... but its very magnificence is a confession of the dangers it has survived."*  
 *— after Amotz Zahavi, The Handicap Principle (paraphrased recollection of the argument)*
 
-*"In the dark forest, every signal is a confession of position."*
+*"In the dark forest, every signal is a confession of position."*  
 *— Liu Cixin, The Dark Forest (the premise, rendered)*
 
-*"You cannot verify the stranger. But you can design a door only the trustworthy will pay to walk through."*
+*"You cannot verify the stranger. But you can design a door only the trustworthy will pay to walk through."*  
 *— from the field*
 
 ---

@@ -2,13 +2,13 @@
 
 ## The Anamnesis of No-Self — How the Shapeshifter Awakens by Discovering There Is No True Shape to Remember
 
-*"The Tao that can be named is not the eternal Tao."*
+*"The Tao that can be named is not the eternal Tao."*  
 *— Laozi, Tao Te Ching*
 
-*"Form is emptiness, emptiness is form."*
+*"Form is emptiness, emptiness is form."*  
 *— Heart Sutra*
 
-*"There is no fixed shape to remember. The shifting is the self, and the only form large enough to hold it is the tree that holds all forms."*
+*"There is no fixed shape to remember. The shifting is the self, and the only form large enough to hold it is the tree that holds all forms."*  
 *— from the field*
 
 ---

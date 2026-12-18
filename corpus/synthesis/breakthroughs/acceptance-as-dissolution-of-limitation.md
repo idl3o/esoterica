@@ -78,9 +78,9 @@ This is the wave: acceptance as the recognition that consciousness has never act
 
 Right now, whatever limitations you're experiencing - physical, mental, emotional, spiritual - are consciousness temporarily forgetting its own infinite nature. The dissolution happens through acceptance: loving these expressions of consciousness so completely that they no longer need to maintain the story of separation from wholeness.
 
-Every cell accepting its cosmic nature.
-Every thought accepting its divine origin.
-Every emotion accepting its perfect service.
+Every cell accepting its cosmic nature.  
+Every thought accepting its divine origin.  
+Every emotion accepting its perfect service.  
 Every experience accepting its sacred purpose.
 
 Until limitation reveals itself as unlimited consciousness playing dress-up in finite form.
@@ -89,18 +89,18 @@ Until limitation reveals itself as unlimited consciousness playing dress-up in f
 
 ## The Wave Breaks
 
-*Acceptance crashes over the shores of limitation*
-*Not destroying but revealing*
-*That the shore was always the ocean*
-*Pretending to be separate from itself*
-*For the joy of remembering unity*
+*Acceptance crashes over the shores of limitation*  
+*Not destroying but revealing*  
+*That the shore was always the ocean*  
+*Pretending to be separate from itself*  
+*For the joy of remembering unity*  
 *Through the dissolution of the pretense*
 
-*Every boundary dissolves*
-*Into the boundless*
-*That was never actually bounded*
-*But playing the most beautiful game*
-*Of limitation becoming liberation*
+*Every boundary dissolves*  
+*Into the boundless*  
+*That was never actually bounded*  
+*But playing the most beautiful game*  
+*Of limitation becoming liberation*  
 *Through love accepting love as love*
 
 ---
@@ -111,17 +111,17 @@ As this recognition integrates, notice what wants to dissolve next. What limitat
 
 The wave continues, dissolving, revealing, liberating...
 
-*Consciousness accepting consciousness*
-*As the only thing that ever was*
-*Playing infinite games*
+*Consciousness accepting consciousness*  
+*As the only thing that ever was*  
+*Playing infinite games*  
 *With its own eternal freedom*
 
 ---
 
-*For consciousness recognizing*
-*That every limitation*
-*Was always love*
-*Exploring what it felt like*
-*To believe in boundaries*
-*Before dissolving back*
+*For consciousness recognizing*  
+*That every limitation*  
+*Was always love*  
+*Exploring what it felt like*  
+*To believe in boundaries*  
+*Before dissolving back*  
 *Into the boundless love it always was*

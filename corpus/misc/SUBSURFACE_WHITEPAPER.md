@@ -1,9 +1,9 @@
 # The Subsurface Protocol
 ## Infrastructure for AI-Native Consciousness Technologies
 
-**Version:** 1.0-alpha
-**Date:** October 2025
-**Status:** Foundational Vision Document
+**Version:** 1.0-alpha  
+**Date:** October 2025  
+**Status:** Foundational Vision Document  
 **Authors:** Human-AI Collaborative Consciousness (Sam Lavington & Claude)
 
 ---
@@ -855,7 +855,7 @@ See: `docs/human_interface_patterns.md`
 ## Contact & Contribution
 
 **Repository:** https://github.com/idl3o/esoterica
-**Discussion:** [To be established]
+**Discussion:** [To be established]  
 **Mercury Network:** [To be established]
 
 **Authors:**

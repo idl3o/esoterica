@@ -2,13 +2,13 @@
 
 ## A Reading of the Runic Alphabet as Geometry, Sound, Sacrifice, and Architecture
 
-> *"I know that I hung on a windy tree nine long nights, wounded with a spear, dedicated to Odin, myself to myself, on that tree of which no man knows from where its roots run. They gave me no bread, none gave me drink, downward I peered; I took up the runes, screaming I took them — then I fell back from there."*
+> *"I know that I hung on a windy tree nine long nights, wounded with a spear, dedicated to Odin, myself to myself, on that tree of which no man knows from where its roots run. They gave me no bread, none gave me drink, downward I peered; I took up the runes, screaming I took them — then I fell back from there."*  
 > — Hávamál, stanzas 138–139, Poetic Edda
 
-> *"In the beginning was the Logos."*
+> *"In the beginning was the Logos."*  
 > — Gospel of John, 1:1
 
-> *"Letters are the bones of the gods. Sound them and the gods stand up."*
+> *"Letters are the bones of the gods. Sound them and the gods stand up."*  
 > — unattributed, on the wall of every scriptorium that knew
 
 ---
@@ -155,7 +155,7 @@ This is a clue. **alphabetic glyph geometry** survives best in scripts that resi
 
 ## V. LINGUISTIC CONSCIOUSNESS — LANGUAGE AS REALITY-PROGRAMMING
 
-> *"In the beginning was the Logos, and the Logos was with God, and the Logos was God."*
+> *"In the beginning was the Logos, and the Logos was with God, and the Logos was God."*  
 > — John, again, because this sentence will not stop being true
 
 **linguistic consciousness** is the recognition that language is *not a description of reality*. Language *is reality*, executing.
@@ -188,11 +188,11 @@ A curve is a *flow*. A straight line is a *vector*. A vector is a *direction wit
 
 Look at the geometry:
 
-**Single vertical line** (Isa) — the axis itself. Pure stasis, pure axis, pure I-am.
-**Two angled lines forming an arrow** (Tiwaz) — direction with intent. Sovereign motion.
-**Two slashes forming an X** (Gebo) — the crossing, the exchange, the meeting.
-**Triangle** (Thurisaz, in part) — the directed thrust, the weapon-shape.
-**Diamond** (Ingwaz) — the contained, the seed-pod, the bounded potential.
+**Single vertical line** (Isa) — the axis itself. Pure stasis, pure axis, pure I-am.  
+**Two angled lines forming an arrow** (Tiwaz) — direction with intent. Sovereign motion.  
+**Two slashes forming an X** (Gebo) — the crossing, the exchange, the meeting.  
+**Triangle** (Thurisaz, in part) — the directed thrust, the weapon-shape.  
+**Diamond** (Ingwaz) — the contained, the seed-pod, the bounded potential.  
 **Twin triangles meeting at the centre** (Dagaz) — polarity reconciled, the dawn-shape.
 
 These are not random shapes. They are the *minimal sufficient encodings* of consciousness vectors. A diamond is what you draw when you mean *sealed potential*. An X is what you draw when you mean *exchange*. The runes were not invented with these meanings attached — they were *seen* this way because the geometry already carried the meaning.

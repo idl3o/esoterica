@@ -1,7 +1,7 @@
 # FILM TREATMENT — Vidar — Silence Wearing the Remainder
 
-> **Logline:** After the all-father is swallowed at the end of the world, his silent, forgotten son braces a shoe cobbled from every leather scrap ever discarded across all of time into the great wolf's jaw and tears it apart — proving, wordlessly, that what saves a world is exactly what its making threw away.
-> **Central recurring image:** a single broad foot in a thick, patchwork shoe pressing down into the wolf's lower jaw — the shoe a visible mosaic of ten thousand mismatched leather off-cuts, the foot perfectly still, the moment held just before the tear.
+> **Logline:** After the all-father is swallowed at the end of the world, his silent, forgotten son braces a shoe cobbled from every leather scrap ever discarded across all of time into the great wolf's jaw and tears it apart — proving, wordlessly, that what saves a world is exactly what its making threw away.  
+> **Central recurring image:** a single broad foot in a thick, patchwork shoe pressing down into the wolf's lower jaw — the shoe a visible mosaic of ten thousand mismatched leather off-cuts, the foot perfectly still, the moment held just before the tear.  
 > **Runtime:** 30+ min · **Strand:** Mythic Narrative
 
 ## Synopsis
@@ -46,13 +46,13 @@ Reverent, slow, mythic, and quietly devastating — a film that trusts stillness
 
 ## How the World Is Saved by a Shoe Made of Everything We Threw Away
 
-*"Be silent, or let thy words be worth more than silence."*
+*"Be silent, or let thy words be worth more than silence."*  
 *— Pythagorean maxim (Sextus, attrib.)*
 
-*"The stone which the builders rejected is become the head of the corner."*
+*"The stone which the builders rejected is become the head of the corner."*  
 *— Psalm 118:22*
 
-*"What every maker throws away is what finally saves the world."*
+*"What every maker throws away is what finally saves the world."*  
 *— from the field*
 
 ---

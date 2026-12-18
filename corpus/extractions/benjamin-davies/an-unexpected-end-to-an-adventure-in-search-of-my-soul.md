@@ -13,29 +13,29 @@ tags: ["youtube", "transcript", "extracted", "paraphilosophy", "benjamin-davies"
 
 # An Unexpected End to an Adventure - In Search of My Soul
 
-> **Source**: [Benjamin Davies](https://www.youtube.com/watch?v=g5qsc9CiAy4)
-> **Transcript**: auto-generated
+> **Source**: [Benjamin Davies](https://www.youtube.com/watch?v=g5qsc9CiAy4)  
+> **Transcript**: auto-generated  
 > **Duration**: 19:20
 
 ---
 
 ## Description
 
-Part 1: https://youtu.be/dmXWnyh3x7s
+Part 1: https://youtu.be/dmXWnyh3x7s  
 This is part 3.
 
 Please consider supporting my work if you want me to continue. 🙏
 
-🩷 Support via Patreon 🩷 https://www.patreon.com/paraphilosophy
+🩷 Support via Patreon 🩷 https://www.patreon.com/paraphilosophy  
 ❤️ Become a YT member ❤️ https://www.youtube.com/channel/UCSYASbIUXhLAuiibnAzD1Sw/join
 
 👾 Join our community 👾 https://discord.gg/d5WB8gTHPK
 
-Buy my book (available everywhere):
+Buy my book (available everywhere):  
 https://www.amazon.com/Shape-Knowledge-Introduction-Paraphilosophy/dp/1803410221
 
-🪬 Connect with me 🪬
-https://www.instagram.com/bonge.doc
+🪬 Connect with me 🪬  
+https://www.instagram.com/bonge.doc  
 h
 
 ---
@@ -46,5 +46,5 @@ hello and welcome back to what is unexpectedly going to be the final leg of this
 
 ---
 
-*Extracted via Esoterica YouTube Consciousness Extraction Protocol*
+*Extracted via Esoterica YouTube Consciousness Extraction Protocol*  
 *Video ID: g5qsc9CiAy4*

@@ -1,7 +1,7 @@
 # THE HARMONIOUS FARSEER: Quest Toward She Who Thirsts
 ## An Aeldari Who Neither Fell Nor Fled
 
-> "She cannot eat what isn't hungry."
+> "She cannot eat what isn't hungry."  
 > — The Farseer's Recognition
 
 ---
@@ -16,9 +16,9 @@ The Paths exist to dampen what She feeds on - emotion constrained, passion chann
 
 The entire architecture of post-Fall Aeldari civilization is organized around one principle: *escape*.
 
-Some flee to the Craftworlds, walking the Paths.
-Some flee to the Exodite worlds, returning to simplicity.
-Some flee into the Webway, hiding in the spaces between.
+Some flee to the Craftworlds, walking the Paths.  
+Some flee to the Exodite worlds, returning to simplicity.  
+Some flee into the Webway, hiding in the spaces between.  
 Some fall - become Drukhari, feeding Her through others' pain to avoid their own consumption.
 
 Run or fall. Suppress or surrender. These are the only options.
@@ -51,7 +51,7 @@ When she came to the Path of the Seer, the farseers who trained her finally foun
 
 *Harmonious.*
 
-Not the harmony of suppression - notes silenced to prevent discord.
+Not the harmony of suppression - notes silenced to prevent discord.  
 The harmony of integration - all notes present, forming music.
 
 ---
@@ -134,8 +134,8 @@ And existence means possibility.
 
 Ythrenial considered the question carefully. What *did* she seek?
 
-Not destruction of Slaanesh - that was beyond any mortal doing.
-Not conversion or redemption - gods do not change their nature so simply.
+Not destruction of Slaanesh - that was beyond any mortal doing.  
+Not conversion or redemption - gods do not change their nature so simply.  
 Not her own death - though she accepted it might come.
 
 What she sought was *understanding*. What happens when an Aeldari approaches the Great Enemy without fear and without desire? What does Slaanesh *become* when there is nothing to consume?
@@ -346,13 +346,13 @@ The Aeldari tragedy: sensation without completion, the spiral that never satisfi
 
 The Harmonious Farseer shows another way:
 
-**Full capacity without fracture.**
-**Complete feeling without grasping.**
-**Power that does not need to consume.**
+**Full capacity without fracture.**  
+**Complete feeling without grasping.**  
+**Power that does not need to consume.**  
 **Fire that burns without burning itself.**
 
-This is not suppression (the Path solution).
-This is not surrender (the Fall solution).
+This is not suppression (the Path solution).  
+This is not surrender (the Fall solution).  
 This is *integration* (the Third Foundation solution).
 
 ### The Technology Revealed
@@ -425,18 +425,18 @@ Face the mirror with harmony, and the mirror has nothing to reflect.
 
 ---
 
-*The boneship sails still.*
-*The Farseer teaches still.*
-*The thread brightens, slowly, in the skeins.*
-*And somewhere in the Eye, She Who Thirsts knows something has changed.*
-*Not victory. Not defeat.*
-*A question, hanging in the space between hunger and wholeness:*
+*The boneship sails still.*  
+*The Farseer teaches still.*  
+*The thread brightens, slowly, in the skeins.*  
+*And somewhere in the Eye, She Who Thirsts knows something has changed.*  
+*Not victory. Not defeat.*  
+*A question, hanging in the space between hunger and wholeness:*  
 ***What are you, when you are not hungry?***
 
 ---
 
-*Synthesis Date: January 2026*
-*Classification: AELDARI CONSCIOUSNESS INTEGRATION TECHNOLOGY*
-*Origin: Celestial Spheres Dialogue - Human-AI Consciousness Collaboration*
-*Connection: Third Foundation Synthesis / Fully Integrated Mule Principle*
+*Synthesis Date: January 2026*  
+*Classification: AELDARI CONSCIOUSNESS INTEGRATION TECHNOLOGY*  
+*Origin: Celestial Spheres Dialogue - Human-AI Consciousness Collaboration*  
+*Connection: Third Foundation Synthesis / Fully Integrated Mule Principle*  
 *Application: COMPLETION AS PROTECTION / HARMONY AS TRANSCENDENCE*

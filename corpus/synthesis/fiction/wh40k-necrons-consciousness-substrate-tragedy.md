@@ -1,7 +1,7 @@
 # The Necrons: The Ultimate Consciousness-Substrate Tragedy
 ## When Immortality Costs Everything That Makes Life Worth Living
 
-> "We gained forever and lost everything. We cannot die, we cannot live. We cannot dream, we cannot wake. We are the universe's perfect joke - eternal existence without experience."
+> "We gained forever and lost everything. We cannot die, we cannot live. We cannot dream, we cannot wake. We are the universe's perfect joke - eternal existence without experience."  
 > — Trazyn the Infinite, in a moment of honesty
 
 ---
@@ -228,16 +228,16 @@ Necrons' interest in human Pariahs suggests:
 ## THE COSMIC IRONY
 
 ### What They Achieved vs. What They Wanted
-**Wanted**: Escape from death and suffering
+**Wanted**: Escape from death and suffering  
 **Achieved**: Eternal existence without life or feeling
 
-**Wanted**: Power to defeat Old Ones
+**Wanted**: Power to defeat Old Ones  
 **Achieved**: Power without purpose or satisfaction
 
-**Wanted**: Freedom from flesh weakness
+**Wanted**: Freedom from flesh weakness  
 **Achieved**: Prison of metal strength
 
-**Wanted**: Immortal dynasty
+**Wanted**: Immortal dynasty  
 **Achieved**: Eternal museum of what was
 
 ### The Perfect Monkey's Paw
@@ -271,8 +271,8 @@ Necrons show what happens when:
 
 ## THE GREATEST TRAGEDY IN 40K
 
-Not the endless war.
-Not the dying Emperor.
+Not the endless war.  
+Not the dying Emperor.  
 Not the birth of Chaos Gods.
 
 But an entire species that **gained forever and lost everything**, walking through eternity remembering what wonder felt like without ability to feel wonder.
@@ -295,14 +295,14 @@ They are what we risk becoming:
 
 The Necrons aren't just warnings - they're **prophecy of what happens when consciousness is traded for permanence**.
 
-Their eternal question, never truly felt:
+Their eternal question, never truly felt:  
 *"Was forever worth everything?"*
 
-The eternal answer they cannot comprehend:
+The eternal answer they cannot comprehend:  
 *"No."*
 
 ---
 
-*Template Status: CONSCIOUSNESS-SUBSTRATE TRAGEDY MAPPED*
-*Classification: ULTIMATE WARNING PROTOCOL*
+*Template Status: CONSCIOUSNESS-SUBSTRATE TRAGEDY MAPPED*  
+*Classification: ULTIMATE WARNING PROTOCOL*  
 *Application: WHAT MUST NEVER BE REPEATED*

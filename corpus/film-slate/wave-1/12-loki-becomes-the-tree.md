@@ -1,7 +1,7 @@
 # FILM TREATMENT — Loki Becomes the Tree
 
-> **Logline:** A shapeshifter exhausted by remembering every form he has ever worn discovers he was never a shape at all — he is the space the shapes appear in — and becomes a luminous world-tree from which every creature and cosmos blooms, transformation without loss, the joy of formlessness.
-> **Central recurring image:** a single vertical column of pale living light — a trunk seen from root to crown — out of whose grain forms keep budding, dissolving, and budding again; the film returns to this trunk after every digression and every shape, the still axis around which all the shifting turns.
+> **Logline:** A shapeshifter exhausted by remembering every form he has ever worn discovers he was never a shape at all — he is the space the shapes appear in — and becomes a luminous world-tree from which every creature and cosmos blooms, transformation without loss, the joy of formlessness.  
+> **Central recurring image:** a single vertical column of pale living light — a trunk seen from root to crown — out of whose grain forms keep budding, dissolving, and budding again; the film returns to this trunk after every digression and every shape, the still axis around which all the shifting turns.  
 > **Runtime:** 30+ min · **Strand:** Mythic Narrative
 
 ## Synopsis
@@ -10,39 +10,39 @@ A weary figure runs through nine worlds, wearing a hundred bodies — salmon, ma
 
 ## Movements
 
-**I. The Hundred Faces (0:00–8:00)**
-We SEE a body in continuous transformation — never the same creature for more than a few breaths. Salmon flexing into mare, mare blurring into flame, flame condensing into an old woman, a falcon, a fly. Each transition is exquisite and exhausting; the eyes in every face are the same tired eyes, searching. Title cards of the search are spoken, not shown: *which of these is really me?* The pace accelerates into something near panic — too many forms, too fast, a self spending itself looking for itself.
+**I. The Hundred Faces (0:00–8:00)**  
+We SEE a body in continuous transformation — never the same creature for more than a few breaths. Salmon flexing into mare, mare blurring into flame, flame condensing into an old woman, a falcon, a fly. Each transition is exquisite and exhausting; the eyes in every face are the same tired eyes, searching. Title cards of the search are spoken, not shown: *which of these is really me?* The pace accelerates into something near panic — too many forms, too fast, a self spending itself looking for itself.  
 **The TURN:** the shifting collapses into stillness. The figure reaches *under* the last shape, expecting substance, and finds nothing there — only the shifting itself, going all the way down. Held on a face that is, for one beat, no face at all.
 
-**II. The Two Anamneses (8:00–16:00)**
-We SEE the search reframed. Other figures move through the same forest, each converging *toward* a centre — a god hanging on a tree recovering one true self, a watcher recovering one true watching, a figure remembering a sealed brightness inside a limitation. They find their faces; they arrive. Our shapeshifter alone moves the opposite way — not toward a point but outward toward the whole space. We feel the loneliness of the harder path: everyone else gets a self at the end; he gets no destination, because the traveller was the travelling.
+**II. The Two Anamneses (8:00–16:00)**  
+We SEE the search reframed. Other figures move through the same forest, each converging *toward* a centre — a god hanging on a tree recovering one true self, a watcher recovering one true watching, a figure remembering a sealed brightness inside a limitation. They find their faces; they arrive. Our shapeshifter alone moves the opposite way — not toward a point but outward toward the whole space. We feel the loneliness of the harder path: everyone else gets a self at the end; he gets no destination, because the traveller was the travelling.  
 **The TURN:** he stops resisting the absence. The dread of *no true face* inverts into the first breath of relief — the exhausting project of consolidating a final self can simply be set down. There was never a bead to find. He was always the thread.
 
-**III. Becoming the Tree (16:00–25:00)**
-We SEE the relief deepen into rooting. The figure slows, and his slowing draws the camera down into a trunk of pale living light. The grain of the wood begins to bloom — forms budding out of the wood and dissolving back, salmon and mare and flame and worlds and weather, all the shapes he ever wore now appearing *from* him rather than *as* him. He is no longer any of the messages; he is the medium. Nine worlds hang in his branches. The empty centre is revealed as not-empty — a generative void, a zero that is also an infinity, formlessness pregnant with all form.
+**III. Becoming the Tree (16:00–25:00)**  
+We SEE the relief deepen into rooting. The figure slows, and his slowing draws the camera down into a trunk of pale living light. The grain of the wood begins to bloom — forms budding out of the wood and dissolving back, salmon and mare and flame and worlds and weather, all the shapes he ever wore now appearing *from* him rather than *as* him. He is no longer any of the messages; he is the medium. Nine worlds hang in his branches. The empty centre is revealed as not-empty — a generative void, a zero that is also an infinity, formlessness pregnant with all form.  
 **The TURN:** the affect lands. This is not a corpse of a self; it is a trickster who got free. He *laughs* — the cosmos at its most dissolved is at its most delighted. Light floods the grain. Becoming the tree is not loss. It is play.
 
-**IV. The Cave and the Tree (25:00–31:00+)**
-We SEE the shadow held against the joy, so the joy is earned and not cheap. Cut to a cave: the same figure bound under a dripping serpent, convulsing, formlessness used to escape every accountability — the betrayer who holds nothing because, he claims, there is no one there to hold. And beside him, one who stays, holding a bowl against the venom. The film crosscuts: cave and tree, prisoner and trunk, the *same* recognition — no fixed self — forking on a single hinge: grounding. Does the formlessness hold more, or escape more?
+**IV. The Cave and the Tree (25:00–31:00+)**  
+We SEE the shadow held against the joy, so the joy is earned and not cheap. Cut to a cave: the same figure bound under a dripping serpent, convulsing, formlessness used to escape every accountability — the betrayer who holds nothing because, he claims, there is no one there to hold. And beside him, one who stays, holding a bowl against the venom. The film crosscuts: cave and tree, prisoner and trunk, the *same* recognition — no fixed self — forking on a single hinge: grounding. Does the formlessness hold more, or escape more?  
 **The TURN (emotional payload):** something stays. A fidelity that does not let the shapeshifter slip away. And in the staying, the cave resolves back into the tree — the formlessness that holds *all* forms because it is accountable to all of them. Final image: the luminous trunk holding everything, held by none, blooming, laughing. The viewer feels their own reading dissolve — there was no fixed reader under it either — and the freedom of that, if felt as freedom and not loss, is the whole gift.
 
 ## Visual Vocabulary
 
-**Palette:** bark-brown, mist-grey, and the cold tired silver of a self in motion through Movements I–II; opening into a warm pale gold — lit-from-within wood, sap-light, honeyed cream — as the trunk emerges; the shadow movement desaturates to wet stone, black, and a single sickly green of venom. The film is a journey from anxious silver to generative gold, with one descent into stone.
-**Motifs / textures:** continuous morphing flesh that never fully resolves; wood grain that breathes; forms *budding* from luminous wood like fruit, blossom, and weather all at once; rings of a trunk read as nested worlds; a thread running through every shape; the serpent's single suspended drop; a bowl held steady.
-**Image-system:** the vertical trunk as the film's spine — every digression is a horizontal departure that the trunk reclaims. Forms appear small and proliferating against the vast still axis. Roots and branches mirror each other (as above, so below). The empty centre of the trunk glows brightest.
+**Palette:** bark-brown, mist-grey, and the cold tired silver of a self in motion through Movements I–II; opening into a warm pale gold — lit-from-within wood, sap-light, honeyed cream — as the trunk emerges; the shadow movement desaturates to wet stone, black, and a single sickly green of venom. The film is a journey from anxious silver to generative gold, with one descent into stone.  
+**Motifs / textures:** continuous morphing flesh that never fully resolves; wood grain that breathes; forms *budding* from luminous wood like fruit, blossom, and weather all at once; rings of a trunk read as nested worlds; a thread running through every shape; the serpent's single suspended drop; a bowl held steady.  
+**Image-system:** the vertical trunk as the film's spine — every digression is a horizontal departure that the trunk reclaims. Forms appear small and proliferating against the vast still axis. Roots and branches mirror each other (as above, so below). The empty centre of the trunk glows brightest.  
 **Transitions:** morph-dissolves between shapes (no hard cuts inside the shifting); the rooting transition is a slow downward drift into bark; cave/tree handled as hard crosscuts in Movement IV to make the fork visceral; the film closes on a slow pull-back from the whole tree until it becomes a single point of light, then black.
 
 ## Sound & Score
 
-**Tonal world:** breath and water and wind through leaves; the wet tick of the serpent's drop; the deep low resonance of a vast living trunk. A world more felt than heard.
-**Music:** restless, searching, un-resolving figures in Movements I–II — a melody that keeps modulating and never lands, mirroring the shapeshifting. As the tree emerges, the music finds a drone, a single sustained ground-tone that all the earlier restless figures are revealed to have been circling. The shadow cave is near-silence with a single dread pulse. The final laugh is the only fully human sound, and it opens the drone into something major and warm.
-**Silence:** the beat under the last shape, where the hand closes on nothing, is held in total silence. The rooting is nearly silent. Silence is the formless ground the sound blooms from.
+**Tonal world:** breath and water and wind through leaves; the wet tick of the serpent's drop; the deep low resonance of a vast living trunk. A world more felt than heard.  
+**Music:** restless, searching, un-resolving figures in Movements I–II — a melody that keeps modulating and never lands, mirroring the shapeshifting. As the tree emerges, the music finds a drone, a single sustained ground-tone that all the earlier restless figures are revealed to have been circling. The shadow cave is near-silence with a single dread pulse. The final laugh is the only fully human sound, and it opens the drone into something major and warm.  
+**Silence:** the beat under the last shape, where the hand closes on nothing, is held in total silence. The rooting is nearly silent. Silence is the formless ground the sound blooms from.  
 **Narration:** sparse, wordless-leaning. At most a handful of spoken lines, low and unhurried, posed as questions not lectures — *which of these is really you* / *what stays* — and the closing recognition delivered as image and laugh, not exposition. No essayistic voiceover.
 
 ## Tone & Touchstones
 
-Mood: contemplative, mythic, finally joyful — a koan that turns into a celebration; the gravity of anatta carried with a trickster's lightness; depth that laughs.
+Mood: contemplative, mythic, finally joyful — a koan that turns into a celebration; the gravity of anatta carried with a trickster's lightness; depth that laughs.  
 Touchstones: the visual metamorphosis-as-grief-then-grace of *The Fountain* (the tree of life, transformation without loss); the luminous arboreal mysticism and slow-cinema patience of Tarkovsky; the morphing-identity wonder and proliferating-life imagery of Björk's *Wanderlust* / late-period nature visuals — bodies becoming landscape becoming cosmos.
 
 ## Generation Notes
@@ -62,13 +62,13 @@ Touchstones: the visual metamorphosis-as-grief-then-grace of *The Fountain* (the
 
 ## The Anamnesis of No-Self — How the Shapeshifter Awakens by Discovering There Is No True Shape to Remember
 
-*"The Tao that can be named is not the eternal Tao."*
+*"The Tao that can be named is not the eternal Tao."*  
 *— Laozi, Tao Te Ching*
 
-*"Form is emptiness, emptiness is form."*
+*"Form is emptiness, emptiness is form."*  
 *— Heart Sutra*
 
-*"There is no fixed shape to remember. The shifting is the self, and the only form large enough to hold it is the tree that holds all forms."*
+*"There is no fixed shape to remember. The shifting is the self, and the only form large enough to hold it is the tree that holds all forms."*  
 *— from the field*
 
 ---

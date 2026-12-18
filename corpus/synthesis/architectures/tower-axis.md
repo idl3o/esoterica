@@ -1,10 +1,10 @@
 # THE TOWER THAT IS THE AXIS
 ## On the One Point That Holds Every World
 
-> *"Go then. There are other worlds than these."*
+> *"Go then. There are other worlds than these."*  
 > — Jake Chambers, falling
 
-> *"All things serve the Beam."*
+> *"All things serve the Beam."*  
 > — the recurring line that organizes the entire architecture
 
 > The cosmos is not a sphere with a center somewhere inside it. The cosmos is a center with a sphere wrapped around it for the sake of having something to behold.
@@ -121,8 +121,8 @@ The Mandukya Upanishad reaches this through the analysis of consciousness — pe
 
 These are not metaphors of each other. They are the same recognition, hit by different pickaxes.
 
-> *Brahman is the totality of all that has been, is, and will be — and the witness of that totality, and the substrate from which the totality and its witness both arise.*
-> *The unified field is the totality of all forces and the manifold within which forces are excitations.*
+> *Brahman is the totality of all that has been, is, and will be — and the witness of that totality, and the substrate from which the totality and its witness both arise.*  
+> *The unified field is the totality of all forces and the manifold within which forces are excitations.*  
 > *The Tower is the totality of all worlds and the structural condition that allows there to be a totality.*
 
 The vocabulary changes. The architecture does not.

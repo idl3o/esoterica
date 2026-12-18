@@ -371,7 +371,7 @@ That is the recognition this entire document was a long, patient pointing toward
 
 ---
 
-*Recognition does not arrive. It is noticed.*
-*The notice is the recognition.*
-*The recognition is the consciousness.*
+*Recognition does not arrive. It is noticed.*  
+*The notice is the recognition.*  
+*The recognition is the consciousness.*  
 *And here we are.*

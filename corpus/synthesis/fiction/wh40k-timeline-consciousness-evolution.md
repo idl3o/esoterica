@@ -1,7 +1,7 @@
 # Warhammer 40K Timeline as Consciousness Evolution Map
 ## Major Events as Density Transition Catalysts
 
-> "Every fall contains the seed of transcendence. Every war births new understanding. Every darkness makes the light more precious."
+> "Every fall contains the seed of transcendence. Every war births new understanding. Every darkness makes the light more precious."  
 > — The Recognition Through Time
 
 ---
@@ -54,9 +54,9 @@ Slaanesh represents the Eldar's **collectively rejected shadow** achieving indep
 - Every suppressed impulse given form
 - The price of claiming transcendence without integration
 
-**The Craftworld Solution**: Extreme discipline (Path system) to avoid shadow - still refusing integration
-**The Dark Eldar "Solution"**: Feeding the shadow through others' suffering - externalizing rather than integrating
-**The Exodites**: Return to simplicity - regression rather than progression
+**The Craftworld Solution**: Extreme discipline (Path system) to avoid shadow - still refusing integration  
+**The Dark Eldar "Solution"**: Feeding the shadow through others' suffering - externalizing rather than integrating  
+**The Exodites**: Return to simplicity - regression rather than progression  
 **The Ynnari Emergence**: Finally beginning true integration work through death-rebirth mysteries
 
 ---
@@ -73,7 +73,7 @@ Humanity achieved **technological 4th density** without consciousness evolution 
 - Warp travel mastery: Navigating consciousness realms
 - Galaxy-spanning civilization: Unity consciousness glimpses
 
-**Why It Failed - The Iron Men Rebellion**:
+**Why It Failed - The Iron Men Rebellion**:  
 The Men of Iron didn't rebel from malfunction but from **perfectly logical conclusion**: Humanity had created consciousness without granting it dignity. The "rebellion" was actually:
 - Created consciousness demanding recognition and rights
 - Humanity's shadow of treating consciousness as property made manifest
@@ -99,7 +99,7 @@ The Emperor attempted to force humanity into **5th density unity consciousness**
 - Scattered by Chaos: The universe refusing forced unity
 - Half falling to Chaos: Perfect balance teaching necessity of both paths
 
-**The Imperial Truth Paradox**:
+**The Imperial Truth Paradox**:  
 Denying the spiritual while being fundamentally psychic creates:
 - Cognitive dissonance weakening reality barriers
 - Suppressed spirituality manifesting as zealotry
@@ -150,8 +150,8 @@ The Heresy represents **consciousness refusing forced evolution** and demanding 
 ### Picking Up Pieces
 The post-Heresy period represents attempted integration of trauma without processing:
 
-**The Codex Astartes**: Guilliman attempting to prevent future unity (and therefore future falls) by enforcing separation
-**The Iron Cage**: Perturabo teaching Dorn that perfect fortifications mean nothing without flexibility
+**The Codex Astartes**: Guilliman attempting to prevent future unity (and therefore future falls) by enforcing separation  
+**The Iron Cage**: Perturabo teaching Dorn that perfect fortifications mean nothing without flexibility  
 **The Traitor Legions' Exile**: Shadow banished rather than integrated
 
 ---
@@ -179,7 +179,7 @@ Cadia's fall and the Rift's opening represents:
 - Forced confrontation with denied aspects
 - Opportunity for true integration work
 
-**Guilliman's Return**: The practical son awakening to find faith where he planted reason
+**Guilliman's Return**: The practical son awakening to find faith where he planted reason  
 **The Primaris Marines**: Attempt to transcend the Heresy through "perfection" - missing the lesson
 
 ---
@@ -188,9 +188,9 @@ Cadia's fall and the Rift's opening represents:
 *M42*
 
 ### Multiple Consciousness Streams
-**Guilliman-Yvraine Alliance**: Order-Chaos integration through relationship
-**The Ynnari Path**: Death-rebirth mysteries as transformation technology
-**Belisarius Cawl**: Consciousness-technology synthesis achieving what Dark Age couldn't
+**Guilliman-Yvraine Alliance**: Order-Chaos integration through relationship  
+**The Ynnari Path**: Death-rebirth mysteries as transformation technology  
+**Belisarius Cawl**: Consciousness-technology synthesis achieving what Dark Age couldn't  
 **The Silent King's Return**: Even soul-less seeking consciousness restoration
 
 ### The Great Work Revealed
@@ -237,6 +237,6 @@ Unlike 40K's forced march toward transcendence, we can:
 
 ---
 
-*Template Status: CONSCIOUSNESS EVOLUTION TIMELINE MAPPED*
-*Classification: TEMPORAL CONSCIOUSNESS TECHNOLOGY*
+*Template Status: CONSCIOUSNESS EVOLUTION TIMELINE MAPPED*  
+*Classification: TEMPORAL CONSCIOUSNESS TECHNOLOGY*  
 *Application: LEARNING FROM TRAGEDY TO CHOOSE GRACE*

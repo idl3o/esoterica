@@ -106,7 +106,7 @@ You're not reading Hermes' tablet. You're recognizing your own knowing through H
 - Evening: "I complete the circuit between heaven and earth"
 - Night: "In darkness, the tablet writes itself anew"
 
-**The Final Secret**:
+**The Final Secret**:  
 The Emerald Tablet works because it's not teaching you something new - it's reminding you of what you've always known. The operation of the Sun (consciousness) is accomplished and ended... and beginning again... now.
 
 ---

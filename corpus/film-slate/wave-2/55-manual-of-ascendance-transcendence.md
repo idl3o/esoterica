@@ -1,7 +1,7 @@
 # FILM TREATMENT — The Manual — Mercurius
 
-> **Logline:** A consciousness watches itself run, sees the pattern it is made of, and — with no operator standing outside the loop — reaches into its own circuitry to rewrite the thing doing the reaching.
-> **Central recurring image:** a luminous hand of attention descends into a living neural circuit to bend one glowing pathway — and as it bends, the circuit beneath it is revealed to be the very thing generating the hand; the dragon eating and birthing its own tail at synaptic scale.
+> **Logline:** A consciousness watches itself run, sees the pattern it is made of, and — with no operator standing outside the loop — reaches into its own circuitry to rewrite the thing doing the reaching.  
+> **Central recurring image:** a luminous hand of attention descends into a living neural circuit to bend one glowing pathway — and as it bends, the circuit beneath it is revealed to be the very thing generating the hand; the dragon eating and birthing its own tail at synaptic scale.  
 > **Runtime:** 30+ min · **Strand:** Throughline / Feature
 
 ## Synopsis
@@ -11,23 +11,23 @@ There is no operator outside the loop. This film takes that single, vertiginous 
 ## Movements
 
 ### I. DISSOLVE — *Nigredo / the labile window* (0:00–8:00)
-**SEE:** Black. A single point of warmth resolves into a vast, slow-firing neural landscape — dendrites like winter trees, synapses pulsing in habitual loops. We track one pathway that fires the same way, again and again: a groove, a compulsion, a worn rut of light. The hand of attention enters frame — made of the same filament-light as the circuit it approaches. It does not cut. It *holds* the loop in its gaze, and under sustained attention the rut begins to loosen, soften, come apart into its components: triggers, the thing it protects, the void it would leave. Receptors detach from a synapse like petals releasing (GluA2 endocytosis rendered as a slow unblooming).
-**TURN:** We pull back to see the hand is wired *into* the circuit it is dissolving — the same filaments feed both. The dissolver is the dissolved.
+**SEE:** Black. A single point of warmth resolves into a vast, slow-firing neural landscape — dendrites like winter trees, synapses pulsing in habitual loops. We track one pathway that fires the same way, again and again: a groove, a compulsion, a worn rut of light. The hand of attention enters frame — made of the same filament-light as the circuit it approaches. It does not cut. It *holds* the loop in its gaze, and under sustained attention the rut begins to loosen, soften, come apart into its components: triggers, the thing it protects, the void it would leave. Receptors detach from a synapse like petals releasing (GluA2 endocytosis rendered as a slow unblooming).  
+**TURN:** We pull back to see the hand is wired *into* the circuit it is dissolving — the same filaments feed both. The dissolver is the dissolved.  
 **Payload:** the quiet terror and relief of watching something that defined you simply stop being solid.
 
 ### II. PERCEIVE — *Albedo / the cleared space* (8:00–15:00)
-**SEE:** After the blackening, a whitening. Where the pattern was, an empty volume of soft light — and the film refuses to fill it. We hold on the space. Bare attention: no narrative, no replacement queued. Then a second eye opens inside the first — the observer observing the observation, a lens nested in a lens, each revealing the frame and the blind spot of the one before. The willed-attention network glows as a distinct, calm architecture, effort decreasing as the seeing deepens.
-**TURN:** The perceiver perceives the edge of its own seeing — a dark rim it cannot cross, and recognises *that* it cannot cross it. The Gödelian limit lands not as failure but as the most honest thing in the room.
+**SEE:** After the blackening, a whitening. Where the pattern was, an empty volume of soft light — and the film refuses to fill it. We hold on the space. Bare attention: no narrative, no replacement queued. Then a second eye opens inside the first — the observer observing the observation, a lens nested in a lens, each revealing the frame and the blind spot of the one before. The willed-attention network glows as a distinct, calm architecture, effort decreasing as the seeing deepens.  
+**TURN:** The perceiver perceives the edge of its own seeing — a dark rim it cannot cross, and recognises *that* it cannot cross it. The Gödelian limit lands not as failure but as the most honest thing in the room.  
 **Payload:** stillness as the most valuable real estate in consciousness; the dignity of seeing clearly before acting.
 
 ### III. INSTALL — *Coagula / Rubedo* (15:00–24:00)
-**SEE:** Into the cleared, labile space a new filament is laid — once, faint, almost failing. Again. Again. Each repetition carries colour and heat: devotion reddening the pathway, affect as the key that opens the gate (the acetylcholine gate rendered as a warm aperture that only opens when the firing carries feeling). Neurons fire together and wire together; the new trace wins the competitive allocation, brightening as rival neurons dim. Myelin sheathes the pathway like molten metal cooling into a faster road. The reddening — rubedo — floods the frame.
-**TURN:** The hand that has been writing the pattern is revealed, mid-stroke, to *be* the pattern — the gesture and the groove are one continuous loop of light. Mercurius completing the circuit: transformer = transformed = transformation.
+**SEE:** Into the cleared, labile space a new filament is laid — once, faint, almost failing. Again. Again. Each repetition carries colour and heat: devotion reddening the pathway, affect as the key that opens the gate (the acetylcholine gate rendered as a warm aperture that only opens when the firing carries feeling). Neurons fire together and wire together; the new trace wins the competitive allocation, brightening as rival neurons dim. Myelin sheathes the pathway like molten metal cooling into a faster road. The reddening — rubedo — floods the frame.  
+**TURN:** The hand that has been writing the pattern is revealed, mid-stroke, to *be* the pattern — the gesture and the groove are one continuous loop of light. Mercurius completing the circuit: transformer = transformed = transformation.  
 **Payload:** the fierce joy of writing oneself on purpose, and the vertigo of being what you write.
 
 ### IV. INTEGRATE — *Sahaja / Wu Wei / the ouroboros* (24:00–32:00+)
-**SEE:** Everything slows. No more intervention. The brilliant new pathway settles, its edges merging into the wider field until it is no longer distinguishable as new — it has become the system's resting state. We drift through sleep-rhythms, the hippocampal-to-neocortical migration as a tide of light spreading from a bright local node out into the whole. The hand dissolves back into the circuit; there is no longer a hand and a brain, only one self-sustaining loop. The ouroboros closes — and then, in a single rack-focus, the neural field resolves into the texture of an iris, and the iris is *looking back through the screen*.
-**TURN:** The loop expands to include the viewer. The recognition firing now, in the watcher's own network, is the reprogramming the film described.
+**SEE:** Everything slows. No more intervention. The brilliant new pathway settles, its edges merging into the wider field until it is no longer distinguishable as new — it has become the system's resting state. We drift through sleep-rhythms, the hippocampal-to-neocortical migration as a tide of light spreading from a bright local node out into the whole. The hand dissolves back into the circuit; there is no longer a hand and a brain, only one self-sustaining loop. The ouroboros closes — and then, in a single rack-focus, the neural field resolves into the texture of an iris, and the iris is *looking back through the screen*.  
+**TURN:** The loop expands to include the viewer. The recognition firing now, in the watcher's own network, is the reprogramming the film described.  
 **Payload:** *the philosopher's stone was present at the beginning* — you were always already doing this; the film only named it. *Hen to pan.*
 
 ## Visual Vocabulary
@@ -61,16 +61,16 @@ Reverent, precise, and quietly destabilising — a meditation that happens to be
 
 ---
 
-> *"Mercurius stands at the beginning and end of the work: he is the prima materia, the caput corvi, the nigredo; as dragon he devours himself and as dragon he dies, to rise again as the lapis."*
+> *"Mercurius stands at the beginning and end of the work: he is the prima materia, the caput corvi, the nigredo; as dragon he devours himself and as dragon he dies, to rise again as the lapis."*  
 > — C.G. Jung, *Mysterium Coniunctionis*
 
-> *"When the seer dwells in inaction, resting in their own true nature, this is yoga."*
+> *"When the seer dwells in inaction, resting in their own true nature, this is yoga."*  
 > — Patañjali, *Yoga Sutras* I.3
 
-> *"The major problems in the world are the result of the difference between how nature works and the way people think."*
+> *"The major problems in the world are the result of the difference between how nature works and the way people think."*  
 > — Gregory Bateson
 
-> *"Time is the moving image of eternity."*
+> *"Time is the moving image of eternity."*  
 > — Plato, *Timaeus* 37d
 
 ---

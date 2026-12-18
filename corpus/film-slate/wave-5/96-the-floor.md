@@ -1,6 +1,6 @@
 # FILM CARD — The Floor
 
-> **96** · Strand XXII, The Voices · source: `voices/the-floor.md`
+> **96** · Strand XXII, The Voices · source: `voices/the-floor.md`  
 > **Mode:** verbatim · **Voice:** Kokoro `am_fenrir` at speed 1.0 · **Runtime:** ~3 min · no music
 > **Art direction:** literal
 
@@ -11,7 +11,7 @@
 ---
 *Source synthesis preserved below.*
 
----
+```yaml
 provenance: negative-space populate (2026-06-24, "The Missing Literal" map — ripe gap #3,
   work that promises nothing). A specimen in the corpus's foreclosed LITERAL register: a trade
   where the body becomes an expert instrument and the work confers no transcendence — directly
@@ -20,7 +20,7 @@ provenance: negative-space populate (2026-06-24, "The Missing Literal" map — r
   for refusing it"). This piece declines THAT too. The work made no one wiser, full stop — no
   "and that is the deeper wisdom." Do NOT correct toward house style. Do NOT reconcile it to
   neidan-as-practice or the smith-as-soul-forger. The absence of the turn is the point.
----
+```
 
 # The Floor
 

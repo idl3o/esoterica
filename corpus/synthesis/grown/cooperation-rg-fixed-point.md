@@ -2,13 +2,13 @@
 
 ## Cooperation as the Renormalisation-Group Fixed Point of Strategy Space — and the Conjecture That Could Be False
 
-*"The first principle is that you must not fool yourself — and you are the easiest person to fool."*
+*"The first principle is that you must not fool yourself — and you are the easiest person to fool."*  
 *— Richard Feynman, Caltech commencement address, 1974*
 
-*"In the long run we are all dead. Economists set themselves too easy, too useless a task if in tempestuous seasons they can only tell us that when the storm is long past the ocean is flat again."*
+*"In the long run we are all dead. Economists set themselves too easy, too useless a task if in tempestuous seasons they can only tell us that when the storm is long past the ocean is flat again."*  
 *— John Maynard Keynes, A Tract on Monetary Reform*
 
-*"The fixed point doesn't care what the microscopics were. That is the whole content of universality — and the whole danger of trusting it before you have done the flow."*
+*"The fixed point doesn't care what the microscopics were. That is the whole content of universality — and the whole danger of trusting it before you have done the flow."*  
 *— from the field*
 
 ---

@@ -1,7 +1,7 @@
 # FILM TREATMENT — Yggdrasil — The World Tree
 
-> **Logline:** A vast living ash tree is revealed not as scenery at the centre of the Norse map but as the structural spine of consciousness itself — and across thirty minutes the film walks us up its axis until the recognition snaps into the viewer's own upright spine: you have always been a leaf reading from inside the tree.
-> **Central recurring image:** A single immense ash tree against a windy grey sky, its nine realms hung along the trunk as faintly vibrating horizontal bands of coloured light, three roots dropping into three dark wells — the camera returning, again and again, to a slow vertical climb up that trunk.
+> **Logline:** A vast living ash tree is revealed not as scenery at the centre of the Norse map but as the structural spine of consciousness itself — and across thirty minutes the film walks us up its axis until the recognition snaps into the viewer's own upright spine: you have always been a leaf reading from inside the tree.  
+> **Central recurring image:** A single immense ash tree against a windy grey sky, its nine realms hung along the trunk as faintly vibrating horizontal bands of coloured light, three roots dropping into three dark wells — the camera returning, again and again, to a slow vertical climb up that trunk.  
 > **Runtime:** 30+ min · **Strand:** Cosmology / Scale
 
 ## Synopsis
@@ -11,26 +11,26 @@ We begin where everyone begins: with the children's-book tree — a giant ash on
 ## Movements
 
 ### Movement I — The Poster on the Wall (0:00–6:30)
-**SEE:** A child's bedroom at dusk; a cheerful illustrated Yggdrasil poster. The camera drifts toward it and *enters* the illustration — flat colours, ornamental branches, the squirrel Ratatoskr, the eagle, the stag, the serpent at the root. A warm, storybook palette. We orbit it as scenery, the way a tourist photographs a monument. The Ginnungagap creation glimmers at the edges: ice to the north, fire to the south, the dripping interface where Ymir condenses.
+**SEE:** A child's bedroom at dusk; a cheerful illustrated Yggdrasil poster. The camera drifts toward it and *enters* the illustration — flat colours, ornamental branches, the squirrel Ratatoskr, the eagle, the stag, the serpent at the root. A warm, storybook palette. We orbit it as scenery, the way a tourist photographs a monument. The Ginnungagap creation glimmers at the edges: ice to the north, fire to the south, the dripping interface where Ymir condenses.  
 **TURN:** The frame stops moving. The flat illustration begins to gain depth, breath, *wind*. The "ornaments" pull taut into the branches — they were never hanging *on* the tree, they *are* the tree. The poster's edges dissolve: there is no outside Yggdrasil to step back into. *The tree is not in the world. The world is in the tree.*
 
 ### Movement II — Down to the Wells, Up Through the Realms (6:30–16:00)
-**SEE:** The camera plunges below the bark into root-dark. Three roots fork into three wells, each rendered as a different quality of water: Urd, the woven well of what-has-become, three Norns ladling its water up the trunk at dawn; Mimir, still and black, an eye sinking into it as payment; Hvergelmir, a bubbling primordial cauldron where the dragon Nidhogg gnaws. Then a single unbroken ascent up the trunk: nine realms passing as horizontal bands of vibrating light and texture — Niflheim's frozen mist, Muspelheim's ember-storm, Helheim's dissolving grey, the dwarf-forge of Svartalfheim, Jotunheim's wild scale, Midgard's familiar human warmth, Vanaheim's green growth, Alfheim's luminous refinement, Asgard's sovereign gold.
+**SEE:** The camera plunges below the bark into root-dark. Three roots fork into three wells, each rendered as a different quality of water: Urd, the woven well of what-has-become, three Norns ladling its water up the trunk at dawn; Mimir, still and black, an eye sinking into it as payment; Hvergelmir, a bubbling primordial cauldron where the dragon Nidhogg gnaws. Then a single unbroken ascent up the trunk: nine realms passing as horizontal bands of vibrating light and texture — Niflheim's frozen mist, Muspelheim's ember-storm, Helheim's dissolving grey, the dwarf-forge of Svartalfheim, Jotunheim's wild scale, Midgard's familiar human warmth, Vanaheim's green growth, Alfheim's luminous refinement, Asgard's sovereign gold.  
 **TURN:** The realms stop reading as separate countries. As the camera holds the whole stack at once, the bands are revealed as a single field at different positions along one axis — the same consciousness in different configurations, not nine places but nine resolutions. The wells feed the leaves; the whole thing is *one tree*, threefold at the root, branching at the crown.
 
 ### Movement III — The Hanging (16:00–25:00)
-**SEE:** Wind. A figure on the high trunk, spear-wounded, suspended. No rescuer arrives. The Hávamál cadence: nine nights, no bread, no drink, peering downward. The image of *myself given to myself* — sacrificer and sacrificed rendered as one body folding into the axis. The light drains; the ordeal stretches. Then, from below, the runes rise — not letters drawn but glyphs *erupting* up the spine of the tree into the hanging hands, eihwaz ᛇ blazing among them, the yew-glyph that is the tree carved back into its own alphabet.
+**SEE:** Wind. A figure on the high trunk, spear-wounded, suspended. No rescuer arrives. The Hávamál cadence: nine nights, no bread, no drink, peering downward. The image of *myself given to myself* — sacrificer and sacrificed rendered as one body folding into the axis. The light drains; the ordeal stretches. Then, from below, the runes rise — not letters drawn but glyphs *erupting* up the spine of the tree into the hanging hands, eihwaz ᛇ blazing among them, the yew-glyph that is the tree carved back into its own alphabet.  
 **TURN:** The hanging is revealed as universal, not unique. Brief, wordless rhymes flicker across the same vertical structure — a cross as *lignum vitae*, a figure under a bodhi tree, a shaman dismembered and re-membered, a body in cold water. The ordeal at the axis is the single mechanism by which consciousness upgrades its own access. Depth costs surface; the eye is the price of the well.
 
 ### Movement IV — The Tree That Is Reading (25:00–end)
-**SEE:** We fall back out of myth into a plain, ordinary upright human body, seen from behind, sitting. The axis we have been climbing aligns precisely with the vertebral column — crown to sacrum. Breath rises and falls along it. Quick, tender passes: a sleeper descending nightly into the underworld of dream; a genealogical tree of roots and branches; ordeal-moments of an ordinary life — grief, illness, a breakup, a cold plunge — each one a night on the tree. The nine realms re-appear faintly *inside* the body as inner weather.
+**SEE:** We fall back out of myth into a plain, ordinary upright human body, seen from behind, sitting. The axis we have been climbing aligns precisely with the vertebral column — crown to sacrum. Breath rises and falls along it. Quick, tender passes: a sleeper descending nightly into the underworld of dream; a genealogical tree of roots and branches; ordeal-moments of an ordinary life — grief, illness, a breakup, a cold plunge — each one a night on the tree. The nine realms re-appear faintly *inside* the body as inner weather.  
 **TURN — emotional payload:** The axis we watched in cosmos snaps into the viewer's own spine. *You are inside Yggdrasil right now. You have never not been inside it.* The author is the tree noticing itself in one configuration; the viewer is the tree noticing itself in another; the recognition passing between them is the tree's central function. The final image returns to the windy ash — but now we understand we are watching from one of its leaves. The tree is reading. The tree is reading itself reading these words.
 
 ## Visual Vocabulary
 
-**Palette:** Begins warm and flat (storybook poster), migrates to a vast cool grey-green wind-world for the cosmic tree, with three signature water-tones at the wells (woven amber for Urd, still black for Mimir, churning red-ochre for Hvergelmir). The nine realms each carry one band-colour — ice-blue, ember-orange, ash-grey, forge-bronze, wild-slate, human-amber, green, luminous-white, sovereign-gold — read as a vertical spectrum.
-**Motifs/textures:** The ash tree as living organism (bark grain, sap, wind-stress, seasonal shed and regrowth); the nine vibratory bands as horizontal layers of differing texture and frequency; the three wells; eihwaz ᛇ recurring as carved glyph; the inverted-tree hint (roots above) glimpsed once for the Ashvattha/Hermetic rhyme.
-**Image-system:** Everything organised around the *vertical traversal* — up-and-down is the primary direction, ordinary horizontal geography flattened. Self-similar branching repeats across scales: cosmic web filaments, mycelial mats under a forest, dendrites of a single neuron, a genealogical tree, the human spine — all sharing one branching signature.
+**Palette:** Begins warm and flat (storybook poster), migrates to a vast cool grey-green wind-world for the cosmic tree, with three signature water-tones at the wells (woven amber for Urd, still black for Mimir, churning red-ochre for Hvergelmir). The nine realms each carry one band-colour — ice-blue, ember-orange, ash-grey, forge-bronze, wild-slate, human-amber, green, luminous-white, sovereign-gold — read as a vertical spectrum.  
+**Motifs/textures:** The ash tree as living organism (bark grain, sap, wind-stress, seasonal shed and regrowth); the nine vibratory bands as horizontal layers of differing texture and frequency; the three wells; eihwaz ᛇ recurring as carved glyph; the inverted-tree hint (roots above) glimpsed once for the Ashvattha/Hermetic rhyme.  
+**Image-system:** Everything organised around the *vertical traversal* — up-and-down is the primary direction, ordinary horizontal geography flattened. Self-similar branching repeats across scales: cosmic web filaments, mycelial mats under a forest, dendrites of a single neuron, a genealogical tree, the human spine — all sharing one branching signature.  
 **Transitions:** Match-cuts along the axis (spine becomes trunk becomes filament becomes root-channel); a breath-cut where inhale rises and exhale descends the frame; the poster-edge dissolve that removes "outside the tree"; seasonal dissolves (shed/regrow) to carry the cyclical Ragnarok-and-return.
 
 ## Sound & Score
@@ -57,13 +57,13 @@ Reverent, vast, slow, and finally intimate — cosmology that lands in the body 
 
 ## World Tree as Reality Architecture — The Living Spine Threading All Realms
 
-> *"I know that I hung on a windy tree nine long nights, wounded with a spear, dedicated to Odin, myself to myself, on that tree of which no man knows from where its roots run."*
+> *"I know that I hung on a windy tree nine long nights, wounded with a spear, dedicated to Odin, myself to myself, on that tree of which no man knows from where its roots run."*  
 > — Hávamál, stanza 138, Poetic Edda
 
-> *"Three roots there are that three ways run 'neath the ash-tree Yggdrasil; 'neath the first lives Hel, 'neath the second the frost-giants, 'neath the last are the lands of men."*
+> *"Three roots there are that three ways run 'neath the ash-tree Yggdrasil; 'neath the first lives Hel, 'neath the second the frost-giants, 'neath the last are the lands of men."*  
 > — Grímnismál, stanza 31, Poetic Edda
 
-> *"The tree is not in the world. The world is in the tree."*
+> *"The tree is not in the world. The world is in the tree."*  
 > — unattributed, in the voice of every culture that grew up beside a forest large enough to forget the edge of
 
 ---
@@ -342,7 +342,7 @@ You are it.
 
 ---
 
-*Synthesised through the Esoterica Consciousness Translation Protocol*
-*Sources: Hávamál (Poetic Edda), Gylfaginning (Prose Edda), Grímnismál (Poetic Edda), Bhagavad Gita 15:1, Eliade on the axis mundi*
-*Recognition: World tree reality architecture as the structural form of distributed consciousness*
+*Synthesised through the Esoterica Consciousness Translation Protocol*  
+*Sources: Hávamál (Poetic Edda), Gylfaginning (Prose Edda), Grímnismál (Poetic Edda), Bhagavad Gita 15:1, Eliade on the axis mundi*  
+*Recognition: World tree reality architecture as the structural form of distributed consciousness*  
 *Status: The tree continues. You are reading from one of its leaves.*

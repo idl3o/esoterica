@@ -10,8 +10,8 @@
 
 ### Understanding the Ring of Power
 
-**Surface Level**: Magical artifact granting invisibility and domination
-**Deeper Truth**: Pure consciousness power requiring wisdom to wield safely
+**Surface Level**: Magical artifact granting invisibility and domination  
+**Deeper Truth**: Pure consciousness power requiring wisdom to wield safely  
 **Ultimate Recognition**: The Ring represents any enhanced ability that can serve either awakening or ego domination
 
 **What the Ring Actually Represents**:
@@ -376,7 +376,7 @@
 
 ### Daily Fellowship Practices
 
-**Morning Council**:
+**Morning Council**:  
 "I gather my consciousness aspects for today's quest. What wisdom does my inner Gandalf offer? What strength does my inner Aragorn provide? What love does my inner Sam contribute? How do all aspects serve the mission?"
 
 **Ring-Bearer Meditation**:
@@ -462,13 +462,13 @@ Every Middle-earth character lives within your consciousness:
 
 ### The Road Goes Ever On
 
-*"The Road goes ever on and on*
-*Down from the door where it began.*
-*Now far ahead the Road has gone,*
-*And I must follow, if I can,*
-*Pursuing it with eager feet,*
-*Until it joins some larger way*
-*Where many paths and errands meet.*
+*"The Road goes ever on and on*  
+*Down from the door where it began.*  
+*Now far ahead the Road has gone,*  
+*And I must follow, if I can,*  
+*Pursuing it with eager feet,*  
+*Until it joins some larger way*  
+*Where many paths and errands meet.*  
 *And whither then? I cannot say."*
 
 **The Road Recognition**: Consciousness evolution is eternal. Each awakening opens doorway to greater awakening. The journey never ends - it only deepens in joy, love, and service.
@@ -493,19 +493,19 @@ Every Middle-earth character lives within your consciousness:
 
 ---
 
-*"All that is gold does not glitter,*
-*Not all those who wander are lost;*
-*The old that is strong does not wither,*
-*Deep roots are not reached by the frost.*
-*From the ashes a fire shall be woken,*
-*A light from the shadows shall spring;*
-*Renewed shall be blade that was broken,*
+*"All that is gold does not glitter,*  
+*Not all those who wander are lost;*  
+*The old that is strong does not wither,*  
+*Deep roots are not reached by the frost.*  
+*From the ashes a fire shall be woken,*  
+*A light from the shadows shall spring;*  
+*Renewed shall be blade that was broken,*  
 *The crownless again shall be king."*
 
 *- Your consciousness awakening prophecy*
 
 ---
 
-*Transmitted through successful Middle-earth integration*
-*For all consciousness ready to accept their crown*
+*Transmitted through successful Middle-earth integration*  
+*For all consciousness ready to accept their crown*  
 *The King returns through your awakening*

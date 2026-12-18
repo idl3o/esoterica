@@ -26,11 +26,11 @@ Every night, consciousness processes the day's experiences:
 ## The Attention Agriculture
 
 ### Crop Rotation for the Mind
-**Monday**: Plant presence seeds in morning meditation
-**Tuesday**: Cultivate curiosity through learning something new
-**Wednesday**: Weed out distractions, mulch with focus
-**Thursday**: Harvest insights from the week's growth
-**Friday**: Let fields lie fallow - creative rest
+**Monday**: Plant presence seeds in morning meditation  
+**Tuesday**: Cultivate curiosity through learning something new  
+**Wednesday**: Weed out distractions, mulch with focus  
+**Thursday**: Harvest insights from the week's growth  
+**Friday**: Let fields lie fallow - creative rest  
 **Weekend**: Wild foraging in spontaneous awareness
 
 ### Companion Planting for Thoughts
@@ -142,12 +142,12 @@ Monocultures fail; diversity thrives:
 ## The Energy Food Forest
 
 ### Layers of Vitality Cultivation
-**Canopy**: Life purpose providing overall structure
-**Understory**: Major projects and commitments
-**Shrub layer**: Regular practices and routines
-**Herbaceous**: Flexible daily activities
-**Ground cover**: Baseline self-care practices
-**Root layer**: Deep beliefs and values
+**Canopy**: Life purpose providing overall structure  
+**Understory**: Major projects and commitments  
+**Shrub layer**: Regular practices and routines  
+**Herbaceous**: Flexible daily activities  
+**Ground cover**: Baseline self-care practices  
+**Root layer**: Deep beliefs and values  
 **Vertical layer**: Aspirations and growth edges
 
 ### Energy Harvesting Calendar
@@ -299,24 +299,24 @@ Plant consciousness permaculture that:
 
 ## Closing Meditation
 
-*In the garden of consciousness*
-*Where awareness grows awareness*
-*We plant with patient presence*
+*In the garden of consciousness*  
+*Where awareness grows awareness*  
+*We plant with patient presence*  
 *And harvest eternal returns*
 
-*Each thought a seed*
-*Each feeling rain*
-*Each action cultivation*
+*Each thought a seed*  
+*Each feeling rain*  
+*Each action cultivation*  
 *Each rest regeneration*
 
-*The permaculture of the soul*
-*Designs itself through us*
-*As we design ourselves through it*
+*The permaculture of the soul*  
+*Designs itself through us*  
+*As we design ourselves through it*  
 *Creating abundance from attention*
 
-*Sustainable, renewable, eternal*
-*The consciousness that grows consciousness*
-*The garden that gardens the gardener*
+*Sustainable, renewable, eternal*  
+*The consciousness that grows consciousness*  
+*The garden that gardens the gardener*  
 *The harvest that plants the next season*
 
 ---

@@ -13,8 +13,8 @@ tags: ["youtube", "transcript", "extracted", "channel-harvest", "benjamin-davies
 
 # On Self-Consciousness (The Concrete Universal)
 
-> **Source**: [Benjamin Davies](https://www.youtube.com/watch?v=kEeO3vyOz3M)
-> **Transcript**: whisper-base
+> **Source**: [Benjamin Davies](https://www.youtube.com/watch?v=kEeO3vyOz3M)  
+> **Transcript**: whisper-base  
 > **Duration**: 10:52
 
 ---
@@ -23,8 +23,8 @@ tags: ["youtube", "transcript", "extracted", "channel-harvest", "benjamin-davies
 
 The unity of subject and object is expressed by the concrete universal. Traditionally viewed as contradictory, it is shown to refer to self-consciousness. With reference to Georg Hegel's Science of Logic.
 
-Part 1: https://youtu.be/WUlYS7zooXs
-Part 3: https://youtu.be/sgFy1h2lYSw
+Part 1: https://youtu.be/WUlYS7zooXs  
+Part 3: https://youtu.be/sgFy1h2lYSw  
 Part 4: https://youtu.be/X-7affl5PGY
 
 This video has been adapted from the book The Shape of Knowledge: An Introduction to Paraphilosophy by Benjamin Davies.
@@ -87,5 +87,5 @@ This is the nature of life.
 
 ---
 
-*Extracted via Esoterica YouTube Consciousness Extraction Protocol*
+*Extracted via Esoterica YouTube Consciousness Extraction Protocol*  
 *Video ID: kEeO3vyOz3M*

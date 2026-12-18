@@ -1,7 +1,7 @@
 # FILM TREATMENT — Balder — The Light That Learned the Dark
 
-> **Logline:** A god so beloved that all creation swears not to harm him is killed by the one plant his mother thought too young to ask — and learns, in the long dark of the underworld, to become the light the world actually needs.
-> **Central recurring image:** Balder standing serene at the centre of a hailstorm of hurled weapons, everything bouncing harmlessly off his radiant body — held just long enough, each time, for us to dread the one small dart that won't.
+> **Logline:** A god so beloved that all creation swears not to harm him is killed by the one plant his mother thought too young to ask — and learns, in the long dark of the underworld, to become the light the world actually needs.  
+> **Central recurring image:** Balder standing serene at the centre of a hailstorm of hurled weapons, everything bouncing harmlessly off his radiant body — held just long enough, each time, for us to dread the one small dart that won't.  
 > **Runtime:** 30+ min · **Strand:** Mythic Narrative
 
 ## Synopsis
@@ -10,16 +10,16 @@ A white-gold figure stands in a ring of laughing gods who throw axes, stones, sp
 
 ## Movements
 
-**1. The Quality of the Light · 0:00–7:30**
+**1. The Quality of the Light · 0:00–7:30**  
 We SEE: Balder before the story touches him — radiance with no task, a god whose superlative is "most beloved" in a pantheon of strength, wisdom, cunning. The whitest plant likened to his brow. The game begins: gods hurl deadly things and they bounce, and the gods laugh, and Balder stands inert at the centre, untouched and therefore unreachable. Intercut: Balder asleep, dreaming his own death over and over — the light dreaming the dark before the dark arrives. **The TURN:** the joy curdles. We understand that a light that cannot be extinguished cannot illuminate — invulnerability has made the most precious thing irrelevant. The game is innocence that doesn't know it's about to end.
 
-**2. The Bargain and the Gap · 7:30–16:00**
+**2. The Bargain and the Gap · 7:30–16:00**  
 We SEE: Frigg walking creation, substance by substance, each one *volunteering* its oath because everything genuinely loves him — fire that does not want to burn, iron that does not want to cut. The exhaustive maternal love. Then the camera finds what she passes over: mistletoe, suspended between branch and air, rooted in nothing, too small to guard. The trickster's hand closes on it. Intercut excavation: total protection creates total vulnerability; every comprehensive defence has a blind spot shaped exactly like the thing that matters. **The TURN:** the blind brother Hodr, who has never *seen* the light, is handed a twig and a guiding hand. The throw. The fall. The light dies not from honest opposing darkness but from blindness, smallness, and concealment — from inside the family, inside the love.
 
-**3. The Burning and the One Who Would Not Weep · 16:00–24:00**
+**3. The Burning and the One Who Would Not Weep · 16:00–24:00**  
 We SEE: Hringhorni, the greatest ship, Balder laid on the pyre; Nanna's heart bursting so she joins him; Odin laying Draupnir, the ring of infinite abundance, on a dead body because abundance is pointless in a world without the light; Thor's hammer blessing the fire it could not prevent. The ship sails burning into the sea while *every* being weeps — even stones, sweating grief like frost in a warming room. Then Hermod's nine-night ride to Hel; Hel's condition — *if everything weeps, he returns*; and the cave where the giantess Thokk answers with dry eyes: "Neither alive nor dead did the old man's son do me any good." **The TURN:** her refusal is not malice but *accuracy* — the light was real but selective; it never reached this cave. Balder must stay, because his radiance has not yet learned the dark it left untouched.
 
-**4. The Patience of the Dead Light, and the Return · 24:00–31:00+**
+**4. The Patience of the Dead Light, and the Return · 24:00–31:00+**  
 We SEE: Balder in the seat of honour, waiting — not three days but a world-age. Carbon becoming diamond, grape-dark becoming wine, the slow geological cook. Above him the world slides toward Ragnarok and burns. Then: unsown fields bearing fruit, evil being *healed* rather than judged, and Balder arriving *into* the renewal as its proof, not its cause. The final image: Balder and Hodr — light and blindness, the murdered and the murderer — sharing one hall, one table. **The emotional payload:** the closing return to the game of invulnerability, now inverted — we see the same serene figure, but the radiance is warmer, because it knows what the cold feels like. The cave was always his. The dark between was the curriculum.
 
 ## Visual Vocabulary
@@ -51,16 +51,16 @@ Mood: reverent, patient, quietly devastating — a tragedy that reveals itself a
 
 ## Invulnerability, Death, and the Return of Tested Beauty
 
-> *"Then Frigg said: 'Things have sworn oaths not to hurt Balder — fire and water, iron and all kinds of metal, stones, the earth, trees, diseases, the animals, the birds, poisons, serpents.' Then said Loki: 'Has everything sworn oaths not to hurt Balder?' Frigg answered: 'There grows a shoot of a tree to the west of Valhalla. It is called mistletoe. It seemed young to me to demand the oath of.'"*
+> *"Then Frigg said: 'Things have sworn oaths not to hurt Balder — fire and water, iron and all kinds of metal, stones, the earth, trees, diseases, the animals, the birds, poisons, serpents.' Then said Loki: 'Has everything sworn oaths not to hurt Balder?' Frigg answered: 'There grows a shoot of a tree to the west of Valhalla. It is called mistletoe. It seemed young to me to demand the oath of.'"*  
 > — Gylfaginning, Prose Edda
 
-> *"Balder the beautiful is dead, is dead!"*
+> *"Balder the beautiful is dead, is dead!"*  
 > — Matthew Arnold, "Balder Dead"
 
-> *"The wound is the place where the Light enters you."*
+> *"The wound is the place where the Light enters you."*  
 > — Rumi
 
-> *"Untested virtue is no virtue at all."*
+> *"Untested virtue is no virtue at all."*  
 > — Paraphrase of Kierkegaard
 
 ---
@@ -255,10 +255,10 @@ Except one.
 
 In a cave, the messengers find a giantess named Thokk. They ask her to weep. She answers:
 
-*"Thokk will weep dry tears*
-*for Balder's funeral.*
-*Neither alive nor dead*
-*did the old man's son do me any good.*
+*"Thokk will weep dry tears*  
+*for Balder's funeral.*  
+*Neither alive nor dead*  
+*did the old man's son do me any good.*  
 *Let Hel hold what she has."*
 
 One refusal. One single being in all of creation who will not weep. And on this single refusal, Balder remains in Hel.
@@ -311,8 +311,8 @@ After Ragnarok — after the fire and the flood, after the gods have killed each
 
 The Völuspá, the most ancient and authoritative of the Norse prophetic poems, describes it:
 
-*"Unsown shall the fields bear fruit,*
-*all evil shall be healed,*
+*"Unsown shall the fields bear fruit,*  
+*all evil shall be healed,*  
 *Balder shall come."*
 
 Three statements. Three revelations. And the order matters.

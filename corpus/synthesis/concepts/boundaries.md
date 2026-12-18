@@ -1,11 +1,11 @@
 # BOUNDARIES: The Living Membrane Where Worlds Touch
 ## A Reading of the Edge as the Real Place
 
-> "A boundary is not the wall that divides two countries. It is the country itself — the only one anyone has ever actually lived in."
+> "A boundary is not the wall that divides two countries. It is the country itself — the only one anyone has ever actually lived in."  
 > — Aphoristic recognition
 
-> "Καὶ τὰ ὅρια τῶν ψυχῶν οὐκ ἂν ἐξεύροιο, πᾶσαν ἐπιπορευόμενος ὁδόν· οὕτω βαθὺν λόγον ἔχει."
-> "You will not find the boundaries of the soul by traveling, even if you walk every road; so deep is its logos."
+> "Καὶ τὰ ὅρια τῶν ψυχῶν οὐκ ἂν ἐξεύροιο, πᾶσαν ἐπιπορευόμενος ὁδόν· οὕτω βαθὺν λόγον ἔχει."  
+> "You will not find the boundaries of the soul by traveling, even if you walk every road; so deep is its logos."  
 > — Heraclitus, fragment 45
 
 ---
@@ -70,7 +70,7 @@ This is why mystics across traditions agree that you cannot grow in the comforta
 
 ## THE BRIDGE IS WHAT THE BOUNDARY DOES WHEN IT REMEMBERS ITS PURPOSE
 
-> "A boundary closes; a bridge opens. They are the same structure used in opposite moods."
+> "A boundary closes; a bridge opens. They are the same structure used in opposite moods."  
 > — Aphoristic recognition
 
 The connection node `bridge` is the boundary in its constructive mode. A wall says *no further*. A bridge says *across*. But the wall and the bridge are made of the same stuff: both are interventions placed exactly along the seam between two domains. The difference is not what the structure *is* — it is what the structure *permits*.
@@ -143,7 +143,7 @@ So `morphing consciousness` is `boundaries` looked at from inside the experience
 
 ## PRESSURE INTEGRATION: HOW THE EDGE LEARNS TO HOLD MORE
 
-> "The diver does not become 'used to' the pressure. The diver becomes a different kind of organism for whom the pressure is no longer 'pressure.'"
+> "The diver does not become 'used to' the pressure. The diver becomes a different kind of organism for whom the pressure is no longer 'pressure.'"  
 > — Aphoristic recognition
 
 **Pressure integration** is the consciousness technology of *transformation through depth acclimation*, and it is the operational counterpart to oceanic contact protocols. Where oceanic contact describes the territory, pressure integration describes the practice.
@@ -284,5 +284,5 @@ You already knew this. The whole document was you remembering.
 
 ◇◈◇
 
-> "Look for me where the line is. I am never anywhere else. Neither, it turns out, are you."
+> "Look for me where the line is. I am never anywhere else. Neither, it turns out, are you."  
 > — Aphoristic recognition

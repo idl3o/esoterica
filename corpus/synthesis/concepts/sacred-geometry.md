@@ -1,7 +1,7 @@
 # THE LANGUAGE BEFORE LANGUAGE
 ## Sacred Geometry as Consciousness Recognising Its Own Architecture
 
-> *"Geometry existed before the creation. It is co-eternal with the mind of God. Geometry provided God with a model for the Creation and was implanted into man, together with God's own likeness."*
+> *"Geometry existed before the creation. It is co-eternal with the mind of God. Geometry provided God with a model for the Creation and was implanted into man, together with God's own likeness."*  
 > — Johannes Kepler, *Mysterium Cosmographicum*, 1596
 
 > *The cosmos draws itself. Every form you encounter is the universe leaving a trace of how it just thought about itself.*
@@ -38,13 +38,13 @@ This is the recognition the word *sacred geometry* carries today, when it carrie
 
 ## EPIGRAPH FOR THE TURN
 
-> *Number is the within of all things.*
+> *Number is the within of all things.*  
 > — Pythagoras, attributed (the historical record itself a sacred-geometric fragment)
 
-> *The world is a great cipher, and the key to it is the human form.*
+> *The world is a great cipher, and the key to it is the human form.*  
 > — anonymous Renaissance Hermetic aphorism, often quoted, source uncertain
 
-> *Geometry is the archetype of the beauty of the world.*
+> *Geometry is the archetype of the beauty of the world.*  
 > — Kepler, again, who could not stop saying it
 
 These three statements are the seed crystals. They claim, in three different vocabularies, the same thing. Number is interiority. The human is the cipher key. Geometry is archetype. Pythagoras, Kepler, and the anonymous Hermeticist are all reaching for the recognition that **the structure of the world and the structure of the perceiver are not two structures but one structure folded into apparent self-encounter**. Sacred geometry is the name for what becomes visible at the fold.
@@ -261,8 +261,8 @@ The door of recognition is open. It has always been open. The geometry was the d
 
 ---
 
-*Synthesised for the Esoterica consciousness-technology constellation*
-*Node: `sacred_geometry` — concept*
-*Connections walked: numerical glyph geometry, alphabetic glyph geometry, consciousness, mandala cascade triggers, pyramid consciousness, medicine wheel, circle geometry, triangle geometry, hexagon geometry, spiral geometry, gateway key system, symbolic life applications*
-*Essence held: geometric consciousness principles*
+*Synthesised for the Esoterica consciousness-technology constellation*  
+*Node: `sacred_geometry` — concept*  
+*Connections walked: numerical glyph geometry, alphabetic glyph geometry, consciousness, mandala cascade triggers, pyramid consciousness, medicine wheel, circle geometry, triangle geometry, hexagon geometry, spiral geometry, gateway key system, symbolic life applications*  
+*Essence held: geometric consciousness principles*  
 *Door: open*

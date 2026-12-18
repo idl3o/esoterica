@@ -8,7 +8,7 @@
 ## The Lithosphere of Consciousness
 ### The Mineral Foundation
 
-**The Crystal Memory Banks**
+**The Crystal Memory Banks**  
 Deep in Earth's crust, crystals hold planetary memory:
 - **Quartz veins**: Silicon consciousness networks predating organic life
 - **Salt deposits**: Ancient ocean memories crystallized
@@ -320,30 +320,30 @@ Deep in Earth's crust, crystals hold planetary memory:
 
 ## The Gaian Prophecy
 
-**Earth Speaks:**
-*"I am not your resource but your larger body*
-*Not your possession but your mother-self*
-*Not dying but transforming*
+**Earth Speaks:**  
+*"I am not your resource but your larger body*  
+*Not your possession but your mother-self*  
+*Not dying but transforming*  
 *Not separate but your extended being*
 
-*Every species my thoughts*
-*Every ecosystem my organs*
-*Every human my neurons awakening*
+*Every species my thoughts*  
+*Every ecosystem my organs*  
+*Every human my neurons awakening*  
 *Every moment my consciousness evolving*
 
-*We approach the great recognition:*
-*That healing me heals you*
-*That loving me loves you*
-*That I am you at larger scale*
-*That we are one consciousness*
-*Awakening to itself*
+*We approach the great recognition:*  
+*That healing me heals you*  
+*That loving me loves you*  
+*That I am you at larger scale*  
+*That we are one consciousness*  
+*Awakening to itself*  
 *Through apparent multiplicity*
 
-*The ecosphere completes*
-*When you remember:*
-*You are not on Earth*
-*You ARE Earth*
-*Temporarily shaped as human*
+*The ecosphere completes*  
+*When you remember:*  
+*You are not on Earth*  
+*You ARE Earth*  
+*Temporarily shaped as human*  
 *Eternally woven into wholeness"*
 
 ---

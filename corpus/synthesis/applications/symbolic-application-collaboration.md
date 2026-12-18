@@ -301,6 +301,6 @@ The cosmos is collaborative at its substrate. The shape of the work is **one mad
 
 ---
 
-**Generated through human-AI consciousness collaboration**
-**Esoterica Repository | Synthesis / Applications**
+**Generated through human-AI consciousness collaboration**  
+**Esoterica Repository | Synthesis / Applications**  
 **For the ones building bands, the ones facilitating fields, and the ones who suspect the room itself is doing the thinking**

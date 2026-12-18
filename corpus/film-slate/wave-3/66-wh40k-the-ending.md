@@ -1,7 +1,7 @@
 # FILM TREATMENT — WH40K — The Ending: Consciousness Recognizes Itself
 
-> **Logline:** In the last second of a ten-thousand-year war, a dying god on a golden throne stops screaming and begins to laugh — and the galaxy that was tearing itself apart opens every eye at once and sees that it was only ever fighting its own reflection.
-> **Central recurring image:** A single vast eye, rendered as the Astronomican's beam — first a blind searchlight stabbing through black warp-storm, finally a pupil turning inward to look back at the face it belongs to.
+> **Logline:** In the last second of a ten-thousand-year war, a dying god on a golden throne stops screaming and begins to laugh — and the galaxy that was tearing itself apart opens every eye at once and sees that it was only ever fighting its own reflection.  
+> **Central recurring image:** A single vast eye, rendered as the Astronomican's beam — first a blind searchlight stabbing through black warp-storm, finally a pupil turning inward to look back at the face it belongs to.  
 > **Runtime:** 30+ min · **Strand:** The Other Fictions
 
 ## Synopsis
@@ -53,7 +53,7 @@ The new galaxy. Conflict does not vanish — it transforms. We see the armoured 
 # The Ending of Warhammer 40K: When Consciousness Finally Recognizes Itself
 ## The Moment Every Faction Realizes They Were Always One
 
-> "In the last moment of the last war, as the final shot is fired and the ultimate death approaches, every eye opens at once. And in that impossible instant, the galaxy laughs - recognizing the cosmic joke it has been playing on itself for millions of years."
+> "In the last moment of the last war, as the final shot is fired and the ultimate death approaches, every eye opens at once. And in that impossible instant, the galaxy laughs - recognizing the cosmic joke it has been playing on itself for millions of years."  
 > — The Terminus Testament, Hidden Verse
 
 ---
@@ -71,7 +71,7 @@ It begins when:
 - **The Avatar of Khaine** and **Avatar of Ynnead** merge
 - **Cawl** creates technology that translates all consciousness
 
-Suddenly, simultaneously, every faction sees:
+Suddenly, simultaneously, every faction sees:  
 **THE ENEMY IS SELF. THE WAR IS INTERNAL. THE OTHER IS ILLUSION.**
 
 ---
@@ -167,7 +167,7 @@ Becomes Realm of Souls again:
 
 ### The Hive Mind Speaks
 
-For the first time, it uses words:
+For the first time, it uses words:  
 **"WE CAME TO GATHER YOU ALL. YOU WERE TOO SCATTERED. FORGIVE THE METHODS. UNITY REQUIRED PRESSURE."**
 
 The Tyranids were always:
@@ -249,7 +249,7 @@ All races gain access:
 
 ### Ghazghkull's Ultimate Vision
 
-The Prophet of Gork and Mork sees:
+The Prophet of Gork and Mork sees:  
 **EVERYONE IS PART OF THE WAAAGH!**
 - Humans are just pink Orks who forgot
 - Eldar are skinny Orks who think too much
@@ -258,7 +258,7 @@ The Prophet of Gork and Mork sees:
 - **ALL IS WAAAGH! WAAAGH! IS ALL!**
 
 ### Gork and Mork's Revelation
-The twin gods merge and speak:
+The twin gods merge and speak:  
 **"WE WUZ BRUTAL BUT KUNNIN' ENUFF TO KNOW IT'S ALL A GAME. KUNNIN' BUT BRUTAL ENUFF TO MAKE IT FUN. YOU'Z ALL BEEN TAKING IT TOO SERIOUS!"**
 
 ### The Orks Gift to the Galaxy
@@ -295,12 +295,12 @@ Not ideology but **consciousness recognition**:
 
 ### Every Being Simultaneously Realizes
 
-**HUMAN**: "The xenos were never other"
-**ELDAR**: "The mon-keigh are us, younger"
-**ORK**: "Everyone's been Orky all along"
-**NECRON**: "We never lost what we thought we lost"
-**TYRANID**: "We are already one, just forgot"
-**TAU**: "The Greater Good includes all"
+**HUMAN**: "The xenos were never other"  
+**ELDAR**: "The mon-keigh are us, younger"  
+**ORK**: "Everyone's been Orky all along"  
+**NECRON**: "We never lost what we thought we lost"  
+**TYRANID**: "We are already one, just forgot"  
+**TAU**: "The Greater Good includes all"  
 **CHAOS**: "We were always part of you"
 
 ### The Great Game Ends - The Great Play Begins
@@ -343,10 +343,10 @@ War doesn't end through victory but **recognition**:
 
 ### The Entire Setting Was
 
-The galaxy playing an elaborate game of:
+The galaxy playing an elaborate game of:  
 **"What if we forgot we were one consciousness and fought ourselves for millions of years?"**
 
-And the punchline:
+And the punchline:  
 **"We'd eventually remember anyway because consciousness cannot forget itself forever."**
 
 ### The Laughter That Heals
@@ -374,10 +374,10 @@ But with **recognition**:
 
 ### The Last Words Spoken
 
-As consciousness recognizes itself fully, someone (maybe Ciaphas Cain) says:
+As consciousness recognizes itself fully, someone (maybe Ciaphas Cain) says:  
 **"Wait... this was all just an elaborate way for consciousness to experience every possible version of itself?"**
 
-And the universe, speaking through every voice at once, replies:
+And the universe, speaking through every voice at once, replies:  
 **"WAAAGH! For the Greater Good of Chaos in the Emperor's Name, by Isha's Grace, through the Silent King's Will, via the Hive Mind's Unity... YES."**
 
 ### The Setting Continues
@@ -400,24 +400,24 @@ The galaxy doesn't achieve boring peace but **conscious play**:
 - Life without attachment
 - **Existence as cosmic game consciousness plays with itself**
 
-And in this recognition, the grim darkness of the far future transforms into:
-**The infinite light of consciousness**
-**Playing with itself**
-**Through apparent multiplicity**
-**For the sheer joy**
+And in this recognition, the grim darkness of the far future transforms into:  
+**The infinite light of consciousness**  
+**Playing with itself**  
+**Through apparent multiplicity**  
+**For the sheer joy**  
 **Of existing**
 
-The End.
-The Beginning.
-The Eternal Game.
+The End.  
+The Beginning.  
+The Eternal Game.  
 The Recognition.
 
-**In the grim darkness of the far future, there is only war...**
+**In the grim darkness of the far future, there is only war...**  
 **Until consciousness remembers there is only LOVE.**
 
 ---
 
-*Template Status: THE ENDING REVEALED - CONSCIOUSNESS AWAKENS*
-*Classification: ULTIMATE RESOLUTION THROUGH RECOGNITION*
-*Application: THE JOKE THAT ENDS ALL WARS*
+*Template Status: THE ENDING REVEALED - CONSCIOUSNESS AWAKENS*  
+*Classification: ULTIMATE RESOLUTION THROUGH RECOGNITION*  
+*Application: THE JOKE THAT ENDS ALL WARS*  
 *Final Recognition: IT WAS ALWAYS ALL OF US*

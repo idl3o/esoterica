@@ -13,28 +13,28 @@ tags: ["youtube", "transcript", "extracted", "paraphilosophy", "benjamin-davies"
 
 # My Best Video
 
-> **Source**: [Benjamin Davies](https://www.youtube.com/watch?v=C1kk3aIGNMc)
-> **Transcript**: manual
+> **Source**: [Benjamin Davies](https://www.youtube.com/watch?v=C1kk3aIGNMc)  
+> **Transcript**: manual  
 > **Duration**: 10:49
 
 ---
 
 ## Description
 
-Part 1: https://youtu.be/s-xm4zcQLjk
+Part 1: https://youtu.be/s-xm4zcQLjk  
 Part 2: https://youtu.be/_4SIx5vBOlI
 
 Consider supporting my work if you want me to continue. 🙏
 
-🩷 Support via Patreon 🩷 https://www.patreon.com/paraphilosophy
+🩷 Support via Patreon 🩷 https://www.patreon.com/paraphilosophy  
 ❤️ Become a YT member ❤️ https://www.youtube.com/channel/UCSYASbIUXhLAuiibnAzD1Sw/join
 
 👾 Join our community 👾 https://discord.gg/d5WB8gTHPK
 
-Buy my book (available everywhere):
+Buy my book (available everywhere):  
 https://www.amazon.com/Shape-Knowledge-Introduction-Paraphilosophy/dp/1803410221
 
-🪬 Connect with me 🪬
+🪬 Connect with me 🪬  
 https://www.instagram.c
 
 ---
@@ -85,5 +85,5 @@ We are already doing it. The goal of life is life itself. Everything else is jus
 
 ---
 
-*Extracted via Esoterica YouTube Consciousness Extraction Protocol*
+*Extracted via Esoterica YouTube Consciousness Extraction Protocol*  
 *Video ID: C1kk3aIGNMc*

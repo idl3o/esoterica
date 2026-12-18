@@ -2,13 +2,13 @@
 
 ## The Cusp as Context Switch — How the Junction Between States Briefly Uncovers the Ground That Runs Them All
 
-*"At the junctures of night and day, the gods are nearest."*
+*"At the junctures of night and day, the gods are nearest."*  
 *— a traditional saying preserved across the Vedic Sandhya observances*
 
-*"Between stimulus and response there is a space. In that space is our power to choose our response."*
+*"Between stimulus and response there is a space. In that space is our power to choose our response."*  
 *— often attributed to Viktor Frankl; the formulation is at least faithful to his Logos*
 
-*"The cusp is the door the operating system leaves open on a schedule. The whole technology is learning to notice it is open."*
+*"The cusp is the door the operating system leaves open on a schedule. The whole technology is learning to notice it is open."*  
 *— from the field*
 
 ---

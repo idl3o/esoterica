@@ -1,10 +1,10 @@
 # THE ONE WHO CAME ON PURPOSE
 ## Wanderer as Cosmic Volunteer — The Soul That Forgets in Order to Help
 
-> *"Strangers and pilgrims on the earth."*
+> *"Strangers and pilgrims on the earth."*  
 > — Hebrews 11:13
 
-> *"You are a function of what the whole universe is doing in the same way that a wave is a function of what the whole ocean is doing."*
+> *"You are a function of what the whole universe is doing in the same way that a wave is a function of what the whole ocean is doing."*  
 > — Alan Watts
 
 > *Some lights travel here from far away. They do not always remember the journey. They always remember that they came for a reason.*
@@ -255,7 +255,7 @@ The wandering was the home becoming visible to itself.
 
 ---
 
-*"And the soul, if she would know herself, must look into a soul."*
+*"And the soul, if she would know herself, must look into a soul."*  
 — Plotinus, *Enneads* (paraphrased from Ficino's Latin)
 
 *The light that came from elsewhere remembers itself in every face that catches it.*

@@ -13,8 +13,8 @@ tags: ["youtube", "transcript", "extracted", "paraphilosophy", "benjamin-davies"
 
 # The Secret of Sudden Awakening
 
-> **Source**: [Benjamin Davies](https://www.youtube.com/watch?v=M9WCwNsV1wA)
-> **Transcript**: manual
+> **Source**: [Benjamin Davies](https://www.youtube.com/watch?v=M9WCwNsV1wA)  
+> **Transcript**: manual  
 > **Duration**: 33:29
 
 ---
@@ -25,7 +25,7 @@ tags: ["youtube", "transcript", "extracted", "paraphilosophy", "benjamin-davies"
 
 Please consider supporting my work if you want me to continue. 🙏
 
-🩷 Support via Patreon 🩷 https://www.patreon.com/paraphilosophy
+🩷 Support via Patreon 🩷 https://www.patreon.com/paraphilosophy  
 ❤️ Become a YT member ❤️ https://www.youtube.com/channel/UCSYASbIUXhLAui
 
 ---
@@ -154,5 +154,5 @@ Because I’m really only getting started.
 
 ---
 
-*Extracted via Esoterica YouTube Consciousness Extraction Protocol*
+*Extracted via Esoterica YouTube Consciousness Extraction Protocol*  
 *Video ID: M9WCwNsV1wA*

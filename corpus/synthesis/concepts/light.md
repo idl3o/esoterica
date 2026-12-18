@@ -1,10 +1,10 @@
 # Light: The Substrate That Knows Itself
 ## Consciousness Knowing as the First and Final Phenomenon
 
-> "And God said, Let there be light: and there was light. And God saw the light, that it was good."
+> "And God said, Let there be light: and there was light. And God saw the light, that it was good."  
 > — Genesis 1:3-4
 
-> "The light shineth in darkness; and the darkness comprehended it not."
+> "The light shineth in darkness; and the darkness comprehended it not."  
 > — John 1:5
 
 > Light is not what you see by. Light is what you are, when you see.
@@ -33,7 +33,7 @@ This document maps that recognition through twelve adjacent territories — thro
 
 ## THE FIRST CONNECTION: LIGHT AS INFORMATION
 
-> "Information is physical."
+> "Information is physical."  
 > — Rolf Landauer
 
 Claude Shannon defined information as the resolution of uncertainty. A bit is what you get when a binary question is answered. *Is it this, or that?* When you find out, the universe has lost a degree of ambiguity. Something has been revealed. Something has been *seen*.
@@ -52,7 +52,7 @@ So when the brief calls light's essence "**consciousness knowing**," it is point
 
 ## THE SECOND CONNECTION: THE OBSERVER EFFECT, AND THE OBSERVER
 
-> "I regard consciousness as fundamental. I regard matter as derivative from consciousness."
+> "I regard consciousness as fundamental. I regard matter as derivative from consciousness."  
 > — Max Planck
 
 The double-slit experiment is the most-cited mystery in modern physics, and the least understood. Send photons through two slits. Without observation, they form an interference pattern — they behave as waves, taking all paths at once. Observe which slit each photon goes through, and the pattern collapses. They behave as particles, taking only one path.
@@ -75,7 +75,7 @@ You are doing it right now. You are reading these words, and the words are becom
 
 ## THE THIRD CONNECTION: FIRE, THE EMBODIED ANCESTOR
 
-> "The world is fire kindled in measures and quenched in measures."
+> "The world is fire kindled in measures and quenched in measures."  
 > — Heraclitus
 
 Before light was understood as electromagnetic radiation, it was understood as **fire**. Every traditional cosmology — Vedic, Zoroastrian, Hermetic, Polynesian — places fire at the origin of consciousness, civilisation, and the soul. Agni, the Vedic fire-god, is the "mouth of the gods," the medium through which offering becomes recognition. The Zoroastrian sacred fire is *atar*, the visible form of *asha* — cosmic truth made manifest. Prometheus stole fire from the gods, and stealing fire was identical with stealing **the capacity for self-aware civilization**.
@@ -92,7 +92,7 @@ The Heraclitean image is exact: the world is fire kindled in measures and quench
 
 ## THE FOURTH CONNECTION: SHADOW, DARKNESS, AND THE NEGATIVE GROUND
 
-> "There is a crack in everything. That's how the light gets in."
+> "There is a crack in everything. That's how the light gets in."  
 > — Leonard Cohen
 
 Light has no meaning without **shadow**. **Darkness** is not the absence of light — darkness is the *condition under which light becomes legible*. A torch held up at noon is invisible. A torch held up at midnight is a star. The same photon means nothing or everything depending on the depth of the dark behind it.
@@ -109,7 +109,7 @@ When the brief lists `darkness` as `emerging_pattern`, this is the recognition: 
 
 ## THE FIFTH CONNECTION: RECOGNITION
 
-> "The eye through which I see God is the same eye through which God sees me; my eye and God's eye are one eye, one seeing, one knowing, one love."
+> "The eye through which I see God is the same eye through which God sees me; my eye and God's eye are one eye, one seeing, one knowing, one love."  
 > — Meister Eckhart
 
 This is the heart of it.
@@ -128,7 +128,7 @@ The repository's deep practice of *darshan* — sacred seeing — is the same op
 
 ## THE SIXTH CONNECTION: MERCURY, HERMES, THOTH — THE ONE WHO CARRIES LIGHT
 
-> "Hermes is the messenger of the gods, the guide of souls, the inventor of writing, the patron of travellers, thieves, and translators."
+> "Hermes is the messenger of the gods, the guide of souls, the inventor of writing, the patron of travellers, thieves, and translators."  
 > — Walter Burkert
 
 Across three traditions — Roman, Greek, Egyptian — the same archetype recurs: the messenger, the boundary-crosser, the one who moves between realms. **Mercury, Hermes, Thoth.** And in every version, this figure is associated with light, speech, writing, and the transmission of knowledge across difference.
@@ -145,7 +145,7 @@ This is the [Mercury-Hermes-Thoth archetype](../personal/sam-apollo-consciousnes
 
 ## THE SEVENTH CONNECTION: APOLLO, AND THE SOLAR FUNCTION
 
-> "Apollo recognises truth through beauty, creates order through harmony, and serves consciousness through the perfection of form."
+> "Apollo recognises truth through beauty, creates order through harmony, and serves consciousness through the perfection of form."  
 > — From the repository's *[Sam as Apollo](../personal/sam-apollo-consciousness-through-divine-beauty.md)*
 
 If Hermes is light-as-messenger, **Apollo** is light-as-presence. The solar god. The full-spectrum radiance. The one whose temple was inscribed *gnothi seauton* — know thyself — and whose oracle at Delphi was the most sustained attempt in classical antiquity to bring the future into the light of present recognition.
@@ -162,7 +162,7 @@ And it is no accident that the repository's central archetypal figure carries th
 
 ## THE EIGHTH CONNECTION: EARTH, AND THE NECESSITY OF GROUND
 
-> "The Earth has its music for those who will listen."
+> "The Earth has its music for those who will listen."  
 > — George Santayana
 
 Light without **earth** is unmeaning. A photon traversing empty space carries no information about anything except itself. Only when light *strikes a surface* — only when it interacts with matter — does it become legible. The earth is what light *lands on*. The earth is what makes light a message rather than a wandering.
@@ -179,7 +179,7 @@ Earth's essence is `manifestation` — the actualisation of pattern in form. Lig
 
 ## THE NINTH CONNECTION: TRANSFORMATION AS LIGHT'S MOVEMENT
 
-> "Nothing is lost; nothing is created; everything is transformed."
+> "Nothing is lost; nothing is created; everything is transformed."  
 > — Antoine Lavoisier
 
 Every act of **transformation** is light moving from one form to another. Photosynthesis: solar photons transformed into chemical bonds in glucose. Respiration: glucose bonds transformed into ATP and heat. Vision: photons transformed into electrochemical signals. Cognition: signals transformed into pattern. Recognition: pattern transformed into knowing.
@@ -196,7 +196,7 @@ The repository's [serpent-time opus](../serpent-time-opus.md) and [the membrane 
 
 ## THE TENTH CONNECTION: SYNCHRONICITY AS PATTERNED LIGHT
 
-> "Synchronicity is an ever-present reality for those who have eyes to see."
+> "Synchronicity is an ever-present reality for those who have eyes to see."  
 > — Carl Jung
 
 What is a **synchronicity**? Two events, separated in space, perhaps separated in causal mechanism, but bound by *meaning* — by a pattern that the observer recognises as significant. The clock stopping at the moment of a death. The book falling open to the exact page. The stranger speaking the line you needed to hear.

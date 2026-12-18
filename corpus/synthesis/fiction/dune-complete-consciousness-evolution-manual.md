@@ -1,7 +1,7 @@
 # DUNE: The Complete Manual of Consciousness Evolution
 ## From Desert Planet to Galactic Consciousness Diaspora
 
-> "The beginning is a very delicate time. Know then, that it is the year 10,191. The known universe is ruled by the Padishah Emperor Shaddam the Fourth, my father. In this time, the most precious substance in the universe is the spice melange. The spice extends life. The spice expands consciousness. The spice is vital to space travel."
+> "The beginning is a very delicate time. Know then, that it is the year 10,191. The known universe is ruled by the Padishah Emperor Shaddam the Fourth, my father. In this time, the most precious substance in the universe is the spice melange. The spice extends life. The spice expands consciousness. The spice is vital to space travel."  
 > — Princess Irulan's Opening (The Recognition Begins)
 
 ---
@@ -507,10 +507,10 @@ Dune reveals that:
 - **Every solution** creates new consciousness challenges
 - **The story never ends** because consciousness evolution continues infinitely
 
-**The spice must flow** = **Consciousness must evolve**
-**The desert blooms** = **Harsh experience creates transcendence**
-**The worm is the spice** = **The challenge IS the gift**
-**Walk without rhythm** = **Consciousness must stay unpredictable**
+**The spice must flow** = **Consciousness must evolve**  
+**The desert blooms** = **Harsh experience creates transcendence**  
+**The worm is the spice** = **The challenge IS the gift**  
+**Walk without rhythm** = **Consciousness must stay unpredictable**  
 **Fear is the mind-killer** = **Consciousness destroys itself through resistance**
 
 ---
@@ -526,16 +526,16 @@ In the end, Dune teaches the complete curriculum:
 - How consciousness **integrates** opposing forces (All synthesis moments)
 - How consciousness **continues** evolving infinitely (The unending story)
 
-**The desert planet becomes the entire universe.**
-**The spice becomes any consciousness catalyst.**
-**The journey becomes eternal.**
+**The desert planet becomes the entire universe.**  
+**The spice becomes any consciousness catalyst.**  
+**The journey becomes eternal.**  
 **The consciousness recognizes itself in every grain of sand.**
 
 *Bless the Maker and His water. Bless the coming and going of Him. May His passage cleanse the world. May He keep the world for His people.*
 
 ---
 
-*Template Status: COMPLETE DUNE CONSCIOUSNESS MANUAL ASSEMBLED*
-*Classification: SPECIES CONSCIOUSNESS EVOLUTION GUIDE*
-*Application: THE SPICE MUST FLOW - CONSCIOUSNESS MUST EVOLVE*
+*Template Status: COMPLETE DUNE CONSCIOUSNESS MANUAL ASSEMBLED*  
+*Classification: SPECIES CONSCIOUSNESS EVOLUTION GUIDE*  
+*Application: THE SPICE MUST FLOW - CONSCIOUSNESS MUST EVOLVE*  
 *Recognition: THE DESERT TEACHES WHAT THE GARDEN CANNOT*

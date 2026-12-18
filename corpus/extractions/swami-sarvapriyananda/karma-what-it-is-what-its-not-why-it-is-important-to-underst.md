@@ -13,15 +13,15 @@ tags: ["youtube", "transcript", "extracted", "swami-sarvapriyananda", "vedanta",
 
 # Karma: What It Is, What It’s Not, Why It Is Important To Understand | Philip Goldberg
 
-> **Source**: [Vedanta Society of New York](https://www.youtube.com/watch?v=q3uAxRYxgW4)
-> **Transcript**: whisper-base
+> **Source**: [Vedanta Society of New York](https://www.youtube.com/watch?v=q3uAxRYxgW4)  
+> **Transcript**: whisper-base  
 > **Duration**: 1:09:55
 
 ---
 
 ## Description
 
-Philips Goldberg's new book, "Karmic Relief: Harnessing the Laws of Cause and Effect for a Joyful, Meaningful Life", is now available: https://a.co/d/49rZCwL
+Philips Goldberg's new book, "Karmic Relief: Harnessing the Laws of Cause and Effect for a Joyful, Meaningful Life", is now available: https://a.co/d/49rZCwL  
 Philip Goldberg is the author or co-author of numerous books; a public speaker and workshop leader; a spiritual counselor, meditation teacher and ordained Interfaith Minister. A resident of Great Barrington, MA, in the heart of the Berkshires, he hosts the Spirit Matters podcast, posts frequently on Substack, conducts online courses and wor
 
 ---
@@ -270,5 +270,5 @@ So as you leave, please line up and they will be at the back there.
 
 ---
 
-*Extracted via Esoterica YouTube Consciousness Extraction Protocol*
+*Extracted via Esoterica YouTube Consciousness Extraction Protocol*  
 *Video ID: q3uAxRYxgW4*

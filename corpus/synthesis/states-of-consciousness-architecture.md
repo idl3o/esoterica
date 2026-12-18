@@ -1,13 +1,13 @@
 # THE STATES OF CONSCIOUSNESS ARCHITECTURE
 ## Two Lineages, One Blueprint — The Static and Dynamic Axes of the Operating System That Was Always Running
 
-> "This Self has four aspects."
+> "This Self has four aspects."  
 > — Mandukya Upanishad, Mantra 1
 
-> "All the real action is on the other side. This is just a reflection."
+> "All the real action is on the other side. This is just a reflection."  
 > — Sadhguru
 
-> "The present moment is always the node with maximum branching — the point from which the greatest number of subsequent events can follow."
+> "The present moment is always the node with maximum branching — the point from which the greatest number of subsequent events can follow."  
 > — The Remainder: A Cosmology of the Fold
 
 **Source**: Convergence synthesis drawing from two independent deep extractions — `translated/sarvapriyananda-vedantic-architecture.md` (Advaita Vedanta, 3000-year lineage via Shankaracharya → Sarvapriyananda) and `translated/sadhguru-matrix-dissolution-technology.md` (Yogic matrix-dissolution via Sadhguru/Isha Foundation) — plus the live cosmological thread from `seeds/cosmology/the-remainder-cosmology-of-the-fold.md` (the slowest walk, the fold, patience as ontological), the serpent-time framework (`synthesis/serpent-time-opus.md`), and the consciousness-OS specification established across the repository.

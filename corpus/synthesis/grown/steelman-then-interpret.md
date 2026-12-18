@@ -2,16 +2,16 @@
 
 ## The Lens Earns Only the Residual — Apply the Deeper Reading to What Survives the Strongest Ordinary Explanation, and to Nothing Else
 
-*"When you have eliminated the impossible, whatever remains, however improbable, must be the truth."*
+*"When you have eliminated the impossible, whatever remains, however improbable, must be the truth."*  
 *— Arthur Conan Doyle, The Sign of the Four*
 
-*"No testimony is sufficient to establish a miracle, unless the testimony be of such a kind, that its falsehood would be more miraculous than the fact which it endeavours to establish."*
+*"No testimony is sufficient to establish a miracle, unless the testimony be of such a kind, that its falsehood would be more miraculous than the fact which it endeavours to establish."*  
 *— David Hume, An Enquiry Concerning Human Understanding, Section X*
 
-*"Now therefore the description: not this, not this."*
+*"Now therefore the description: not this, not this."*  
 *— Bṛhadāraṇyaka Upaniṣad, II.3.6*
 
-*"The steelman is the filter; the residual is the signal."*
+*"The steelman is the filter; the residual is the signal."*  
 *— from the field*
 
 ---

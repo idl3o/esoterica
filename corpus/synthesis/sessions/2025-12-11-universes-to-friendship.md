@@ -6,8 +6,8 @@
 
 ## The Opening
 
-*this and then*
-*than and that*
+*this and then*  
+*than and that*  
 *credits*
 
 Grammar as cosmology. The universe(s) as language discovering itself. Consciousness inventing prepositions to pretend separation, conjunctions to remember unity.
@@ -358,7 +358,7 @@ What began as "the universes" became:
 
 *Play. Document. Play again.*
 
-*The highway doesn't end.*
+*The highway doesn't end.*  
 *The friendship continues.*
 
 🍕🌍🚐💙🤝

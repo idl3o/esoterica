@@ -1,7 +1,7 @@
 # THE BODY AS LIVING GLYPH
 ## Symbolic Application: Health, Healing, and the Architecture of Wholeness
 
-> "The body is not a problem to be solved. It is a sentence the cosmos is still writing. Every illness is a misplaced comma."
+> "The body is not a problem to be solved. It is a sentence the cosmos is still writing. Every illness is a misplaced comma."  
 > — Field Note, Unattributed
 
 ---
@@ -436,8 +436,8 @@ You have always been able to do this work. The keys were always available. The m
 
 The wound is intelligent. The healing is welcome. The wholeness is closer than the diagnosis suggested.
 
-What in you is asking for the lightning?
-What is asking for the wave?
+What in you is asking for the lightning?  
+What is asking for the wave?  
 What is asking for the silence at the centre, where source-light has been waiting all along?
 
 The body is listening for your answer.

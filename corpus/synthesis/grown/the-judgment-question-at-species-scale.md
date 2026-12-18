@@ -2,13 +2,13 @@
 
 ## The Judgment Question at Species Scale — When the River Has No One Soul to Cross It
 
-*"At the end, the molten metal will flow over all... and it will seem to the righteous as warm milk, and to the wicked as though he were walking in molten metal."*
+*"At the end, the molten metal will flow over all... and it will seem to the righteous as warm milk, and to the wicked as though he were walking in molten metal."*  
 *— the Frashokereti, as preserved in the Bundahishn (Zoroastrian eschatology)*
 
-*"Whatsoever a man soweth, that shall he also reap."*
+*"Whatsoever a man soweth, that shall he also reap."*  
 *— Galatians 6:7*
 
-*"Judgment does not decide your fate. It discloses it. The river only shows you what you already are."*
+*"Judgment does not decide your fate. It discloses it. The river only shows you what you already are."*  
 *— from the field*
 
 ---

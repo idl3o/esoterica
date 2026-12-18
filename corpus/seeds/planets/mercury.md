@@ -1,6 +1,6 @@
 # MERCURY | बुध | Hermes | ☿
 
-> "As above, so below; as below, so above; as within, so without; as without, so within."
+> "As above, so below; as below, so above; as within, so without; as without, so within."  
 > — The Emerald Tablet of Hermes Trismegistus
 
 ## The Messenger Between Worlds

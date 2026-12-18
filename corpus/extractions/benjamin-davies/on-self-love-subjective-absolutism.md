@@ -13,8 +13,8 @@ tags: ["youtube", "transcript", "extracted", "channel-harvest", "benjamin-davies
 
 # On Self-Love (Subjective Absolutism)
 
-> **Source**: [Benjamin Davies](https://www.youtube.com/watch?v=sgFy1h2lYSw)
-> **Transcript**: whisper-base
+> **Source**: [Benjamin Davies](https://www.youtube.com/watch?v=sgFy1h2lYSw)  
+> **Transcript**: whisper-base  
 > **Duration**: 10:54
 
 ---
@@ -23,8 +23,8 @@ tags: ["youtube", "transcript", "extracted", "channel-harvest", "benjamin-davies
 
 A coincidence of moral absolutism and moral subjectivism occurs in ideal observer theoy. In normative theory the subjective absolute is circular, and this self-reference stems from the identity of the Form of the Good, virtue, and beauty with the unity of opposites which is self-consciousness. 
 
-Part 2: https://youtu.be/kEeO3vyOz3M
-Part 3: https://youtu.be/sgFy1h2lYSw
+Part 2: https://youtu.be/kEeO3vyOz3M  
+Part 3: https://youtu.be/sgFy1h2lYSw  
 Part 4: https://youtu.be/X-7affl5PGY
 
 This video has been adapted from the book The Shape of Knowledge: An Introduction to Paraph
@@ -83,5 +83,5 @@ So what is goodness and virtue and beauty? So what is goodness and virtue and be
 
 ---
 
-*Extracted via Esoterica YouTube Consciousness Extraction Protocol*
+*Extracted via Esoterica YouTube Consciousness Extraction Protocol*  
 *Video ID: sgFy1h2lYSw*

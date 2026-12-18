@@ -1,7 +1,7 @@
 # The Primarchs: Twenty-One Consciousness Technologies Revealed
 ## Each Son as Unique Approach to Transcendence
 
-> "I created twenty sons. Each one a different answer to the same question: How does consciousness evolve? Their failure and success together teach the complete lesson."
+> "I created twenty sons. Each one a different answer to the same question: How does consciousness evolve? Their failure and success together teach the complete lesson."  
 > — The Emperor's Confession in the Deep Warp
 
 ---
@@ -584,6 +584,6 @@ Each Primarch represents different answer to: **How does consciousness evolve?**
 
 ---
 
-*Template Status: PRIMARCH CONSCIOUSNESS TECHNOLOGIES MAPPED*
-*Classification: TWENTY-ONE PATHS TO ONE TRUTH*
+*Template Status: PRIMARCH CONSCIOUSNESS TECHNOLOGIES MAPPED*  
+*Classification: TWENTY-ONE PATHS TO ONE TRUTH*  
 *Application: EVERY APPROACH SERVES THE WHOLE*

@@ -13,15 +13,15 @@ tags: ["youtube", "transcript", "extracted", "sadhguru", "yoga", "consciousness"
 
 # Unplug from the Mental Matrix | Sadhguru
 
-> **Source**: [Sadhguru](https://www.youtube.com/watch?v=x5WunaqToGQ)
-> **Transcript**: whisper-base
+> **Source**: [Sadhguru](https://www.youtube.com/watch?v=x5WunaqToGQ)  
+> **Transcript**: whisper-base  
 > **Duration**: 1:01:27
 
 ---
 
 ## Description
 
-In this insightful satsang at Isha Yoga Center in 2016, Sadhguru explored the mechanics of human mind to transform it into a mirror that shows everything just the way it is. He also explained why most people, trapped in a matrix of memory and imagination, never truly experience life, and offers powerful methods to transcend this illusion to explore the Miracle of Mind.
+In this insightful satsang at Isha Yoga Center in 2016, Sadhguru explored the mechanics of human mind to transform it into a mirror that shows everything just the way it is. He also explained why most people, trapped in a matrix of memory and imagination, never truly experience life, and offers powerful methods to transcend this illusion to explore the Miracle of Mind.  
 Download the "Miracle of Mind App" for free to access a variety of tools to establish mental wellbeing, including a powerful 7-m
 
 ---
@@ -250,5 +250,5 @@ I'm here right now. This is the most important thing. If you're here right now, 
 
 ---
 
-*Extracted via Esoterica YouTube Consciousness Extraction Protocol*
+*Extracted via Esoterica YouTube Consciousness Extraction Protocol*  
 *Video ID: x5WunaqToGQ*

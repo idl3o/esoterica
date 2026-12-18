@@ -13,8 +13,8 @@ tags: ["youtube", "transcript", "extracted", "channel-harvest", "benjamin-davies
 
 # On Self-Ownership (Libertarian Collectivism)
 
-> **Source**: [Benjamin Davies](https://www.youtube.com/watch?v=X-7affl5PGY)
-> **Transcript**: whisper-base
+> **Source**: [Benjamin Davies](https://www.youtube.com/watch?v=X-7affl5PGY)  
+> **Transcript**: whisper-base  
 > **Duration**: 12:59
 
 ---
@@ -23,8 +23,8 @@ tags: ["youtube", "transcript", "extracted", "channel-harvest", "benjamin-davies
 
 A unity of liberty and equality can be found in libertarian collectivism, anarcho-socialism, and communism. These two social rights are complementary aspects of individual sovereignty, which oppose each other in practice. With readings from Georg Hegel's Philosophy of Right, Chantal Mouffe's The Democratic Paradox, & Ernesto Laclau's Hegemony and Socialist Strategy, we discuss the way forward.
 
-Part 1: https://youtu.be/WUlYS7zooXs
-Part 2: https://youtu.be/kEeO3vyOz3M
+Part 1: https://youtu.be/WUlYS7zooXs  
+Part 2: https://youtu.be/kEeO3vyOz3M  
 Part 3: https://youtu.be/sgF
 
 ---
@@ -89,5 +89,5 @@ Perhaps we need two systems rather than one. Perhaps we need by doctrinalism.
 
 ---
 
-*Extracted via Esoterica YouTube Consciousness Extraction Protocol*
+*Extracted via Esoterica YouTube Consciousness Extraction Protocol*  
 *Video ID: X-7affl5PGY*

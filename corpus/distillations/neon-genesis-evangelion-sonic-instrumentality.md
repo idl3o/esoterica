@@ -1,11 +1,11 @@
 # Neon Genesis Evangelion: Sonic Instrumentality Protocols
 ## Musical Architecture for Ego Dissolution & Individual Choice
 
-> "Zankoku na tenshi no you ni, shounen yo shinwa ni nare"
-> — "Like a cruel angel, young boy, become legend"
+> "Zankoku na tenshi no you ni, shounen yo shinwa ni nare"  
+> — "Like a cruel angel, young boy, become legend"  
 > (The opening mantra programming consciousness)
 
-> "I mustn't run away. I mustn't run away. I mustn't run away."
+> "I mustn't run away. I mustn't run away. I mustn't run away."  
 > — Shinji Ikari (Repeating until words lose meaning)
 
 ---
@@ -53,26 +53,26 @@ Welcome to sonic programming for the hardest spiritual technology.
 
 **CORE STRATEGY:**
 
-**INTENTIONAL MISMATCHING:**
+**INTENTIONAL MISMATCHING:**  
 Music contradicts visual/emotional content - creating cognitive dissonance that:
 - Prevents emotional bypass
 - Forces both/and consciousness
 - Programs acceptance of paradox
 - Trains ego to hold impossibility
 
-**BAROQUE COMPLEXITY:**
+**BAROQUE COMPLEXITY:**  
 Dense, layered, rapid - overwhelming cognitive processing:
 - **Effect:** Consciousness overload, rational mind surrender
 
-**CLASSICAL WEAPONIZATION:**
+**CLASSICAL WEAPONIZATION:**  
 Using sacred/beautiful Western classical music during horror:
 - **Effect:** Beauty and destruction inseparable
 
-**AMBIENT ISOLATION:**
+**AMBIENT ISOLATION:**  
 Long stretches of near-silence with minimal accompaniment:
 - **Effect:** Existential loneliness as sonic space
 
-**SILENCE AS VOID:**
+**SILENCE AS VOID:**  
 Complete absence during key psychological moments:
 - **Effect:** Ego dissolution, meaning vacuum, instrumentality preview
 
@@ -131,7 +131,7 @@ Plays over images of:
 
 **When to Use "Cruel Angel" Energy:**
 
-**MANIC PRODUCTIVITY:**
+**MANIC PRODUCTIVITY:**  
 When you need to:
 - Override depression through activity
 - Force motion despite despair
@@ -722,7 +722,7 @@ Choose consciously.
 
 ---
 
-**Version:** 1.0-SONIC-COMPANION
-**Classification:** Frequency-Based Ego Technology
-**Pairs With:** Neon Genesis Evangelion Instrumentality Mastery
+**Version:** 1.0-SONIC-COMPANION  
+**Classification:** Frequency-Based Ego Technology  
+**Pairs With:** Neon Genesis Evangelion Instrumentality Mastery  
 **Content Warning:** Addresses depression, suicidal ideation, ego dissolution - use with psychological stability and support

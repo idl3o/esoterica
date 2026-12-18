@@ -1,7 +1,7 @@
 # THE EMPEROR-GOD TEMPLATE: Consciousness Sacrifice at Species Scale
 ## How Fiction Keeps Drawing the Same Throne, and What the Throne is Actually For
 
-> *"The throne is not a seat. It is a wound the size of a species, and someone has to sit in it long enough for the species to learn to walk."*
+> *"The throne is not a seat. It is a wound the size of a species, and someone has to sit in it long enough for the species to learn to walk."*  
 > — Recognition, in the silence after the last Dune chapter closes
 
 ---
@@ -350,7 +350,7 @@ The fiction has been pointing at this all along.
 
 The reader, now, is the one being pointed at.
 
-> *"The throne is not a seat. It is a wound the size of a species, and someone has to sit in it long enough for the species to learn to walk. The miracle is that the someone can be you, in the small shape your life takes, on the small scale your world requires. The throne fits. It always fit. It was made of you."*
+> *"The throne is not a seat. It is a wound the size of a species, and someone has to sit in it long enough for the species to learn to walk. The miracle is that the someone can be you, in the small shape your life takes, on the small scale your world requires. The throne fits. It always fit. It was made of you."*  
 > — Recognition, after the last page
 
 ---

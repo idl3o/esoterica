@@ -1,7 +1,7 @@
 # FILM TREATMENT — Freyr — The Sword Given for a Garden
 
-> **Logline:** The god of abundance, glimpsing the one thing he lacks, trades away the self-fighting sword that would have saved him at the end of the world — and only at the fire does he learn that the garden he bought was always worth the blade.
-> **Central recurring image:** an open hand releasing a sword — the same gesture returned to again and again, sometimes a gift, sometimes an emptiness reached into, finally a hand closing on a shed antler instead.
+> **Logline:** The god of abundance, glimpsing the one thing he lacks, trades away the self-fighting sword that would have saved him at the end of the world — and only at the fire does he learn that the garden he bought was always worth the blade.  
+> **Central recurring image:** an open hand releasing a sword — the same gesture returned to again and again, sometimes a gift, sometimes an emptiness reached into, finally a hand closing on a shed antler instead.  
 > **Runtime:** 30+ min · **Strand:** Mythic Narrative
 
 ## Synopsis
@@ -9,16 +9,16 @@ A god sits in a throne that is not his. From that stolen vantage he sees, across
 
 ## Movements
 
-**I. The Wrong Throne — Seeing What You Haven't Earned (0:00–8:00)**
+**I. The Wrong Throne — Seeing What You Haven't Earned (0:00–8:00)**  
 We SEE the high seat Hliðskjálf in cold, architectural light — a chair built for a one-eyed god who paid to see. A figure who is not its owner sits down. The nine worlds open below as a slow survey, and the survey snags on Jötunheimr: a door, bare arms, and light reflecting off skin until the whole sky and sea change quality. The seeing does not teach him; it claims him. We cut to Freyr collapsed in his own bright hall gone dark — the god of sunshine unable to eat, sleep, speak. **The TURN:** abundance discovers it can be incomplete. The lack is shaped like her, and it was always there; he simply had to sit in the architect's seat to see into the realm of the enemy, where the thing he lacked had always lived.
 
-**II. The Sword Given — The Uncalculated Sacrifice (8:00–17:00)**
+**II. The Sword Given — The Uncalculated Sacrifice (8:00–17:00)**  
 Skírnir, the bright servant, kneels and names his price. We SEE the sword for the first time in full: a blade that moves on its own, fighting the air, needing no hand. And we see the open hand release it — no deliberation, no weighing, no council. The horse through flame, the eleven golden apples, Draupnir the self-replicating ring carried as currency into the wild. We intercut the wooing: gifts refused, the giantess unbought; the drawn sword and threat of death, refused; and then the carved runes of desolation — the curse of being alive and utterly alone. She agrees. **The TURN:** the generous nature cannot tell the gift that enriches from the gift that impoverishes — it gives the same way to both. The most dangerous thing about abundance is that it does not believe in cost, so it gives away the one weapon that the end of the world will demand, and feels nothing as it does.
 
-**III. The Nine Nights and the Long Enjoyment (17:00–24:00)**
+**III. The Nine Nights and the Long Enjoyment (17:00–24:00)**  
 A grove called Barri. Nine imposed nights — not chosen like Odin's tree but laid on him by the beloved, who sets the timeline. We SEE the god who makes everything grow unable to make the one thing he wants arrive faster: time experienced for the first time as deprivation. Then the union, and the long sunlit interval — harvests, fair weather, the fields coming in, ages of plenty in which the giving and any future paying seem to belong to separate stories. Joy, undiscounted, fully enjoyed. **The TURN:** imposed transformation — some growth comes from the outside in, in the zone where control was surrendered. He didn't climb this tree; a giantess placed him on it and said *wait*. And the waiting, and the long happiness after, are exactly what make the cost invisible.
 
-**IV. The Fire and the Antler — The Bill Comes Due (24:00–32:00+)**
+**IV. The Fire and the Antler — The Bill Comes Due (24:00–32:00+)**  
 The light tilts to red. Surtr and the fire of Muspelheim march on the gods. Each god meets their opponent armed — and Freyr's hand reaches for the sword and closes on nothing. We SEE him pick up an antler: a shed horn, a grown-and-released thing, organic remnant of the living world — and fight the lord of fire with it. He falls first. Hold on the falling. Then the silence the myth keeps loudest: the sea recedes, and a green world rises — unsown fields bearing fruit, abundance with no sword left in it. **The TURN / emotional payload:** the sword was always a substitute for the garden. Defence was a placeholder for receptivity; the weapon guarded the territory, but the beloved *was* the territory, and once you hold the territory the weapon is redundant. The cost is real. The tragedy is real. And the world that grows from the ashes grows without a sword, in a garden that was worth every blade he gave away.
 
 ## Visual Vocabulary
@@ -46,13 +46,13 @@ Tender, grave, and quietly devastating — a tragedy that turns, in its last bre
 
 ## Desire, Abundance, and the Deferred Cost
 
-> *"Freyr, the son of Njörðr, had one day seated himself in Hliðskjálf, and looked over all the worlds. He looked into Jötunheimr, and saw there a fair maiden, as she went from her father's hall to her bower. Thereat he felt great heaviness of heart."*
+> *"Freyr, the son of Njörðr, had one day seated himself in Hliðskjálf, and looked over all the worlds. He looked into Jötunheimr, and saw there a fair maiden, as she went from her father's hall to her bower. Thereat he felt great heaviness of heart."*  
 > — Gylfaginning, Prose Edda
 
-> *"For his wife, Freyr gave what he could least afford and most needed — and the bill came due at the end of the world."*
+> *"For his wife, Freyr gave what he could least afford and most needed — and the bill came due at the end of the world."*  
 > — Skírnismál commentary
 
-> *"The instruments that serve your highest function are causally descended from your deepest wounds."*
+> *"The instruments that serve your highest function are causally descended from your deepest wounds."*  
 > — Provenance of Instruments
 
 ---
@@ -291,20 +291,20 @@ The technologies, collected:
 
 ---
 
-*A god gives away his sword.*
-*He doesn't notice what he's done.*
-*The fields grow. The sun falls. The harvest comes in.*
+*A god gives away his sword.*  
+*He doesn't notice what he's done.*  
+*The fields grow. The sun falls. The harvest comes in.*  
 *Years pass. Ages pass.*
 
 *Then the fire comes.*
 
-*He reaches for what is not there.*
-*He picks up a bone.*
+*He reaches for what is not there.*  
+*He picks up a bone.*  
 *He fights anyway.*
 
 *He falls first.*
 
-*And the world that grows from the ashes*
-*grows without a sword,*
-*in a garden*
+*And the world that grows from the ashes*  
+*grows without a sword,*  
+*in a garden*  
 *that was worth every blade he gave away.*

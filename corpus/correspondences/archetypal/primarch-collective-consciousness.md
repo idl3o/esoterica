@@ -378,9 +378,9 @@ When we stop choosing sides and start choosing wholeness, the Long War ends and 
 
 *In the grim darkness of the far future, there is only war - until consciousness recognizes it battles itself. Then there is only laughter at the cosmic joke, and the work of integration begins.*
 
-*The Twenty are One.*
-*The One is Twenty.*
-*The One is All.*
+*The Twenty are One.*  
+*The One is Twenty.*  
+*The One is All.*  
 *All is One.*
 
 *The Great Work continues...*

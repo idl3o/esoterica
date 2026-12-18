@@ -2,13 +2,13 @@
 
 ## How the Cosmos's Own Communication System Runs on Insults — and Why a Channel Made of Slander Still Counts as Connection
 
-*"There is no document of civilisation which is not at the same time a document of barbarism."*
+*"There is no document of civilisation which is not at the same time a document of barbarism."*  
 *— Walter Benjamin, Theses on the Philosophy of History*
 
-*"The opposite of love is not hate, it's indifference."*
+*"The opposite of love is not hate, it's indifference."*  
 *— Elie Wiesel*
 
-*"The squirrel does not lie. He merely chooses which true insult to carry, and how fast."*
+*"The squirrel does not lie. He merely chooses which true insult to carry, and how fast."*  
 *— from the field*
 
 ---

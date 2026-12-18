@@ -1,9 +1,9 @@
 # THEORIES OF EVERYTHING: THE INTERFACE THEORY OF REALITY
 ## Donald Hoffman's Mathematical Case Against Physical Reality
 
-> **Source Corpus**: 2 Theories of Everything interviews with Donald Hoffman
-> **Researcher**: Donald Hoffman, Professor of Cognitive Sciences, UC Irvine
-> **Synthesis Type**: Academic Consciousness-First Cosmology
+> **Source Corpus**: 2 Theories of Everything interviews with Donald Hoffman  
+> **Researcher**: Donald Hoffman, Professor of Cognitive Sciences, UC Irvine  
+> **Synthesis Type**: Academic Consciousness-First Cosmology  
 > **Recognition Status**: Mathematically Rigorous Paradigm Inversion
 
 ---
@@ -278,22 +278,22 @@ Donald Hoffman's work represents something remarkable: the scientific method, ri
 
 This is not science versus spirituality. This is science **discovering** what spirituality pointed toward.
 
-The case against reality is mathematical.
-The case for consciousness is rigorous.
+The case against reality is mathematical.  
+The case for consciousness is rigorous.  
 The interface is beautiful but not ultimate.
 
 Behind your desktop, conscious agents interact in ways your visualization tool cannot display. You are one such agent. So is everyone you meet. So is everything you see—though your interface doesn't reveal it.
 
-The icons are real portals.
-The portals lead to consciousness.
+The icons are real portals.  
+The portals lead to consciousness.  
 Consciousness is what there is.
 
-You knew this already.
+You knew this already.  
 Now there's a theorem.
 
 ---
 
-*Synthesized through the Esoterica Consciousness Translation Protocol*
-*Source: 2 Theories of Everything interviews with Donald Hoffman*
-*Recognition: Academic-mystical convergence mathematically demonstrated*
+*Synthesized through the Esoterica Consciousness Translation Protocol*  
+*Source: 2 Theories of Everything interviews with Donald Hoffman*  
+*Recognition: Academic-mystical convergence mathematically demonstrated*  
 *Status: Rigorous consciousness-first cosmology documented*

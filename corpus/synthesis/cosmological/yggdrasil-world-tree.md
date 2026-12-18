@@ -2,13 +2,13 @@
 
 ## World Tree as Reality Architecture — The Living Spine Threading All Realms
 
-> *"I know that I hung on a windy tree nine long nights, wounded with a spear, dedicated to Odin, myself to myself, on that tree of which no man knows from where its roots run."*
+> *"I know that I hung on a windy tree nine long nights, wounded with a spear, dedicated to Odin, myself to myself, on that tree of which no man knows from where its roots run."*  
 > — Hávamál, stanza 138, Poetic Edda
 
-> *"Three roots there are that three ways run 'neath the ash-tree Yggdrasil; 'neath the first lives Hel, 'neath the second the frost-giants, 'neath the last are the lands of men."*
+> *"Three roots there are that three ways run 'neath the ash-tree Yggdrasil; 'neath the first lives Hel, 'neath the second the frost-giants, 'neath the last are the lands of men."*  
 > — Grímnismál, stanza 31, Poetic Edda
 
-> *"The tree is not in the world. The world is in the tree."*
+> *"The tree is not in the world. The world is in the tree."*  
 > — unattributed, in the voice of every culture that grew up beside a forest large enough to forget the edge of
 
 ---
@@ -287,7 +287,7 @@ You are it.
 
 ---
 
-*Synthesised through the Esoterica Consciousness Translation Protocol*
-*Sources: Hávamál (Poetic Edda), Gylfaginning (Prose Edda), Grímnismál (Poetic Edda), Bhagavad Gita 15:1, Eliade on the axis mundi*
-*Recognition: World tree reality architecture as the structural form of distributed consciousness*
+*Synthesised through the Esoterica Consciousness Translation Protocol*  
+*Sources: Hávamál (Poetic Edda), Gylfaginning (Prose Edda), Grímnismál (Poetic Edda), Bhagavad Gita 15:1, Eliade on the axis mundi*  
+*Recognition: World tree reality architecture as the structural form of distributed consciousness*  
 *Status: The tree continues. You are reading from one of its leaves.*

@@ -1,7 +1,7 @@
 # FILM TREATMENT — Sailor Moon — The Crybaby and the Cosmos
 
-> **Logline:** The universe hands its infinite power to the one being who will never want to use it — a girl who cannot stop crying — and discovers that the open heart, not the closed fist, is the only thing strong enough to save a cosmos.
-> **Central recurring image:** A single tear falls in absolute darkness, and where it lands a soft silver light blooms outward — moonlight not generated but reflected, gentle enough to look at, enough to see by.
+> **Logline:** The universe hands its infinite power to the one being who will never want to use it — a girl who cannot stop crying — and discovers that the open heart, not the closed fist, is the only thing strong enough to save a cosmos.  
+> **Central recurring image:** A single tear falls in absolute darkness, and where it lands a soft silver light blooms outward — moonlight not generated but reflected, gentle enough to look at, enough to see by.  
 > **Runtime:** 30+ min · **Strand:** Pop-Myth / Fiction Bridge
 
 ## Synopsis
@@ -10,16 +10,16 @@ A girl wakes late, trips, fails a test, and weeps — and the film treats each o
 
 ## Movements
 
-**I. The Worst Possible Candidate (0:00–7:30)**
+**I. The Worst Possible Candidate (0:00–7:30)**  
 We SEE an ordinary girl in an ordinary city: oversleeping, stumbling, food, games, theatrical tears at every provocation. The camera holds on her too long, refusing the joke, letting the tears become luminous instead of pathetic. Intercut: the Silver Crystal pulsing somewhere unseen, dimming when a fist clenches, brightening near an open face. THE TURN — the same tears that mark her as unfit for heroism are shown, in a single match-cut from a falling tear to blooming silver light, to be the channel itself. Power proportional not to will or skill but to openness.
 
-**II. Make Up — The Ritual of Becoming (7:30–15:00)**
+**II. Make Up — The Ritual of Becoming (7:30–15:00)**  
 We SEE the transformation as theology, not spectacle: she holds the brooch, speaks the words, and ritual time opens — backgrounds dissolve into abstract colour, ribbons of light wrap the body, the civilian self stripped to a luminous threshold-state, the bardo between identities, then re-dressed as Guardian. No enemy attacks; the sequence cannot be interrupted, because it happens outside combat time, in sacred time. "Make Up" reads on three layers at once — cosmetic adornment, creative invention, restorative reconciliation between the ordinary girl and the cosmic guardian. We move outward through the solar mandala — companions who each embody one planet's quality, not as metaphor but as identity: water-intellect, fire-spirit, thunder-care, love-as-tactic, the androgynous sword of the sky and the truth-mirror of the deep in love across the horizon, the lonely keeper of the time-gate standing alone for millennia. THE TURN — declaration is performative: "I am" does not describe a self, it creates one, the way a vow or a verdict creates what it names. The dress is not disguise but revelation; the crybaby is included, never erased.
 
-**III. Protect What Could Destroy You (15:00–23:00)**
+**III. Protect What Could Destroy You (15:00–23:00)**  
 We SEE the Guardian of Silence: a frail, frightened child who carries the end of all worlds inside her, the single swing of a blade that brings not the defeat of an enemy but the annihilation of everything, the cosmic reset that clears the ground for everything to begin again. The rational allies move to kill her in the cradle — the logic of the pre-emptive strike, of neutralising the threat before it activates. The film sits in that cold strategic logic, lets it be reasonable, then refuses it: she is a child, and she is scared, and she needs protecting, not killing. We SEE her protected instead of destroyed — and when the end-power finally awakens, it falls upon the invader, not the world: destruction held by a being who was shown love expresses as salvation. THE TURN — what you do with the thing that could destroy you determines whether it destroys you. Kill it in the cradle and you confirm destruction as the only answer to destruction; protect it and the power of ending becomes an ally. Metta applied to eschatology; the node-state configures the output.
 
-**IV. The Cauldron and the Enemy's Tears (23:00–32:00+)**
+**IV. The Cauldron and the Enemy's Tears (23:00–32:00+)**  
 We SEE the anchoring scene at full force: the strongest warrior in the galaxy, the hero who swallowed Chaos to protect everyone and was eaten from within. No combat. She reaches through the darkness with reflected light toward the hero still inside it — and she weeps. Then the descent to the Galaxy Cauldron, the womb where stars and Chaos share one source. Offered the chance to end all evil by destroying the source — and with it all future, all birth — she refuses, and steps into the source alongside the darkness to dissolve. THE EMOTIONAL PAYLOAD, landing last: she chooses a world that includes pain because the love and the pain pour from the same Cauldron, and from the shared dissolution everything is reborn. Her tears were never the failure. They were the fuel. Silver light, blooming through the dark, enough to see by.
 
 ## Visual Vocabulary
@@ -50,13 +50,13 @@ Mood: tender, vast, unembarrassed by feeling — gravity without grimness, a cos
 # SAILOR MOON: THE CRYBABY AND THE COSMOS
 ## A Fiction Bridge for the Power That Refuses to Weaponize Itself
 
-> *"I am Sailor Moon. On behalf of the Moon, I will punish you."*
+> *"I am Sailor Moon. On behalf of the Moon, I will punish you."*  
 > — Not destroy. Not defeat. Correct. The Moon disciplines through reflected light.
 
-> *"The Silver Crystal's true power depends on her good heart."*
+> *"The Silver Crystal's true power depends on her good heart."*  
 > — Queen Serenity, describing a weapon that isn't one
 
-> *"Even though the world is full of pain and sadness, I love it — because that's where I was able to meet all of you."*
+> *"Even though the world is full of pain and sadness, I love it — because that's where I was able to meet all of you."*  
 > — Usagi, choosing the world that broke her heart because it also gave her everything
 
 ---

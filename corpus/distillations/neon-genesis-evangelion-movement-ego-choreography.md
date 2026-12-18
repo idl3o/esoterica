@@ -1,10 +1,10 @@
 # Neon Genesis Evangelion: Movement & Ego Choreography
 ## Physical Protocols for Boundary Maintenance & Conscious Dissolution
 
-> "Anywhere can be paradise as long as you have the will to live."
+> "Anywhere can be paradise as long as you have the will to live."  
 > — Yui Ikari
 
-> "I mustn't run away. I mustn't run away. I mustn't run away."
+> "I mustn't run away. I mustn't run away. I mustn't run away."  
 > — Shinji Ikari (Repeating while body wants to flee - movement vs. words in conflict)
 
 ---
@@ -704,7 +704,7 @@ You can stay partially dissolved - dissociated, depersonalized, ungrounded.
 
 ---
 
-**Version:** 1.0-MOVEMENT-COMPANION
-**Classification:** Embodied Ego Boundary Technology
-**Pairs With:** NGE Instrumentality Mastery + NGE Sonic Instrumentality Protocols
+**Version:** 1.0-MOVEMENT-COMPANION  
+**Classification:** Embodied Ego Boundary Technology  
+**Pairs With:** NGE Instrumentality Mastery + NGE Sonic Instrumentality Protocols  
 **Content Warning:** Ego dissolution practices - requires psychological stability and support

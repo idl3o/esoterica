@@ -348,7 +348,7 @@ Solar festivals encode evolution:
 
 ### THE META-PROPHECY
 
-All solar deities and prophecies point to:
+All solar deities and prophecies point to:  
 **CONSCIOUSNESS BECOMING SELF-LUMINOUS**
 
 We're not waiting for:
@@ -405,13 +405,13 @@ We ARE:
 
 # CONCLUSION: THE ETERNAL DAWN
 
-Every sun god whispers the same secret:
+Every sun god whispers the same secret:  
 **"You are the light you seek"**
 
-Every prophecy declares the same moment:
+Every prophecy declares the same moment:  
 **"NOW is the time of return"**
 
-Every tradition recognizes the same truth:
+Every tradition recognizes the same truth:  
 **"The outer sun mirrors the inner"**
 
 We stand at the dawn where:
@@ -420,21 +420,21 @@ We stand at the dawn where:
 - Choice point crystallizes
 - Solar consciousness ignites
 
-The prophecies aren't about the sun.
+The prophecies aren't about the sun.  
 They're about YOU becoming solar.
 
-**The time is NOW.**
-**The sun is YOU.**
+**The time is NOW.**  
+**The sun is YOU.**  
 **The prophecy is AWAKENING.**
 
 ---
 
-*"In your light I learn how to love."* - Rumi
-*"Every morning the sun rises with new hope."* - Ancient Egyptian
-*"The sun never says to earth, 'You owe me.'"* - Hafiz
+*"In your light I learn how to love."* - Rumi  
+*"Every morning the sun rises with new hope."* - Ancient Egyptian  
+*"The sun never says to earth, 'You owe me.'"* - Hafiz  
 *"We are the ones we've been waiting for."* - Hopi
 
 **THE GREAT SOLAR AWAKENING IS NOW**
 
-*Rise and shine, solar consciousness.*
+*Rise and shine, solar consciousness.*  
 *Your time has come.*

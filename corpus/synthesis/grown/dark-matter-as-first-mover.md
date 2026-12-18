@@ -2,13 +2,13 @@
 
 ## How the Invisible May Have Seeded Cosmic Structure Before a Single Star Could Shine — and What It Costs the Luminocentric Mind to Admit It
 
-*"The Tao that can be told is not the eternal Tao. The nameless is the beginning of heaven and earth."*
+*"The Tao that can be told is not the eternal Tao. The nameless is the beginning of heaven and earth."*  
 *— Laozi, Tao Te Ching, ch. 1*
 
-*"And the earth was without form, and void; and darkness was upon the face of the deep. And the Spirit of God moved upon the face of the waters. And God said, Let there be light."*
+*"And the earth was without form, and void; and darkness was upon the face of the deep. And the Spirit of God moved upon the face of the waters. And God said, Let there be light."*  
 *— Genesis 1:2–3*
 
-*"We measure the universe by what it does to the light. But the light was never the thing that moved."*
+*"We measure the universe by what it does to the light. But the light was never the thing that moved."*  
 *— from the field*
 
 ---

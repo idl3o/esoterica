@@ -2,13 +2,13 @@
 
 ## Why the Same Dissolution Becomes Cosmic Horror or Liberation — and the Vessel That Decides
 
-*"The most merciful thing in the world, I think, is the inability of the human mind to correlate all its contents."*
+*"The most merciful thing in the world, I think, is the inability of the human mind to correlate all its contents."*  
 *— H. P. Lovecraft, "The Call of Cthulhu"*
 
-*"The serpent that cannot cast its skin has to die. As well the minds which are prevented from changing their opinions; they cease to be mind."*
+*"The serpent that cannot cast its skin has to die. As well the minds which are prevented from changing their opinions; they cease to be mind."*  
 *— Friedrich Nietzsche, Daybreak*
 
-*"Nigredo with no vessel is the abyss; nigredo in the alembic is the gold on its way."*
+*"Nigredo with no vessel is the abyss; nigredo in the alembic is the gold on its way."*  
 *— from the field*
 
 ---

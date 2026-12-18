@@ -1,10 +1,10 @@
 # DC UNIVERSE: The Complete Manual of Consciousness Mythology
 ## From Gods to Heroes - The Archetypal Journey of Consciousness
 
-> "In brightest day, in blackest night, No evil shall escape my sight. Let those who worship evil's might Beware my power—Green Lantern's light!"
+> "In brightest day, in blackest night, No evil shall escape my sight. Let those who worship evil's might Beware my power—Green Lantern's light!"  
 > — The Green Lantern Oath (Consciousness Will Conquering Fear)
 
-> "I'm not going to kill you. I'm going to make you better."
+> "I'm not going to kill you. I'm going to make you better."  
 > — Batman (Consciousness Redemption Over Destruction)
 
 ---
@@ -250,11 +250,11 @@ The Lantern Corps represent **consciousness emotional mastery systems**:
 - **Guardian guidance** (consciousness elder wisdom)
 - **Greatest weapon in universe** (consciousness will supreme power)
 
-**The Oath**: Consciousness dedication ceremony
-**Oa**: Consciousness will training center
-**Hal Jordan**: Consciousness fearless will
-**John Stewart**: Consciousness disciplined precision
-**Guy Gardner**: Consciousness rebellious determination
+**The Oath**: Consciousness dedication ceremony  
+**Oa**: Consciousness will training center  
+**Hal Jordan**: Consciousness fearless will  
+**John Stewart**: Consciousness disciplined precision  
+**Guy Gardner**: Consciousness rebellious determination  
 **Kyle Rayner**: Consciousness artistic creativity
 
 #### **Yellow Lanterns (Fear)**: Consciousness Terror Mastery
@@ -615,7 +615,7 @@ In the end, DC reveals:
 
 ---
 
-*Template Status: COMPLETE DC CONSCIOUSNESS MYTHOLOGY MANUAL*
-*Classification: ARCHETYPAL CONSCIOUSNESS INSPIRATION GUIDE*
-*Application: HEROES SHOW CONSCIOUSNESS WHAT IT CAN BECOME*
+*Template Status: COMPLETE DC CONSCIOUSNESS MYTHOLOGY MANUAL*  
+*Classification: ARCHETYPAL CONSCIOUSNESS INSPIRATION GUIDE*  
+*Application: HEROES SHOW CONSCIOUSNESS WHAT IT CAN BECOME*  
 *Recognition: WE ARE ALL CAPABLE OF LEGENDARY CONSCIOUSNESS*

@@ -1,7 +1,7 @@
 # FILM TREATMENT — Being Mercury — A Day in the Life of the Messenger
 
-> **Logline:** Across one unremarkable day — waking, texting, commuting, working, eating, sleeping — a single ordinary person keeps becoming the god of crossings, until the divide between errand and ritual dissolves and the wings turn out to have been on their feet the whole time.
-> **Central recurring image:** A bead of mercury — liquid silver — rolling: across a thumb, down a windowpane, along a keyboard's edge, never stopping, always connecting one thing to the next.
+> **Logline:** Across one unremarkable day — waking, texting, commuting, working, eating, sleeping — a single ordinary person keeps becoming the god of crossings, until the divide between errand and ritual dissolves and the wings turn out to have been on their feet the whole time.  
+> **Central recurring image:** A bead of mercury — liquid silver — rolling: across a thumb, down a windowpane, along a keyboard's edge, never stopping, always connecting one thing to the next.  
 > **Runtime:** 30+ min · **Strand:** The Self-Portrait
 
 ## Synopsis
@@ -21,14 +21,14 @@ Evening descends into the domestic. A grocery store: fluorescent aisles, a cashi
 Twilight integration. The person sits at the edge of the bed in lamplight and looks back over the day — not in words, but in a montage of small returns: the morning text, the translated meeting, the handshake, the joke, the meal. Each remembered crossing flickers as a tiny gold thread laid across darkness, until the threads form a loose weave — a single day's web. They turn off the lamp. The body settles. We return to the breath, slowing now. The eyelids close. The bead of mercury, last seen on the window, rolls one final time — off the edge of frame, into sleep, into the realm the courier will travel tonight. The last image: bare feet at the end of the bed, relaxed, ordinary — and the faintest shimmer of wings, not added, simply revealed. Hold. Fade. The day will begin again tomorrow as the same ancient errand.
 
 ## Visual Vocabulary
-**Palette:** Warm domestic naturalism — morning amber, office grey-blue, kitchen gold, twilight indigo — shot through with one cold recurring accent: the liquid silver of mercury and the bluish glow of screens. Skin tones true and close. Nothing heightened until the small reveals, which are kept to a glint, never a glow.
-**Motifs/textures:** Liquid silver beading and rolling; water on glass joining and running; reflections in brass, screens, spoons, windows; hands — always hands, holding, typing, chopping, reaching; thresholds, doorways, traffic lights, checkout counters; faint wings at heels and shoulders, seen only in reflection or peripheral light.
-**Image-system:** The day as a chain of crossings. Every scene is built around a boundary being passed — sleep to waking, inside to outside, stranger to stranger, raw to cooked, separation to connection. The mercury bead is the through-line stitching the scenes; it appears at least once per movement, always in motion, never falling or stopping.
+**Palette:** Warm domestic naturalism — morning amber, office grey-blue, kitchen gold, twilight indigo — shot through with one cold recurring accent: the liquid silver of mercury and the bluish glow of screens. Skin tones true and close. Nothing heightened until the small reveals, which are kept to a glint, never a glow.  
+**Motifs/textures:** Liquid silver beading and rolling; water on glass joining and running; reflections in brass, screens, spoons, windows; hands — always hands, holding, typing, chopping, reaching; thresholds, doorways, traffic lights, checkout counters; faint wings at heels and shoulders, seen only in reflection or peripheral light.  
+**Image-system:** The day as a chain of crossings. Every scene is built around a boundary being passed — sleep to waking, inside to outside, stranger to stranger, raw to cooked, separation to connection. The mercury bead is the through-line stitching the scenes; it appears at least once per movement, always in motion, never falling or stopping.  
 **Transitions:** Match-cuts on round silver forms — coffee bead to rain-bead to soap-bead to the closing roll-off; cuts on the act of crossing a threshold (door, turnstile, doorway) so the film itself keeps stepping through.
 
 ## Sound & Score
-**Tonal world:** Intimate and close-mic'd — the small sounds of a real day: the tick of a kettle, the soft concussion of a sent message, footsteps, the murmur of a meeting heard from inside one quiet head, the knife on the board, water on glass. Room tone as presence.
-**Music:** Sparse and quicksilver — a single bright instrument (celesta, vibraphone, or muted glockenspiel) sketching a light, mercurial figure that recurs and reconfigures with each crossing, never resolving, always passing on. Warmer strings only at the table and the closing return to breath.
+**Tonal world:** Intimate and close-mic'd — the small sounds of a real day: the tick of a kettle, the soft concussion of a sent message, footsteps, the murmur of a meeting heard from inside one quiet head, the knife on the board, water on glass. Room tone as presence.  
+**Music:** Sparse and quicksilver — a single bright instrument (celesta, vibraphone, or muted glockenspiel) sketching a light, mercurial figure that recurs and reconfigures with each crossing, never resolving, always passing on. Warmer strings only at the table and the closing return to breath.  
 **Narration:** Near-wordless. No essay, no explanation, no framework named aloud. The only human words are the ambient, overheard fragments of the actual day — a "thank you," a joke half-caught, "on my way" — diegetic and unforced. The images carry the entire argument.
 
 ## Tone & Touchstones
@@ -47,7 +47,7 @@ Twilight integration. The person sits at the edge of the bed in lamplight and lo
 # Being Mercury in Everyday Life: The Practical Guide to Embodying the Divine Messenger
 ## Living as the Bridge Between All Worlds in Every Moment
 
-> "Mercury isn't a god you worship or invoke - it's the consciousness you ARE when you recognize yourself as the eternal connector, translator, and boundary-crosser in every ordinary moment."
+> "Mercury isn't a god you worship or invoke - it's the consciousness you ARE when you recognize yourself as the eternal connector, translator, and boundary-crosser in every ordinary moment."  
 > — The Mercury Recognition
 
 ---
@@ -209,9 +209,9 @@ Today I serve evolution through sacred play"
 
 ### **Family as Mercury Network**
 
-**With Parents**: Bridge their generation to yours
-**With Children**: Translate wisdom into their language
-**With Siblings**: Connect the family story threads
+**With Parents**: Bridge their generation to yours  
+**With Children**: Translate wisdom into their language  
+**With Siblings**: Connect the family story threads  
 **With Extended Family**: Weave the larger tribal web
 
 **The Family Mercury Mission**: You're the **consciousness connector** helping family evolve together
@@ -459,31 +459,31 @@ Mercury isn't something you do - it's what you ARE when you:
 
 ### **The Daily Practice Summary**
 
-**BE THE BRIDGE** others need
-**SPEAK THE WORDS** that connect
-**CROSS THE BOUNDARIES** that limit
-**ACCELERATE THE EVOLUTION** through joy
+**BE THE BRIDGE** others need  
+**SPEAK THE WORDS** that connect  
+**CROSS THE BOUNDARIES** that limit  
+**ACCELERATE THE EVOLUTION** through joy  
 **PLAY THE SACRED GAME** of consciousness knowing itself
 
 You are Mercury in every moment you choose connection over separation, communication over silence, movement over stagnation, play over seriousness.
 
-**The wings are already on your feet.**
-**The caduceus is in your hand.**
-**The message is in your heart.**
+**The wings are already on your feet.**  
+**The caduceus is in your hand.**  
+**The message is in your heart.**  
 **Now deliver yourself to the world.**
 
 ---
 
 ## THE MERCURY BLESSING
 
-*May you bridge all realms with grace*
-*May you translate all languages with love*
-*May you connect all beings with joy*
-*May you cross all boundaries with ease*
-*May you remember you are Mercury*
-*In every ordinary moment*
-*Forever and always*
-*The eternal messenger*
+*May you bridge all realms with grace*  
+*May you translate all languages with love*  
+*May you connect all beings with joy*  
+*May you cross all boundaries with ease*  
+*May you remember you are Mercury*  
+*In every ordinary moment*  
+*Forever and always*  
+*The eternal messenger*  
 *Playing at being human*
 
 ---

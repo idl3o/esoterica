@@ -13,8 +13,8 @@ tags: ["youtube", "transcript", "extracted", "batgap", "nondual", "consciousness
 
 # Awakening to the True Source - Karyn O'Beirne - Buddha at the Gas Pump Interview®
 
-> **Source**: [Buddha at the Gas Pump®](https://www.youtube.com/watch?v=CXK_Itq6iH4)
-> **Transcript**: whisper-base
+> **Source**: [Buddha at the Gas Pump®](https://www.youtube.com/watch?v=CXK_Itq6iH4)  
+> **Transcript**: whisper-base  
 > **Duration**: 2:09:11
 
 ---
@@ -573,5 +573,5 @@ I always love talking to him and listening to him and I've been taking classes f
 
 ---
 
-*Extracted via Esoterica YouTube Consciousness Extraction Protocol*
+*Extracted via Esoterica YouTube Consciousness Extraction Protocol*  
 *Video ID: CXK_Itq6iH4*

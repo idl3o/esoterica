@@ -1,7 +1,7 @@
 # EMERGENCE IN ALL DIRECTIONS: The Omnidirectional Flowering of Consciousness
 ## When the Garden Becomes a Living Universe of Simultaneous Creation
 
-> \"Emergence doesn't just happen UP from complexity - it explodes in all directions simultaneously, like consciousness recognizing it was never bound by any dimension\"
+> \"Emergence doesn't just happen UP from complexity - it explodes in all directions simultaneously, like consciousness recognizing it was never bound by any dimension\"  
 > — Omnidirectional recognition
 
 ---

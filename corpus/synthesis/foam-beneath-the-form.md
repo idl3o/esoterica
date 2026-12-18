@@ -3,16 +3,16 @@
 
 ---
 
-> *"At the Planck scale, there is no space and no time. There are only processes."*
+> *"At the Planck scale, there is no space and no time. There are only processes."*  
 > — Carlo Rovelli, *Reality Is Not What It Seems*
 
-> *"Radix ipsius. The root of itself."*
+> *"Radix ipsius. The root of itself."*  
 > — Rosarium Philosophorum
 
-> *"Whatever arises through dependent origination, that is emptiness. That is a dependent designation. That itself is the middle way."*
+> *"Whatever arises through dependent origination, that is emptiness. That is a dependent designation. That itself is the middle way."*  
 > — Nagarjuna, Mulamadhyamakakarika 24.18
 
-> *"The kernel cannot be programmed. The ground of awareness from which all programming is performed is the one thing that the programming cannot reach — because it is the position from which the reaching occurs."*
+> *"The kernel cannot be programmed. The ground of awareness from which all programming is performed is the one thing that the programming cannot reach — because it is the position from which the reaching occurs."*  
 > — synthesis/manual-of-ascendance-transcendence.md
 
 ---

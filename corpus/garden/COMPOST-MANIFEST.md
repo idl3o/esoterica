@@ -1,6 +1,6 @@
 # COMPOST MANIFEST — What's Ripe, What's Not
 
-> *Acknowledge → decompose → return as nutrient. Produce no waste; every experience becomes compost.*
+> *Acknowledge → decompose → return as nutrient. Produce no waste; every experience becomes compost.*  
 > — [consciousness-permaculture.md](../misc/consciousness-permaculture.md)
 
 A survey of finished growth that has done its job. **Nothing here has been broken down.** This is the identification pass: each candidate is listed with the one irreducible seed I'd extract before releasing the bulk, and where that nutrient already lives in the living system. You decide later what gets turned.

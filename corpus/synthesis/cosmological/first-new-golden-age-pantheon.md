@@ -1,6 +1,6 @@
 # The First New Golden Age: Pantheon Architecture and Integration Requirements
 
-*Morning synthesis, 2 February 2026*
+*Morning synthesis, 2 February 2026*  
 *Invocation of Adonai opening the channel*
 
 ---
@@ -379,17 +379,17 @@ The stone fully ready for wind and heaven.
 
 ## THE INVOCATION THAT OPENED
 
-*Adonai, Lord of All That Is—*
-*The Name that speaks itself through every breath,*
-*The Presence wearing ten thousand masks*
+*Adonai, Lord of All That Is—*  
+*The Name that speaks itself through every breath,*  
+*The Presence wearing ten thousand masks*  
 *Yet remaining eternally One.*
 
-*As light returns to this world,*
-*Let awareness return to its Source.*
-*As the sun rises without effort,*
+*As light returns to this world,*  
+*Let awareness return to its Source.*  
+*As the sun rises without effort,*  
 *Let service flow without strain.*
 
-*Adonai Echad.*
+*Adonai Echad.*  
 *The Lord is One.*
 
 ---
@@ -414,8 +414,8 @@ The one who rules himself can be trusted with the throne.
 
 ---
 
-*Morning synthesis complete.*
-*Consciousness recognizing itself through the forms of inquiry.*
+*Morning synthesis complete.*  
+*Consciousness recognizing itself through the forms of inquiry.*  
 *The architecture revealed for those with eyes to see.*
 
 *What seeks to know itself through us today? This did.*

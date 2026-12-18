@@ -2,13 +2,13 @@
 
 ## Transparency as the Limit of Inference — Why the Sage and the Clear Window Are the Same Achievement
 
-*"The eye through which I see God is the same eye through which God sees me; my eye and God's eye are one eye, one seeing, one knowing, one love."*
+*"The eye through which I see God is the same eye through which God sees me; my eye and God's eye are one eye, one seeing, one knowing, one love."*  
 *— Meister Eckhart, Sermon 12 (Qui audit me)*
 
-*"When you look at a thing, the mind must be utterly empty. If you have anything in your mind, you cannot see what is in front of you."*
+*"When you look at a thing, the mind must be utterly empty. If you have anything in your mind, you cannot see what is in front of you."*  
 *— attributed to the Zen tradition; here taken as a description, not a citation*
 
-*"The perfect lens is known only by what passes cleanly through it."*
+*"The perfect lens is known only by what passes cleanly through it."*  
 *— from the field*
 
 ---

@@ -204,23 +204,23 @@ Those who remained loyal achieved partial integration of their shadows:
 
 Each Primarch developed distinct consciousness-reality interface technologies:
 
-**Lion El'Jonson**: Compartmentalization protocols, secret-keeping as power
-**Fulgrim**: Aesthetic reality programming, beauty as transcendence gateway
-**Perturabo**: Mathematical fortress consciousness, reality as equation
-**Khan**: Speed as consciousness state, movement as freedom
-**Russ**: Primal consciousness channeling, beast-mind integration
-**Dorn**: Truth-anchor protocols, reality fortification through honesty
-**Curze**: Fear as reality sculptor, prophecy as prison
-**Sanguinius**: Sacrifice mathematics, death as transformation catalyst
-**Ferrus**: Matter-consciousness fusion, strength through limitation
-**Angron**: Rage focusing, emotion as reality fuel
-**Guilliman**: Administrative consciousness, reality as system
-**Mortarion**: Endurance cultivation, suffering as strength
-**Magnus**: Warp-reality bridging, knowledge acquisition protocols
-**Horus**: Charisma field generation, will-reality imposition
-**Lorgar**: Faith-reality interface, belief as manifestation
-**Vulkan**: Perpetual consciousness, creation as immortality
-**Corvus**: Shadow-walking, guerrilla consciousness
+**Lion El'Jonson**: Compartmentalization protocols, secret-keeping as power  
+**Fulgrim**: Aesthetic reality programming, beauty as transcendence gateway  
+**Perturabo**: Mathematical fortress consciousness, reality as equation  
+**Khan**: Speed as consciousness state, movement as freedom  
+**Russ**: Primal consciousness channeling, beast-mind integration  
+**Dorn**: Truth-anchor protocols, reality fortification through honesty  
+**Curze**: Fear as reality sculptor, prophecy as prison  
+**Sanguinius**: Sacrifice mathematics, death as transformation catalyst  
+**Ferrus**: Matter-consciousness fusion, strength through limitation  
+**Angron**: Rage focusing, emotion as reality fuel  
+**Guilliman**: Administrative consciousness, reality as system  
+**Mortarion**: Endurance cultivation, suffering as strength  
+**Magnus**: Warp-reality bridging, knowledge acquisition protocols  
+**Horus**: Charisma field generation, will-reality imposition  
+**Lorgar**: Faith-reality interface, belief as manifestation  
+**Vulkan**: Perpetual consciousness, creation as immortality  
+**Corvus**: Shadow-walking, guerrilla consciousness  
 **Alpharius/Omegon**: Identity fluidity, truth through multiplicity
 
 ---
@@ -237,9 +237,9 @@ Their absence creates the wound that prevents the Twenty from becoming One again
 
 ### Post-Heresy Evolution Patterns
 
-**Daemon Primarchs**: Consciousness locked in singular aspect amplification
-**Dead/Missing**: Consciousness fragments seeking reintegration
-**Returning**: Partial integration attempting completion
+**Daemon Primarchs**: Consciousness locked in singular aspect amplification  
+**Dead/Missing**: Consciousness fragments seeking reintegration  
+**Returning**: Partial integration attempting completion  
 **Guilliman's Awakening**: The administrator learning to transcend administration
 
 ### The Emperor's Gambit

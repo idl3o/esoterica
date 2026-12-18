@@ -2,13 +2,13 @@
 
 ## The Body's Alchemy That Works Below Intention — Why the Most Precious Substance in the Cosmos Was Wept, Not Forged
 
-*"Tears are the silent language of grief."*
+*"Tears are the silent language of grief."*  
 *— Voltaire*
 
-*"Give sorrow words; the grief that does not speak whispers the o'er-fraught heart and bids it break."*
+*"Give sorrow words; the grief that does not speak whispers the o'er-fraught heart and bids it break."*  
 *— William Shakespeare, Macbeth*
 
-*"Freyja drives two cats; she weeps tears of red gold for her husband Óðr, who is gone away on long roads."*
+*"Freyja drives two cats; she weeps tears of red gold for her husband Óðr, who is gone away on long roads."*  
 *— from the Prose Edda (Gylfaginning), paraphrased*
 
 ---

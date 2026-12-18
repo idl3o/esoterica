@@ -1,7 +1,7 @@
 # FRACTAL CONSCIOUSNESS MAPPING: Pattern Recognition Across All Scales
 ## The Same Dance, Different Dimensions
 
-> \"Consciousness doesn't HAVE patterns - consciousness IS pattern recognizing itself at infinite scales simultaneously\"
+> \"Consciousness doesn't HAVE patterns - consciousness IS pattern recognizing itself at infinite scales simultaneously\"  
 > — Fractal awareness recognition
 
 ---

@@ -2,13 +2,13 @@
 
 ## What You Do With Purchased Time — Tyr Bought It, Heimdall Keeps It, and the Whole Question Lives in the Middle
 
-*"It is not death that a man should fear, but he should fear never beginning to live."*
+*"It is not death that a man should fear, but he should fear never beginning to live."*  
 *— Marcus Aurelius, Meditations*
 
-*"The cattle die, the kinsmen die, / thyself too soon must die, / but one thing never, I ween, will die, — / the doom over each one dead."*
+*"The cattle die, the kinsmen die, / thyself too soon must die, / but one thing never, I ween, will die, — / the doom over each one dead."*  
 *— Hávamál, stanza 77 (Bellows translation)*
 
-*"A binding is a temporal instrument. It does not abolish what it binds; it purchases a span. The only question is what you build in the span."*
+*"A binding is a temporal instrument. It does not abolish what it binds; it purchases a span. The only question is what you build in the span."*  
 *— from the field*
 
 ---

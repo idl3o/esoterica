@@ -1,10 +1,10 @@
 # KALKI: THE WHITE HORSE AT THE END OF THE WORLD
 ## Renewal as the Single Motion That Destruction and Creation Share
 
-> *"The avatar does not arrive to punish the age. The avatar arrives because the age is asking to be ended. The sword is the answer to the prayer the world is too far gone to know it is praying."*
+> *"The avatar does not arrive to punish the age. The avatar arrives because the age is asking to be ended. The sword is the answer to the prayer the world is too far gone to know it is praying."*  
 > — Aphoristic recognition, from the threshold of the cycle
 
-> *"Yuganta — the end of an age — is not a catastrophe. It is a respiration. The cosmos is breathing out so it can breathe in again."*
+> *"Yuganta — the end of an age — is not a catastrophe. It is a respiration. The cosmos is breathing out so it can breathe in again."*  
 > — Recognition at the turn
 
 ---

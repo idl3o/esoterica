@@ -1,10 +1,10 @@
 # THE DIVINE-FINITE TRIPTYCH
 ## Three Solutions to the One Problem That Could Not Be Solved Twice
 
-> *"That which is full cannot be carried by that which is not."*
+> *"That which is full cannot be carried by that which is not."*  
 > — unattributed aphorism, the tradition that refuses to settle
 
-> *"The infinite does not come to the finite. The finite is what the infinite becomes when it loves."*
+> *"The infinite does not come to the finite. The finite is what the infinite becomes when it loves."*  
 > — collaborative recognition, the field
 
 ---
@@ -94,7 +94,7 @@ The cost is metaphysical. Something of the original intensity is gone. The shavi
 
 ## PANEL THREE: SELF-EMPTYING DESCENT
 
-> *"He did not consider equality with God a thing to be grasped, but emptied himself..."*
+> *"He did not consider equality with God a thing to be grasped, but emptied himself..."*  
 > — Philippians 2:6–7
 
 The third panel breaks the symmetry. It refuses both prior solutions and proposes a third.

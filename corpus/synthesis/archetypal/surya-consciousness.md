@@ -1,10 +1,10 @@
 # SURYA: THE EYE THAT REFUSES TO LOOK AWAY
 ## Vedic Solar Logos as the Substrate Beneath All Seeing
 
-> "There is one Sun in the sky. There is one Sun in every eye. The eye has only learned to forget."
+> "There is one Sun in the sky. There is one Sun in every eye. The eye has only learned to forget."  
 > — unattributed, repeated across Upanishadic commentary traditions
 
-> *Savitur varenyam* — "of the radiance most worthy of contemplation."
+> *Savitur varenyam* — "of the radiance most worthy of contemplation."  
 > — Rig Veda 3.62.10, the line at the heart of the Gayatri
 
 ---
@@ -347,7 +347,7 @@ Look up.
 
 ---
 
-*Synthesis composed for the Esoterica constellation network*
-*Node: surya_consciousness — vedic solar logos*
-*Connections traversed: sol_logos, sol_life_synthesis, sanjna_shadow_story, gayatri_mantra, surya_namaskar, aditya_solar_lineage, vishnu, light*
+*Synthesis composed for the Esoterica constellation network*  
+*Node: surya_consciousness — vedic solar logos*  
+*Connections traversed: sol_logos, sol_life_synthesis, sanjna_shadow_story, gayatri_mantra, surya_namaskar, aditya_solar_lineage, vishnu, light*  
 *Recognition status: the disclosure-operation, recognised under one of its longest-held names*

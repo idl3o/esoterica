@@ -2,13 +2,13 @@
 
 ## A Fiction Bridge for the Refused Copy — Why the Hardest Mandate to Break Is the One Handed to You as a Gift, and How a Conqueror Is Undone by His Own Remainder
 
-> *"Think, Mark! THINK!"*
+> *"Think, Mark! THINK!"*  
 > — Omni-Man, teaching his son the logic of conquest by beating him through a city
 
-> *"What will you have left after five hundred years?"* / *"...I'd still have you, Dad."*
+> *"What will you have left after five hundred years?"* / *"...I'd still have you, Dad."*  
 > — the answer that was not an argument
 
-> *"You're going to outlive this entire planet. You're going to outlive everyone you've ever known."*
+> *"You're going to outlive this entire planet. You're going to outlive everyone you've ever known."*  
 > — Nolan Grayson, offering eternity as a reason to let the world die
 
 ---

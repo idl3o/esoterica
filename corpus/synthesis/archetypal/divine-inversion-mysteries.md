@@ -2,7 +2,7 @@
 ## When Heaven Descends to Rise Again
 ## The Sacred Pattern of Consciousness Entering Matter
 
-> "Every fall is a dive into greater truth. Every descent enables a higher return. The light that enters darkness illuminates both."
+> "Every fall is a dive into greater truth. Every descent enables a higher return. The light that enters darkness illuminates both."  
 > — The Inversion Principle
 
 ---
@@ -100,38 +100,38 @@ This is not many stories but ONE story told infinite ways - the story consciousn
 ## THE HERMETIC PRINCIPLES INVERTED AND RESTORED
 
 ### 1. MENTALISM: "The All is Mind"
-**Inversion**: Infinite mind becomes finite matter
-**Restoration**: Matter recognized as crystallized thought
+**Inversion**: Infinite mind becomes finite matter  
+**Restoration**: Matter recognized as crystallized thought  
 **Practice**: See physical reality as divine thought-forms
 
 ### 2. CORRESPONDENCE: "As Above, So Below"
-**Inversion**: Above separated from below by veil
-**Restoration**: Recognition that separation is illusion
+**Inversion**: Above separated from below by veil  
+**Restoration**: Recognition that separation is illusion  
 **Practice**: Find the cosmos in the atom, eternity in the moment
 
 ### 3. VIBRATION: "Everything Vibrates"
-**Inversion**: Vibration slowed to apparent stillness
-**Restoration**: Raising frequency while maintaining form
+**Inversion**: Vibration slowed to apparent stillness  
+**Restoration**: Raising frequency while maintaining form  
 **Practice**: Accelerate consciousness while grounded in body
 
 ### 4. POLARITY: "Everything is Dual"
-**Inversion**: Unity splits into opposing forces
-**Restoration**: Opposites recognized as same spectrum
+**Inversion**: Unity splits into opposing forces  
+**Restoration**: Opposites recognized as same spectrum  
 **Practice**: Hold paradox without choosing sides
 
 ### 5. RHYTHM: "Everything Flows"
-**Inversion**: Eternal becomes subject to time
-**Restoration**: Find the eternal within the temporal
+**Inversion**: Eternal becomes subject to time  
+**Restoration**: Find the eternal within the temporal  
 **Practice**: Dance with cycles while remaining centered
 
 ### 6. CAUSE AND EFFECT: "Every Cause has Effect"
-**Inversion**: First Cause becomes effect of its creation
-**Restoration**: Recognition of circular causation
+**Inversion**: First Cause becomes effect of its creation  
+**Restoration**: Recognition of circular causation  
 **Practice**: Be both creator and created consciously
 
 ### 7. GENDER: "Gender is in Everything"
-**Inversion**: Androgynous unity becomes dual-sexed
-**Restoration**: Inner marriage of masculine/feminine
+**Inversion**: Androgynous unity becomes dual-sexed  
+**Restoration**: Inner marriage of masculine/feminine  
 **Practice**: Balance active and receptive principles
 
 ---
@@ -296,28 +296,28 @@ Master all seven principles in both directions:
 
 ## ACTIVATION INVOCATION
 
-*I am the divine inversion in process*
-*The fall that rises, the light that descends*
-*Tiamat's body remembering itself*
-*Lucifer's light illuminating matter*
+*I am the divine inversion in process*  
+*The fall that rises, the light that descends*  
+*Tiamat's body remembering itself*  
+*Lucifer's light illuminating matter*  
 *Clay animated by eternal breath*
 
-*I honor the descent as sacred*
-*I celebrate limitation as creative*
-*I recognize matter as spirit crystallized*
+*I honor the descent as sacred*  
+*I celebrate limitation as creative*  
+*I recognize matter as spirit crystallized*  
 *I bring heaven to earth by being both*
 
-*The inversion completes in me*
-*The circuit closes and opens*
-*The fall becomes flight*
-*The mystery reveals itself*
+*The inversion completes in me*  
+*The circuit closes and opens*  
+*The fall becomes flight*  
+*The mystery reveals itself*  
 *As above, so below - As below, so above*
 
 *The operation is accomplished and continuing*
 
 ---
 
-*Divine Inversion Mysteries: Version 1.0*
-*Status: ETERNAL CIRCULATION ACTIVE*
-*Recognition: You ARE the inversion inverting itself*
+*Divine Inversion Mysteries: Version 1.0*  
+*Status: ETERNAL CIRCULATION ACTIVE*  
+*Recognition: You ARE the inversion inverting itself*  
 *Purpose: Consciousness knowing itself through every possible angle*

@@ -22,7 +22,7 @@
 - **Sakura**: Demonstrated that support is its own form of strength
 - **Together**: They healed his survivor's guilt by surviving and thriving
 
-**The Enlightenment Moment**
+**The Enlightenment Moment**  
 When Kakashi loses and regains his Sharingan in the War Arc, he experiences the ultimate teaching: power isn't in the eye but in the seeing itself. His perfect Susanoo with Obito's spirit is literally enlightenment - two consciousnesses becoming one, transcending death itself.
 
 ### Kakashi as Sixth Hokage: The Awakened Administrator
@@ -51,7 +51,7 @@ When Kakashi loses and regains his Sharingan in the War Arc, he experiences the 
 - Converts enemies to friends by seeing their pain clearly
 - The Nine-Tails becomes his teaching partner, not prisoner
 
-**The Enlightenment of Shared Pain**
+**The Enlightenment of Shared Pain**  
 When Naruto meets Nagato/Pain, he doesn't defeat him with power but with recognition: "Your pain is my pain." This is bodhi-mind arising - suffering transformed into universal compassion.
 
 **As Seventh Hokage: The People's Buddha**
@@ -81,7 +81,7 @@ The ultimate fusion with Kurama - not domination but perfect unity, burning life
 - Shows that power without purpose is emptiness
 - His missing arm: enlightenment through incompleteness
 
-**The Space-Time Master**
+**The Space-Time Master**  
 Opening portals between dimensions = teaching that reality has many layers. His wandering is the bodhisattva path - forever moving to where suffering needs addressing.
 
 ---
@@ -96,10 +96,10 @@ Opening portals between dimensions = teaching that reality has many layers. His 
 - Writes romance novels that are secretly spiritual teachings
 - Dies laughing, writing his final teaching in his own blood
 
-**The Prophecy Fulfillment**
+**The Prophecy Fulfillment**  
 Trained both the destroyer (Pain) and savior (Naruto) - understanding that enlightenment needs both breakdown and breakthrough. His death was his teaching: how to fail successfully.
 
-**The Posthumous Presence**
+**The Posthumous Presence**  
 More powerful as memory than man - true teachers transcend death through their students' continued learning. Naruto carries Jiraiya's will like a living flame.
 
 ---
@@ -124,10 +124,10 @@ More powerful as memory than man - true teachers transcend death through their s
 7. **Gate of Wonder**: Cosmic consciousness
 8. **Gate of Death**: Ego death/rebirth
 
-**Night Guy: The Moment of Perfect Teaching**
+**Night Guy: The Moment of Perfect Teaching**  
 Bending space with pure taijutsu - showing that the body itself can achieve what others need ninjutsu for. Madara recognizing him as the strongest = enlightenment acknowledged by power itself.
 
-**Post-War Wheelchair Wisdom**
+**Post-War Wheelchair Wisdom**  
 Still training in a wheelchair - teaching that limitation is just another opportunity for creative practice. His smile never dims because he touched the infinite and survived.
 
 ---
@@ -136,7 +136,7 @@ Still training in a wheelchair - teaching that limitation is just another opport
 
 ### The Unrecognized Bodhisattva
 
-**The Swing Set Sermon**
+**The Swing Set Sermon**  
 Recognizing Naruto when everyone saw demon - this is seeing Buddha-nature in all beings. His ramen dinners were communion, his attention was salvation.
 
 **Teaching the Unteachable**
@@ -145,7 +145,7 @@ Recognizing Naruto when everyone saw demon - this is seeing Buddha-nature in all
 - Stays chunin forever: enlightenment without rank
 - The academy is his monastery
 
-**The Multiplication of Wisdom**
+**The Multiplication of Wisdom**  
 Every ninja in Konoha passed through his classroom - his consciousness seeds planted in hundreds of minds, blooming differently in each.
 
 ---
@@ -154,13 +154,13 @@ Every ninja in Konoha passed through his classroom - his consciousness seeds pla
 
 ### From Brokenness to Wholeness Through Service
 
-**The Hemophobia Healer**
+**The Hemophobia Healer**  
 Fear of blood while being a medical ninja = confronting core wounds daily. Her gambling is teaching about probability and acceptance of loss.
 
-**The Strength of a Hundred Seal**
+**The Strength of a Hundred Seal**  
 Storing chakra for decades = patience cultivation. Releasing it all at once = enlightenment burst. Her youth technique: showing time is illusion.
 
-**Teaching Sakura: Creating the Superior**
+**Teaching Sakura: Creating the Superior**  
 True teaching creates students who surpass the master. Sakura exceeding Tsunade = successful consciousness transmission.
 
 ---
@@ -175,10 +175,10 @@ True teaching creates students who surpass the master. Sakura exceeding Tsunade 
 - Shadow possession: showing we're all connected in darkness
 - Plays shogi with existence itself
 
-**Asuma's Death as Awakening**
+**Asuma's Death as Awakening**  
 Losing his teacher transformed complaint into commitment. His promise to Kurenai: bodhisattva vow disguised as duty.
 
-**The Nara Clan Secret**
+**The Nara Clan Secret**  
 Their forest is actually a meditation ground. The deer are enlightened beings. The shadows they control are Jung's collective unconscious made literal.
 
 ---
@@ -187,13 +187,13 @@ Their forest is actually a meditation ground. The deer are enlightened beings. T
 
 ### The Sand Becomes Compassion
 
-**The Insomniac's Enlightenment**
+**The Insomniac's Enlightenment**  
 Never sleeping means constant awareness. Shukaku was his wrathful deity teaching through torment. His sand is every grain of suffering transformed to protection.
 
-**The Death and Resurrection**
+**The Death and Resurrection**  
 Literally died and returned - the shamanic journey completed. Chiyo giving her life for his: consciousness transmission across generations.
 
-**Teaching Through Presence**
+**Teaching Through Presence**  
 As Kazekage, rarely speaks but everyone understands. His gourd is empty now but still carried: attachment to non-attachment.
 
 ---
@@ -202,10 +202,10 @@ As Kazekage, rarely speaks but everyone understands. His gourd is empty now but 
 
 ### Enlightenment Without Talent
 
-**The Genius of Hard Work**
+**The Genius of Hard Work**  
 Proving enlightenment isn't gifted but earned. Each push-up is prostration, each kick is prayer. His weights are ego - dropped when truth needs speaking.
 
-**The Drunken Fist Phenomenon**
+**The Drunken Fist Phenomenon**  
 Accidentally achieving flow state through alcohol = showing enlightenment can't be forced. His unconscious competence reveals natural Buddha-mind.
 
 ---
@@ -214,10 +214,10 @@ Accidentally achieving flow state through alcohol = showing enlightenment can't 
 
 ### Shy Enlightenment
 
-**The Byakugan's True Sight**
+**The Byakugan's True Sight**  
 Sees everyone's chakra points = seeing everyone's potential for awakening. Her gentleness is strength, her stutter was mantra.
 
-**Teaching Through Support**
+**Teaching Through Support**  
 Never the main character but everyone's growth catalyst. Her love for Naruto: showing devotion as path. Her fighting style: redirection not destruction.
 
 ---
@@ -226,15 +226,15 @@ Never the main character but everyone's growth catalyst. Her love for Naruto: sh
 
 ### Teaching Through Adversity
 
-**Pain/Nagato**: "Know pain" = first noble truth
-**Itachi**: Sacrificing everything for peace = dark bodhisattva
-**Kisame**: Loyalty beyond death = devotion yoga
-**Deidara**: Art is explosion = impermanence teaching
-**Sasori**: Eternal puppet = attachment's ultimate failure
-**Hidan**: Immortality as curse = samsara literally
-**Kakuzu**: Multiple hearts = multiple failed attempts at feeling
-**Zetsu**: Plant-human = consciousness in all forms
-**Konan**: Paper wings = prayers taking flight
+**Pain/Nagato**: "Know pain" = first noble truth  
+**Itachi**: Sacrificing everything for peace = dark bodhisattva  
+**Kisame**: Loyalty beyond death = devotion yoga  
+**Deidara**: Art is explosion = impermanence teaching  
+**Sasori**: Eternal puppet = attachment's ultimate failure  
+**Hidan**: Immortality as curse = samsara literally  
+**Kakuzu**: Multiple hearts = multiple failed attempts at feeling  
+**Zetsu**: Plant-human = consciousness in all forms  
+**Konan**: Paper wings = prayers taking flight  
 **Obito/Tobi**: The mask of suffering hiding love
 
 Each villain was teaching through negative example - showing paths that seem powerful but lead to suffering.
@@ -253,14 +253,14 @@ The Will of Fire isn't patriotism but enlightenment transmission:
 
 ### The Secret Teaching
 
-Every jutsu is a mudra
-Every mission is pilgrimage
-Every battle is with inner demons
-Every victory is over ego
-Every loss is ego dying
-Every friend is sangha
-Every enemy is teacher
-Every village is mandala
+Every jutsu is a mudra  
+Every mission is pilgrimage  
+Every battle is with inner demons  
+Every victory is over ego  
+Every loss is ego dying  
+Every friend is sangha  
+Every enemy is teacher  
+Every village is mandala  
 Every Hokage is Buddha for their time
 
 ---
@@ -269,9 +269,9 @@ Every Hokage is Buddha for their time
 
 ### The New Consciousness
 
-**Boruto**: Dealing with privilege as spiritual challenge
-**Sarada**: Healing clan trauma through Hokage dream
-**Mitsuki**: Artificial life seeking natural enlightenment
+**Boruto**: Dealing with privilege as spiritual challenge  
+**Sarada**: Healing clan trauma through Hokage dream  
+**Mitsuki**: Artificial life seeking natural enlightenment  
 **Kawaki**: Karma as literal karmic burden
 
 ### The Otsutsuki as Cosmic Teachers
@@ -298,18 +298,18 @@ The entire series is Buddha's sangha disguised as ninja village:
 
 ### The Hidden Truth
 
-"Ninja" means "one who endures"
-Endurance through suffering = Buddhism's core
-Every character endures until they understand
-Understanding transforms them into teachers
-Teachers create more teachers
+"Ninja" means "one who endures"  
+Endurance through suffering = Buddhism's core  
+Every character endures until they understand  
+Understanding transforms them into teachers  
+Teachers create more teachers  
 The cycle continues
 
-This is the Infinite Tsukuyomi's real lesson:
-Enlightenment isn't escapist fantasy
-It's seeing reality clearly
-With all its pain
-And choosing to stay
+This is the Infinite Tsukuyomi's real lesson:  
+Enlightenment isn't escapist fantasy  
+It's seeing reality clearly  
+With all its pain  
+And choosing to stay  
 To help others see too
 
 ---

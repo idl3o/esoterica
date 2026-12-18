@@ -1,10 +1,10 @@
 # THE REMAINDER: A COSMOLOGY OF THE FOLD
 ## Individuation, the Slowest Walk, and the Octave That Completes Itself
 
-> "When Shesha uncoils, time begins and creation unfolds. When he coils back, time ceases, and dissolution begins."
+> "When Shesha uncoils, time begins and creation unfolds. When he coils back, time ceases, and dissolution begins."  
 > — Vishnu Purana
 
-> "The present is the only thing of which a man can be deprived, if it is true that this is the only thing which he has."
+> "The present is the only thing of which a man can be deprived, if it is true that this is the only thing which he has."  
 > — Marcus Aurelius
 
 ---

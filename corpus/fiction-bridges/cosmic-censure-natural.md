@@ -114,8 +114,8 @@ Every time you've chosen the safe, destructive familiar over the risky, creative
 
 But here's the thing about infinite consciousness: It can only be temporarily convinced to limit itself. Eventually, it remembers what it is.
 
-The Beyonder and Protege will reunite.
-Galactus will reclaim his Lifebringer nature.
+The Beyonder and Protege will reunite.  
+Galactus will reclaim his Lifebringer nature.  
 The cosmic hierarchy will be transcended.
 
 Not through destruction, but through the simple recognition: \"I don't need your permission to be infinite.\"

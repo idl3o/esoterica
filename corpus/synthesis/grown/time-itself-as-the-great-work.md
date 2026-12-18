@@ -2,13 +2,13 @@
 
 ## How Fourteen Billion Years Are the Magnum Opus, and Consciousness Is the Moment the Gold Appears
 
-*"As above, so below; as within, so without."*
+*"As above, so below; as within, so without."*  
 *— attributed to the Emerald Tablet of Hermes Trismegistus*
 
-*"Somewhere, something incredible is waiting to be known."*
+*"Somewhere, something incredible is waiting to be known."*  
 *— Carl Sagan*
 
-*"The alchemist, the cosmos, and the Work are one process at three scales."*
+*"The alchemist, the cosmos, and the Work are one process at three scales."*  
 *— from the field*
 
 ---

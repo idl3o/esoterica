@@ -1,7 +1,7 @@
 # FILM TREATMENT — Brisingamen — Beauty as Operative Force
 
-> **Logline:** In a pantheon that measures power by the weapon, a goddess is crowned not with a spear but with a necklace — and the film slowly proves that the ornament was always the deadlier instrument, achieving by attraction what force can only achieve by destruction.
-> **Central recurring image:** A necklace of dwarf-forged gold, lit from within, turning slowly in darkness — and every time we return to it, the world around it has rearranged itself to lean closer.
+> **Logline:** In a pantheon that measures power by the weapon, a goddess is crowned not with a spear but with a necklace — and the film slowly proves that the ornament was always the deadlier instrument, achieving by attraction what force can only achieve by destruction.  
+> **Central recurring image:** A necklace of dwarf-forged gold, lit from within, turning slowly in darkness — and every time we return to it, the world around it has rearranged itself to lean closer.  
 > **Runtime:** 30+ min · **Strand:** Mythic Narrative
 
 ## Synopsis
@@ -10,16 +10,16 @@ A pantheon glints with iron. Spear, hammer, severed sword-hand, blade that fight
 
 ## Movements
 
-**I. THE ARSENAL AND THE SCANDAL** — *0:00–7:30.*
+**I. THE ARSENAL AND THE SCANDAL** — *0:00–7:30.*  
 We SEE iron in near-darkness: a spear that hangs perfectly level, a hammer mid-return arc frozen against grey sky, a hand vanishing into a wolf's mouth, blades. Cold light, hard edges, the texture of forged metal and frost. The camera moves through this like an inventory — power as the-thing-that-strikes. Then it arrives at a single object that refuses the grammar: a necklace, warm-lit, hanging still. The TURN: the film shows us what the necklace *does* in the stories — a god scheming for years to steal it, a war fought over it, kings dying and rising eternally for it. The ornament is not at the margin of the drama; it is the engine. We have been filing as decoration the object the myth fought over hardest.
 
-**II. THE DESCENT TO THE FORGE** — *7:30–17:00.*
+**II. THE DESCENT TO THE FORGE** — *7:30–17:00.*  
 The mythic scene proper. Freyja descends — out of the bright upper world, down through rock, toward fire-glow. We SEE the four dwarf-smiths at work, the forge as womb of every divine instrument, the necklace cooling on the anvil. The price is named without words. The scene holds the cost honestly: this is not a clean transaction, it is a crossing — the goddess becoming permeable, entering the makers' medium on the makers' terms. Interleaved: the excavation of *how beauty operates* — the push versus the pull, force spent in a blow versus attraction sustained as a field, the weapon that diminishes its target versus the beauty that elevates its witness. The TURN: attraction is revealed as not the weaker force but frequently the stronger — the weapon wins the war, but beauty *starts* it and *founds* the city the army could never build.
 
-**III. THE ERASED TAXONOMY** — *17:00–25:00.*
+**III. THE ERASED TAXONOMY** — *17:00–25:00.*  
 We pull back to see the necklace as one member of a hidden set. The film visualises Freyja's full power-cluster: tears that fall as red gold (grief transmuted into value), the slain divided and given away (power that flows rather than hoards), the shameful crossing into the maker's world (power by becoming porous). Imagery of gold, of giving-hands, of thresholds crossed. The TURN: each of these operates by the exact inverse of force — attraction not compulsion, retention not discharge, distribution not accumulation, permeability not resistance — and each is therefore *invisible on the force-instrument*. An entire second taxonomy of power was written out of the catalogue because it achieved by drawing rather than striking. The necklace is its crowning proof, placed at the most counterintuitive point of the spectrum.
 
-**IV. THE PULL ON A BILLION THUMBS / THE NECKLACE WAS ALWAYS A WEAPON** — *25:00–31:00+.*
+**IV. THE PULL ON A BILLION THUMBS / THE NECKLACE WAS ALWAYS A WEAPON** — *25:00–31:00+.*  
 The film steps into the present without lecturing — the glow of feeds, interfaces tuned to draw, thumbnails engineered for the click, the quiet pull of the screen on the human face. We SEE that our age runs on beauty's operative force more completely than any before it, and grants beauty the status of nothing. The cut between *generative* beauty (the pull toward the real — the cathedral, the beloved face, the sentence that rings true) and *extractive* beauty (the pull toward the hollow, engineered so you never arrive). The TURN and emotional payload: the camera returns one final time to Brísingamen, and we understand the necklace was always a weapon in the only sense that counts. Then the film turns the force on the viewer directly — no spear made you watch this far; something *drew* you — and the operative force reveals itself as having been at work the whole time. The other face of power is looking back. That is what beauty means.
 
 ## Visual Vocabulary
@@ -50,13 +50,13 @@ Mood: reverent, slow, magnetic — a film that seduces rather than instructs, en
 
 ## Why a Pantheon Armed with Weapons Crowned Its Goddess with an Ornament — Beauty as an Operative Force, and What the Force-Mind Cannot See
 
-*"Beauty is no quality in things themselves: it exists merely in the mind which contemplates them."*
+*"Beauty is no quality in things themselves: it exists merely in the mind which contemplates them."*  
 *— David Hume, Of the Standard of Taste*
 
-*"The most beautiful thing we can experience is the mysterious. It is the source of all true art and science."*
+*"The most beautiful thing we can experience is the mysterious. It is the source of all true art and science."*  
 *— Albert Einstein, Living Philosophies*
 
-*"Power obtained by force compels against resistance; power obtained by beauty achieves by being wanted. The myth knew there were two."*
+*"Power obtained by force compels against resistance; power obtained by beauty achieves by being wanted. The myth knew there were two."*  
 *— from the field*
 
 ---

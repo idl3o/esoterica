@@ -2,13 +2,13 @@
 
 ## How the Same Word Insulates the Signal or Blocks It — and the Single Variable That Decides
 
-*"The finger pointing at the moon is not the moon."*
+*"The finger pointing at the moon is not the moon."*  
 *— Zen saying, after the Śūraṅgama Sūtra*
 
-*"The word is not the thing; the map is not the territory."*
+*"The word is not the thing; the map is not the territory."*  
 *— Alfred Korzybski, Science and Sanity*
 
-*"A vocabulary is myelin only as long as it stays connected to the experience it names. The day it is recited without the recognition, it becomes scar tissue."*
+*"A vocabulary is myelin only as long as it stays connected to the experience it names. The day it is recited without the recognition, it becomes scar tissue."*  
 *— from the field*
 
 ---

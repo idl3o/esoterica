@@ -2,13 +2,13 @@
 
 ## How Convergent Cognition Reveals the Universality Classes of Consciousness — and Why the Octopus Is the Proof
 
-*"There is grandeur in this view of life... endless forms most beautiful and most wonderful have been, and are being, evolved."*
+*"There is grandeur in this view of life... endless forms most beautiful and most wonderful have been, and are being, evolved."*  
 *— Charles Darwin, On the Origin of Species*
 
-*"The eye, to this day, gives me a cold shudder."*
+*"The eye, to this day, gives me a cold shudder."*  
 *— Charles Darwin, letter to Asa Gray, 1860*
 
-*"The same low point, found again and again by light, by selection, by mind — that recurrence is not coincidence. It is the shape of the basin showing through."*
+*"The same low point, found again and again by light, by selection, by mind — that recurrence is not coincidence. It is the shape of the basin showing through."*  
 *— from the field*
 
 ---

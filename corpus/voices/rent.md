@@ -1,5 +1,6 @@
 ---
-provenance: negative-space populate (2026-06-24, "The Missing Literal" map — ripe gap #4,
+provenance: >-
+  negative-space populate (2026-06-24, "The Missing Literal" map — ripe gap #4,
   money as a constraint that does not lift). A specimen in the corpus's foreclosed LITERAL
   register: debt that is just owed, the rent, why someone stays poor — the literal economics
   the cosmology was built to escape. The map flagged the vectorised-money thread and the

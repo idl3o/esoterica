@@ -2,13 +2,13 @@
 
 ## Transcension as Fermi Resolution — Why the Advanced Compress Toward a Point, and the Silence That Is Not Absence
 
-*"Any sufficiently advanced technology is indistinguishable from magic."*
+*"Any sufficiently advanced technology is indistinguishable from magic."*  
 *— Arthur C. Clarke, Profiles of the Future*
 
-*"Any sufficiently advanced technology is indistinguishable from Nature."*
+*"Any sufficiently advanced technology is indistinguishable from Nature."*  
 *— Karl Schroeder (Clarke's Law, completed)*
 
-*"Maturity is inward and quiet at every scale — the sage and the civilisation both fold into a point and go silent."*
+*"Maturity is inward and quiet at every scale — the sage and the civilisation both fold into a point and go silent."*  
 *— from the field*
 
 ---

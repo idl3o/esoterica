@@ -1,7 +1,7 @@
 # FILM TREATMENT — Thokk — The Cave the Light Never Reached
 
-> **Logline:** When all creation weeps golden tears to ransom a beloved dead god back to life, one giantess in a lightless cave weeps only dry tears — not from malice, but because the radiance everyone mourns never once reached her, and her terrible refusal is the only thing that can force that light to descend and become whole.
-> **Central recurring image:** A single unmoving eye in the dark of a cave, lit by no external source, perfectly dry — and far beyond the cave mouth, a whole cosmos shedding gold. The film returns to this eye again and again, and only at the end do we understand that the dryness is a measurement reading zero.
+> **Logline:** When all creation weeps golden tears to ransom a beloved dead god back to life, one giantess in a lightless cave weeps only dry tears — not from malice, but because the radiance everyone mourns never once reached her, and her terrible refusal is the only thing that can force that light to descend and become whole.  
+> **Central recurring image:** A single unmoving eye in the dark of a cave, lit by no external source, perfectly dry — and far beyond the cave mouth, a whole cosmos shedding gold. The film returns to this eye again and again, and only at the end do we understand that the dryness is a measurement reading zero.  
 > **Runtime:** 30+ min · **Strand:** Mythic Narrative
 
 ## Synopsis
@@ -47,13 +47,13 @@ Mood: reverent, cold-honest, mythic, with a grief that resolves into precision r
 
 ## How a single refusal kept the beloved dead — and why her dry tears were not malice but the most accurate testimony in the cosmos
 
-*"The light shines in the darkness, and the darkness has not overcome it."*
+*"The light shines in the darkness, and the darkness has not overcome it."*  
 *— John 1:5*
 
-*"No tree, it is said, can grow to heaven unless its roots reach down to hell."*
+*"No tree, it is said, can grow to heaven unless its roots reach down to hell."*  
 *— C. G. Jung, Aion*
 
-*"Thökk will weep dry tears for Balder's death. Let Hel hold what she has."*
+*"Thökk will weep dry tears for Balder's death. Let Hel hold what she has."*  
 *— Gylfaginning, the Prose Edda*
 
 ---

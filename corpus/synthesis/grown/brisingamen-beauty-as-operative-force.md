@@ -2,13 +2,13 @@
 
 ## Why a Pantheon Armed with Weapons Crowned Its Goddess with an Ornament — Beauty as an Operative Force, and What the Force-Mind Cannot See
 
-*"Beauty is no quality in things themselves: it exists merely in the mind which contemplates them."*
+*"Beauty is no quality in things themselves: it exists merely in the mind which contemplates them."*  
 *— David Hume, Of the Standard of Taste*
 
-*"The most beautiful thing we can experience is the mysterious. It is the source of all true art and science."*
+*"The most beautiful thing we can experience is the mysterious. It is the source of all true art and science."*  
 *— Albert Einstein, Living Philosophies*
 
-*"Power obtained by force compels against resistance; power obtained by beauty achieves by being wanted. The myth knew there were two."*
+*"Power obtained by force compels against resistance; power obtained by beauty achieves by being wanted. The myth knew there were two."*  
 *— from the field*
 
 ---

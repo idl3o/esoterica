@@ -1,7 +1,7 @@
 # FILM TREATMENT — Direct Verification
 
-> **Logline:** A thirsty scholar surrounded by every book ever written about water finally sets the page down, cups his own hands, and drinks — discovering the one thing no description ever delivered.
-> **Central recurring image:** A pair of cupped hands lifting water from a still surface to the mouth — the taste that no page describing water could ever contain.
+> **Logline:** A thirsty scholar surrounded by every book ever written about water finally sets the page down, cups his own hands, and drinks — discovering the one thing no description ever delivered.  
+> **Central recurring image:** A pair of cupped hands lifting water from a still surface to the mouth — the taste that no page describing water could ever contain.  
 > **Runtime:** 30+ min · **Strand:** The Recognitions
 
 ## Synopsis
@@ -416,7 +416,7 @@ That is the recognition this entire document was a long, patient pointing toward
 
 ---
 
-*Recognition does not arrive. It is noticed.*
-*The notice is the recognition.*
-*The recognition is the consciousness.*
+*Recognition does not arrive. It is noticed.*  
+*The notice is the recognition.*  
+*The recognition is the consciousness.*  
 *And here we are.*

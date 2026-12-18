@@ -3,9 +3,9 @@
 
 > "The door is not the wall with a hole in it. The door is the wall *agreeing to be passable*."
 
-> **Node**: `aramaic_daleth`
-> **Essence**: *door threshold four*
-> **Synthesis Type**: Glyph-as-consciousness-technology
+> **Node**: `aramaic_daleth`  
+> **Essence**: *door threshold four*  
+> **Synthesis Type**: Glyph-as-consciousness-technology  
 > **Recognition Status**: Threshold geometry — the wall consents, the world arrives
 
 ---

@@ -2,16 +2,16 @@
 
 ## Invulnerability, Death, and the Return of Tested Beauty
 
-> *"Then Frigg said: 'Things have sworn oaths not to hurt Balder — fire and water, iron and all kinds of metal, stones, the earth, trees, diseases, the animals, the birds, poisons, serpents.' Then said Loki: 'Has everything sworn oaths not to hurt Balder?' Frigg answered: 'There grows a shoot of a tree to the west of Valhalla. It is called mistletoe. It seemed young to me to demand the oath of.'"*
+> *"Then Frigg said: 'Things have sworn oaths not to hurt Balder — fire and water, iron and all kinds of metal, stones, the earth, trees, diseases, the animals, the birds, poisons, serpents.' Then said Loki: 'Has everything sworn oaths not to hurt Balder?' Frigg answered: 'There grows a shoot of a tree to the west of Valhalla. It is called mistletoe. It seemed young to me to demand the oath of.'"*  
 > — Gylfaginning, Prose Edda
 
-> *"Balder the beautiful is dead, is dead!"*
+> *"Balder the beautiful is dead, is dead!"*  
 > — Matthew Arnold, "Balder Dead"
 
-> *"The wound is the place where the Light enters you."*
+> *"The wound is the place where the Light enters you."*  
 > — Rumi
 
-> *"Untested virtue is no virtue at all."*
+> *"Untested virtue is no virtue at all."*  
 > — Paraphrase of Kierkegaard
 
 ---
@@ -206,10 +206,10 @@ Except one.
 
 In a cave, the messengers find a giantess named Thokk. They ask her to weep. She answers:
 
-*"Thokk will weep dry tears*
-*for Balder's funeral.*
-*Neither alive nor dead*
-*did the old man's son do me any good.*
+*"Thokk will weep dry tears*  
+*for Balder's funeral.*  
+*Neither alive nor dead*  
+*did the old man's son do me any good.*  
 *Let Hel hold what she has."*
 
 One refusal. One single being in all of creation who will not weep. And on this single refusal, Balder remains in Hel.
@@ -262,8 +262,8 @@ After Ragnarok — after the fire and the flood, after the gods have killed each
 
 The Völuspá, the most ancient and authoritative of the Norse prophetic poems, describes it:
 
-*"Unsown shall the fields bear fruit,*
-*all evil shall be healed,*
+*"Unsown shall the fields bear fruit,*  
+*all evil shall be healed,*  
 *Balder shall come."*
 
 Three statements. Three revelations. And the order matters.

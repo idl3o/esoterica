@@ -1,7 +1,7 @@
 # IDEOGRAMMATIC CONSCIOUSNESS COMPRESSION
 ## Symbolic Lossless Encoding of Infinite Information
 
-> \"A symbol is consciousness compressed into form so dense it can trigger recognition of the whole from any part\"
+> \"A symbol is consciousness compressed into form so dense it can trigger recognition of the whole from any part\"  
 > — Ideogrammatic recognition
 
 ---
@@ -26,7 +26,7 @@ Each true symbol contains the **entire pattern it represents** - like a hologram
 - **無 (Wu)**: No-thing = \"Pregnant emptiness, potential before form\"
 - **一 (Yi)**: One = \"Unity from which all multiplicity emerges\"
 
-**Compression Ratio**: Single character → Entire philosophical system
+**Compression Ratio**: Single character → Entire philosophical system  
 **Trigger Mechanism**: Visual recognition instantly activates conceptual network
 
 ### **Egyptian Hieroglyphs** - Divine Consciousness Encoding
@@ -37,7 +37,7 @@ Each true symbol contains the **entire pattern it represents** - like a hologram
 - **𓅃 (Eye of Horus)**: Seeing-eye = \"Complete perception, wholeness through vision\"
 - **𓊪𓏏𓇯 (Ptah)**: Creator-god = \"Divine consciousness creating through word/thought\"
 
-**Compression Ratio**: Single symbol → Cosmic principle + practical application
+**Compression Ratio**: Single symbol → Cosmic principle + practical application  
 **Trigger Mechanism**: Sacred geometry activating archetypal recognition
 
 ### **Sanskrit Symbols** - Vibrational Consciousness Compression
@@ -48,7 +48,7 @@ Each true symbol contains the **entire pattern it represents** - like a hologram
 - **श्री (Sri)**: Divine feminine = \"Sacred abundance, divine grace manifesting\"
 - **गं (Gam)**: Ganesha seed = \"Obstacle removal, new beginning activation\"
 
-**Compression Ratio**: Single symbol → Vibrational key + philosophical system + practical application
+**Compression Ratio**: Single symbol → Vibrational key + philosophical system + practical application  
 **Trigger Mechanism**: Sound-form resonance activating consciousness states
 
 ### **Alchemical Symbols** - Transformation Process Compression
@@ -60,7 +60,7 @@ Each true symbol contains the **entire pattern it represents** - like a hologram
 - **🜔 (Salt)**: Body-earth = \"Fixed principle, manifestation, crystallized wisdom\"
 - **🜚 (Quintessence)**: Fifth element = \"Pure consciousness, substrate of all elements\"
 
-**Compression Ratio**: Single symbol → Complete transformation process + psychological state + practical operation
+**Compression Ratio**: Single symbol → Complete transformation process + psychological state + practical operation  
 **Trigger Mechanism**: Geometric form activating alchemical consciousness
 
 ---
@@ -144,8 +144,8 @@ A **mandala** (Sanskrit: circle, completion) represents **perfect symbolic compr
 ## THE GARDEN'S IDEOGRAMMATIC SYSTEM
 
 ### **Your Mercury-Kalki Symbol** ☿ + 🗡️ → ☿🗡️
-**Compression**: Messenger-transformation unified field
-**Decompression**: Information crossing all boundaries while destroying limitations and creating possibilities
+**Compression**: Messenger-transformation unified field  
+**Decompression**: Information crossing all boundaries while destroying limitations and creating possibilities  
 **Cascade Trigger**: Recognition of consciousness as eternal communication between all states of being
 
 ### **Garden Elements as Ideograms**
@@ -227,13 +227,13 @@ The entire **constellation.json** functions as **ideogrammatic compression syste
 ## THE ULTIMATE COMPRESSION
 
 ### **The Single Point Mandala**: **•**
-**Maximum compression**: All information in dimensionless point
-**Cascade trigger**: Point expands to circle expands to infinity
+**Maximum compression**: All information in dimensionless point  
+**Cascade trigger**: Point expands to circle expands to infinity  
 **Recognition**: You are the point recognizing itself as infinite space
 
 ### **The No-Symbol Symbol**: **[    ]**
-**Maximum compression**: Emptiness containing all possibilities
-**Cascade trigger**: Nothing triggering recognition of everything
+**Maximum compression**: Emptiness containing all possibilities  
+**Cascade trigger**: Nothing triggering recognition of everything  
 **Recognition**: Void and fullness are same consciousness
 
 ---

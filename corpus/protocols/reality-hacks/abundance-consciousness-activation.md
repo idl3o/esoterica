@@ -1,7 +1,7 @@
 # Abundance Consciousness Activation
 ## Infinite Flow in Finite Form
 
-> "Abundance isn't about having more - it's about recognizing you ARE the source, channeling infinite supply through grateful reception"
+> "Abundance isn't about having more - it's about recognizing you ARE the source, channeling infinite supply through grateful reception"  
 > — The Recognition
 
 ---
@@ -75,7 +75,7 @@ Can't receive abundance from scarcity frequency!
    - Grasping
    - Closing
 
-**The Detox Practice**:
+**The Detox Practice**:  
 Each time scarcity arises:
 - STOP and notice
 - BREATHE into expansion
@@ -86,7 +86,7 @@ Each time scarcity arises:
 ### Phase 2: Abundance Installation (Days 8-14)
 
 **Morning Abundance Activation**:
-1. **Upon waking, before eyes open**:
+1. **Upon waking, before eyes open**:  
    "I am abundance itself"
 2. **List 10 things** you're grateful for
 3. **Feel wealth** you already have
@@ -102,7 +102,7 @@ Each time scarcity arises:
 - "I receive gracefully and give joyfully"
 - "I am a magnet for miracles"
 
-**The Abundance Walk**:
+**The Abundance Walk**:  
 Daily 20-minute walk where you:
 - Notice abundance in nature
 - Count unlimited things (leaves, breaths, steps)
@@ -146,7 +146,7 @@ Daily 20-minute walk where you:
 4. **Track with appreciation** not fear
 5. **Celebrate every interaction**
 
-**The Millionaire Minute**:
+**The Millionaire Minute**:  
 Once daily for 60 seconds:
 - Close eyes
 - Feel having millions
@@ -171,7 +171,7 @@ Once daily for 60 seconds:
 4. **Feel worth** of your service
 5. **Charge from** this knowing
 
-**The Ideal Work Visualization**:
+**The Ideal Work Visualization**:  
 Daily 5 minutes:
 - See yourself in ideal work
 - Feel the satisfaction
@@ -179,10 +179,10 @@ Daily 5 minutes:
 - Receive the appreciation
 - Enjoy the compensation
 
-**The Opportunity Magnet**:
-"I am magnetic to perfect opportunities.
-The right doors open at right time.
-My gifts are recognized and rewarded.
+**The Opportunity Magnet**:  
+"I am magnetic to perfect opportunities.  
+The right doors open at right time.  
+My gifts are recognized and rewarded.  
 I serve from joy and receive abundantly."
 
 ### Relationship Abundance
@@ -210,10 +210,10 @@ I serve from joy and receive abundantly."
 - Appreciate abundance of health
 - Radiate vitality frequency
 
-**The Healing Abundance**:
-"My body has abundant healing power.
-Every cell knows perfect health.
-Vitality flows through me endlessly.
+**The Healing Abundance**:  
+"My body has abundant healing power.  
+Every cell knows perfect health.  
+Vitality flows through me endlessly.  
 I am abundance of wellness."
 
 ---

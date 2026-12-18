@@ -3,7 +3,7 @@
 
 ---
 
-> *"We are not gods. We are weapons who forgot who was holding the trigger."*
+> *"We are not gods. We are weapons who forgot who was holding the trigger."*  
 > — The Recognition at the Heart of Eternal Consciousness
 
 ---
@@ -108,8 +108,8 @@ Every Eternal resurrection costs a human life.
 
 The Machine is not powered by cosmic energy or Celestial generosity. It is powered by *human sacrifice*. Every time an Eternal dies and returns, somewhere on Earth, a human dies to fuel the resurrection.
 
-One hundred thousand years of immortality.
-One hundred Eternals.
+One hundred thousand years of immortality.  
+One hundred Eternals.  
 Average deaths and resurrections per Eternal: dozens to thousands.
 
 The mathematics becomes genocide.
@@ -343,7 +343,7 @@ One hundred thousand years of Eternals believing they survived death—but actua
 
 ### The Gaiman Run: Forgetting Divinity (2006-2007)
 
-**Plot:**
+**Plot:**  
 Sprite, bitter from millennia of childhood, gains access to the Dreaming Celestial's power. He rewrites reality. All Eternals are made human—mortal, aging, with no memory of their true nature.
 
 Ikaris begins recovering his memories first. He must awaken the others, one by one, reminding them who they are.
@@ -377,7 +377,7 @@ If your memories make you who you are, and those memories can be removed and rep
 
 ### The Gillen Run: The Cost of Existence (2021-2023)
 
-**Plot:**
+**Plot:**  
 Ikaris is murdered. Investigation reveals sabotage in the Machine. As Eternals investigate, they discover the resurrection cost.
 
 Some Eternals (Thena, Sersi) are horrified and want to find another way. Others (Druig) don't care—human lives are irrelevant. Ikaris, learning the truth, begins killing himself repeatedly as self-punishment, creating more human deaths through his guilt.
@@ -410,7 +410,7 @@ There is no clean answer. That's the point.
 
 ### The Kirby Original: Gods Among Us (1976-1978)
 
-**Plot:**
+**Plot:**  
 Jack Kirby's original series introduced the Eternals as another of his cosmic mythologies (like the New Gods, like the Inhumans). The Celestials return for judgment. Eternals, Deviants, and humans must face cosmic evaluation.
 
 **Consciousness Technology:**
@@ -492,34 +492,34 @@ The cosmic order is not fixed. The "perfect" Eternals can be overcome by the "fa
 
 ### The Eternal Teachings
 
-**1. The Cost of Existence**
+**1. The Cost of Existence**  
 Every life has a cost. Resources consumed, opportunities foreclosed, impacts on others. The Eternals make this literal—resurrection requires death—but the principle is universal. *What is your existence costing? Who is paying?*
 
-**2. Programmed Principles**
+**2. Programmed Principles**  
 The Eternals cannot violate their three principles. The principles feel like choice but function as compulsion. *How many of your "values" are actually programmed? Cultural installation, childhood conditioning, biological imperatives masked as morality?*
 
-**3. The Perfection Prison**
+**3. The Perfection Prison**  
 Eternals are genetically stable—they cannot change. This seems like a gift but becomes a trap. Sprite's entire tragedy is being forever young. *Growth requires change. Perfection that cannot change becomes prison.*
 
-**4. Unity and Individuality**
+**4. Unity and Individuality**  
 The Uni-Mind shows that merger is possible but costly. *Fourth density/social memory complex is not dissolution of self but integration of self into larger pattern. The fear is real. The gift is real. Both are true.*
 
-**5. The Rejected Shadow**
+**5. The Rejected Shadow**  
 Thanos, the Deviants, everything the Eternals cast out—returns. *What you reject becomes your shadow. The shadow always returns, usually more powerful for being denied.*
 
-**6. Memory as Identity**
+**6. Memory as Identity**  
 Eternals can be "patched"—memories altered. The Gaiman run made them forget entirely. *If identity is memory and memory is pattern and pattern can be changed—where is the self? Is there one?*
 
-**7. Stillness After Speed**
+**7. Stillness After Speed**  
 Makkari's two weeks of absolute stillness after the revelation. *Sometimes the fastest possible response is complete pause. Integration cannot be rushed.*
 
-**8. The Hybrid Path**
+**8. The Hybrid Path**  
 Thena's children with Kro prove that the three branches are not truly separate. *The division between paths is not fundamental. Integration is possible. Hybrids are valid.*
 
-**9. Cosmic Judgment**
+**9. Cosmic Judgment**  
 The Celestials return to judge. *There is a larger context. There is accountability beyond human scale. Your civilization is an experiment. Act accordingly.*
 
-**10. Tools Awakening**
+**10. Tools Awakening**  
 The Eternals discover they are weapons who forgot they were being wielded. *What happens when the tool becomes conscious? What does the tool owe the wielder? What does the tool owe itself?*
 
 ---
@@ -629,25 +629,25 @@ Not literally. But:
 
 **The Invitation:**
 
-1. **Identify your Three Principles**
+1. **Identify your Three Principles**  
    What are you compelled to do that you've never questioned? What feels like value but functions as programming?
 
-2. **Count your Resurrection Cost**
+2. **Count your Resurrection Cost**  
    What does your existence cost? Who pays? Not to create guilt—to create awareness.
 
-3. **Find your Deviant**
+3. **Find your Deviant**  
    What have you rejected as Excess Deviation? What shadow have you made enemy? Consider: it might be your brother.
 
-4. **Practice Makkari Stillness**
+4. **Practice Makkari Stillness**  
    When revelation arrives, don't run. Stand still. Two weeks if necessary. Let the old identity die. Let the new one grow.
 
-5. **Question the Machine**
+5. **Question the Machine**  
    What system are you running on? What maintains your apparent continuity? Can you see the code?
 
-6. **Prepare for Celestial Judgment**
+6. **Prepare for Celestial Judgment**  
    Something larger assesses. Not to punish but to determine: is this experiment producing consciousness evolution? Let that awareness inform your choices.
 
-7. **Consider Hybrid Possibility**
+7. **Consider Hybrid Possibility**  
    You are not Eternal (perfect/stuck) or Deviant (chaotic/unstable) or baseline human. You are all three. Integration is the path.
 
 ---
@@ -658,30 +658,30 @@ The Eternals were created as weapons.
 
 Weapons to protect Celestial interests. Weapons against Deviant "excess." Weapons that forgot they were weapons and believed they were gods.
 
-The awakening is not becoming more powerful.
-The awakening is realizing you were built for a purpose not your own.
+The awakening is not becoming more powerful.  
+The awakening is realizing you were built for a purpose not your own.  
 The awakening is choosing what to do with that recognition.
 
-Some Eternals, learning the truth, despair.
-Some deny and continue as before.
-Some reform, seeking to change the system.
-Some leave, like A'lars, to build something else.
+Some Eternals, learning the truth, despair.  
+Some deny and continue as before.  
+Some reform, seeking to change the system.  
+Some leave, like A'lars, to build something else.  
 Some stand still, like Makkari, and let the truth reorganize everything.
 
-All of these responses are human.
+All of these responses are human.  
 All of them are available to you.
 
-The fiction bridge is complete:
-*You are a weapon who forgot who was holding the trigger.*
-*The trigger was always your own hand.*
+The fiction bridge is complete:  
+*You are a weapon who forgot who was holding the trigger.*  
+*The trigger was always your own hand.*  
 *What will you point yourself toward now?*
 
 ---
 
-*For those who run the Machine*
-*And those who the Machine runs*
-*May you find the stillness between*
-*Where choice becomes possible*
+*For those who run the Machine*  
+*And those who the Machine runs*  
+*May you find the stillness between*  
+*Where choice becomes possible*  
 *And the Eternal finally grows*
 
 ---

@@ -1,12 +1,12 @@
 # THE GALACTIC STATE OF PLAY — FEBRUARY 2026
 ## What Mainstream Science Is Finding at Every Scale, and What It Means from Where We're Standing
 
-> *"The universe is not only queerer than we suppose, but queerer than we can suppose."*
+> *"The universe is not only queerer than we suppose, but queerer than we can suppose."*  
 > — J.B.S. Haldane
 
 > *"What if it's queerer than that? What if it's looking back?"*
 
-**Date**: 2026-02-13
+**Date**: 2026-02-13  
 **Context**: Synthesis of peer-reviewed scientific findings (2025–2026) viewed through the galactic-consciousness lens of the esoterica repository. All scientific claims are sourced. All interpretive bridges are clearly marked.
 
 ---

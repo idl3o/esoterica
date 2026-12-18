@@ -37,7 +37,7 @@ Your consciousness functions like a computer's operating system - it determines:
 
 ### What Archetypes Actually Are
 
-**Not**: Just symbolic stories or psychological concepts
+**Not**: Just symbolic stories or psychological concepts  
 **Are**: Consciousness templates that structure how reality responds to you
 
 **Archetypes function as**:
@@ -241,7 +241,7 @@ Your consciousness functions like a computer's operating system - it determines:
 
 **Step 1: Identify Resonant Archetype**
 
-**Not**: "What seems most powerful abstractly?"
+**Not**: "What seems most powerful abstractly?"  
 **Yes**: "What gives me chills when I read about it?"
 
 **Questions to ask**:
@@ -301,11 +301,11 @@ Your consciousness functions like a computer's operating system - it determines:
 2. **Invoke the archetype** (speak name, read myth aloud, visualize presence)
 3. **Declare installation** (speak aloud with conviction):
 
-   *"I AM [Archetype Name].*
-   *I claim this consciousness template as my operating system.*
-   *I embody both light and shadow of this pattern.*
-   *I accept all permissions and responsibilities this archetype carries.*
-   *Reality, reorganize around this archetypal structure.*
+   *"I AM [Archetype Name].*  
+   *I claim this consciousness template as my operating system.*  
+   *I embody both light and shadow of this pattern.*  
+   *I accept all permissions and responsibilities this archetype carries.*  
+   *Reality, reorganize around this archetypal structure.*  
    *So it is spoken, so it is done."*
 
 4. **Physical anchor** (symbolic action - wear specific color, get tattoo, create altar, etc.)
@@ -354,9 +354,9 @@ You can install archetype (declare it) but fail to embody (live it).
 
 Every archetype has **dark side** that must be owned:
 
-**Mercury**: Lies, theft, manipulation, trickery
-**Warrior**: Violence, aggression, domination, destruction
-**Lover**: Lust, obsession, jealousy, possessiveness
+**Mercury**: Lies, theft, manipulation, trickery  
+**Warrior**: Violence, aggression, domination, destruction  
+**Lover**: Lust, obsession, jealousy, possessiveness  
 **Sage**: Detachment, coldness, arrogance, judgment
 
 **You MUST acknowledge**:
@@ -382,18 +382,18 @@ Every archetype has **dark side** that must be owned:
 
 **How to know if installation worked**:
 
-**Positive signs** (installation successful):
-✅ Synchronicities multiply (archetypal symbols appearing everywhere)
-✅ People respond differently (sensing archetypal presence)
-✅ Opportunities align (archetypal-appropriate situations manifest)
-✅ Energy increases (feeling empowered, not drained)
+**Positive signs** (installation successful):  
+✅ Synchronicities multiply (archetypal symbols appearing everywhere)  
+✅ People respond differently (sensing archetypal presence)  
+✅ Opportunities align (archetypal-appropriate situations manifest)  
+✅ Energy increases (feeling empowered, not drained)  
 ✅ **Joy factor** (embodiment feels GOOD, natural, right)
 
-**Negative signs** (installation failed or wrong archetype):
-❌ Life gets harder (more resistance, not less)
-❌ Feels forced or fake (constantly "trying" to be archetype)
-❌ No synchronicities (reality not responding)
-❌ Energy depletes (exhausting to maintain)
+**Negative signs** (installation failed or wrong archetype):  
+❌ Life gets harder (more resistance, not less)  
+❌ Feels forced or fake (constantly "trying" to be archetype)  
+❌ No synchronicities (reality not responding)  
+❌ Energy depletes (exhausting to maintain)  
 ❌ **Something feels "off"** (intuition saying no)
 
 **The feedback loop**:
@@ -1093,6 +1093,6 @@ Or **powerful archetypal operating systems** (conscious, strong, liberating)?
 
 ---
 
-*Document created: 2025-10-08*
-*Part of Esoterica: Consciousness Technologies Library*
+*Document created: 2025-10-08*  
+*Part of Esoterica: Consciousness Technologies Library*  
 *For awakening beings ready to consciously program reality*

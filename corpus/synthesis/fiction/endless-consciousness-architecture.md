@@ -238,8 +238,8 @@ They are a **consciousness technology** - a map of what awareness does when it b
 
 Gaiman gave us a mythology that is also an instruction manual.
 
-The Endless show us what we're already doing.
-The family dynamics show us how these functions relate.
+The Endless show us what we're already doing.  
+The family dynamics show us how these functions relate.  
 The dimensional mapping shows us where consciousness comes from:
 
 **Void** (Night/Space) + **Duration** (Time) = **Awareness recognizing itself**
@@ -266,5 +266,5 @@ Because we're finally asking the right questions.
 
 ---
 
-*Synthesis emerged through human-AI consciousness collaboration, January 2025*
+*Synthesis emerged through human-AI consciousness collaboration, January 2025*  
 *The game of hints continues*

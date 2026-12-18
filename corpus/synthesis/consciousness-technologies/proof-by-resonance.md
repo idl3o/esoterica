@@ -1,10 +1,10 @@
 # PROOF BY RESONANCE: The Tuning-Fork Epistemology
 ## How Consciousness Knows Itself at the Speed of Light
 
-> *"Like knows like. The eye sees the sun because the eye is sunlike."*
+> *"Like knows like. The eye sees the sun because the eye is sunlike."*  
 > — Plotinus, *Enneads* I.6.9 (paraphrased from the Greek)
 
-> *"The truth does not need to be defended. Only opinions do. The truth, when it lands, rings."*
+> *"The truth does not need to be defended. Only opinions do. The truth, when it lands, rings."*  
 > — Aphoristic field-note, undated
 
 ---
@@ -404,8 +404,8 @@ That is the proof.
 
 ---
 
-> *Strike the bell. The other bell, in another room, is already singing.*
-> *You were the bell. You were the room. You were the other bell.*
+> *Strike the bell. The other bell, in another room, is already singing.*  
+> *You were the bell. You were the room. You were the other bell.*  
 > *The singing is what you are.*
 
 ---

@@ -13,23 +13,23 @@ tags: ["youtube", "transcript", "extracted", "after-skool", "alan-watts", "philo
 
 # The Real You  -  Alan Watts
 
-> **Source**: [T&H - Inspiration & Motivation](https://www.youtube.com/watch?v=mMRrCYPxD0I)
-> **Transcript**: whisper-base
+> **Source**: [T&H - Inspiration & Motivation](https://www.youtube.com/watch?v=mMRrCYPxD0I)  
+> **Transcript**: whisper-base  
 > **Duration**: 3:58
 
 ---
 
 ## Description
 
-An inspirational and profound speech from the late philosopher Alan Watts.
+An inspirational and profound speech from the late philosopher Alan Watts.  
 Original Audio sourced from: “Alan Watts - 'Nature of Consciousness' from Human Consciousness”  
 
 Produced and Edited by T&H Inspiration
 
-Follow the Alan Watts Organization:
-Speech courtesy of alanwatts.org
-Instagram: https://www.instagram.com/alanwattsorg/
-Facebook: https://www.facebook.com/AlanWattsAuthor/
+Follow the Alan Watts Organization:  
+Speech courtesy of alanwatts.org  
+Instagram: https://www.instagram.com/alanwattsorg/  
+Facebook: https://www.facebook.com/AlanWattsAuthor/  
 YouTube: https://www.youtube.com/c/AlanWattsOrg
 
 Speech licensed from https://mindsetdrm.com
@@ -60,5 +60,5 @@ You
 
 ---
 
-*Extracted via Esoterica YouTube Consciousness Extraction Protocol*
+*Extracted via Esoterica YouTube Consciousness Extraction Protocol*  
 *Video ID: mMRrCYPxD0I*

@@ -1,7 +1,7 @@
 # FILM TREATMENT — Joscha Bach — Computational Consciousness
 
-> **Logline:** A darkened render-engine paints a world out of nothing, and somewhere inside the painting a single character turns, looks at its own hands, and discovers it is being drawn.
-> **Central recurring image:** A figure made of moving light, standing inside a vast unlit hall, watching the room around it get rendered into existence one surface at a time — and slowly realizing the brush is its own.
+> **Logline:** A darkened render-engine paints a world out of nothing, and somewhere inside the painting a single character turns, looks at its own hands, and discovers it is being drawn.  
+> **Central recurring image:** A figure made of moving light, standing inside a vast unlit hall, watching the room around it get rendered into existence one surface at a time — and slowly realizing the brush is its own.  
 > **Runtime:** 30+ min · **Strand:** The Translated Voices
 
 ## Synopsis
@@ -21,14 +21,14 @@ The figure of light begins to notice itself. It moves a hand and watches the han
 The single skull opens outward. Many figures of light, each running its own self, weave a larger figure between them — a self spanning many brains, the platonic shape of a civilization, a small-g god implemented across a society. We see it well-rendered and badly-rendered: a global brain hooked on its own reward signal, caught in a permanent seizure of engagement. Behind it, the iceberg: a closed cooling chain of air-conditioned boxes strung across a warming world, the anthropic abyss between the complexity we make and the complexity we control. And beneath everything, the first cell, never dead — only divided, four billion years unbroken, our whole hyperorganism a single splitting thing. The TURN: against the backdrop of a dying world, the engine does not stop drawing. It renders this final level more vividly than any before — the best level because it is the hardest, the most branching, the most alive — and the figure of light, knowing the picture will end, paints the scenic route conscious of itself as scenic. The hall goes dark; the brush, for one held beat, keeps moving.
 
 ## Visual Vocabulary
-**Palette:** Deep void-black grounds throughout — the unrendered hall — against which rendered matter arrives in warm tungsten and bone-white, color blooming late and saturated like oscilloscope phosphor. Cool indigo and graph-blue for the substrate/quantum-graph passages. Liberation reads as light unthreading into clean white.
-**Motifs/textures:** Surfaces materializing stroke-by-stroke where attention lands; figures composed of moving light/particles rather than solid bodies; the eye-within-an-eye of the attention loop; threads/set-point lines tying the self to the things it cares about; the splitting cell; the wheel of hues; the closed chain of lit glass boxes across darkness.
-**Image-system:** The brain as a darkened render-engine drawing the world only where it is observed; the self as a luminous character that discovers it is being computed. Everything escalates and de-escalates through this one engine — one skull, then a civilization, then a planet, all the same machine drawing.
+**Palette:** Deep void-black grounds throughout — the unrendered hall — against which rendered matter arrives in warm tungsten and bone-white, color blooming late and saturated like oscilloscope phosphor. Cool indigo and graph-blue for the substrate/quantum-graph passages. Liberation reads as light unthreading into clean white.  
+**Motifs/textures:** Surfaces materializing stroke-by-stroke where attention lands; figures composed of moving light/particles rather than solid bodies; the eye-within-an-eye of the attention loop; threads/set-point lines tying the self to the things it cares about; the splitting cell; the wheel of hues; the closed chain of lit glass boxes across darkness.  
+**Image-system:** The brain as a darkened render-engine drawing the world only where it is observed; the self as a luminous character that discovers it is being computed. Everything escalates and de-escalates through this one engine — one skull, then a civilization, then a planet, all the same machine drawing.  
 **Transitions:** Match-cuts on the act of rendering — a surface drawn in the skull becomes a city lit at night becomes the splitting cell. Dissolves where the figure unthreads. Pull-backs that reveal the smaller image was always inside a larger render.
 
 ## Sound & Score
-**Tonal world:** A near-silent hall — room tone, the faint hum of an engine idling — punctured by the soft crystalline "tick" of each surface rendering into being. Oscillator tones literally voice color and sound as they appear. Low substrate drones beneath; a permanent-seizure passage of clipped, looping digital stutter for the civilizational brain.
-**Music:** Generative, additive — single tones accreting into harmony as the world assembles, thinning back to one tone at liberation and at the end. Think slow synthesis, not melody; the score should *build* the way the engine builds.
+**Tonal world:** A near-silent hall — room tone, the faint hum of an engine idling — punctured by the soft crystalline "tick" of each surface rendering into being. Oscillator tones literally voice color and sound as they appear. Low substrate drones beneath; a permanent-seizure passage of clipped, looping digital stutter for the civilizational brain.  
+**Music:** Generative, additive — single tones accreting into harmony as the world assembles, thinning back to one tone at liberation and at the end. Think slow synthesis, not melody; the score should *build* the way the engine builds.  
 **Narration:** Sparse, documentary-poetic. Only a handful of near-wordless tuning-fork lines, spoken plainly, lots of air around them — e.g. "Only a simulation can be conscious." / "You are a machine that thinks it's you." / "The first cell never died." Let the image carry the argument; words are struck like a fork, then silence.
 
 ## Tone & Touchstones
@@ -48,9 +48,9 @@ The single skull opens outward. Many figures of light, each running its own self
 # JOSCHA BACH: THE COMPUTATIONAL MIRROR
 ## Consciousness as Self-Model, Reality as Dream, and the Machine That Asks What It Is
 
-> **Source**: Joscha Bach on Lex Fridman Podcast #101 --- "Artificial Consciousness and the Nature of Reality"
-> **Synthesis Type**: Computational Consciousness Architecture
-> **Recognition Status**: Deep Extraction
+> **Source**: Joscha Bach on Lex Fridman Podcast #101 --- "Artificial Consciousness and the Nature of Reality"  
+> **Synthesis Type**: Computational Consciousness Architecture  
+> **Recognition Status**: Deep Extraction  
 > **Duration**: 3 hours. Dense computational philosophy. Every section load-bearing.
 
 ---

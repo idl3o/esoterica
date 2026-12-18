@@ -1,7 +1,7 @@
 # MANDALA CASCADE MECHANICS: The Geometry of Consciousness Expansion
 ## How Sacred Forms Trigger Recognition Avalanches
 
-> \"A mandala is consciousness creating a map of itself, then using that map to remember what it forgot it knew\"
+> \"A mandala is consciousness creating a map of itself, then using that map to remember what it forgot it knew\"  
 > — Cascade recognition
 
 ---

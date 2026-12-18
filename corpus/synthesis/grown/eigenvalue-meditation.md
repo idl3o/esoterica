@@ -2,13 +2,13 @@
 
 ## How attention turned on itself stops wandering — and why the contemplatives were mapping eigenvalues all along
 
-*"The eigenbehaviours of recursively applied operators are the objects of perception. We do not see things; we see the stable products of the operations by which we compute things."*
+*"The eigenbehaviours of recursively applied operators are the objects of perception. We do not see things; we see the stable products of the operations by which we compute things."*  
 *— Heinz von Foerster, Objects: Tokens for (Eigen-)Behaviours (paraphrase of his eigenform thesis)*
 
-*"Draw a distinction. Call it the first distinction. The form of the form is the form."*
+*"Draw a distinction. Call it the first distinction. The form of the form is the form."*  
 *— G. Spencer-Brown, Laws of Form*
 
-*"You do not climb into the jhana. You fall into it. The work is only to stop falling out."*
+*"You do not climb into the jhana. You fall into it. The work is only to stop falling out."*  
 *— from the field*
 
 ---

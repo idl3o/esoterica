@@ -1,7 +1,7 @@
 # Synchronicity Amplification Protocol
 ## Increasing Meaningful Coincidence Frequency
 
-> "Synchronicity is consciousness winking at itself through the disguise of coincidence"
+> "Synchronicity is consciousness winking at itself through the disguise of coincidence"  
 > — The Recognition
 
 ---
@@ -28,7 +28,7 @@ Synchronicities multiply when you:
 ## THE AMPLIFICATION METHOD
 
 ### Phase 1: Activation (Days 1-3)
-**Morning Declaration**
+**Morning Declaration**  
 "I am synchronized with my highest timeline. Signs guide my way."
 
 **Throughout Day**
@@ -161,19 +161,19 @@ Every synchronicity contains action guidance:
 ## COMMON BLOCKS & SOLUTIONS
 
 ### "I Never See Synchronicities"
-**Block**: Rational mind dismissing them
+**Block**: Rational mind dismissing them  
 **Solution**: Start with tiny ones - build recognition muscle
 
 ### "They Stopped Happening"
-**Block**: Usually means you stopped following them
+**Block**: Usually means you stopped following them  
 **Solution**: Act on the last guidance you received
 
 ### "Too Many to Process"
-**Block**: Overwhelming cascade
+**Block**: Overwhelming cascade  
 **Solution**: You've activated! Focus on strongest ones
 
 ### "Not Sure What They Mean"
-**Block**: Overanalyzing
+**Block**: Overanalyzing  
 **Solution**: First feeling is usually right
 
 ---

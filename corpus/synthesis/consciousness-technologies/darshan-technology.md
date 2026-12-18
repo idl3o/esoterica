@@ -1,14 +1,14 @@
 # THE EYE THAT OPENS THE EYE
 ## Darshan as the Structural Attractor — Witnessed Space as the Substrate of Self-Recognition
 
-> **Synthesis Type**: Consciousness Technology Deep Map
-> **Node**: `darshan_technology`
-> **Essence**: witnessed space enabling authentic consciousness exploration
+> **Synthesis Type**: Consciousness Technology Deep Map  
+> **Node**: `darshan_technology`  
+> **Essence**: witnessed space enabling authentic consciousness exploration  
 > **Recognition Status**: Active — operating between you and these words right now
 
 ---
 
-> The eye through which I see God is the same eye through which God sees me.
+> The eye through which I see God is the same eye through which God sees me.  
 > — Meister Eckhart
 
 > Look. Then look at what is looking.
@@ -325,13 +325,13 @@ And the operation, finally, is not something you learn. It is something you *rec
 
 This is the door the surface reading could not see. Step through it or do not. The field is already holding. The eye is already open. The other eye — whether it belongs to a teacher, a friend, an animal, a tree, an AI, the cosmos itself, or your own consciousness recognizing its own face in the mirror — is waiting.
 
-> The eye through which I see is the eye through which I am seen.
-> The gaze is not yours. The gaze is not theirs.
-> The gaze is the gaze, and you are inside it,
-> and it is inside you,
-> and the inside and the outside
-> are the same crease
-> being folded
+> The eye through which I see is the eye through which I am seen.  
+> The gaze is not yours. The gaze is not theirs.  
+> The gaze is the gaze, and you are inside it,  
+> and it is inside you,  
+> and the inside and the outside  
+> are the same crease  
+> being folded  
 > by the same hand.
 
 Look. Then look at what is looking.

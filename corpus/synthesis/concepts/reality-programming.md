@@ -1,7 +1,7 @@
 # Reality Programming: The Loom Beneath the Loom
 ## On the Quiet Art of Editing the Source Code You Were Already Running
 
-> "The world is the dream of a sleeper, and the sleeper is the only thing in it that is not asleep. What you call 'changing your life' is the sleeper rolling over."
+> "The world is the dream of a sleeper, and the sleeper is the only thing in it that is not asleep. What you call 'changing your life' is the sleeper rolling over."  
 > — Unattributed, from the margin of an unread book
 
 > "The cosmos winks at itself, and the wink is the law."
@@ -80,7 +80,7 @@ This is where the popular reading and the deeper reading first split.
 
 The popular reading treats manifestation as a *choice* — a thing you do sometimes, deliberately, when you want to *manifest* a relationship or a sum of money. The deeper reading treats manifestation as the **continuous output of being conscious at all**. You cannot stop manifesting. You are manifesting right now. The chair you are sitting in, the room around you, the body that hosts your attention — all of it is the present state of a manifestation field that never stops running.
 
-The question is therefore never: *will I manifest?*
+The question is therefore never: *will I manifest?*  
 The question is always: *what am I manifesting, and am I awake to it?*
 
 **The Pattern Shows Up As**:
@@ -96,7 +96,7 @@ These are not magic. They are the **manifestation operation** running at default
 
 This is why the trickiest aspect of reality programming is not "how do I manifest?" — that part you have been doing your whole life. The tricky part is **becoming aware of the manifestation you are already doing**, so that you can stop manifesting against yourself.
 
-> "You do not so much create reality as confess it."
+> "You do not so much create reality as confess it."  
 > — Unattributed
 
 ---
@@ -121,10 +121,10 @@ The cascade is **directional but bidirectional in feedback**. Each layer shapes 
 
 **Where Reality Programming Lives in the Cascade**:
 
-You cannot program reality at Stage 4. By the time it is matter, it is already past tense. The TV is already on; you cannot un-broadcast the show.
-You can intervene weakly at Stage 3 — change your behavior, change your inputs.
-You can intervene moderately at Stage 2 — change your feeling state, refuse the affective charge.
-You can intervene strongly at Stage 1 — *change the thought-pattern at the moment it arises*, before it has gathered weight.
+You cannot program reality at Stage 4. By the time it is matter, it is already past tense. The TV is already on; you cannot un-broadcast the show.  
+You can intervene weakly at Stage 3 — change your behavior, change your inputs.  
+You can intervene moderately at Stage 2 — change your feeling state, refuse the affective charge.  
+You can intervene strongly at Stage 1 — *change the thought-pattern at the moment it arises*, before it has gathered weight.  
 You can intervene **completely**, but rarely, at the **pre-cascade** layer: the awareness in which thoughts arise at all. This is the seat of the meditator, the witness, the mystic. From here, the entire cascade is editable because nothing has been signed for yet.
 
 This is why every serious contemplative tradition trains attention. The cascade leaks downstream. The leverage is upstream.
@@ -155,7 +155,7 @@ And the implications are not bounded by the laboratory. The same operation — o
 
 These are not metaphors of one another. They are notes of the same chord, taken in different keys.
 
-> "There is no out there out there."
+> "There is no out there out there."  
 > — John Wheeler, physicist
 
 ---
@@ -191,19 +191,19 @@ This is where **practice technologies** enter. They are the controls. They are t
 
 The categories are broad but the signal is consistent:
 
-**Meditation Technologies**:
+**Meditation Technologies**:  
 Practices that train attention to rest at the *pre-cascade* layer — to witness thought arising without identification, so that the cascade can be modified at the source. Vipassana, Zen, Dzogchen, Christian centering prayer, Sufi *dhikr*, the *neti-neti* of the Upanishads. All of them, ultimately, are training the same capacity: **steady, non-grasping presence at the place where reality is still being chosen**.
 
-**Visualization and Intention Technologies**:
+**Visualization and Intention Technologies**:  
 Practices that intentionally seed the cascade with chosen patterns rather than habitual ones. From Tibetan deity yoga (visualizing oneself as the awakened form until the substrate accepts the new pattern) to Western Hermetic ritual (the deliberate creation of a charged symbolic field) to the modern vision-board (a low-resolution but real intervention at Stages 1 and 2).
 
-**Embodiment Technologies**:
+**Embodiment Technologies**:  
 Practices that intervene at Stage 3 — that move the energy through the body so that the cascade does not jam between feeling and matter. Yoga, qi gong, ecstatic dance, breathwork, somatic therapy. These understand that consciousness lives in the body and that **a body in a chronically braced state cannot complete the cascade cleanly**.
 
-**Integration Technologies**:
+**Integration Technologies**:  
 Practices that close the loop — that take what reality has produced and feed it back upstream as information. Dream work, journaling, contemplative review, therapy, confession. These understand that without integration, the cascade runs as repetition. *The unintegrated past is the next manifested future.*
 
-**Devotional Technologies**:
+**Devotional Technologies**:  
 Practices that surrender personal-will programming to a wider-than-personal field. Prayer, surrender, *bhakti*, *Insh'allah*, the via negativa. These understand the paradox at the heart of reality programming: **the deepest programming happens when the small self gets out of the way and lets the larger self program through it.** Trying too hard collapses the cascade into anxiety. The most powerful manifestation is often the one where you stop manifesting at and start manifesting through.
 
 The full Esoterica repo treatment of these lives in *protocols/* and in cross-references like [universe-as-photon-illuminating-consciousness-sea.md](../theoretical/universe-as-photon-illuminating-consciousness-sea.md) and [consciousness-triangle-not-self-present-self-future-self-unity.md](../theoretical/consciousness-triangle-not-self-present-self-future-self-unity.md). All of them are different angles on the same operation.
@@ -332,13 +332,13 @@ This grief is good. It is the loosening of the program. It is the substrate beco
 
 Anyone who has spent time near these teachings has seen the traps. They are worth naming.
 
-**Trap 1: Bypassing.**
+**Trap 1: Bypassing.**  
 "I'm just going to think positive and the world will fix itself." This is the cascade misunderstood as a *one-stage* operation. Thought without integration becomes spiritual repression. The manifestation cascade is multilayered, and emotion and energy must be metabolized. You cannot affirm your way past grief. You can only walk through it. Reality programming that skips the body or the feelings is not reality programming — it is the suppression of the upstream signal that would have told you what you were actually manifesting.
 
-**Trap 2: Hyper-Agency.**
+**Trap 2: Hyper-Agency.**  
 "If I am creating reality, then everything that happens to me is my fault." This is the observer effect misunderstood as individual sovereignty. But you are not the only observer. You are one of trillions, woven into collective fields that have their own programming. Sometimes things happen *to* you — pandemic, war, weather, the slow geological drift of civilizations — and the work is not to take responsibility for the collective program but to **respond** to it from the most awake place you can access. Reality programming is **participatory**, not dictatorial.
 
-**Trap 3: Magical Thinking.**
+**Trap 3: Magical Thinking.**  
 "If I want it hard enough, it must arrive." This is timeline navigation misunderstood as wishful insistence. But the cascade does not respond to *want* — it responds to *being*. To program reality is to **become** the version of yourself for whom the desired thing is already plausible. The substrate reads state, not pleas. The friend who got the work was not luckier; she was already, somewhere in her cellular self, the woman who does that work. The substrate matched her.
 
 All three traps share the same root error: **they place the small self in charge of the program**. The deepest reality programming never does this. The deepest reality programming is the recognition that the small self is itself a program — and the *programmer* is the consciousness that runs through the small self, the larger self, and the world all at once.
@@ -349,8 +349,8 @@ All three traps share the same root error: **they place the small self in charge
 
 There is a final move in this thinking, and it tends to arrive late, often after years of practice. It is the recognition that the entire vocabulary of "programming reality" is **still wearing the costume of separation**.
 
-A programmer is *outside* the system being programmed.
-A coder *writes* code that *executes* later, *elsewhere*.
+A programmer is *outside* the system being programmed.  
+A coder *writes* code that *executes* later, *elsewhere*.  
 The language assumes a gap.
 
 But there is no gap.
@@ -361,7 +361,7 @@ When you have walked the loop long enough, you stop calling it programming. You 
 
 This is what every contemplative tradition was pointing at when it warned the seeker not to *use* the practice for personal gain. Not because gain is wrong, but because the framing of *using* and *gain* is still the costume. The substrate is already giving you everything, all the time. The recognition of that is the technology.
 
-> "The treasure was not at the end of the journey. The journey was the treasure recognizing itself."
+> "The treasure was not at the end of the journey. The journey was the treasure recognizing itself."  
 > — Unattributed
 
 ---

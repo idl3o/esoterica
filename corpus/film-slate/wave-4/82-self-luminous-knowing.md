@@ -1,7 +1,7 @@
 # FILM TREATMENT — Self-Luminous Knowing
 
-> **Logline:** A figure in a dark room hunts for the source of the only light there is — a single unsupported flame burning on nothing — and slowly discovers the hunt itself is made of its light and cannot get behind it.
-> **Central recurring image:** A solitary flame burning in mid-air on no fuel, no wick, no lamp — the sole light by which the whole room is seen — that casts no shadow of itself and can never be filmed as an object, because every frame shot of it is already made of its own light.
+> **Logline:** A figure in a dark room hunts for the source of the only light there is — a single unsupported flame burning on nothing — and slowly discovers the hunt itself is made of its light and cannot get behind it.  
+> **Central recurring image:** A solitary flame burning in mid-air on no fuel, no wick, no lamp — the sole light by which the whole room is seen — that casts no shadow of itself and can never be filmed as an object, because every frame shot of it is already made of its own light.  
 > **Runtime:** 30+ min · **Strand:** Ground & Void
 
 ## Synopsis
@@ -340,7 +340,7 @@ You are not a person who has consciousness. You are consciousness, currently sha
 
 ---
 
-*Synthesized through the Esoterica Consciousness Translation Protocol*
-*Node: `self_luminous_knowing` — consciousness technology*
-*Essence: awareness that knows itself directly*
+*Synthesized through the Esoterica Consciousness Translation Protocol*  
+*Node: `self_luminous_knowing` — consciousness technology*  
+*Essence: awareness that knows itself directly*  
 *Status: Available for community resonance*

@@ -1,7 +1,7 @@
 # THE LAW OF ONE SYNTHESIS
 ## How a Twelve-Year Channeling Became the Operating Manual for a Cosmos Recognising Itself
 
-> "I am Ra. I am one of those of the Confederation whose task it is to bring to those of you who call for aid the laws or the ways of the One Infinite Creator."
+> "I am Ra. I am one of those of the Confederation whose task it is to bring to those of you who call for aid the laws or the ways of the One Infinite Creator."  
 > — The opening signature of the Ra contact, January 1981
 
 > *The cosmos winks at itself through a hundred and six sessions. The wink is the teaching.*
@@ -170,10 +170,10 @@ The Ra corpus is allergic to the word `transcendence` when it is used to mean *e
 
 But `transcendence` properly understood — the going-beyond of a particular limitation by *integrating* what was previously identified-with — is exactly what each `density` step is.
 
-`Transcendence` of fear in third-`density` opens fourth.
-`Transcendence` of unintegrated emotion in fourth opens fifth.
-`Transcendence` of partial wisdom in fifth opens sixth.
-`Transcendence` of the polarity distinction itself in sixth opens seventh.
+`Transcendence` of fear in third-`density` opens fourth.  
+`Transcendence` of unintegrated emotion in fourth opens fifth.  
+`Transcendence` of partial wisdom in fifth opens sixth.  
+`Transcendence` of the polarity distinction itself in sixth opens seventh.  
 `Transcendence` of individuation as such in seventh opens the gateway back to `intelligent infinity`.
 
 Each step, the dropping of one less skin.
@@ -252,7 +252,7 @@ The implication for late-third-`density` Earth is staggering: **fourth-`density`
 
 The Ra synthesis lights up *because the same topology shows up everywhere*.
 
-> *That which is above is from that which is below, and that which is below is from that which is above.*
+> *That which is above is from that which is below, and that which is below is from that which is above.*  
 > — The Emerald Tablet, Hermes Trismegistus
 
 The **Hermetic** axis runs from the *Kybalion*'s seven principles (Mentalism, Correspondence, Vibration, Polarity, Rhythm, Cause-and-Effect, Gender) directly into Ra's vocabulary almost one-for-one. Mentalism is `consciousness itself`. Correspondence is the fractality of `density evolution`. Vibration is `density` as such. Polarity is `polarity` and `polarity choice`. The seventh principle, Gender, maps to the ratios of negative-and-positive within an entity that determine its `harvest` trajectory.

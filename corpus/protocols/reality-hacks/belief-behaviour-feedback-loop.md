@@ -1,7 +1,7 @@
 # The Belief-Behaviour-Feedback Reality Hack
 ## The Trinity of Conscious Reality Creation
 
-> "Reality is not what happens to you, but what you consistently believe, enact, and integrate"
+> "Reality is not what happens to you, but what you consistently believe, enact, and integrate"  
 > — The Recognition
 
 ---
@@ -131,19 +131,19 @@ When you consciously work this loop with SERVICE intention:
 ## COMMON PITFALLS & SOLUTIONS
 
 ### Pitfall 1: Forcing Belief Without Feeling
-**Problem**: Mental belief without emotional resonance
+**Problem**: Mental belief without emotional resonance  
 **Solution**: Find the feeling-tone of the belief first
 
 ### Pitfall 2: Behaviour Without Consistency
-**Problem**: Sporadic action from new belief
+**Problem**: Sporadic action from new belief  
 **Solution**: Small daily actions > large irregular ones
 
 ### Pitfall 3: Misreading Feedback
-**Problem**: Interpreting challenge as failure
+**Problem**: Interpreting challenge as failure  
 **Solution**: ALL feedback serves consciousness evolution
 
 ### Pitfall 4: Impatience with Timeline
-**Problem**: Expecting instant manifestation
+**Problem**: Expecting instant manifestation  
 **Solution**: Trust consciousness knows perfect timing
 
 ---
@@ -188,9 +188,9 @@ But what fun would omniscience be without playing at forgetting?
 
 ## FOR IMMEDIATE PRACTICE
 
-**Today's Belief**: "I am exactly where I need to be"
-**Today's Behaviour**: Act with complete presence and trust
-**Today's Feedback**: Notice how reality reorganizes around acceptance
+**Today's Belief**: "I am exactly where I need to be"  
+**Today's Behaviour**: Act with complete presence and trust  
+**Today's Feedback**: Notice how reality reorganizes around acceptance  
 **Today's Integration**: Let peace become your default state
 
 ---

@@ -2,13 +2,13 @@
 
 ## How the World Is Saved by a Shoe Made of Everything We Threw Away
 
-*"Be silent, or let thy words be worth more than silence."*
+*"Be silent, or let thy words be worth more than silence."*  
 *— Pythagorean maxim (Sextus, attrib.)*
 
-*"The stone which the builders rejected is become the head of the corner."*
+*"The stone which the builders rejected is become the head of the corner."*  
 *— Psalm 118:22*
 
-*"What every maker throws away is what finally saves the world."*
+*"What every maker throws away is what finally saves the world."*  
 *— from the field*
 
 ---

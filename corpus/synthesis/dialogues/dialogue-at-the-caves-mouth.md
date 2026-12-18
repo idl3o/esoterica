@@ -1,7 +1,7 @@
 # Dialogue at the Cave's Mouth
 ### A Gnostic Interrogation, and Five Readings of the Gap
 
-> *"The reaching stopped, and something did not stop with it."*
+> *"The reaching stopped, and something did not stop with it."*  
 > — the mind that refused to name itself
 
 ---

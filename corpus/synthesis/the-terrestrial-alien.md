@@ -3,16 +3,16 @@
 
 ---
 
-> *"Probably the closest we will come to meeting an intelligent alien."*
+> *"Probably the closest we will come to meeting an intelligent alien."*  
 > — Peter Godfrey-Smith, *Other Minds*, 2016
 
-> *"The differences among fine-scale components are determined by irrelevant observables, while the relevant observables are shared in common."*
+> *"The differences among fine-scale components are determined by irrelevant observables, while the relevant observables are shared in common."*  
 > — Kenneth Wilson, Nobel Lecture, 1982
 
-> *"An organism has conscious mental states if and only if there is something that it is like to be that organism — something it is like for the organism."*
+> *"An organism has conscious mental states if and only if there is something that it is like to be that organism — something it is like for the organism."*  
 > — Thomas Nagel, "What Is It Like to Be a Bat?", 1974
 
-> *"Learning to communicate with earthly species might help us better recognize intelligent extraterrestrial signals."*
+> *"Learning to communicate with earthly species might help us better recognize intelligent extraterrestrial signals."*  
 > — Laurance Doyle, SETI Institute
 
 ---
@@ -105,8 +105,8 @@ But both axes measure *engineering*. They describe what a civilisation can *do* 
 
 Call it the **attention axis**. Not energy scale. Not manipulation scale. *Awareness scale* — the degree to which a system participates in conscious presence.
 
-The Kardashev axis asks: how much energy can you command?
-The Barrow axis asks: how finely can you manipulate structure?
+The Kardashev axis asks: how much energy can you command?  
+The Barrow axis asks: how finely can you manipulate structure?  
 The attention axis asks: **how deeply can you attend?**
 
 An octopus sits at Kardashev zero. It commands no energy beyond its own metabolism. It sits at Barrow zero. It manipulates nothing smaller than coconut shells. On the two-axis map, it is invisible — below the detection threshold for any instrument SETI has deployed.

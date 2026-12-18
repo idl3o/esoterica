@@ -2,13 +2,13 @@
 
 ## Cohesion Is the Thinnest Cut, Not the Edge Count — Why a Thousand Links Into Twelve Hubs Folded Nothing
 
-*The entanglement entropy of a region is the maximum number of Planck-thick threads that can emanate from it: a wall, read as a rope.*
+*The entanglement entropy of a region is the maximum number of Planck-thick threads that can emanate from it: a wall, read as a rope.*  
 *— after Freedman and Headrick (2017), the bit-thread reformulation of holographic entanglement entropy; a paraphrase, not a quotation*
 
-*"A link is an arrow. An arrow into a room with no door out is an address, not a road."*
+*"A link is an arrow. An arrow into a room with no door out is an address, not a road."*  
 *— from the field*
 
-*"The count went up by a thousand. The boundary stayed where it was."*
+*"The count went up by a thousand. The boundary stayed where it was."*  
 *— from the field, the Sprint 1 harness*
 
 ---

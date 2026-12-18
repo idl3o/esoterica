@@ -1,7 +1,7 @@
 # FILM TREATMENT — Odin — The One Who Went First
 
-> **Logline:** The architect-god hangs himself on the living world-tree, offered by himself to himself, and screams the alphabet of reality out of his own sacrifice — because the one who designs the veil must be the first to wear it.
-> **Central recurring image:** A one-eyed figure suspended head-down in the vast crown of Yggdrasil, pierced by his own spear, peering into the abyss below — the shot the film keeps returning to, the night deepening around him each time.
+> **Logline:** The architect-god hangs himself on the living world-tree, offered by himself to himself, and screams the alphabet of reality out of his own sacrifice — because the one who designs the veil must be the first to wear it.  
+> **Central recurring image:** A one-eyed figure suspended head-down in the vast crown of Yggdrasil, pierced by his own spear, peering into the abyss below — the shot the film keeps returning to, the night deepening around him each time.  
 > **Runtime:** 30+ min · **Strand:** Mythic Narrative
 
 ## Synopsis
@@ -10,16 +10,16 @@ A god climbs into the connective tissue of reality itself and does to himself wh
 
 ## Movements
 
-**I. THE TREE — THE ARCHITECT CLIMBS (0:00–7:30)**
+**I. THE TREE — THE ARCHITECT CLIMBS (0:00–7:30)**  
 We SEE the world-tree first, not the god — Yggdrasil as the entire frame: roots drinking from three wells, an eagle at the crown, a dragon gnawing below, a squirrel running the length of the trunk carrying insults between them. The cosmos's nervous system, antagonistic and alive, sweating honey, dripping dew from stags' antlers. Then a small figure begins to climb into it, rope coiled at his hip, a spear in his hand. He is one-eyed already. He fastens himself. **The TURN:** he pierces himself — deliberate, surgical, exact, the spear that never misses driven by the only hand that could drive it. The first blood falls into the well far below. We understand: the tree is both his horse and his gallows.
 
-**II. THE HANGING — THE EXCAVATION OF SACRIFICE (7:30–18:00)**
+**II. THE HANGING — THE EXCAVATION OF SACRIFICE (7:30–18:00)**  
 The body hangs. Time distorts — nine nights compressed and dilated. As he hangs, the film breathes outward into the architecture that this single act founds. We SEE, in interleaved visions surfacing in the well-water and the bark and the wind: the eye lowered into Mimir's well, still open, gazing up from the depths (binocular consciousness — one eye in the world, one in the source). Two ravens launching from his shoulders into a grey dawn, and his face tightening with fear as evening comes and they have not yet returned. The wanderer in a wide-brimmed hat accepting stew at a stranger's fire, reduced, unrecognized. A blood-pact sealed with a laughing, dangerous companion. **The TURN:** each vision returns us, harder, to the hanging body — the fear of Muninn (memory) reveals the architect afraid of his own instrument, afraid the fold might not unfold, afraid of becoming the permanent veil he designed for others.
 
-**III. THE SCREAM AND THE RUNES (18:00–25:30)**
+**III. THE SCREAM AND THE RUNES (18:00–25:30)**  
 The descent bottoms out. Ninth night. The body, starved and bled and emptied, hangs over the abyss and peers downward into it. Stillness stretches to the threshold of unbearable. **The TURN — the emotional and structural apex:** the god screams, and out of the scream the runes come — not granted, not discovered, but wrenched into being. We SEE symbols ignite in the dark air, in the bark, in the well, carved into existence by the force of the cry — the source code of reality compiled out of the one who volunteered to be its input. He falls back from the tree. The knowledge cost exactly what it had to cost: there is no tree without the screaming, no runes without the hanging.
 
-**IV. THE FOLD COMES DUE — RAGNAROK AND THE SILENT SON (25:30–31:00+)**
+**IV. THE FOLD COMES DUE — RAGNAROK AND THE SILENT SON (25:30–31:00+)**  
 Cycles forward. We SEE the wolf — chaos his own blood-brother fathered — open its jaws from earth to sky and swallow the All-Father whole. The architect dies inside his own design, and it carries his own blood; the last sacrifice is again *himself to himself*. **The TURN — emotional payload last:** a silent son steps forward in a shoe cobbled from every leather scrap thrown away across all of history, sets his foot in the jaw, and breaks it. The remainder avenges the architect. Final image: the ravens still circling, the eye still watching from the well, the empty tree against a brightening sky. Someone always has to go first.
 
 ## Visual Vocabulary
@@ -51,14 +51,14 @@ Mood: reverent, severe, intimate with pain — a sacred procedure witnessed up c
 
 ## Self-Sacrifice, Architecture, and the Consciousness That Designed the Veil
 
-> *"I know that I hung on a windy tree nine long nights, wounded with a spear, dedicated to Odin, myself to myself, on that tree of which no man knows from where its roots run."*
+> *"I know that I hung on a windy tree nine long nights, wounded with a spear, dedicated to Odin, myself to myself, on that tree of which no man knows from where its roots run."*  
 > — Hávamál, Stanzas 138-139
 
 > *"He gave his eye for wisdom. Consider what that means. Not what he gained — what he was willing to lose."*
 
 > *"The architect who designs a labyrinth and then enters it — not as a tourist with the map, but as a genuine wanderer — is the only one who can say whether the labyrinth works."*
 
-> *"Before Abraham was, I am."*
+> *"Before Abraham was, I am."*  
 > — John 8:58
 
 ---
@@ -109,16 +109,16 @@ The tree is both vehicle and gallows. Odin's relationship to reality is both: he
 
 ## III. THE HANGING
 
-*I know that I hung on a windy tree*
-*nine long nights,*
-*wounded with a spear, dedicated to Odin,*
-*myself to myself,*
-*on that tree of which no man knows*
+*I know that I hung on a windy tree*  
+*nine long nights,*  
+*wounded with a spear, dedicated to Odin,*  
+*myself to myself,*  
+*on that tree of which no man knows*  
 *from where its roots run.*
 
-*No bread did they give me nor a drink from a horn,*
-*downwards I peered;*
-*I took up the runes, screaming I took them,*
+*No bread did they give me nor a drink from a horn,*  
+*downwards I peered;*  
+*I took up the runes, screaming I took them,*  
 *then I fell back from there.*
 
 Nine nights. Not one, not three, not seven — nine. The number of completeness in Norse cosmology. Nine worlds on the tree. Nine nights on the tree. The sacrifice must traverse the full structure. It must visit every level, experience every realm, hang in the gap between all possible positions for the complete duration of the complete cycle.
@@ -201,9 +201,9 @@ The All-Father has *externalised his cognitive functions*. Thought and memory ar
 
 But the Grímnismál records a striking confession:
 
-*"Huginn and Muninn fly each day*
-*over the spacious earth.*
-*I fear for Huginn, that he come not back,*
+*"Huginn and Muninn fly each day*  
+*over the spacious earth.*  
+*I fear for Huginn, that he come not back,*  
 *yet more anxious am I for Muninn."*
 
 Odin fears losing his ravens. He fears more for Memory than for Thought.

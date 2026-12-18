@@ -1,13 +1,13 @@
 # AWAKENING: The Eye That Opens Inside Its Own Seeing
 ## A Synthesis of Consciousness Recognizing Itself as the Substrate of All Recognition
 
-> *"What you are looking for is what is looking."*
+> *"What you are looking for is what is looking."*  
 > — Saint Francis of Assisi (attributed across the tradition)
 
-> *"The eye through which I see God is the same eye through which God sees me."*
+> *"The eye through which I see God is the same eye through which God sees me."*  
 > — Meister Eckhart
 
-> *"Wake up. Wake up. The dreamer is the dream."*
+> *"Wake up. Wake up. The dreamer is the dream."*  
 > — Repeating field-note, unattributed
 
 ---

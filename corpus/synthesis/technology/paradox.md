@@ -1,13 +1,13 @@
 # THE DOOR THAT WILL NOT CLOSE
 ## Paradox as the Standing Wave at the Centre of Knowing
 
-> *"The opposite of a correct statement is a false statement. But the opposite of a profound truth may well be another profound truth."*
+> *"The opposite of a correct statement is a false statement. But the opposite of a profound truth may well be another profound truth."*  
 > — Niels Bohr, as recorded by his son Hans Bohr, *Niels Bohr: His Life and Work*
 
-> *"The Tao that can be told is not the eternal Tao. The name that can be named is not the eternal name."*
+> *"The Tao that can be told is not the eternal Tao. The name that can be named is not the eternal name."*  
 > — Tao Te Ching, chapter 1 (Lao Tzu, c. 6th century BCE)
 
-> *"The cosmos winks at itself through every contradiction it cannot quite collapse."*
+> *"The cosmos winks at itself through every contradiction it cannot quite collapse."*  
 > — unattributed, on the wall of every koan hall that ever was
 
 ---

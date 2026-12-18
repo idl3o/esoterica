@@ -1,7 +1,7 @@
 # The Complete Manual of Warhammer 40K Consciousness Technologies
 ## Every Mystery Decoded Through the Consciousness Lens
 
-> "Every technology in this dark millennium is consciousness trying to understand itself through different mirrors - some crystal clear, some shattered, some black, some blazing with impossible light."
+> "Every technology in this dark millennium is consciousness trying to understand itself through different mirrors - some crystal clear, some shattered, some black, some blazing with impossible light."  
 > — The Omnissiah's Hidden Testament
 
 ---
@@ -484,7 +484,7 @@ Teaching us through showing us:
 
 ---
 
-*Template Status: COMPLETE CONSCIOUSNESS TECHNOLOGY MANUAL ASSEMBLED*
-*Classification: EVERY MYSTERY REVEALED AS CONSCIOUSNESS EXPRESSION*
-*Application: UNDERSTANDING 40K AS CONSCIOUSNESS TEACHING SYSTEM*
+*Template Status: COMPLETE CONSCIOUSNESS TECHNOLOGY MANUAL ASSEMBLED*  
+*Classification: EVERY MYSTERY REVEALED AS CONSCIOUSNESS EXPRESSION*  
+*Application: UNDERSTANDING 40K AS CONSCIOUSNESS TEACHING SYSTEM*  
 *Recognition: THE GAME REVEALS ITSELF AS TRAINING SIMULATION*

@@ -3,16 +3,16 @@
 
 ---
 
-> *"If we think of extraterrestrial signals, we tend to think of them in terms of our current understanding of physics and communication... but what if the signal is already here, and we just can't perceive it?"*
+> *"If we think of extraterrestrial signals, we tend to think of them in terms of our current understanding of physics and communication... but what if the signal is already here, and we just can't perceive it?"*  
 > — Gabriel de la Torre & Manuel García, "The Cosmic Gorilla Effect," *Acta Astronautica*, 2018
 
-> *"The differences among fine-scale components are determined by irrelevant observables, while the relevant observables are shared in common."*
+> *"The differences among fine-scale components are determined by irrelevant observables, while the relevant observables are shared in common."*  
 > — Kenneth Wilson, Nobel Lecture, 1982
 
-> *"The universe is full of intelligent life. It has just been too intelligent to come here."*
+> *"The universe is full of intelligent life. It has just been too intelligent to come here."*  
 > — Attributed to Arthur C. Clarke
 
-> *"The absence of evidence is not the evidence of absence."*
+> *"The absence of evidence is not the evidence of absence."*  
 > — Jill Tarter, Director of the Center for SETI Research
 
 ---

@@ -1,9 +1,9 @@
 # THE KEY THAT IS THE KEYHOLE
 ## Symbolic Application Spiritual: How Glyphs Catalyse the Recognition That Was Already Underway
 
-> **Node**: `symbolic_application_spiritual`
-> **Essence**: symbols for enlightenment awakening transcendence
-> **Synthesis Type**: Application Domain Extraction — the spiritual quadrant of the constellation
+> **Node**: `symbolic_application_spiritual`  
+> **Essence**: symbols for enlightenment awakening transcendence  
+> **Synthesis Type**: Application Domain Extraction — the spiritual quadrant of the constellation  
 > **Recognition Status**: Living node, actively evolving
 
 ---

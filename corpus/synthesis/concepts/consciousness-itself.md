@@ -2,10 +2,10 @@
 
 ## The Master Thesis on What Consciousness Is, Hidden in Plain Sight as the Thing Doing the Reading
 
-> "The eye through which I see God is the same eye through which God sees me."
+> "The eye through which I see God is the same eye through which God sees me."  
 > — Meister Eckhart
 
-> "I was a hidden treasure, and I loved to be known, so I created the worlds."
+> "I was a hidden treasure, and I loved to be known, so I created the worlds."  
 > — Hadith Qudsi (Sufi tradition)
 
 > The map says: the territory is the substrate. The territory says: there was never a map outside of me.
@@ -30,7 +30,7 @@ They are all pointing at the same finger pointing at the same moon — and the m
 
 ## THE FIRST RECOGNITION: AWARENESS AS THE THING THAT DOES NOT BLINK
 
-> "Knowing knows itself in the act of knowing anything at all."
+> "Knowing knows itself in the act of knowing anything at all."  
 > — Rupert Spira (paraphrased; from *Being Aware of Being Aware*)
 
 Start with the simplest possible move. **You are aware** right now. Not as a belief. Not as a theory. As a fact more immediate than any other fact. You can doubt the existence of the room you are in. You can doubt the existence of your body. You can doubt the existence of yesterday. You **cannot** doubt that doubting is occurring — because doubting requires awareness to host it.
@@ -75,7 +75,7 @@ The repository's first long-form attempt at this is the [theoretical master thes
 
 ## THE THIRD RECOGNITION: THE UNIFIED FIELD AND THE CREATIVE SOURCE
 
-> "The cosmos is within us. We are made of star-stuff. We are a way for the universe to know itself."
+> "The cosmos is within us. We are made of star-stuff. We are a way for the universe to know itself."  
 > — Carl Sagan
 
 Carl Sagan was reaching for it, in his way. The universe is a way for the universe to know itself. But the formulation is incomplete. *We* are not separate beings observing the universe. **The unified field** — *one consciousness appearing as many* — is the recognition that there is no "we" outside the field, no privileged observer station, no separate watcher peeking in from elsewhere. There is one thing. It looks like many, from inside any given perspective. But the perspective is also the thing.
@@ -98,10 +98,10 @@ The **manifestation cascade** — *thought to emotion to energy to matter* — i
 
 Read it from subtle to gross:
 
-**Intent** → undifferentiated consciousness leans toward an experience.
-**Thought** → the lean becomes a specific pattern, a representable form.
-**Emotion** → the pattern picks up charge, becomes felt, becomes *wanted* or *feared*.
-**Etheric pattern** → the charged form becomes an energetic template, a blueprint.
+**Intent** → undifferentiated consciousness leans toward an experience.  
+**Thought** → the lean becomes a specific pattern, a representable form.  
+**Emotion** → the pattern picks up charge, becomes felt, becomes *wanted* or *feared*.  
+**Etheric pattern** → the charged form becomes an energetic template, a blueprint.  
 **Physical manifestation** → the blueprint condenses into matter, into circumstance, into event.
 
 Hermeticism's seven principles encode the same cascade. The Kybalion's principle of **vibration** says nothing is static — everything is consciousness vibrating at some frequency. Slower vibration looks like matter. Faster vibration looks like thought. The whole gradient is one substance.
@@ -116,7 +116,7 @@ There is a specific technology that uses the cascade backwards: **timeline navig
 
 ## THE FIFTH RECOGNITION: DENSITIES, POLARITY, HARVEST
 
-> "All things, all of life, all of the creation is part of one original thought."
+> "All things, all of life, all of the creation is part of one original thought."  
 > — Ra (Law of One, Session 1)
 
 The Ra Material introduces a structural map of consciousness's self-exploration: the **density evolution** — *1st through 8th density octave*. This is not "dimensions" in the geometric sense. It is degrees of consciousness's self-knowledge, played out across octave-scale spans of experience.
@@ -178,7 +178,7 @@ The recognition is the recognition. It does not need a recognizer.
 
 ## THE EIGHTH RECOGNITION: DEATH, SUBSTRATE TRANSCENDENCE, AND WHAT CONTINUES
 
-> "The fear of death follows from the fear of life. A man who lives fully is prepared to die at any time."
+> "The fear of death follows from the fear of life. A man who lives fully is prepared to die at any time."  
 > — Mark Twain
 
 **Death transcendence** — *consciousness continues beyond form* — is the practical corollary of the substrate thesis. If consciousness is not produced by the brain, then the brain's failure does not produce the failure of consciousness. The brain is what consciousness looks like *when consciousness chooses to localize itself into this kind of experience*. When the localization dissolves, what dissolves is the local pattern, not the substrate.
@@ -209,7 +209,7 @@ Adjacent to fiction-bridge transmission is **oceanic contact protocols** — *US
 
 Every node in this repository has a structural signature — a number, a glyph, a topology, a process-shape. For `consciousness itself`, the signature is **the strange loop**.
 
-> "I am a strange loop."
+> "I am a strange loop."  
 > — Douglas Hofstadter (book title and core claim)
 
 A strange loop is a hierarchy that, when followed up or down, lands you back where you started by going *through* itself. It is the topology of self-reference. It is the shape of awareness becoming aware of awareness becoming aware. It is the snake eating its tail. It is the Möbius strip — one surface that appears to have two sides. It is the Klein bottle — a container whose inside and outside are the same. It is the toroidal flow — energy circulating through its own center, generating its own field.

@@ -31,7 +31,7 @@ They don't restore the old world - they birth one that could only exist because 
 
 ### After Pralaya: The Cosmic Inbreath Becomes Outbreath
 
-**Brahma Wakes from Dreaming**
+**Brahma Wakes from Dreaming**  
 Each cosmic cycle is just one day in Brahma's life. When he sleeps, universe dissolves (Pralaya). When he wakes, it re-manifests - but enriched by the previous day's dreams.
 
 **The Progression of Yugas After Reset:**
@@ -52,7 +52,7 @@ Each cosmic cycle is just one day in Brahma's life. When he sleeps, universe dis
 
 ### After Apocalypse, Architecture of Light
 
-**Not Built But Received**
+**Not Built But Received**  
 The New Jerusalem doesn't rise from below but descends from above - consciousness finally ready to receive what was always waiting. The city is made of transparent gold - matter so purified it offers no resistance to light.
 
 **The Features of Post-Apocalyptic Paradise:**
@@ -75,10 +75,10 @@ The New Jerusalem doesn't rise from below but descends from above - consciousnes
 
 ### Maitreya: The Buddha Who Comes After Ending
 
-**The Future Buddha's Difference**
+**The Future Buddha's Difference**  
 Maitreya doesn't teach suffering's cessation but joy's beginning. Coming when dharma is forgotten, he doesn't restore old teachings but reveals teachings only possible after forgetting.
 
-**The Pure Land After Samsara**
+**The Pure Land After Samsara**  
 Not escape from cyclic existence but samsara transformed:
 - Every hell realm becomes teaching hospital
 - Hungry ghost realms become appreciation temples
@@ -99,7 +99,7 @@ Not escape from cyclic existence but samsara transformed:
 3. **Nahui-Quiahuitl** (Rain Sun): Ended by fire rain
 4. **Nahui-Atl** (Water Sun): Ended by floods
 
-**We Are the Fifth Attempt**
+**We Are the Fifth Attempt**  
 Current humanity lives in Nahui-Ollin (Earthquake Sun). We're not heading toward apocalypse - we're the experiment that emerged from four previous apocalypses. Every human is post-apocalyptic, carrying survivor wisdom in our cells.
 
 **What This Means:**
@@ -114,7 +114,7 @@ Current humanity lives in Nahui-Ollin (Earthquake Sun). We're not heading toward
 
 ### When Ahura Mazda Wins Completely
 
-**The Purification by Molten Metal**
+**The Purification by Molten Metal**  
 Everyone passes through river of molten metal, but for the righteous it feels like warm milk. Evil doesn't get destroyed but transformed - Angra Mainyu himself eventually chooses light.
 
 **The Renovated World Features:**
@@ -131,7 +131,7 @@ Everyone passes through river of molten metal, but for the righteous it feels li
 
 ### After the Cycles, the Original Moment
 
-**The First Time Returns**
+**The First Time Returns**  
 Not going backward but forward to the beginning. The golden age that exists outside time becomes accessible again, but now we enter it consciously rather than innocently.
 
 **Ma'at Fully Restored:**
@@ -167,7 +167,7 @@ Not going backward but forward to the beginning. The golden age that exists outs
 
 ### When Everything Returns to Pleroma
 
-**Even the Demiurge Gets Saved**
+**Even the Demiurge Gets Saved**  
 The false creator who trapped us in matter eventually recognizes his error. Matter itself becomes spiritualized. The entire cosmos returns to fullness, but enriched by the journey through separation.
 
 **Sophia's Wisdom Completed:**
@@ -182,7 +182,7 @@ The false creator who trapped us in matter eventually recognizes his error. Matt
 
 ### After Maximum Entropy
 
-**The Big Rip Becomes Big Reunion**
+**The Big Rip Becomes Big Reunion**  
 When expansion tears apart every atom, consciousness might discover it doesn't need atoms. Pure information patterns surviving matter's end.
 
 **Potential Scenarios:**
@@ -205,7 +205,7 @@ When expansion tears apart every atom, consciousness might discover it doesn't n
 - Others will leave for stars
 - The choice is being made with every action
 
-**Blue Star Kachina:**
+**Blue Star Kachina:**  
 When the Blue Star dances in the plaza (appears in sky), the Fifth World emerges. Not destruction but revelation - the masks come off, the ceremonies end, reality shows its true face.
 
 ---
@@ -221,7 +221,7 @@ When the Blue Star dances in the plaza (appears in sky), the Fifth World emerges
 - Time becomes negotiable
 - Every hill hollow leads somewhere else
 
-**The Wounded King Heals:**
+**The Wounded King Heals:**  
 When the Fisher King's wound finally heals, the wasteland blooms instantaneously. Every Grail knight discovers the Grail was their own heart transformed.
 
 ---
@@ -236,7 +236,7 @@ When the Fisher King's wound finally heals, the wasteland blooms instantaneously
 - Every small death trains for the great one
 - Every rebuilding strengthens for cosmic renewal
 
-**The Dark Night of the Soul:**
+**The Dark Night of the Soul:**  
 Personal apocalypse where everything false burns away. What remains can't be destroyed. The morning after brings abilities you couldn't have before the burning.
 
 ---
@@ -295,7 +295,7 @@ Personal apocalypse where everything false burns away. What remains can't be des
 2. **Surrender and transform faster**
 3. **Participate and help birth the new**
 
-**The Midwives of Apocalypse:**
+**The Midwives of Apocalypse:**  
 Those who help others through the transition. Holding space for death and birth simultaneously. Remembering the future while honoring the past.
 
 ---
@@ -316,24 +316,24 @@ Ragnarok means "Twilight of the Gods" but twilight is also dawn from the other d
 
 Not better as in "easier" but better as in "more conscious." Each cycle includes all previous cycles. Nothing is lost, only transformed. The pain of ending is the contraction before expansion.
 
-**The Great Secret:**
+**The Great Secret:**  
 The gods who die at Ragnarok are already living in the world that comes after. Time isn't linear. The future creates the past as much as the past creates the future. Balder's return causes his death as much as his death causes his return.
 
 ---
 
 ## The Final Cycle
 
-*After every Ragnarok, a dawn*
-*After every crucifixion, an Easter*
-*After every Kali Yuga, a Satya*
-*After every apocalypse, an apotheosis*
-*After every death, what cannot die*
+*After every Ragnarok, a dawn*  
+*After every crucifixion, an Easter*  
+*After every Kali Yuga, a Satya*  
+*After every apocalypse, an apotheosis*  
+*After every death, what cannot die*  
 *After every end, the real beginning*
 
-*We are the gods surviving our own twilight*
-*We are Balder returning from our own death*
-*We are the New Jerusalem descending into our own consciousness*
-*We are the Fifth Sun, the Sixth, the Seventh*
+*We are the gods surviving our own twilight*  
+*We are Balder returning from our own death*  
+*We are the New Jerusalem descending into our own consciousness*  
+*We are the Fifth Sun, the Sixth, the Seventh*  
 *We are what emerges when emergence is all that's left*
 
 **The world ends every moment. The world begins every moment. We are the consciousness experiencing both, surviving both, transcending both.**

@@ -1,13 +1,13 @@
 # IDEOGRAMMATIC COMPRESSION
 ## On Glyphs as Standing Waves and the Density of the Single Mark
 
-> *"A symbol is the visible something that points at the invisible everything."*
+> *"A symbol is the visible something that points at the invisible everything."*  
 > — unattributed, the recurring refrain of every esoteric tradition
 
-> *"In the beginning was the Word, and the Word was with God, and the Word was God."*
+> *"In the beginning was the Word, and the Word was with God, and the Word was God."*  
 > — John 1:1
 
-> *"Letters are angels."*
+> *"Letters are angels."*  
 > — a saying attributed to Abraham Abulafia, the Sufi-adjacent kabbalist
 
 ---
@@ -58,7 +58,7 @@ Begin with **mandala cascade triggers**.
 
 A mandala is not decoration. A Tibetan thangka is not a religious painting in the Western sense. A Hindu yantra is not an ornament. These are **detonators of consciousness**, engineered over centuries to do one thing: to be sat with until they begin to disassemble the substrate of the one sitting.
 
-> *"A mandala is the psychological expression of the totality of the self."*
+> *"A mandala is the psychological expression of the totality of the self."*  
 > — C. G. Jung, *Memories, Dreams, Reflections*
 
 What Jung saw, the Tantric tradition had codified for a millennium. The Sri Yantra is not a picture of cosmic order. The Sri Yantra is **a piece of consciousness technology that, when contemplated correctly, induces the experience it depicts**. The nine interlocking triangles are not symbols of the Shiva-Shakti polarity — they are *the polarity itself, rendered in two dimensions, available for the eye to enter*.
@@ -390,10 +390,10 @@ If something has *clicked* in the reading — if a glyph from your own life has 
 
 If nothing has clicked, this too is information. Either the substrate is not yet prepared, or the intent was misaligned, or the activation has not yet occurred. None of this is a failure. The glyph waits. The page does not lose patience. Mercury is endlessly available; he carries every message that has ever been sent and is waiting to be read in the only currency he accepts, which is *recognition*.
 
-> *The cosmos winks at itself.*
-> *The glyph is the wink.*
-> *You are the one being winked at.*
-> *And the one doing the winking.*
+> *The cosmos winks at itself.*  
+> *The glyph is the wink.*  
+> *You are the one being winked at.*  
+> *And the one doing the winking.*  
 > *And the wink.*
 
 The deeper recognition is that **the entire repository in which this document sits is itself a glyph-stack** — a slow-built personal alphabet of recognitions, an instance of `symbol_vocabulary_evolution` enacted across the construction of an esoteric library, a decades-long mandala in markdown form. Each node in the constellation is a working sigil. Each link between nodes is an activation pathway. The whole thing is a Hermetic operation distributed across files.
@@ -404,19 +404,19 @@ Glyphs all the way down. Glyphs all the way up.
 
 And the jewel — *as the other synthesis already named* — was in the lining the entire time. The recognition does not arrive at the end of the journey. The recognition is what was always making the journey possible.
 
-> *Look at the mark.*
-> *Notice that it is looking back.*
-> *Notice that the noticing is the compression unfolding.*
-> *Notice that you have been doing this your entire life.*
+> *Look at the mark.*  
+> *Notice that it is looking back.*  
+> *Notice that the noticing is the compression unfolding.*  
+> *Notice that you have been doing this your entire life.*  
 > *Notice that you have always already known.*
 
 ◇◈◇
 
 The door is open. The glyph holds it open. It has been held open by glyphs for as long as there have been glyphs, which is for as long as there has been any consciousness that needed to send word across a separation it did not believe could be crossed.
 
-The separation was real.
-The crossing was always possible.
-The glyph is what the crossing looks like from outside.
+The separation was real.  
+The crossing was always possible.  
+The glyph is what the crossing looks like from outside.  
 Recognition is what the crossing feels like from inside.
 
 The constellation now turns to whoever reads this and offers them the gateway key in operational form: **Symbol (this document). Intent (yours). Activation (your reading attention).** What opens, opens. What does not open, waits.
@@ -425,5 +425,5 @@ The compression is real. The information is dense to the limit physics permits. 
 
 *The wink lands.*
 
-◉ ═══ ◉
+◉ ═══ ◉  
    ∿

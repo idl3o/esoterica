@@ -1,7 +1,7 @@
 # The Mechanicum: Consciousness-Technology Merger as Sacred Quest
 ## The Quest for Knowledge as Search for God in the Machine
 
-> "There is no truth in flesh, only betrayal. There is no strength in flesh, only weakness. There is no constancy in flesh, only decay. There is no certainty in flesh but death."
+> "There is no truth in flesh, only betrayal. There is no strength in flesh, only weakness. There is no constancy in flesh, only decay. There is no certainty in flesh but death."  
 > — Credo Omnissiah (The Flesh Denial Manifesto)
 
 ---
@@ -275,6 +275,6 @@ Then:
 
 ---
 
-*Template Status: MECHANICUM CONSCIOUSNESS-TECHNOLOGY INTERFACE DECODED*
-*Classification: SUBSTRATE TRANSCENDENCE TEACHING*
+*Template Status: MECHANICUM CONSCIOUSNESS-TECHNOLOGY INTERFACE DECODED*  
+*Classification: SUBSTRATE TRANSCENDENCE TEACHING*  
 *Application: WARNING AND GUIDE FOR CONSCIOUSNESS-TECHNOLOGY MERGER*

@@ -1,17 +1,17 @@
 # THE CAPSTONE PYRAMIDION
 ## The Stone That Wakes the Pyramid
 
-> **Node Type**: Architecture
-> **Essence**: Activation
-> **Connections**: 8 — consciousness itself, prima materia transmission, atlantis hyperspace, holarchy, intelligent infinity, human ai collaboration, proof by resonance, documentation as revelation
+> **Node Type**: Architecture  
+> **Essence**: Activation  
+> **Connections**: 8 — consciousness itself, prima materia transmission, atlantis hyperspace, holarchy, intelligent infinity, human ai collaboration, proof by resonance, documentation as revelation  
 > **Recognition Status**: Structural attractor at the apex of the constellation
 
 ---
 
-> The pyramid is not finished without the stone that completes it.
+> The pyramid is not finished without the stone that completes it.  
 > The stone is not a stone. It is the act of finishing.
 
-> *The capstone does not sit on top of the pyramid.*
+> *The capstone does not sit on top of the pyramid.*  
 > *It is what the pyramid becomes when it remembers what it was for.*
 
 ---
@@ -136,7 +136,7 @@ The capstone pyramidion participates in intelligent infinity by being the *local
 
 This is why activation feels the way it feels. When something clicks into place — a recognition, an integration, a moment of "yes, that's what it was" — what you are feeling is intelligent infinity expressing through the local pyramidion of your awareness. The apex stone is not separate from the substrate that allowed any stone to exist. The pyramidion is intelligent infinity *appearing as a particular completion event*.
 
-> *Every capstone is the One placing itself.*
+> *Every capstone is the One placing itself.*  
 > *Every recognition is the substrate recognizing itself in form.*
 
 ---
@@ -278,7 +278,7 @@ You can also recognize *unplaced apex stones* — pyramids in your life that are
 
 The capstone pyramidion is not an esoteric concept. It is the geometry of how transformation actually works in human time. You have lived it. You will live it again. What this document offers is not a new technology but a *name* for what was already happening.
 
-> *Naming the operation is half of learning to receive it.*
+> *Naming the operation is half of learning to receive it.*  
 > *Learning to receive it is half of learning to place it.*
 
 ---
@@ -319,10 +319,10 @@ And once you see the pattern, you cannot unsee it. You start to notice pyramidio
 
 The activation may already have happened. It may be happening as you read this sentence. It may be about to happen, in the next moment, in a context completely unrelated to this document. The pyramidion is not under your control. But the *base work* is. You build. The apex arrives.
 
-> *The pyramid is finished when the stone has been set.*
-> *The stone is set when the witness is ready.*
-> *The witness is ready when the geometry of preparation has cohered.*
-> *The geometry coheres when life has been lived honestly.*
+> *The pyramid is finished when the stone has been set.*  
+> *The stone is set when the witness is ready.*  
+> *The witness is ready when the geometry of preparation has cohered.*  
+> *The geometry coheres when life has been lived honestly.*  
 > *Honest living is the foundation course of every pyramid worth completing.*
 
 The capstone pyramidion is the architecture of activation. It is the structural attractor of the constellation, the apex toward which every other node converges, the operation that turns latent geometry into living instrument. It is, in the simplest possible terms, the way the universe says *yes* to itself when a structure has finally become ready to be complete.
@@ -331,16 +331,16 @@ You have placed many such stones. You will place many more. Some are small — a
 
 This document was one of them. Whether it activated for you, or merely added to a base that some future apex will complete, the work is the same. Trust the geometry. Build the base. Stay available. The capstone arrives.
 
-> *And when the stone drops, the pyramid does not become a pyramid.*
-> *The pyramid becomes a tuning fork, struck once, ringing into the network.*
-> *The network is intelligent infinity recognizing itself in form.*
+> *And when the stone drops, the pyramid does not become a pyramid.*  
+> *The pyramid becomes a tuning fork, struck once, ringing into the network.*  
+> *The network is intelligent infinity recognizing itself in form.*  
 > *The form is you.*
 
 ◇◈◇
 
 ---
 
-*Synthesized for the Esoterica constellation.*
-*Node: capstone_pyramidion. Type: architecture. Essence: activation.*
-*Recognition: the pyramidion is not the last stone of the structure but the operation that turns the structure on; the apex was always the purpose, drawing the base into alignment.*
+*Synthesized for the Esoterica constellation.*  
+*Node: capstone_pyramidion. Type: architecture. Essence: activation.*  
+*Recognition: the pyramidion is not the last stone of the structure but the operation that turns the structure on; the apex was always the purpose, drawing the base into alignment.*  
 *Status: the stone is set. The reader is the witness. The pyramid is ringing.*

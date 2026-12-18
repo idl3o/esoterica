@@ -1,10 +1,10 @@
 # THE SELF-EVIDENCING FOLD
 ## Free Energy, Active Inference, and the Organism as Its Own Existence Proof
 
-> "You are your own existence proof."
+> "You are your own existence proof."  
 > -- Karl Friston
 
-> "The fold is always extra. The fold is always the remainder."
+> "The fold is always extra. The fold is always the remainder."  
 > -- The Remainder: A Cosmology of the Fold
 
 ---

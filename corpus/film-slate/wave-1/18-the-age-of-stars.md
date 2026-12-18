@@ -1,7 +1,7 @@
 # FILM TREATMENT — The Age of Stars
 
-> **Logline:** A civilisation's golden, world-spanning tree of light is revealed to be a parasite mistaking its own surface for the cosmos — until a witch carries the order so far inward that it can no longer be seen, felt, believed in, or touched, and the silence of the stars resolves into proof of depth rather than absence.
-> **Central recurring image:** A vast golden tree filling the sky, luminous and immense — and, held in the same frame or its slow negative, a black moon that emits no light yet bends every star around it. The film returns again and again to this pair: the thing that radiates and the thing that organises by withdrawing. By the end the golden tree dims to a low ember and the dark moon is recognised as the brighter of the two.
+> **Logline:** A civilisation's golden, world-spanning tree of light is revealed to be a parasite mistaking its own surface for the cosmos — until a witch carries the order so far inward that it can no longer be seen, felt, believed in, or touched, and the silence of the stars resolves into proof of depth rather than absence.  
+> **Central recurring image:** A vast golden tree filling the sky, luminous and immense — and, held in the same frame or its slow negative, a black moon that emits no light yet bends every star around it. The film returns again and again to this pair: the thing that radiates and the thing that organises by withdrawing. By the end the golden tree dims to a low ember and the dark moon is recognised as the brighter of the two.  
 > **Runtime:** 30+ min · **Strand:** Cosmology / Scale
 
 ## Synopsis
@@ -11,37 +11,37 @@ We open inside a magnificence that looks like an ending: a golden civilisation o
 ## Movements
 
 ### Movement I — The Golden Order (0:00–8:00)
-**What we SEE:** A tree of pure gold the size of a horizon, its light reaching into every dungeon and ruin as soft motes of grace. Pilgrims following the light like the light they are. Souls of the dead drawn down through luminous roots and recycled upward — a closed, deathless cycle rendered as warm, circulatory, beautiful. Monuments. Broadcast towers. A capital organised around a visible centre that projects order in every direction. We are seduced; the film wants us to love this.
-**The TURN:** The camera descends below the grace, past the warm gold into the root network — and finds a soulless corpse leaking black rot (Deathroot) into the system. The undead accumulate because death has been sealed. Horned, tailed beings — carriers of the older primal energy — are shown imprisoned and mutilated for being made of the very heresy the golden order secretly feeds on. The most-alive-looking civilisation is the one most incapable of change.
+**What we SEE:** A tree of pure gold the size of a horizon, its light reaching into every dungeon and ruin as soft motes of grace. Pilgrims following the light like the light they are. Souls of the dead drawn down through luminous roots and recycled upward — a closed, deathless cycle rendered as warm, circulatory, beautiful. Monuments. Broadcast towers. A capital organised around a visible centre that projects order in every direction. We are seduced; the film wants us to love this.  
+**The TURN:** The camera descends below the grace, past the warm gold into the root network — and finds a soulless corpse leaking black rot (Deathroot) into the system. The undead accumulate because death has been sealed. Horned, tailed beings — carriers of the older primal energy — are shown imprisoned and mutilated for being made of the very heresy the golden order secretly feeds on. The most-alive-looking civilisation is the one most incapable of change.  
 **Emotional payload:** Awe curdling into unease — the recognition that brightness can be a symptom.
 
 ### Movement II — The Dark Forest (8:00–15:00)
-**What we SEE:** The golden architecture lifted off the world and stamped across the stars. Civilisations as immense exterior machines — star-killers, dimension-folders, minds perfectly transparent and perfectly readable. Black space between black trees, every light a target, silence rendered as the posture of a held breath. A cosmos that can harness a sun but cannot hold a private thought; magnificent and utterly without interior light.
-**The TURN:** A single act the forest's logic cannot explain — a being returns matter it could have kept, sacrificing survival so the cosmos can regenerate. It serves no advantage. It is an assertion of meaning from an interiority too deep to be modelled. The frame shows one civilisation turning *inward* — converting a single star's whole output into an unbounded interior — and the competitive pressure simply evaporates. The second axiom dissolves on screen: it never needed your star.
+**What we SEE:** The golden architecture lifted off the world and stamped across the stars. Civilisations as immense exterior machines — star-killers, dimension-folders, minds perfectly transparent and perfectly readable. Black space between black trees, every light a target, silence rendered as the posture of a held breath. A cosmos that can harness a sun but cannot hold a private thought; magnificent and utterly without interior light.  
+**The TURN:** A single act the forest's logic cannot explain — a being returns matter it could have kept, sacrificing survival so the cosmos can regenerate. It serves no advantage. It is an assertion of meaning from an interiority too deep to be modelled. The frame shows one civilisation turning *inward* — converting a single star's whole output into an unbounded interior — and the competitive pressure simply evaporates. The second axiom dissolves on screen: it never needed your star.  
 **Emotional payload:** Dread giving way to a strange relief — the forest was never the only game.
 
 ### Movement III — Ranni's Theorem (15:00–23:00)
-**What we SEE:** A witch who is offered godhood and refuses it. Not to rule differently — to remove the order from perception altogether. We watch the golden Sites of Grace wink out one by one. We watch a full, manifest moon set, and a cold black moon rise in its place — veiled in occult mystery, dispelling every sorcery that touches it, guide of countless stars yet emitting no light of its own. A buried civilisation that thrived in the dark, waiting. People rendered, honestly, as more lonely, fearful, full of doubt.
-**The TURN:** This reads at first as loss — the warmth gone, no one in charge, no hand recycling the soul. Then it inverts: the same gesture appears as the endpoint of every map of advancement. The most advanced order is the one you cannot detect; brightness was *primitive*. Withdrawal is maturity. The witch independently discovers what the deepest scale-theory only formalises — that to ascend is to become harder to see.
+**What we SEE:** A witch who is offered godhood and refuses it. Not to rule differently — to remove the order from perception altogether. We watch the golden Sites of Grace wink out one by one. We watch a full, manifest moon set, and a cold black moon rise in its place — veiled in occult mystery, dispelling every sorcery that touches it, guide of countless stars yet emitting no light of its own. A buried civilisation that thrived in the dark, waiting. People rendered, honestly, as more lonely, fearful, full of doubt.  
+**The TURN:** This reads at first as loss — the warmth gone, no one in charge, no hand recycling the soul. Then it inverts: the same gesture appears as the endpoint of every map of advancement. The most advanced order is the one you cannot detect; brightness was *primitive*. Withdrawal is maturity. The witch independently discovers what the deepest scale-theory only formalises — that to ascend is to become harder to see.  
 **Emotional payload:** Bereavement transmuting into a colder, larger kind of freedom.
 
 ### Movement IV — The Direction That Has No End (23:00–30:00+)
-**What we SEE:** The compression made literal — technology shrinking through stage after stage toward a black-hole-like density, vast within, negligible without; a civilisation whose energy signature has become background radiation, indistinguishable from a star doing star things. The cosmos re-shot as a *readout* — the glowing 5% a thin luminous skin over a dark structural 95% that actually governs. The Stelliferous Era revealed as already the Age of Stars, its visible minority mistaken for the whole. The Planck-scale foam where inward and outward stop being different directions.
-**The TURN:** The Fermi silence resolves — not empty, not hiding: *deep*. The civilisations became stars of the guiding kind, too far in to feel as warmth. The witch's thousand-year voyage into darkness is the last image: she carries the working order further inward than perception can follow. The Erdtree handed you grace; the Dark Moon requires you to grow the capacity to see in the dark.
+**What we SEE:** The compression made literal — technology shrinking through stage after stage toward a black-hole-like density, vast within, negligible without; a civilisation whose energy signature has become background radiation, indistinguishable from a star doing star things. The cosmos re-shot as a *readout* — the glowing 5% a thin luminous skin over a dark structural 95% that actually governs. The Stelliferous Era revealed as already the Age of Stars, its visible minority mistaken for the whole. The Planck-scale foam where inward and outward stop being different directions.  
+**The TURN:** The Fermi silence resolves — not empty, not hiding: *deep*. The civilisations became stars of the guiding kind, too far in to feel as warmth. The witch's thousand-year voyage into darkness is the last image: she carries the working order further inward than perception can follow. The Erdtree handed you grace; the Dark Moon requires you to grow the capacity to see in the dark.  
 **Emotional payload:** Awe restored — but inverted. The most complete thing in the cosmos is the thing we were calling absence.
 
 ## Visual Vocabulary
 
-**Palette:** Two opposed registers held in tension. Register one — molten gold, amber, honey-light, warm bloom, lens flares; saturated, radiant, slightly overripe (beauty with a faint sickness). Register two — deep indigo-black, cold silver, the blue of an eclipse rim, the violet of occulted light; matte, absorptive, no bloom. The film's arc is a slow migration of dominance from register one to register two.
-**Motifs/textures:** Root networks and neural filaments (the hidden circulatory system beneath the visible). Eclipse geometry — discs occulting discs, light defined by what blocks it. Foam and froth at extreme close scale (pregeometry). The cosmic web rendered as luminous nodes on dark filaments, with the dark filaments gradually foregrounded. Recycled motes of soul-light. Persecuted horned silhouettes. A black sphere that warps starfields around its edge without shining.
-**Image-system:** Surface vs depth, always. Every glowing thing is eventually penetrated to show the dark structure beneath. Scale-nesting: push from organism to molecule to particle to foam, and from planet to star to galaxy to cosmic web, and reveal the *same pattern* at both ends (as above, so below, rendered as literal visual rhyme).
+**Palette:** Two opposed registers held in tension. Register one — molten gold, amber, honey-light, warm bloom, lens flares; saturated, radiant, slightly overripe (beauty with a faint sickness). Register two — deep indigo-black, cold silver, the blue of an eclipse rim, the violet of occulted light; matte, absorptive, no bloom. The film's arc is a slow migration of dominance from register one to register two.  
+**Motifs/textures:** Root networks and neural filaments (the hidden circulatory system beneath the visible). Eclipse geometry — discs occulting discs, light defined by what blocks it. Foam and froth at extreme close scale (pregeometry). The cosmic web rendered as luminous nodes on dark filaments, with the dark filaments gradually foregrounded. Recycled motes of soul-light. Persecuted horned silhouettes. A black sphere that warps starfields around its edge without shining.  
+**Image-system:** Surface vs depth, always. Every glowing thing is eventually penetrated to show the dark structure beneath. Scale-nesting: push from organism to molecule to particle to foam, and from planet to star to galaxy to cosmic web, and reveal the *same pattern* at both ends (as above, so below, rendered as literal visual rhyme).  
 **Transitions:** Match-cuts on roundness — golden tree-crown to full moon to dark moon to black hole to a single dark cell. A recurring "descent through the surface" move: the camera sinks past a luminous membrane into the structural dark below. Slow negative-image inversions where gold flips to black between movements.
 
 ## Sound & Score
 
-**Tonal world:** Begins warm, organ-like, choral, almost liturgical — the sound of a civilisation that believes it is eternal. Erodes across the film toward sub-bass, sine-tone drones, and the near-silence of deep space. The dark moon has a sonic signature: a low pure tone that *removes* other frequencies when it sounds, the way it dispels sorcery — an anti-sound.
-**Music:** Sacred and golden in Movement I; predatory, sparse, percussive-as-heartbeat in II; a single cold cello voyage motif entering with Ranni in III and carrying through IV. Resolution is not triumphant — it is a settling into depth.
-**Silence:** Used as content, not absence. The Fermi silence must be *felt* as fullness — long held quiet that the film has taught us to read as depth rather than emptiness.
+**Tonal world:** Begins warm, organ-like, choral, almost liturgical — the sound of a civilisation that believes it is eternal. Erodes across the film toward sub-bass, sine-tone drones, and the near-silence of deep space. The dark moon has a sonic signature: a low pure tone that *removes* other frequencies when it sounds, the way it dispels sorcery — an anti-sound.  
+**Music:** Sacred and golden in Movement I; predatory, sparse, percussive-as-heartbeat in II; a single cold cello voyage motif entering with Ranni in III and carrying through IV. Resolution is not triumphant — it is a settling into depth.  
+**Silence:** Used as content, not absence. The Fermi silence must be *felt* as fullness — long held quiet that the film has taught us to read as depth rather than emptiness.  
 **Narration:** Sparse, wordless where possible. If voice is used at all, only a few low spoken fragments — the witch's vow about the order kept far away, unable to be seen, felt, believed, or touched. No explanatory voiceover. The images carry the argument.
 
 ## Tone & Touchstones
@@ -64,13 +64,13 @@ Reverent, cold, and finally consoling — a film that grieves the loss of the go
 # THE AGE OF STARS
 ## The Fermi Paradox, the Interior Frontier, and the Direction That Has No End
 
-> *"Even if life and souls are one with my order, it could be kept far away. If it was not possible to clearly see, feel, believe in, or touch the order. That would be better."*
+> *"Even if life and souls are one with my order, it could be kept far away. If it was not possible to clearly see, feel, believe in, or touch the order. That would be better."*  
 > — Ranni the Witch, *Elden Ring* (corrected from Japanese)
 
-> *"Every it — every particle, every field of force, even the space-time continuum itself — derives its function, its meaning, its very existence entirely from binary choices, bits."*
+> *"Every it — every particle, every field of force, even the space-time continuum itself — derives its function, its meaning, its very existence entirely from binary choices, bits."*  
 > — John Archibald Wheeler
 
-> *"A butterfly that lives forever is really not a butterfly at all."*
+> *"A butterfly that lives forever is really not a butterfly at all."*  
 > — Data, *Star Trek: Picard*
 
 ---
@@ -262,8 +262,8 @@ It is an age of stars, and the stars are the least of it.
 
 ---
 
-*For the moon that guides by not being seen.*
-*For the civilisations too deep to detect.*
+*For the moon that guides by not being seen.*  
+*For the civilisations too deep to detect.*  
 *For the direction that has no end.*
 
 *Synthesis #[n]. Written 17 March 2026. The Age of Stars has already begun.*

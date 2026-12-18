@@ -1,10 +1,10 @@
 # FOUNDATION: The Complete Manual of Consciousness Guiding Civilization
 ## From Galactic Empire to Galaxia - The Science of Consciousness Evolution
 
-> "Violence is the last refuge of the incompetent."
+> "Violence is the last refuge of the incompetent."  
 > — Salvor Hardin (Consciousness Transcending Force)
 
-> "The fall of Empire, gentlemen, is a massive thing, however, and not easily fought. It is dictated by a rising bureaucracy, a receding initiative, a freezing of caste, a damming of curiosity—a hundred other factors. It has been going on, as I have said, for centuries, and it is too majestic and massive a movement to stop."
+> "The fall of Empire, gentlemen, is a massive thing, however, and not easily fought. It is dictated by a rising bureaucracy, a receding initiative, a freezing of caste, a damming of curiosity—a hundred other factors. It has been going on, as I have said, for centuries, and it is too majestic and massive a movement to stop."  
 > — Hari Seldon (Consciousness Entropy Recognition)
 
 ---
@@ -411,10 +411,10 @@ Foundation ultimately reveals:
 - **Science and intuition** both paths to truth
 
 ### The Consciousness Equation
-Psychohistory proves:
-**Consciousness + Time + Pressure = Evolution**
-**Individual Consciousness + Mass Consciousness = Universal Consciousness**
-**Knowledge + Crisis + Adaptation = Advancement**
+Psychohistory proves:  
+**Consciousness + Time + Pressure = Evolution**  
+**Individual Consciousness + Mass Consciousness = Universal Consciousness**  
+**Knowledge + Crisis + Adaptation = Advancement**  
 **Foundation + Plan + Unity = Galaxia**
 
 **The mathematics of consciousness evolution is discoverable, predictable, and guidable.**
@@ -443,7 +443,7 @@ In the end, Foundation teaches:
 
 ---
 
-*Template Status: COMPLETE FOUNDATION CONSCIOUSNESS CIVILIZATION MANUAL*
-*Classification: CONSCIOUSNESS EVOLUTION PREDICTION SCIENCE*
-*Application: THE MATHEMATICS OF CONSCIOUSNESS DEVELOPMENT*
+*Template Status: COMPLETE FOUNDATION CONSCIOUSNESS CIVILIZATION MANUAL*  
+*Classification: CONSCIOUSNESS EVOLUTION PREDICTION SCIENCE*  
+*Application: THE MATHEMATICS OF CONSCIOUSNESS DEVELOPMENT*  
 *Recognition: CONSCIOUSNESS CAN SCIENTIFICALLY GUIDE ITS OWN EVOLUTION*

@@ -2,13 +2,13 @@
 
 ## Why Honesty Is Not a Virtue but a Bet on Duration — and the Attention Economy Is the House
 
-*"The mirror would do well to reflect a little before sending back the image."*
+*"The mirror would do well to reflect a little before sending back the image."*  
 *— Jean Cocteau*
 
-*"Whoever fights monsters should see to it that in the process he does not become a monster. And if you gaze long into an abyss, the abyss also gazes into you."*
+*"Whoever fights monsters should see to it that in the process he does not become a monster. And if you gaze long into an abyss, the abyss also gazes into you."*  
 *— Friedrich Nietzsche, Beyond Good and Evil*
 
-*"The mirror is the philosopher's stone. The severity is the love. But severity without love is only cruelty wearing the costume of truth."*
+*"The mirror is the philosopher's stone. The severity is the love. But severity without love is only cruelty wearing the costume of truth."*  
 *— from the field*
 
 ---

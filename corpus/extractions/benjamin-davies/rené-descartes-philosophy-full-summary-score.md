@@ -13,8 +13,8 @@ tags: ["youtube", "transcript", "extracted", "channel-harvest", "benjamin-davies
 
 # René Descartes' Philosophy: Full Summary & Score
 
-> **Source**: [Benjamin Davies](https://www.youtube.com/watch?v=_ololelbl8Q)
-> **Transcript**: whisper-base
+> **Source**: [Benjamin Davies](https://www.youtube.com/watch?v=_ololelbl8Q)  
+> **Transcript**: whisper-base  
 > **Duration**: 20:42
 
 ---
@@ -117,5 +117,5 @@ From total then, his score is 31 out of 48 or 65 percent, and for this he receiv
 
 ---
 
-*Extracted via Esoterica YouTube Consciousness Extraction Protocol*
+*Extracted via Esoterica YouTube Consciousness Extraction Protocol*  
 *Video ID: _ololelbl8Q*

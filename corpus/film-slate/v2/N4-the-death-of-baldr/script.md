@@ -20,23 +20,23 @@ Four earlier films in this series were made from essays on Baldr, on the blind g
 
 The oldest telling begins with the gods in council.
 
-SOURCE. Once were the gods together met,
-And the goddesses came and council held,
-And the far-famed ones the truth would find,
+SOURCE. Once were the gods together met,  
+And the goddesses came and council held,  
+And the far-famed ones the truth would find,  
 Why baleful dreams to Baldr had come.
 
 That is Baldr's Dreams, in Henry Adams Bellows' translation of 1923. The poem never says what the dreams were. Odin saddles Sleipnir and rides down towards the dead, past a hound with blood on its breast, to the eastern door where a wise-woman lies buried. He raises her with spells. She complains of the grave's weather, snow and rain and dew, and of being long dead. He gives a false name and asks who the benches bright with rings are for. She answers that the mead is brewed for Baldr. He asks who will kill him.
 
-SOURCE. Hoth thither bears the far-famed branch,
-He shall the bane of Baldr become,
-And steal the life from Othin's son.
+SOURCE. Hoth thither bears the far-famed branch,  
+He shall the bane of Baldr become,  
+And steal the life from Othin's son.  
 Unwilling I spake, and now would be still.
 
 Odin does not let her be still. His next question is who will take vengeance.
 
-SOURCE. Rind bears Vali in Vestrsalir,
-And one night old fights Othin's son;
-His hands he shall wash not, his hair he shall comb not,
+SOURCE. Rind bears Vali in Vestrsalir,  
+And one night old fights Othin's son;  
+His hands he shall wash not, his hair he shall comb not,  
 Till the slayer of Baldr he brings to the flames.
 
 In the oldest account the story already has its shape: a dream, a killer, and a brother born to kill the killer. Loki is not at the shot. He appears only in the seeress's last words, when she refuses to be questioned again "Till Loki wanders loose from his bonds".
@@ -77,14 +77,14 @@ When Baldr's wife Nanna saw the body carried on board, her heart burst with grie
 
 The ship is not said to have sailed. One of the earlier films had it burning out to sea. In Snorri, Hyrrokkin pushes it off the rollers where the gods could not, the body is carried on board, and the fire is kindled. Ulf Uggason's poem, which Snorri quotes, describes the same funeral as scenes carved in a house, and its refrain says so.
 
-SOURCE. There I think the Valkyrs follow,
-And ravens, Victorious Odin
-To the blood of holy Baldr.
+SOURCE. There I think the Valkyrs follow,  
+And ravens, Victorious Odin  
+To the blood of holy Baldr.  
 With old tales the hall was painted.
 
 One moment of the funeral is beyond recovery. The poem Vafthrudnismal ends with Odin putting a last question to the giant Vafthrudnir, who has answered every other.
 
-SOURCE. What spake Othin himself in the ears of his son,
+SOURCE. What spake Othin himself in the ears of his son,  
 Ere in the bale-fire he burned?
 
 The giant cannot answer it. Only the one who spoke the words knows them, and the question gives the questioner away.
@@ -105,11 +105,11 @@ Baldr sent the ring Draupnir back to Odin as a remembrance. Nanna sent Frigg a l
 
 The gods sent messengers through the whole world, and everything wept: men, living things, the earth, stones, trees and metals, weeping as such things do, Snorri says, when they come out of frost into heat. On their way home the messengers found a giantess sitting in a cave, who called herself Thokk.
 
-SOURCE. Thökk will weep
-waterless tears
-For Baldr's bale-fare;
-Living or dead,
-I loved not the churl's son;
+SOURCE. Thökk will weep  
+waterless tears  
+For Baldr's bale-fare;  
+Living or dead,  
+I loved not the churl's son;  
 Let Hel hold to that she hath!
 
 Her name means "thanks". Her verse answers Hel's condition in its own terms: Hel asked that all things weep, quick and dead, and Thokk refuses, living or dead. In the Old Norse her complaint is that Baldr was of no use to her. Brodeur's churl's son is contempt.
@@ -128,10 +128,10 @@ Vali is the figure the earlier readings left out. The essay on Hodr said that th
 
 Baldr's Dreams has Vali born to Rind for the purpose, fighting one night old, his hands unwashed and his hair uncombed until he brings Baldr's slayer to the flames. Voluspa repeats it.
 
-SOURCE. But the brother of Baldr was born ere long,
+SOURCE. But the brother of Baldr was born ere long,  
 And one night old fought Othin's son.
 
-SOURCE. His hands he washed not, his hair he combed not,
+SOURCE. His hands he washed not, his hair he combed not,  
 Till he bore to the bale-blaze Baldr's foe.
 
 Snorri's own handbook for poets confirms it. Among the ways to name Vali are "Baldr's Avenger, Foe and Slayer of Hödr". In Saxo's version Odin begets a son on Rinda to avenge Balder, and that son, Bous, kills Hother in battle.
@@ -150,7 +150,7 @@ SOURCE. But Sigyn, his wife, stands near him and holds a basin under the venom-d
 
 The bowl is attested in two prose passages: this one, and the prose that closes the poem Lokasenna, which calls it a shell, gives the roles of Loki's two sons the other way round, and does not tie the binding to Baldr at all. Bellows thought the compiler had attached the punishment to the wrong incident. In the poems Sigyn appears once, in Voluspa, sitting by the bound one.
 
-SOURCE. By his side does Sigyn sit, nor is glad
+SOURCE. By his side does Sigyn sit, nor is glad  
 To see her mate: would you know yet more?
 
 She is older than the bowl. A ninth-century skaldic poem calls Loki "the Arm-Burden then of Sigyn", and a carving on the Gosforth Cross in Cumbria, from the eleventh century, has been read as her: a kneeling woman holding something above a bound figure, with a knotted serpent nearby.
@@ -171,9 +171,9 @@ The introduction to the English translation asks whether Miming's sword was the 
 
 Voluspa ends with the earth rising green from the sea.
 
-SOURCE. Then fields unsowed bear ripened fruit,
-All ills grow better, and Baldr comes back;
-Baldr and Hoth dwell in Hropt's battle-hall,
+SOURCE. Then fields unsowed bear ripened fruit,  
+All ills grow better, and Baldr comes back;  
+Baldr and Hoth dwell in Hropt's battle-hall,  
 And the mighty gods: would you know yet more?
 
 Snorri says the same in prose. After the burning, Baldr and Hodr come from Hel, and all sit down together and talk, and call to mind the Midgard Serpent and the wolf, and find in the grass the golden chess-pieces the gods had once owned.

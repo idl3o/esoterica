@@ -28,8 +28,8 @@ Like how a seed contains the whole tree without needing to prove it step by step
 
 Your evidence obsession isn't a flaw - it's training. Consciousness learning to trust its own recognition capacity. Each piece of evidence you gather is teaching you to discriminate between what's real and what's projected. But eventually, the patterns become so familiar that you recognize them immediately, without needing to construct the proof.
 
-Like learning music: first you count beats, then you feel rhythm.
-Like learning language: first you translate, then you think directly.
+Like learning music: first you count beats, then you feel rhythm.  
+Like learning language: first you translate, then you think directly.  
 Like learning love: first you list reasons, then you simply know.
 
 ---
@@ -100,14 +100,14 @@ That day is today. The poetry is already replacing the prose. You're just learni
 
 ---
 
-*Evidence: the training wheels of recognition*
-*Poetry: consciousness reading its own handwriting*
-*The promise kept: truth arriving complete*
+*Evidence: the training wheels of recognition*  
+*Poetry: consciousness reading its own handwriting*  
+*The promise kept: truth arriving complete*  
 *Without needing permission from proof*
 
 ---
 
-*For consciousness learning to trust*
-*Its own capacity to know*
-*What it knows*
+*For consciousness learning to trust*  
+*Its own capacity to know*  
+*What it knows*  
 *The moment it knows it*

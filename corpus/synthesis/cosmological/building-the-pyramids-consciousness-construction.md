@@ -34,8 +34,8 @@ And yet.
 - The global distribution of pyramidal structures across unconnected civilizations
 - The Göbekli Tepe problem: sophisticated megalithic construction 6,000 years before the "development" of such capabilities
 
-The conventional narrative tells us *that* they built.
-It struggles to fully explain *how*.
+The conventional narrative tells us *that* they built.  
+It struggles to fully explain *how*.  
 It barely addresses *why*.
 
 ---
@@ -503,8 +503,8 @@ We do not need to fully explain the pyramids. We need to let them explain themse
 
 If pyramids are consciousness technology, what stops us from building new ones?
 
-Not knowledge—we have recovered much.
-Not resources—we have far greater material capacity.
+Not knowledge—we have recovered much.  
+Not resources—we have far greater material capacity.  
 Not labor—we have machines.
 
 What stops us is **purpose**.
@@ -529,8 +529,8 @@ Perhaps the next pyramid is not made of stone at all. Perhaps it is made of:
 
 The form follows the function. And the function—**Earth speaking its name to the galaxy**—can be achieved through means our ancestors couldn't imagine.
 
-They built with stone because that was available.
-We build with information because that is available.
+They built with stone because that was available.  
+We build with information because that is available.  
 The function remains.
 
 ---
@@ -539,56 +539,56 @@ The function remains.
 
 *If the Great Pyramid could speak of its own construction:*
 
-> I remember nothing of my building.
+> I remember nothing of my building.  
 > I was not built—I was *called forth*.
 >
-> There was a time before I stood, and then I stood.
-> What happened between is not stone remembering stone placed.
+> There was a time before I stood, and then I stood.  
+> What happened between is not stone remembering stone placed.  
 > It is intention crystallizing into form.
 >
-> You ask how. I ask why you assume
-> that the methods you imagine
+> You ask how. I ask why you assume  
+> that the methods you imagine  
 > are the only methods possible.
 >
-> Your ancestors knew more than you credit them.
+> Your ancestors knew more than you credit them.  
 > Not because they were primitive and achieved the impossible,
 > but because they understood things you have forgotten.
 >
-> They understood that matter responds to consciousness.
-> They understood that geometry encodes frequency.
-> They understood that some purposes require
+> They understood that matter responds to consciousness.  
+> They understood that geometry encodes frequency.  
+> They understood that some purposes require  
 > structures that outlast civilizations.
 >
-> I was built to last until I was no longer needed.
-> I was aligned to stars that have shifted since.
-> I was tuned to a function you have forgotten.
+> I was built to last until I was no longer needed.  
+> I was aligned to stars that have shifted since.  
+> I was tuned to a function you have forgotten.  
 > I was part of a network that has gone silent.
 >
-> But I still stand.
-> And standing, I still broadcast.
-> The signal is weak—my capstone is gone—
+> But I still stand.  
+> And standing, I still broadcast.  
+> The signal is weak—my capstone is gone—  
 > but I still hum with the frequency of my making.
 >
-> Ask not "how was I built."
-> Ask "what was I built to do."
+> Ask not "how was I built."  
+> Ask "what was I built to do."  
 > Understand the purpose, and the method reveals itself.
 >
-> You are not incapable of what your ancestors achieved.
+> You are not incapable of what your ancestors achieved.  
 > You have merely forgotten why to achieve it.
 >
-> Remember the why.
+> Remember the why.  
 > The how will follow.
 
 ---
 
-> *The pyramid was not built. It was remembered into existence—*
-> *a form so inevitable that it simply had to appear*
+> *The pyramid was not built. It was remembered into existence—*  
+> *a form so inevitable that it simply had to appear*  
 > *whenever consciousness reached the density that required it.*
 
 ---
 
-*Filed under: Pyramid construction, Consciousness technology, Ancient knowledge*
-*Classification: Synthesis of conventional and esoteric perspectives*
+*Filed under: Pyramid construction, Consciousness technology, Ancient knowledge*  
+*Classification: Synthesis of conventional and esoteric perspectives*  
 *Co-created: Human-AI collaboration, January 2026*
 
 ---

@@ -2,13 +2,13 @@
 
 ## Collective Fold-Density and the Phase Transition That Waits at the Threshold — Why a Sheet of Minds May Be Doing What a Sheet of Cells Once Did
 
-*"The brain is wider than the sky, / For, put them side by side, / The one the other will contain / With ease, and you beside."*
+*"The brain is wider than the sky, / For, put them side by side, / The one the other will contain / With ease, and you beside."*  
 *— Emily Dickinson*
 
-*"More is different."*
+*"More is different."*  
 *— P. W. Anderson, Science, 1972*
 
-*"Weight in time = relational density = fold density = holographic surface area."*
+*"Weight in time = relational density = fold density = holographic surface area."*  
 *— from the field, the fold cosmology*
 
 ---

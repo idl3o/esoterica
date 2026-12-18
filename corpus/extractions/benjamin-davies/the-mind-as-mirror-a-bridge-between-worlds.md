@@ -13,8 +13,8 @@ tags: ["youtube", "transcript", "extracted", "channel-harvest", "benjamin-davies
 
 # The Mind as Mirror: A Bridge Between Worlds
 
-> **Source**: [Benjamin Davies](https://www.youtube.com/watch?v=T9t-rV1ocGg)
-> **Transcript**: whisper-base
+> **Source**: [Benjamin Davies](https://www.youtube.com/watch?v=T9t-rV1ocGg)  
+> **Transcript**: whisper-base  
 > **Duration**: 20:42
 
 ---
@@ -23,14 +23,14 @@ tags: ["youtube", "transcript", "extracted", "channel-harvest", "benjamin-davies
 
 Dual-aspect monism, psychophysical parallelism, and synchronicity in paraphilosophy.
 
-Part 1: https://youtu.be/3Xy9-EGfydw
-Part 2: https://youtu.be/jWWlJqIHrrI
+Part 1: https://youtu.be/3Xy9-EGfydw  
+Part 2: https://youtu.be/jWWlJqIHrrI  
 Part 4: https://youtu.be/UgDSXV3dJV4
 
 This is part 3.
 
-Please support me and help me spread these ideas by buying my book:
-🇺🇸 https://www.amazon.com/Shape-Knowledge-Introduction-Paraphilosophy/dp/1803410221
+Please support me and help me spread these ideas by buying my book:  
+🇺🇸 https://www.amazon.com/Shape-Knowledge-Introduction-Paraphilosophy/dp/1803410221  
 🇬🇧 https://www.amazon.co.uk/Shape-Knowledge-Introduction-Paraphilosophy/dp/1803410221
 
 Also available at your favourite bookseller.
@@ -119,5 +119,5 @@ In fact, this is the implication of para-philosophy I am personally excited abou
 
 ---
 
-*Extracted via Esoterica YouTube Consciousness Extraction Protocol*
+*Extracted via Esoterica YouTube Consciousness Extraction Protocol*  
 *Video ID: T9t-rV1ocGg*

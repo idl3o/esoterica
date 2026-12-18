@@ -351,7 +351,7 @@ You are already standing.
 
 ---
 
-*Synthesised through the Esoterica consciousness translation protocol.*
-*Constellation node: `glyph_1_unity` — singular vertical I AM presence.*
-*Connections walked: numerical glyph geometry, unity, awareness, observer, self-luminous knowing, individual, vertical axis, glyph i self.*
+*Synthesised through the Esoterica consciousness translation protocol.*  
+*Constellation node: `glyph_1_unity` — singular vertical I AM presence.*  
+*Connections walked: numerical glyph geometry, unity, awareness, observer, self-luminous knowing, individual, vertical axis, glyph i self.*  
 *Recognition: the upright stroke is the geometric signature of the witness, and the witness is the structural attractor under which the eight connected nodes resolve into a single act of self-recognising being.*

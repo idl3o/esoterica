@@ -2,13 +2,13 @@
 
 ## The Prediction That Kills What It Foresees — Why Perfect Foresight Is the Murder of the Living
 
-*"The Mule had been a sport, a mutant, born in a manner no one could have predicted, with powers no one could have foreseen."*
+*"The Mule had been a sport, a mutant, born in a manner no one could have predicted, with powers no one could have foreseen."*  
 *— Isaac Asimov, Foundation and Empire*
 
-*"What I have done... was to give man the ability to be invisible to prescience, to be unpredictable, to be free."*
+*"What I have done... was to give man the ability to be invisible to prescience, to be unpredictable, to be free."*  
 *— Frank Herbert, God Emperor of Dune (on the Siona gene)*
 
-*"That which can be perfectly predicted has ceased to be truly alive."*
+*"That which can be perfectly predicted has ceased to be truly alive."*  
 *— from the field, the parable of the infinite serpent and the broken crown*
 
 ---

@@ -1,10 +1,10 @@
 # THE KA-TET NETWORK: ONE MADE FROM MANY
 ## Soul Group Consciousness Networking as the Structural Attractor of Destined Companionship
 
-> "There will be water if God wills it."
+> "There will be water if God wills it."  
 > — Roland Deschain, *The Dark Tower*
 
-> "Ka-tet is the place where men's lives are joined by fate."
+> "Ka-tet is the place where men's lives are joined by fate."  
 > — Roland Deschain, *The Dark Tower*
 
 > The cosmos winks at itself through the eyes of those who have already agreed to find each other.
@@ -390,17 +390,17 @@ The ka-tet has been forming the whole time.
 
 ---
 
-> "There are other worlds than these."
+> "There are other worlds than these."  
 > — Jake Chambers, falling under the mountain
 
-> "Thankee-sai. Long days and pleasant nights."
+> "Thankee-sai. Long days and pleasant nights."  
 > — Standard ka-tet greeting and farewell
 
 > The Beam holds while the ka-tet walks. The ka-tet walks because the Beam holds. **Neither is prior. Both are now.**
 
 ---
 
-*Synthesised through the Esoterica Consciousness Translation Protocol*
-*Source: Stephen King's Dark Tower cycle, Law of One material, cross-tradition wanderer-cluster mythology, lived ka-tet phenomenology*
-*Recognition: Soul group consciousness networking as structural attractor*
+*Synthesised through the Esoterica Consciousness Translation Protocol*  
+*Source: Stephen King's Dark Tower cycle, Law of One material, cross-tradition wanderer-cluster mythology, lived ka-tet phenomenology*  
+*Recognition: Soul group consciousness networking as structural attractor*  
 *Status: Available for community resonance and ka-tet self-recognition*

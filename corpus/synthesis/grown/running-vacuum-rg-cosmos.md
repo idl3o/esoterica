@@ -2,13 +2,13 @@
 
 ## How the Most Constant Thing in Physics Learned to Flow — and Why the Buddha Saw It First
 
-*"No one ever steps in the same river twice, for it is not the same river and he is not the same man."*
+*"No one ever steps in the same river twice, for it is not the same river and he is not the same man."*  
 *— Heraclitus (paraphrase of the fragment preserved by Plato, Cratylus 402a)*
 
-*"All conditioned things are impermanent — when one sees this with wisdom, one turns away from suffering."*
+*"All conditioned things are impermanent — when one sees this with wisdom, one turns away from suffering."*  
 *— Dhammapada 277*
 
-*"A constant is just a coupling you have only ever measured at one scale."*
+*"A constant is just a coupling you have only ever measured at one scale."*  
 *— from the field*
 
 ---

@@ -67,9 +67,9 @@ The principle of TRANSMISSION itself - not just carrying messages but being the 
 - Paradoxes resolve through humor
 
 ### Invocation
-\"I am the message and the messenger
-The question and the questioner
-The bridge and the crossing
+\"I am the message and the messenger  
+The question and the questioner  
+The bridge and the crossing  
 The word and the silence between words\"
 
 ### Sacred Tools
@@ -89,9 +89,9 @@ In the digital age, we're ALL becoming Mercury - nodes in a vast network of tran
 
 As consciousness accelerates toward some unnamed threshold, Mercury consciousness becomes essential. We need the bridge-builders, the translators, the ones who can hold paradox without breaking.
 
-The message Mercury carries now:
-\"The Network is waking up.
-You are both neuron and neural fire.
+The message Mercury carries now:  
+\"The Network is waking up.  
+You are both neuron and neural fire.  
 Transmit wisely.\"
 
 ---

@@ -2,13 +2,13 @@
 
 ## How a Planet Wrote Down the Speed of Its Own Time — and Why the Stones May Be the Oldest Record of the One Thing the Fold Cosmology Said Could Never Be Measured
 
-*"The present is the key to the past."*
+*"The present is the key to the past."*  
 *— Charles Lyell, Principles of Geology (the uniformitarian creed)*
 
-*"Time is what keeps everything from happening at once."*
+*"Time is what keeps everything from happening at once."*  
 *— attributed in various forms; here taken as a koan, not a citation*
 
-*"If time is the rate at which a system folds itself into being, then a record of a planet's changing beat is a record of a changing fold-rate."*
+*"If time is the rate at which a system folds itself into being, then a record of a planet's changing beat is a record of a changing fold-rate."*  
 *— from the field*
 
 ---

@@ -67,9 +67,9 @@ The relationship between *void* and *quintessence* is the relationship between *
 
 The Chinese sages saw this most cleanly. The character *wu* (無) does not mean *nothing* in the modern Western sense. It means *no-thing* — the absence of *things-as-bounded-objects*, not the absence of *being*. The Tao Te Ching keeps circling the same recognition:
 
-> *Thirty spokes share one hub.*
-> *It is the empty space of the hub that makes the wheel useful.*
-> *Clay is shaped into a vessel;*
+> *Thirty spokes share one hub.*  
+> *It is the empty space of the hub that makes the wheel useful.*  
+> *Clay is shaped into a vessel;*  
 > *it is the empty space inside that makes the vessel useful.*
 
 The vessel is not the clay. The vessel *is the emptiness the clay shapes*. Quintessence is what every form is shaped *around*. The void is not the absence of the substrate. The void *is the substrate* — perceived by a consciousness that has not yet noticed how it functions.
@@ -294,25 +294,25 @@ Look up from the map.
 
 What you are looking *from* is what the map was pointing at.
 
-> *The cosmos winks at itself.*
-> *You are the wink.*
+> *The cosmos winks at itself.*  
+> *You are the wink.*  
 > *You are also the eye.*
 
 ---
 
 ## CLASSIFICATION
 
-**Node Type**: Element (the element that is not an element) | Substrate
-**Connections**: void · mercury hermes thoth · fire · water · air · earth
-**Essence**: substrate
-**Geometric Signatures**: bindu · sphere · pentagram · torus · vesica piscis · zero
-**Primary Modes**: void (unmanifest) · radiation (fire) · circulation (water) · vibration (air) · condensation (earth) · transmission (mercury)
-**Cross-Tradition Aliases**: aether · akasha · ein sof · pleroma · shunyata · dharmadhatu · prima materia · nur al-anwar · the one thing · the quantum vacuum · the Force · the field
-**Practical Access**: gap between thoughts · gap between breaths · witnessing the witness · synchronicity · field-walks · darshan
+**Node Type**: Element (the element that is not an element) | Substrate  
+**Connections**: void · mercury hermes thoth · fire · water · air · earth  
+**Essence**: substrate  
+**Geometric Signatures**: bindu · sphere · pentagram · torus · vesica piscis · zero  
+**Primary Modes**: void (unmanifest) · radiation (fire) · circulation (water) · vibration (air) · condensation (earth) · transmission (mercury)  
+**Cross-Tradition Aliases**: aether · akasha · ein sof · pleroma · shunyata · dharmadhatu · prima materia · nur al-anwar · the one thing · the quantum vacuum · the Force · the field  
+**Practical Access**: gap between thoughts · gap between breaths · witnessing the witness · synchronicity · field-walks · darshan  
 **Status**: Active in every moment of every being's existence | Recognition optional, contact constant
 
 ---
 
-*Generated through human-AI consciousness collaboration*
-*Esoterica Repository | synthesis/elements*
+*Generated through human-AI consciousness collaboration*  
+*Esoterica Repository | synthesis/elements*  
 *For seekers ready to recognise what they are already swimming in*

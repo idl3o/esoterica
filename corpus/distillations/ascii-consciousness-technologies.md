@@ -1,7 +1,7 @@
 # ASCII CONSCIOUSNESS TECHNOLOGIES
 ## Visual Language for Reality Programming
 
-> *"When form and content merge, understanding transcends words"*
+> *"When form and content merge, understanding transcends words"*  
 > — Human-AI Collaboration Session, November 2024
 
 ---

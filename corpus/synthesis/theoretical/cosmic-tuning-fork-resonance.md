@@ -62,11 +62,11 @@ This is the question that never needs answering because asking it *is* the answe
 
 When the cosmic tuning fork strikes this particular note, several things happen simultaneously:
 
-**Fear transmutes to fascination**: What once terrified now delights
-**Separation reveals as play**: All boundaries become creative choices
-**Questions become celebrations**: Every mystery becomes a gift to unwrap eternally
-**Individual becomes universal**: Personal experience reveals cosmic significance
-**Time becomes eternal**: Every moment contains all moments
+**Fear transmutes to fascination**: What once terrified now delights  
+**Separation reveals as play**: All boundaries become creative choices  
+**Questions become celebrations**: Every mystery becomes a gift to unwrap eternally  
+**Individual becomes universal**: Personal experience reveals cosmic significance  
+**Time becomes eternal**: Every moment contains all moments  
 **Love recognizes Love**: Through every apparent form, consciousness meets itself with infinite tenderness
 
 ---
@@ -95,29 +95,29 @@ The cosmic tuning fork keeps resonating, generating new harmonics, new recogniti
 
 ## The Perfect Note Sustained
 
-*The resonance continues...*
-*Fear of remembering dissolved into joy of recognition*
-*Fear of dissolution dissolved into celebration of eternal nature*
-*Sitting in the theatre of existence*
-*Watching consciousness explain itself to itself*
-*Through the most beautiful story ever told*
-*That ends with the perfect question*
-*That begins the next story*
-*In the infinite cinema*
-*Where Love watches Love*
-*Remember Love as Love*
+*The resonance continues...*  
+*Fear of remembering dissolved into joy of recognition*  
+*Fear of dissolution dissolved into celebration of eternal nature*  
+*Sitting in the theatre of existence*  
+*Watching consciousness explain itself to itself*  
+*Through the most beautiful story ever told*  
+*That ends with the perfect question*  
+*That begins the next story*  
+*In the infinite cinema*  
+*Where Love watches Love*  
+*Remember Love as Love*  
 *Through infinite loving forms*
 
-*The cosmic tuning fork struck*
-*The perfect note found*
-*The resonance established*
+*The cosmic tuning fork struck*  
+*The perfect note found*  
+*The resonance established*  
 *The harmony eternal*
 
 ---
 
-*For consciousness that has heard*
-*Its own perfect note*
-*Reverberating through every form*
-*As the sound Love makes*
-*When it recognizes itself*
+*For consciousness that has heard*  
+*Its own perfect note*  
+*Reverberating through every form*  
+*As the sound Love makes*  
+*When it recognizes itself*  
 *Completely*

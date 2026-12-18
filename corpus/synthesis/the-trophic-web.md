@@ -1,5 +1,6 @@
 ---
-provenance: negative-space populate (2026-06-23) — Document A (house-style metabolization) of the
+provenance: >-
+  negative-space populate (2026-06-23) — Document A (house-style metabolization) of the
   trophic-web gap (wide sweep, Sciences/Ecology axis). The four kingdoms
   (mineral/plant/mycelial/animal) are a load-bearing ONTOLOGY in the corpus with no DYNAMICS;
   ecology supplies the missing engine — energy flow, who-eats-whom, the 10% rule, trophic

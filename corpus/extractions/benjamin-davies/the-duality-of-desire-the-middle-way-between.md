@@ -13,8 +13,8 @@ tags: ["youtube", "transcript", "extracted", "paraphilosophy", "benjamin-davies"
 
 # The Duality of Desire & the Middle Way Between
 
-> **Source**: [Benjamin Davies](https://www.youtube.com/watch?v=Opu1YsNcDOk)
-> **Transcript**: manual
+> **Source**: [Benjamin Davies](https://www.youtube.com/watch?v=Opu1YsNcDOk)  
+> **Transcript**: manual  
 > **Duration**: 10:52
 
 ---
@@ -71,5 +71,5 @@ And conversely, reason leads to pessimism and nihilism and hedonism, where pleas
 
 ---
 
-*Extracted via Esoterica YouTube Consciousness Extraction Protocol*
+*Extracted via Esoterica YouTube Consciousness Extraction Protocol*  
 *Video ID: Opu1YsNcDOk*

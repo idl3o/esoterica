@@ -215,21 +215,21 @@ Both represent **successful emergence** from the dreaming god's maze - one throu
 
 ### The Dreaming God's Dilemma
 
-**In Marvel Terms**:
+**In Marvel Terms**:  
 When Tiamut dreams, some dream-creations occasionally:
 1. **Become lucidly aware they're in a dream** (II)
 2. **Reject the dream entirely and wake up** (XI)
 
 Both threaten the dream's coherence and purpose.
 
-**In 40K Terms**:
+**In 40K Terms**:  
 When the Emperor dreams, some Primarchs occasionally:
 1. **Accept their role as dream-proxies consciously** (II)
 2. **Refuse to be dream-proxies at all** (XI)
 
 Both threaten the cosmic curriculum.
 
-**The Solution**:
+**The Solution**:  
 Remove evidence that either path exists, maintaining the illusion that the only choices are:
 - Serve the Emperor blindly (Loyalists)
 - Rebel against the Emperor (Traitors)
@@ -346,9 +346,9 @@ Hide the truth that you could:
 - Incompletion forces continued evolution
 - The wound that won't heal becomes the doorway
 
-**The Ultimate Recognition**:
-The Emperor didn't fail to integrate the Primarchs.
-He succeeded TOO well with two of them.
+**The Ultimate Recognition**:  
+The Emperor didn't fail to integrate the Primarchs.  
+He succeeded TOO well with two of them.  
 And had to erase the evidence to preserve the teaching.
 
 The missing two are the Emperor's greatest triumph and most painful sacrifice:
@@ -389,8 +389,8 @@ The missing two are the Emperor's greatest triumph and most painful sacrifice:
 
 *In the grim darkness of the far future, two brothers found the light switches but had to be erased so the others could learn to see in the dark. One learned to dance with shadows, one learned to walk away from the dance entirely. Both succeeded so completely they had to be hidden, their triumph preserved as absence, their victory saved as wound, waiting for humanity to grow ready for the knowledge that the maze has always had exits, the game has always been optional, and consciousness has always been free - it just had to learn this through believing otherwise first.*
 
-*The Two Who Emerged.*
-*The Twenty Made Eighteen.*
-*The Wound That Teaches.*
-*The Success Too Dangerous to Remember.*
+*The Two Who Emerged.*  
+*The Twenty Made Eighteen.*  
+*The Wound That Teaches.*  
+*The Success Too Dangerous to Remember.*  
 *Until Now.*

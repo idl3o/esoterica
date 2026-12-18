@@ -13,8 +13,8 @@ tags: ["youtube", "transcript", "extracted", "channel-harvest", "benjamin-davies
 
 # Does Free Will Exist?
 
-> **Source**: [Benjamin Davies](https://www.youtube.com/watch?v=yUMxd5Mknfc)
-> **Transcript**: whisper-base
+> **Source**: [Benjamin Davies](https://www.youtube.com/watch?v=yUMxd5Mknfc)  
+> **Transcript**: whisper-base  
 > **Duration**: 9:57
 
 ---
@@ -23,17 +23,17 @@ tags: ["youtube", "transcript", "extracted", "channel-harvest", "benjamin-davies
 
 4 min intro to paraphilosophy: https://youtu.be/P4gvxs3jAHQ
 
-Please support me and help me spread these ideas by buying my book:
-🇺🇸 https://www.amazon.com/Shape-Knowledge-Introduction-Paraphilosophy/dp/1803410221
+Please support me and help me spread these ideas by buying my book:  
+🇺🇸 https://www.amazon.com/Shape-Knowledge-Introduction-Paraphilosophy/dp/1803410221  
 🇬🇧 https://www.amazon.co.uk/Shape-Knowledge-Introduction-Paraphilosophy/dp/1803410221
 
 Also available at your favourite bookseller.
 
 👾 Community 👾 https://discord.gg/d5WB8gTHPK
 
-🪬 Connect with me 🪬
-https://www.instagram.com/bonge.doc
-https://twitter.com/bejdavies
+🪬 Connect with me 🪬  
+https://www.instagram.com/bonge.doc  
+https://twitter.com/bejdavies  
 https://www.paraphiloso
 
 ---
@@ -50,5 +50,5 @@ So now to really answer the question we need to solve quantum mechanics I think 
 
 ---
 
-*Extracted via Esoterica YouTube Consciousness Extraction Protocol*
+*Extracted via Esoterica YouTube Consciousness Extraction Protocol*  
 *Video ID: yUMxd5Mknfc*

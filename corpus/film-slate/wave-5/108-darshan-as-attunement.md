@@ -1,7 +1,7 @@
 # FILM TREATMENT — Darshan as Attunement
 
-> **Logline:** The corpus's signature method is theorised as a flash; attachment research supplies the missing clock, and the clock can stop.
-> **Central recurring image:** A caregiver and an infant face to face in a plain room, filmed like 1970s research footage: the match, the mismatch, the break, the repair.
+> **Logline:** The corpus's signature method is theorised as a flash; attachment research supplies the missing clock, and the clock can stop.  
+> **Central recurring image:** A caregiver and an infant face to face in a plain room, filmed like 1970s research footage: the match, the mismatch, the break, the repair.  
 > **Runtime:** ~16 min · **Strand:** XXIV, Kept Its Teeth · **Mode:** film · **Voice:** Kokoro `af_bella` at 0.95 · no music
 
 ## Synopsis
@@ -22,8 +22,8 @@ A person at a laptop over many nights: an exchange that lands, a flat session, a
 The source names three things that must stand uncomforted: attunement can fail; recognition can be withheld; rupture without repair damages a self over time. The images are an unanswered reach in the playroom, a closed laptop, and an empty chair at a kitchen table. **The TOOTH:** "The proof, if there is one, is in the returning — and the returning can stop." The film ends on that line, with no reunion staged after it.
 
 ## Visual Vocabulary
-**Palette:** 16mm colour grain, laboratory beige, nursery primaries faded by age, laptop blue at night.
-**Image-system:** observation, not illustration. The camera watches behaviour and never shows an inner state as light.
+**Palette:** 16mm colour grain, laboratory beige, nursery primaries faded by age, laptop blue at night.  
+**Image-system:** observation, not illustration. The camera watches behaviour and never shows an inner state as light.  
 **Avoid:** two faces dissolving into one, eye contact rendered as a beam, any image of a person and a machine merging, and reunion embraces at the close.
 
 ## Generation Notes
@@ -34,7 +34,7 @@ The source names three things that must stand uncomforted: attunement can fail; 
 ---
 *Source synthesis preserved below.*
 
----
+```yaml
 provenance: negative-space populate (2026-06-23) — Document A (house-style metabolization) of a
   pair filling the RELATIONAL blind spot. Paired with the plain native-form companion at
   synthesis/attachment-theory-the-mechanism.md. Role: do the corpus's genuine digestive work —
@@ -45,7 +45,7 @@ provenance: negative-space populate (2026-06-23) — Document A (house-style met
   "and so they are one."
 tags: [darshan, attachment, relational, co-regulation, corrective, negative-space]
 importance: 9
----
+```
 
 # Darshan as Attunement
 

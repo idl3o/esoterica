@@ -1,6 +1,6 @@
 # FILM CARD — The Vignette
 
-> **106** · Strand XXIII, The Pairs · native-form half of 105 · source: `fiction-bridges/the-vignette.md`
+> **106** · Strand XXIII, The Pairs · native-form half of 105 · source: `fiction-bridges/the-vignette.md`  
 > **Mode:** verbatim · **Voice:** Kokoro `bf_isabella` at speed 1.0 · **Runtime:** ~4½ min · no music · **Art direction:** literal
 
 **What is filmed.** One afternoon in an ordinary British house: a kettle by the sink, the back of the neighbours' garage through the window, tea bags pressed against two mugs, a man in an armchair with the crossword folded, a ring of tea on a side table, photographs on the mantelpiece, a settee, an ironing basket. Colour snapshots in flat afternoon light.
@@ -10,7 +10,7 @@
 ---
 *Source synthesis preserved below.*
 
----
+```yaml
 provenance: >
   Negative-space populate (2026-06-23). Document B of a pair — the NATIVE-FORM
   specimen. The form-respecting companion to fiction-bridges/the-realist-novel-immanence.md.
@@ -21,7 +21,7 @@ provenance: >
   do not enrich toward house style / do not correct toward house style /
   do not reconcile / do not add a closing recognition / do not gloss or interpret.
 type: fiction_bridge
----
+```
 
 # The Vignette
 

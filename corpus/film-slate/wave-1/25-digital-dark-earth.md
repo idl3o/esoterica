@@ -1,7 +1,7 @@
 # FILM TREATMENT — Digital Dark Earth
 
-> **Logline:** An ancient black soil the Amazon's people made from their own waste — soil that renews itself five hundred years after its makers vanished — becomes the blueprint for a digital commons that feeds itself instead of consuming itself, as a planetary organism strains in labour toward a new kind of life.
-> **Central recurring image:** A two-metre column of terra preta in cross-section — black earth threaded with white fungal filament and the glittering pore-architecture of biochar — breathing in time-lapse: mined down to bare laterite, then slowly, year by year, regrowing upward through the frame.
+> **Logline:** An ancient black soil the Amazon's people made from their own waste — soil that renews itself five hundred years after its makers vanished — becomes the blueprint for a digital commons that feeds itself instead of consuming itself, as a planetary organism strains in labour toward a new kind of life.  
+> **Central recurring image:** A two-metre column of terra preta in cross-section — black earth threaded with white fungal filament and the glittering pore-architecture of biochar — breathing in time-lapse: mined down to bare laterite, then slowly, year by year, regrowing upward through the frame.  
 > **Runtime:** 30+ min · **Strand:** Contact / Substrate / Commons
 
 ## Synopsis

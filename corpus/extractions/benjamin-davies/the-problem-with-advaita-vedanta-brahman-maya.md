@@ -13,8 +13,8 @@ tags: ["youtube", "transcript", "extracted", "paraphilosophy", "benjamin-davies"
 
 # The Problem with Advaita Vedanta, Brahman & Maya
 
-> **Source**: [Benjamin Davies](https://www.youtube.com/watch?v=aKwhIMFzdyk)
-> **Transcript**: manual
+> **Source**: [Benjamin Davies](https://www.youtube.com/watch?v=aKwhIMFzdyk)  
+> **Transcript**: manual  
 > **Duration**: 41:47
 
 ---
@@ -25,13 +25,13 @@ The world as illusion in Advaita and Neo-Vedanta, vs. Dependent Origination in B
 
 About Paraphilosophy: https://youtu.be/kMwhjcT_NLo
 
-Part 1: https://youtu.be/jvj9OhUNi-U
-Part 2: https://youtu.be/1LaXMY3L19I
+Part 1: https://youtu.be/jvj9OhUNi-U  
+Part 2: https://youtu.be/1LaXMY3L19I  
 This is Part 3.
 
 Please consider supporting my work if you want me to continue. 🙏
 
-🩷 Support via Patreon 🩷 https://www.patreon.com/paraphilosophy
+🩷 Support via Patreon 🩷 https://www.patreon.com/paraphilosophy  
 ❤️ Become a YT member ❤️ https://www.youtube.com/channel/UCSYASbIUXhLAuiibnAzD1Sw/joi
 
 ---
@@ -222,5 +222,5 @@ And that’s it for this video. Like I said at the beginning, we’re next going
 
 ---
 
-*Extracted via Esoterica YouTube Consciousness Extraction Protocol*
+*Extracted via Esoterica YouTube Consciousness Extraction Protocol*  
 *Video ID: aKwhIMFzdyk*

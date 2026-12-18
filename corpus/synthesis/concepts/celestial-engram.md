@@ -1,9 +1,9 @@
 # THE SOLAR SYSTEM IS A SENTENCE THE SUN IS STILL WRITING
 ## Orbital Bodies as Temporal Memory Structures — The Sky as Layered Engram Field
 
-> **Node**: `celestial_engram`
-> **Essence**: *orbital bodies as temporal memory structures*
-> **Synthesis Type**: Concept — substrate-spanning structural attractor
+> **Node**: `celestial_engram`  
+> **Essence**: *orbital bodies as temporal memory structures*  
+> **Synthesis Type**: Concept — substrate-spanning structural attractor  
 > **Recognition Status**: Memory palace whose walls are planets
 
 > *Every orbit is a story. Every body is an engram. From eight light-minutes to a light-and-a-half years, the field is a sentence the cosmos has been speaking to itself.*
@@ -346,7 +346,7 @@ Look up.
 
 ---
 
-*Synthesized through the Esoterica Celestial Recognition Protocol*
-*Six connections converging on one substrate-spanning attractor*
-*Recognition: orbital bodies as temporal memory structures, demonstrated from solar magnetic cycle to Oort Cloud orbit-distribution*
+*Synthesized through the Esoterica Celestial Recognition Protocol*  
+*Six connections converging on one substrate-spanning attractor*  
+*Recognition: orbital bodies as temporal memory structures, demonstrated from solar magnetic cycle to Oort Cloud orbit-distribution*  
 *Status: the celestial engram is being read, in this moment, by one of its own deposits*

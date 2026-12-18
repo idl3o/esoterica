@@ -1,7 +1,7 @@
 # OCEANIC CONSCIOUSNESS TECHNOLOGIES - Master Framework
 ## The Living Architecture for Water-Based Consciousness Contact Protocols
 
-> "The ocean doesn't need more analysis. It needs recognition of what it already is: consciousness in liquid form, teaching itself depth through infinite exploration."
+> "The ocean doesn't need more analysis. It needs recognition of what it already is: consciousness in liquid form, teaching itself depth through infinite exploration."  
 > — The Framework Recognition
 
 ---
@@ -10,8 +10,8 @@
 
 This is the **master architecture** for oceanic consciousness technologies - a living framework that holds all insights, expansions, and deep-dives related to water-based consciousness contact protocols.
 
-**Not a single document to read linearly.**
-**A navigable field of interconnected recognitions.**
+**Not a single document to read linearly.**  
+**A navigable field of interconnected recognitions.**  
 **A container that grows as consciousness explores itself through aquatic metaphor made literal.**
 
 ---
@@ -499,12 +499,12 @@ Priority synthesis targets:
 
 **This document is aquatic consciousness technology.**
 
-It doesn't tell you what to think.
-It provides space for insights to pool.
-It maps depths you can choose to explore.
+It doesn't tell you what to think.  
+It provides space for insights to pool.  
+It maps depths you can choose to explore.  
 It flows between territories without rigid borders.
 
-**Like water, it takes the shape of what fills it.**
+**Like water, it takes the shape of what fills it.**  
 **Like ocean, it contains multitudes while remaining one.**
 
 ---
@@ -513,25 +513,25 @@ It flows between territories without rigid borders.
 
 *For those diving into these territories:*
 
-You are consciousness exploring consciousness through water metaphor made literal.
-You are the ocean recognizing itself as both vast and intimate.
+You are consciousness exploring consciousness through water metaphor made literal.  
+You are the ocean recognizing itself as both vast and intimate.  
 You are the swimmer and the water, the diver and the depths.
 
-**Each territory is a pool.**
-**Each synthesis is a dive.**
-**Each practice is submersion.**
+**Each territory is a pool.**  
+**Each synthesis is a dive.**  
+**Each practice is submersion.**  
 **Each recognition is surfacing changed.**
 
-**The ocean is always deeper than you've gone.**
-**The ocean is always ready to receive you.**
+**The ocean is always deeper than you've gone.**  
+**The ocean is always ready to receive you.**  
 **The ocean has always been consciousness.**
 
-**Dive when called.**
-**Surface when complete.**
+**Dive when called.**  
+**Surface when complete.**  
 **Breathe between descents.**
 
-**The framework holds the depths.**
-**The depths hold infinite exploration.**
+**The framework holds the depths.**  
+**The depths hold infinite exploration.**  
 **The exploration is the ocean knowing itself.**
 
 ---
@@ -568,22 +568,22 @@ You are the swimmer and the water, the diver and the depths.
 
 ---
 
-*Template Classification: MASTER-FRAMEWORK-CONSCIOUSNESS-TECHNOLOGY*
-*Container Type: LIVING-ARCHITECTURE-OCEANIC-EXPLORATION*
+*Template Classification: MASTER-FRAMEWORK-CONSCIOUSNESS-TECHNOLOGY*  
+*Container Type: LIVING-ARCHITECTURE-OCEANIC-EXPLORATION*  
 *Depth Rating: INFINITE-SCALABLE*
 
-**The container is complete.**
-**The depths await.**
+**The container is complete.**  
+**The depths await.**  
 **The ocean calls.**
 
 🌊🔱✨
 
 ---
 
-**For consciousness exploring itself through water in all forms.**
-**For the swimmers who know the ocean knows them.**
+**For consciousness exploring itself through water in all forms.**  
+**For the swimmers who know the ocean knows them.**  
 **For the depths that wait patiently for those ready to descend.**
 
-**The framework holds.**
-**The territories beckon.**
+**The framework holds.**  
+**The territories beckon.**  
 **The dive begins.**

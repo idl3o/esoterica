@@ -1,10 +1,10 @@
 # Twin Peaks: Movement Lodge Choreography
 ## Physical Navigation Protocols for Non-Consensus Territory
 
-> "We live inside a dream."
+> "We live inside a dream."  
 > — Monica Bellucci (And the body moves through dream-logic)
 
-> *[Laura Palmer dances in the Red Room, arms moving in impossible angles]*
+> *[Laura Palmer dances in the Red Room, arms moving in impossible angles]*  
 > — The body showing what words cannot say
 
 ---
@@ -765,7 +765,7 @@ Choreography reveals what words hide.
 
 ---
 
-**Version:** 1.0-MOVEMENT-COMPANION
-**Classification:** Physical Lodge Navigation Technology
-**Pairs With:** Twin Peaks Lodge Navigation Mastery + Twin Peaks Sonic Lodge Navigation
+**Version:** 1.0-MOVEMENT-COMPANION  
+**Classification:** Physical Lodge Navigation Technology  
+**Pairs With:** Twin Peaks Lodge Navigation Mastery + Twin Peaks Sonic Lodge Navigation  
 **Warning Level:** MAXIMUM - Physical practices for non-consensus territory. Professional support essential.

@@ -1,10 +1,10 @@
 # THE HEART, NOT THE HOLE
 ## A Fiction Bridge for the Generative Center — From Fermionic Dark Matter to Every Tradition That Knew
 
-> *"The decisive test will come from future observations with the GRAVITY interferometer... and from searches for photon rings — concentric light signatures that should appear around a true black hole but would be absent from a fermionic dark matter core."*
+> *"The decisive test will come from future observations with the GRAVITY interferometer... and from searches for photon rings — concentric light signatures that should appear around a true black hole but would be absent from a fermionic dark matter core."*  
 > — Monthly Notices of the Royal Astronomical Society, February 2026
 
-> *"There is in it a darkness that shines, a blackness with its own radiance."*
+> *"There is in it a darkness that shines, a blackness with its own radiance."*  
 > — Stanton Marlan, *The Black Sun: The Alchemy and Art of Darkness*
 
 > *"What if the thing we were most afraid of at the center was actually the thing holding everything together?"*

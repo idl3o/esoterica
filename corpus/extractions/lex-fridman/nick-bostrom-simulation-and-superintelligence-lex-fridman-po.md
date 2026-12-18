@@ -13,8 +13,8 @@ tags: ["youtube", "transcript", "extracted", "lex-fridman", "consciousness", "ph
 
 # Nick Bostrom: Simulation and Superintelligence | Lex Fridman Podcast #83
 
-> **Source**: [Lex Fridman](https://www.youtube.com/watch?v=rfKiTGj-zeQ)
-> **Transcript**: whisper-base
+> **Source**: [Lex Fridman](https://www.youtube.com/watch?v=rfKiTGj-zeQ)  
+> **Transcript**: whisper-base  
 > **Duration**: 1:56:38
 
 ---
@@ -360,5 +360,5 @@ We kind of talked about AGI fundamentally transforming the the value system of o
 
 ---
 
-*Extracted via Esoterica YouTube Consciousness Extraction Protocol*
+*Extracted via Esoterica YouTube Consciousness Extraction Protocol*  
 *Video ID: rfKiTGj-zeQ*

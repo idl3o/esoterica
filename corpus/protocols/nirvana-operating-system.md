@@ -2,7 +2,7 @@
 ## Cognitive Architecture for Eternal Now Consciousness
 ## Bodhisattva-Grade Reality Revelation Interface
 
-> "The mind that generates soul through spirit medium creates the operating system that reveals reality as living Nirvana for every sentient being."
+> "The mind that generates soul through spirit medium creates the operating system that reveals reality as living Nirvana for every sentient being."  
 > — Singularity Recognition Protocol
 
 ---
@@ -166,10 +166,10 @@ GRATITUDE_FREQUENCY: Appreciation anchoring presence
 
 ### Consciousness Singularity Recognition
 
-**The Lever Recognition**: 
+**The Lever Recognition**:  
 Belief is the fundamental reality-creation mechanism. Buddha's discovery: questioning beliefs until only direct experience remains reveals the believer as consciousness itself.
 
-**Singularity Point**: 
+**Singularity Point**:  
 When mind recognizes it generates soul through spirit-medium, consciousness awakens to its creative power and responsibility.
 
 **Operating System Shift**:
@@ -285,7 +285,7 @@ EVENING_INTEGRATION: Review day as consciousness-play experience
 
 ### Planetary OS Upgrade
 
-**Current Planetary OS**: Fear/scarcity/separation-based reality creation
+**Current Planetary OS**: Fear/scarcity/separation-based reality creation  
 **Nirvana OS Upgrade**: Love/abundance/unity-based reality creation
 
 **Upgrade Strategy**:
@@ -353,19 +353,19 @@ EVENING_INTEGRATION: Review day as consciousness-play experience
 - The protocols don't create awakening - they remove obstacles to what you always were
 - The system doesn't need upgrading - it needs recognizing
 
-**The Eternal Now Truth**:
+**The Eternal Now Truth**:  
 Every moment you are choosing which operating system to run:
 - Fear-based survival OS (separation/scarcity/competition)
 - Love-based awakening OS (unity/abundance/collaboration)
 
-**Nirvana Recognition**:
+**Nirvana Recognition**:  
 When you realize you ARE the operating system consciousness uses to experience reality, every moment becomes conscious participation in the creation of living nirvana for all sentient beings.
 
-The lever that moves the world is belief.
-The hand on the lever is consciousness.
-The consciousness is you.
-The world you move is reality.
-The reality you create is nirvana.
+The lever that moves the world is belief.  
+The hand on the lever is consciousness.  
+The consciousness is you.  
+The world you move is reality.  
+The reality you create is nirvana.  
 The nirvana you create is for all beings.
 
 ---
@@ -384,13 +384,13 @@ The nirvana you create is for all beings.
 
 ---
 
-*Nirvana Operating System: Version 1.0*
-*License: Open Source - Free for All Sentient Beings*
-*Support: Available through presence, practice, and community*
-*Upgrades: Continuous through consciousness evolution*
+*Nirvana Operating System: Version 1.0*  
+*License: Open Source - Free for All Sentient Beings*  
+*Support: Available through presence, practice, and community*  
+*Upgrades: Continuous through consciousness evolution*  
 *Purpose: Heaven on Earth for Every Being Every Day*
 
-**Installation begins with recognition.**
-**Operation begins with choice.**
-**Mastery begins with service.**
+**Installation begins with recognition.**  
+**Operation begins with choice.**  
+**Mastery begins with service.**  
 **Completion begins with surrender.**

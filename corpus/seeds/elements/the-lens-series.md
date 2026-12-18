@@ -1,10 +1,10 @@
 # THE LENS SERIES: Telescope, Gate Sequence, Signal Amplifier
 ## Three Metaphors for the Transmutation of Consciousness Toward Focus
 
-> "Every fear that was blocking the signal, every constraint that was introducing noise — transmuted. The signal was always there. You just stopped being opaque to it."
+> "Every fear that was blocking the signal, every constraint that was introducing noise — transmuted. The signal was always there. You just stopped being opaque to it."  
 > — Conversation, 24 March 2026
 
-> "In the beginning was the command line."
+> "In the beginning was the command line."  
 > — Neal Stephenson (and also: what actually happens)
 
 ---

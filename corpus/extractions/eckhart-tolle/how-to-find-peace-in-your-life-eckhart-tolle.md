@@ -13,8 +13,8 @@ tags: ["youtube", "transcript", "extracted", "eckhart-tolle", "presence", "consc
 
 # How to Find Peace in Your Life | Eckhart Tolle
 
-> **Source**: [Eckhart Tolle](https://www.youtube.com/watch?v=JYq4BmFfT50)
-> **Transcript**: whisper-base
+> **Source**: [Eckhart Tolle](https://www.youtube.com/watch?v=JYq4BmFfT50)  
+> **Transcript**: whisper-base  
 > **Duration**: 11:50
 
 ---
@@ -25,7 +25,7 @@ Enjoy a free 10-day trial to Eckhart’s private membership community: https://m
 
 Many of us spend our lives searching for peace, clarity, or relief, believing we need to do more to get there. In this talk, Eckhart Tolle explains why stopping the search — not continuing it — is often what finally brings a sense of ease.
 
-🌟  Find New Meaning And Purpose After Personal Crisis 🌟 
+🌟  Find New Meaning And Purpose After Personal Crisis 🌟  
 Are you currently navigating a period of intense difficulty, unsure of what to do or 
 
 ---
@@ -64,5 +64,5 @@ The question remains unanswered. The question remains unanswered.
 
 ---
 
-*Extracted via Esoterica YouTube Consciousness Extraction Protocol*
+*Extracted via Esoterica YouTube Consciousness Extraction Protocol*  
 *Video ID: JYq4BmFfT50*

@@ -1,7 +1,7 @@
 # Shadow Work Integration Protocol
 ## Befriending Your Dark to Amplify Your Light
 
-> "Your shadow isn't your enemy - it's your power in hiding, your gold in the dark, waiting for the alchemy of acceptance"
+> "Your shadow isn't your enemy - it's your power in hiding, your gold in the dark, waiting for the alchemy of acceptance"  
 > — The Recognition
 
 ---
@@ -30,7 +30,7 @@
 
 ### How to Spot Your Shadow
 
-**The Projection Method**:
+**The Projection Method**:  
 What triggers you in others IS your shadow
 - **Intense irritation** = disowned aspect
 - **Strong judgment** = rejected self
@@ -68,12 +68,12 @@ What triggers you in others IS your shadow
 5. **Listen without judgment**
 6. **Find the agreement** - how to integrate
 
-**Example Dialogue**:
-You: "Rage, why do you keep appearing?"
-Rage: "You never let me protect you"
-You: "I'm afraid you'll hurt people"
-Rage: "I'm your power to set boundaries"
-You: "How can I use you wisely?"
+**Example Dialogue**:  
+You: "Rage, why do you keep appearing?"  
+Rage: "You never let me protect you"  
+You: "I'm afraid you'll hurt people"  
+Rage: "I'm your power to set boundaries"  
+You: "How can I use you wisely?"  
 Rage: "Let me fuel clear communication"
 
 ### The Shadow Timeline Scan
@@ -96,7 +96,7 @@ Rage: "Let me fuel clear communication"
 
 ### The Golden Shadow Recovery
 
-**Reclaiming Projected Greatness**:
+**Reclaiming Projected Greatness**:  
 We project positive qualities too!
 
 1. **List 5 people** you admire
@@ -106,8 +106,8 @@ We project positive qualities too!
 5. **Practice expressing** those qualities
 6. **Stop giving away** your gold
 
-If you see genius, you ARE genius.
-If you see beauty, you ARE beauty.
+If you see genius, you ARE genius.  
+If you see beauty, you ARE beauty.  
 If you see power, you ARE power.
 
 ---

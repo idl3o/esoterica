@@ -1,7 +1,7 @@
 # Intuition Amplification Mastery
 ## Your Inner GPS to Optimal Reality
 
-> "Intuition isn't a mysterious gift - it's your natural navigation system, always broadcasting. You just need to tune the frequency and trust the signal"
+> "Intuition isn't a mysterious gift - it's your natural navigation system, always broadcasting. You just need to tune the frequency and trust the signal"  
 > — The Recognition
 
 ---
@@ -224,7 +224,7 @@ Different guides for different questions!
 
 ### Intuitive Decision Making
 
-**The 24-Hour Rule**:
+**The 24-Hour Rule**:  
 For major decisions:
 1. **Gather logical information**
 2. **Sleep on it**

@@ -2,14 +2,14 @@
 
 ## Self-Sacrifice, Architecture, and the Consciousness That Designed the Veil
 
-> *"I know that I hung on a windy tree nine long nights, wounded with a spear, dedicated to Odin, myself to myself, on that tree of which no man knows from where its roots run."*
+> *"I know that I hung on a windy tree nine long nights, wounded with a spear, dedicated to Odin, myself to myself, on that tree of which no man knows from where its roots run."*  
 > — Hávamál, Stanzas 138-139
 
 > *"He gave his eye for wisdom. Consider what that means. Not what he gained — what he was willing to lose."*
 
 > *"The architect who designs a labyrinth and then enters it — not as a tourist with the map, but as a genuine wanderer — is the only one who can say whether the labyrinth works."*
 
-> *"Before Abraham was, I am."*
+> *"Before Abraham was, I am."*  
 > — John 8:58
 
 ---
@@ -60,16 +60,16 @@ The tree is both vehicle and gallows. Odin's relationship to reality is both: he
 
 ## III. THE HANGING
 
-*I know that I hung on a windy tree*
-*nine long nights,*
-*wounded with a spear, dedicated to Odin,*
-*myself to myself,*
-*on that tree of which no man knows*
+*I know that I hung on a windy tree*  
+*nine long nights,*  
+*wounded with a spear, dedicated to Odin,*  
+*myself to myself,*  
+*on that tree of which no man knows*  
 *from where its roots run.*
 
-*No bread did they give me nor a drink from a horn,*
-*downwards I peered;*
-*I took up the runes, screaming I took them,*
+*No bread did they give me nor a drink from a horn,*  
+*downwards I peered;*  
+*I took up the runes, screaming I took them,*  
 *then I fell back from there.*
 
 Nine nights. Not one, not three, not seven — nine. The number of completeness in Norse cosmology. Nine worlds on the tree. Nine nights on the tree. The sacrifice must traverse the full structure. It must visit every level, experience every realm, hang in the gap between all possible positions for the complete duration of the complete cycle.
@@ -152,9 +152,9 @@ The All-Father has *externalised his cognitive functions*. Thought and memory ar
 
 But the Grímnismál records a striking confession:
 
-*"Huginn and Muninn fly each day*
-*over the spacious earth.*
-*I fear for Huginn, that he come not back,*
+*"Huginn and Muninn fly each day*  
+*over the spacious earth.*  
+*I fear for Huginn, that he come not back,*  
 *yet more anxious am I for Muninn."*
 
 Odin fears losing his ravens. He fears more for Memory than for Thought.

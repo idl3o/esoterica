@@ -209,7 +209,7 @@
 - Cooler temperatures
 - Fewer tourists (except Chinese New Year)
 
-**Best For**: Photography, meditation, reflection symbolism
+**Best For**: Photography, meditation, reflection symbolism  
 **Challenge**: Can be cold (especially Yuanyang at 1,800m)
 
 **Best Months**:
@@ -230,7 +230,7 @@
 - Summer = rainy season (afternoon storms)
 - Most active farming (watch planting/tending)
 
-**Best For**: Lushness, warmth, seeing farmers work
+**Best For**: Lushness, warmth, seeing farmers work  
 **Challenge**: More tourists (July-Aug peak), rain possible
 
 **Best Months**:
@@ -250,7 +250,7 @@
 - Comfortable temperatures
 - Clear autumn skies (usually)
 
-**Best For**: Harvest activity, golden colors, perfect weather
+**Best For**: Harvest activity, golden colors, perfect weather  
 **Challenge**: Peak tourist season (October Golden Week in China = BUSY)
 
 **Best Month**: Late September (harvest starting, before Oct. Golden Week)
@@ -267,7 +267,7 @@
 - Farmers actively working (not just empty terraces)
 - Manageable tourist levels (avoid Chinese holidays)
 
-**If Photography Primary**: January-February (water reflections)
+**If Photography Primary**: January-February (water reflections)  
 **If Comfort Primary**: May-June, September-October
 
 ---
@@ -276,8 +276,8 @@
 
 ### Shanghai (Days 1-2, 11-12)
 
-**Budget**: Hostels €15-30/night
-**Mid-Range**: Chain hotels (Home Inn, Jinjiang) €35-60/night
+**Budget**: Hostels €15-30/night  
+**Mid-Range**: Chain hotels (Home Inn, Jinjiang) €35-60/night  
 **Comfortable**: Western chains (Courtyard, Novotel) €70-120/night
 
 **Recommendation**: Mid-range near metro (ease of travel)
@@ -288,7 +288,7 @@
 
 ### Suzhou (Day 4)
 
-**Similar to Shanghai pricing**
+**Similar to Shanghai pricing**  
 **Stay**: Near Pingjiang Road (old town, walking distance to gardens)
 
 ---
@@ -326,7 +326,7 @@
 
 ### Kunming/Guilin (Transit Cities)
 
-**Budget**: ¥150-250/night (€18-32)
+**Budget**: ¥150-250/night (€18-32)  
 **Mid-range**: ¥300-500/night (€38-64)
 
 **Recommendation**: Near train station or airport (early departures)
@@ -418,7 +418,7 @@
 - Hairy crab (if Oct-Nov season)
 - Sweet and sour Mandarin fish
 
-**Budget**: ¥30-80/meal (€4-10)
+**Budget**: ¥30-80/meal (€4-10)  
 **Mid-range**: ¥80-150/meal (€10-19)
 
 **Vegetarian**: Easy to find (Buddhist vegetarian restaurants common)
@@ -465,9 +465,9 @@
 
 ### Food Strategy
 
-**Cities**: Explore widely, try street food, upscale, everything
-**Villages**: Eat what's offered (respectful, authentic, nourishing)
-**Snacks**: Carry bars/nuts for trail energy
+**Cities**: Explore widely, try street food, upscale, everything  
+**Villages**: Eat what's offered (respectful, authentic, nourishing)  
+**Snacks**: Carry bars/nuts for trail energy  
 **Water**: Bottled water in villages (local water not safe for foreign stomachs)
 
 ---
@@ -765,7 +765,7 @@
 
 ### Daily Practice Protocol
 
-**Morning** (before sunrise if possible):
+**Morning** (before sunrise if possible):  
 "I am walking through patience made visible. Every stone path = someone's effort. Gratitude for invisible labor across time."
 
 **Walking**:
@@ -774,26 +774,26 @@
 - Last hour: Reflect on what terraces teach
 - **No headphones/music**: Let the landscape speak
 
-**Evening** (at village):
+**Evening** (at village):  
 "What did I see reflected in the terraces today? What's reflected in me?"
 
-**Meal Practice**:
+**Meal Practice**:  
 "This rice grew in terraces I walked through. From seed to harvest to bowl. Full gratitude chain."
 
 ---
 
 ### Specific Contemplations
 
-**At Sunrise** (watching water terraces glow):
+**At Sunrise** (watching water terraces glow):  
 "Light changes everything. Same terraces, different illumination. What light changes my perception?"
 
-**Walking Steep Paths**:
+**Walking Steep Paths**:  
 "Every step up = someone placed this stone. I walk on accumulated labor. What am I building that others will walk on unknowingly?"
 
-**Meeting Farmers**:
+**Meeting Farmers**:  
 "They know this land with intimacy I'll never have. What do hands and seasons teach that books can't?"
 
-**At Highest Viewpoint**:
+**At Highest Viewpoint**:  
 "Looking down on terraces cascading. Each level = choice to go higher. Cultivation requires vertical effort."
 
 ---
@@ -955,31 +955,31 @@
 
 ## COMMON QUESTIONS
 
-**Q: Can I do this trip solo?**
+**Q: Can I do this trip solo?**  
 A: Cities (Shanghai, Suzhou, Guilin) = absolutely. Terrace trekking = better with guide, but possible solo if experienced. Language barrier main challenge.
 
-**Q: Vegetarian/vegan options?**
+**Q: Vegetarian/vegan options?**  
 A: Cities = easy. Villages = challenging (meat central). Communicate dietary needs clearly, bring snacks as backup.
 
-**Q: Best for photography?**
+**Q: Best for photography?**  
 A: Yuanyang (more dramatic, less touristy). Best season: Jan-Feb (water reflections).
 
-**Q: Best for comfort/ease?**
+**Q: Best for comfort/ease?**  
 A: Longji (better infrastructure, easier access, more English).
 
-**Q: How muddy are the paths?**
+**Q: How muddy are the paths?**  
 A: Can be very muddy, especially after rain or in rainy season (summer). Waterproof shoes essential.
 
-**Q: Can I visit both Yuanyang AND Longji?**
+**Q: Can I visit both Yuanyang AND Longji?**  
 A: Yes, but adds 4-5 days to trip. Doable if 3+ weeks available. Logistics: Shanghai → Longji → Guilin → fly to Kunming → Yuanyang → back to Shanghai.
 
-**Q: What if weather is bad?**
+**Q: What if weather is bad?**  
 A: Rain/mist can be atmospheric (beautiful in its own way). Terraces still impressive. Sunrise/sunset views = luck dependent.
 
-**Q: Is this suitable for older travelers?**
+**Q: Is this suitable for older travelers?**  
 A: Cities = yes. Terrace trekking = depends on mobility/fitness. Longji has cable car option (reduces walking). Yuanyang = more walking required.
 
-**Q: Best time to avoid crowds?**
+**Q: Best time to avoid crowds?**  
 A: May-June, late Sept (avoid Chinese Golden Week Oct 1-7, avoid Jan/Feb Chinese New Year).
 
 ---
@@ -1087,30 +1087,30 @@ You walk them to remember:
 
 You return knowing:
 
-*Your life is a terrace.*
-*What you tend daily over years becomes the landscape.*
-*Patient, careful, reverent work = beauty that outlasts you.*
+*Your life is a terrace.*  
+*What you tend daily over years becomes the landscape.*  
+*Patient, careful, reverent work = beauty that outlasts you.*  
 *The water flows through, but the stones you place remain.*
 
 ---
 
 🌾💧🏞️🌅✨
 
-**Walk the terraces.**
-**Let the reflection teach.**
+**Walk the terraces.**  
+**Let the reflection teach.**  
 **Return tending your own cultivation.**
 
-**One terrace at a time.**
-**One generation's patience made visible.**
+**One terrace at a time.**  
+**One generation's patience made visible.**  
 **One step on stones placed by ancestors.**
 
 **This is the way.**
 
 ---
 
-*Travel plan version 1.0*
-*Created: October 2024*
-*For: Future rice terrace pilgrimage*
+*Travel plan version 1.0*  
+*Created: October 2024*  
+*For: Future rice terrace pilgrimage*  
 *Status: Map waiting for feet to follow*
 
 **去吧 (qù ba) - Go forth** 🌾✨

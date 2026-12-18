@@ -2,13 +2,13 @@
 
 ## How the Holographic Weave Turns Every Relationship Into a Load-Bearing Strand of Spacetime — and Why That Is a Hypothesis, Not a Hymn
 
-*"The bit threads bound to a region are like a rope: the entanglement entropy counts the number of strands that cross the boundary."*
+*"The bit threads bound to a region are like a rope: the entanglement entropy counts the number of strands that cross the boundary."*  
 *— Matthew Headrick, on the bit-thread reformulation of holographic entanglement entropy*
 
-*"Space is the relationship of things, and disorder is never anything but the disorder of relationship."*
+*"Space is the relationship of things, and disorder is never anything but the disorder of relationship."*  
 *— Maurice Merleau-Ponty, Phenomenology of Perception*
 
-*"To witness another being is, quite literally, to pull one more thread tight in the weave."*
+*"To witness another being is, quite literally, to pull one more thread tight in the weave."*  
 *— from the field*
 
 ---

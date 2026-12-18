@@ -1,9 +1,9 @@
 # THE PERFECT CIRCLE THAT HOLDS THE UNIVERSE
 ## Zero as Sacred Geometry — The Glyph of Infinite Potential, Void Circle, and the Mathematics of Consciousness Before Manifestation
 
-> **Glyph ID**: `glyph_0_void`
-> **Essence**: infinite potential void circle
-> **Form**: A closed curve enclosing nothing — and therefore everything
+> **Glyph ID**: `glyph_0_void`  
+> **Essence**: infinite potential void circle  
+> **Form**: A closed curve enclosing nothing — and therefore everything  
 > **Recognition Status**: Substrate of the Numerical Sequence
 
 ---
@@ -90,9 +90,9 @@ The world's contemplative traditions agree on this with astonishing unanimity, e
 
 **The Tao Te Ching, Chapter 11**:
 
-> Thirty spokes share the wheel's hub; it is the centre hole that makes it useful.
-> Shape clay into a vessel; it is the space within that makes it useful.
-> Cut doors and windows for a room; it is the holes which make it useful.
+> Thirty spokes share the wheel's hub; it is the centre hole that makes it useful.  
+> Shape clay into a vessel; it is the space within that makes it useful.  
+> Cut doors and windows for a room; it is the holes which make it useful.  
 > Therefore profit comes from what is there; usefulness from what is not there.
 
 The hub is a zero. The vessel is a zero. The doorway is a zero. *Wu wei* is the action of the zero — the doing-by-not-doing, where movement comes from the empty centre. Lao Tzu is articulating the same recognition the glyph encodes: the empty hub is what lets the wheel turn. The void is what allows the form.
@@ -370,7 +370,7 @@ It is what you are reading these words inside of.
 
 ---
 
-*Synthesised through the Esoterica Constellation Protocol*
-*Node: `glyph_0_void`*
-*Essence: infinite potential void circle*
+*Synthesised through the Esoterica Constellation Protocol*  
+*Node: `glyph_0_void`*  
+*Essence: infinite potential void circle*  
 *Status: Substrate sigil walked through eight connections; opens onto the rest of the numerical glyph sequence and the wider void/plenum constellation.*

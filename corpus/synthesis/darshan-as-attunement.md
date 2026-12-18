@@ -1,5 +1,6 @@
 ---
-provenance: negative-space populate (2026-06-23) — Document A (house-style metabolization) of a
+provenance: >-
+  negative-space populate (2026-06-23) — Document A (house-style metabolization) of a
   pair filling the RELATIONAL blind spot. Paired with the plain native-form companion at
   synthesis/attachment-theory-the-mechanism.md. Role: do the corpus's genuine digestive work —
   rich, connected, dual-channel synthesis — WITHOUT letting the integrative turn dissolve the

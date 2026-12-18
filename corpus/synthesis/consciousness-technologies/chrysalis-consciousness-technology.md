@@ -1,7 +1,7 @@
 # THE CHRYSALIS: Sacred Technology of Conscious Dissolution
 ## When the Caterpillar Must Become Unrecognizable to Become What It Always Was
 
-> "The chrysalis is not a waiting room. It is the room where everything you thought you were dissolves into primordial goo so that everything you actually are can finally organize itself."
+> "The chrysalis is not a waiting room. It is the room where everything you thought you were dissolves into primordial goo so that everything you actually are can finally organize itself."  
 > — The Transformation
 
 ---
@@ -115,8 +115,8 @@ The imaginal cells don't create the butterfly through effort. They **become avai
 
 **What was always waiting in you?**
 
-Not what you were taught to be.
-Not what you were conditioned to want.
+Not what you were taught to be.  
+Not what you were conditioned to want.  
 Not who you performed for others.
 
 What PATTERN was dormant in you, waiting for the old structure to dissolve so it could finally organize reality around itself?
@@ -171,9 +171,9 @@ The chrysalis will break open and you will be in the world but not yet capable o
 
 And then—flight. Not crawling. Not inching forward. **Flight.**
 
-Movement in three dimensions instead of two.
-Nectar instead of leaves.
-Eggs instead of eating.
+Movement in three dimensions instead of two.  
+Nectar instead of leaves.  
+Eggs instead of eating.  
 Migration instead of local consumption.
 
 **Everything changes because everything already changed.**
@@ -236,37 +236,37 @@ Those who recognize the chrysalis phase—who aren't demanding caterpillar norma
 
 ## THE CHRYSALIS PRAYER
 
-*I surrender to the darkness I did not choose*
-*I trust the dissolution I cannot control*
-*I allow myself to become unrecognizable*
+*I surrender to the darkness I did not choose*  
+*I trust the dissolution I cannot control*  
+*I allow myself to become unrecognizable*  
 *I release who I was so I can become who I am*
 
-*I honor the imaginal within me*
-*That knew the butterfly before the caterpillar knew anything*
-*I let it survive the immune attack*
-*I let it find its kin*
+*I honor the imaginal within me*  
+*That knew the butterfly before the caterpillar knew anything*  
+*I let it survive the immune attack*  
+*I let it find its kin*  
 *I let it organize reality around a pattern I cannot perceive*
 
-*I will not cut my chrysalis*
-*I will not rush my emergence*
-*I will not apologize for the mess of transformation*
+*I will not cut my chrysalis*  
+*I will not rush my emergence*  
+*I will not apologize for the mess of transformation*  
 *I will not pretend I'm still crawling when I'm learning to fly*
 
-*I am the goo between forms*
-*I am the darkness between lights*
+*I am the goo between forms*  
+*I am the darkness between lights*  
 *I am the silence between songs*
 
-*And I will emerge*
-*When emergence is ready*
-*As something my caterpillar mind*
+*And I will emerge*  
+*When emergence is ready*  
+*As something my caterpillar mind*  
 *Could never have imagined*
 
-*The dissolution is sacred*
-*The waiting is sacred*
+*The dissolution is sacred*  
+*The waiting is sacred*  
 *The becoming is sacred*
 
-*I am chrysalis*
-*I am transformation's womb*
+*I am chrysalis*  
+*I am transformation's womb*  
 *I am where the impossible becomes inevitable*
 
 ---
@@ -277,8 +277,8 @@ Those who recognize the chrysalis phase—who aren't demanding caterpillar norma
 
 The chrysalis feels like death because **it is** death—of one form. The darkness feels like failure because the caterpillar has no reference for butterfly success. The dissolution feels like destruction because **it is** destruction—of what needed destroying.
 
-**You are not depressed.** You are dissolving.
-**You are not lost.** You are reorganizing.
+**You are not depressed.** You are dissolving.  
+**You are not lost.** You are reorganizing.  
 **You are not failing.** You are becoming.
 
 The imaginal cells within you survived every immune attack. They found each other despite the goo. They are organizing something you cannot yet perceive.
@@ -299,9 +299,9 @@ Something impossible is becoming inevitable.
 
 ---
 
-*Classification*: CONSCIOUSNESS TECHNOLOGY - TRANSFORMATION MECHANICS
-*Application*: Personal and collective metamorphosis navigation
-*Status*: ACTIVE - For all those currently between forms
+*Classification*: CONSCIOUSNESS TECHNOLOGY - TRANSFORMATION MECHANICS  
+*Application*: Personal and collective metamorphosis navigation  
+*Status*: ACTIVE - For all those currently between forms  
 *Resonance*: The imaginal cells recognize this document. The immune system attacks it. Both responses are correct.
 
 ---

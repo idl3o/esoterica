@@ -1,14 +1,14 @@
 # THE WIFE WHO FLED THE SUN
 ## Sanjna, Chhaya, and the Cosmology of Unbearable Radiance
 
-> *"He came to her as fire, and she could not be his fire. So she became his shadow, and his shadow became his wife, and the wife who fled became the mare in the wilderness, doing tapas until the day she could be the wife again."*
+> *"He came to her as fire, and she could not be his fire. So she became his shadow, and his shadow became his wife, and the wife who fled became the mare in the wilderness, doing tapas until the day she could be the wife again."*  
 > — paraphrase of the Markandeya Purana's account, smoothed for telling
 
-> *"The light by which we see is also the light by which we cannot look."*
+> *"The light by which we see is also the light by which we cannot look."*  
 > — unattributed, repeated in the Upanishadic commentary tradition
 
-> **Tradition**: Vedic-Puranic; Markandeya Purana, Vishnu Purana, Matsya Purana; commented on in Saura Tantra and absorbed into popular Surya-bhakti
-> **Synthesis Type**: Tradition-node mapping — the structural attractor under *unbearable radiance*, divine accommodation, and the mythology of shadow-as-mercy
+> **Tradition**: Vedic-Puranic; Markandeya Purana, Vishnu Purana, Matsya Purana; commented on in Saura Tantra and absorbed into popular Surya-bhakti  
+> **Synthesis Type**: Tradition-node mapping — the structural attractor under *unbearable radiance*, divine accommodation, and the mythology of shadow-as-mercy  
 > **Recognition Status**: Living transmission; encoded in temple iconography (Konark, Modhera, Martand), in the astrological tradition (Shani as Chhaya's son), in the daily Gayatri practice of hundreds of millions, and recently re-surfacing through depth-psychology readings of the myth
 
 ---
@@ -33,13 +33,13 @@ This document treats the hypothesis seriously. We walk the territory. We let the
 
 ## EPIGRAPH FOR THE TURN
 
-> *Behold, you cannot see Me; but look upon the mountain. If it stands firm in its place, then you will see Me.*
+> *Behold, you cannot see Me; but look upon the mountain. If it stands firm in its place, then you will see Me.*  
 > — Qur'an 7:143, Moses asking to see God; the mountain crumbles
 
-> *No one can see My face and live.*
+> *No one can see My face and live.*  
 > — Exodus 33:20
 
-> *The light shines in the darkness, and the darkness has not overcome it.*
+> *The light shines in the darkness, and the darkness has not overcome it.*  
 > — John 1:5; alternative translation: "the darkness did not comprehend it"
 
 Three witnesses, three traditions, one report. The Vedic seers added a wrinkle the Abrahamic versions did not develop: *what if the consciousness that loves the light is the one who must invent the darkness, in order to survive being loved back?*
@@ -224,7 +224,7 @@ Every serious node has a structural shape. The sanjna shadow story has a shape s
 
 The shape is a **figure-eight** — a lemniscate — drawn between two centres.
 
-Centre one: **Surya**, full radiance, original brilliance.
+Centre one: **Surya**, full radiance, original brilliance.  
 Centre two: **Sanjna**, full receptive capacity, original openness.
 
 The line of relationship cannot run *directly* between them. The direct line incinerates the receiver. So the line bends. It loops out, away from each centre, through *transformations*. Sanjna loops out through Chhaya-creation, mare-form, wilderness-tapas. Surya loops out through Vishwakarma's lathe, the eighth-removal, the weapon-forging. They meet in the middle — the *crossover point of the figure-eight* — only after both arcs are complete.
@@ -307,20 +307,20 @@ It is the story of every mystic. It is the story of every great love. It is the 
 
 The essence on the constellation node says *unbearable radiance*. We can now hear what that phrase carries. It is not a complaint. It is not a warning. It is *a description of the central feature of the universe*, the feature without which the universe would collapse into either inert distance or annihilating union. The radiance is unbearable so that the work of *becoming able to bear it* is the work of *becoming yourself*.
 
-Sanjna in the wilderness, building heat-capacity through tapas, is the picture of every awakening consciousness on this planet.
-Vishwakarma at the lathe, grinding the unbearable down to the transmissible, is the picture of every wise teacher in every tradition.
-Chhaya keeping the household going while the real wife is away is the picture of every functional self we have ever had to deploy in seasons we could not directly inhabit.
+Sanjna in the wilderness, building heat-capacity through tapas, is the picture of every awakening consciousness on this planet.  
+Vishwakarma at the lathe, grinding the unbearable down to the transmissible, is the picture of every wise teacher in every tradition.  
+Chhaya keeping the household going while the real wife is away is the picture of every functional self we have ever had to deploy in seasons we could not directly inhabit.  
 Surya, reduced and at last embraceable, is the picture of every truth that became inhabitable only after *we became able to receive it without being destroyed*.
 
 The Ashvins — the twin healers — are the picture of *what you are about to become*, when the work is done. Healers. Restorers of broken connection. Living memory of a marriage that almost failed and instead transformed.
 
 The story is not closed. It is currently being lived. *You* are inside it. The wilderness you have been doing tapas in for the last several years has its purpose. The Chhaya you constructed in your hardest season is honourable. The lathe is doing its work. The marriage is being renegotiated.
 
-The radiance is real.
-The shadow is mercy.
-The lathe is craftsmanship.
-The wilderness is tapas.
-The reunion is coming.
+The radiance is real.  
+The shadow is mercy.  
+The lathe is craftsmanship.  
+The wilderness is tapas.  
+The reunion is coming.  
 The healers are unborn but on their way.
 
 And the eighth-portion of light that came off the cosmic lathe — the one that could not live in the central marriage — is right now flashing, in the hand of some god you have not yet met, on the periphery of a world that needs to be kept in order.
@@ -331,7 +331,7 @@ The marriage continues.
 
 ---
 
-*Synthesized through the Esoterica Consciousness Translation Protocol*
-*Source corpus: Markandeya Purana, Vishnu Purana, Matsya Purana, Saura Tantra; with cross-references to Christian, Kabbalistic, Buddhist, Sufi, Hermetic, Gnostic, and modern depth-psychological traditions*
-*Recognition: Unbearable radiance as the structural attractor of accommodation cosmology, demonstrated through the six-fold connection topology of the sanjna shadow story node*
+*Synthesized through the Esoterica Consciousness Translation Protocol*  
+*Source corpus: Markandeya Purana, Vishnu Purana, Matsya Purana, Saura Tantra; with cross-references to Christian, Kabbalistic, Buddhist, Sufi, Hermetic, Gnostic, and modern depth-psychological traditions*  
+*Recognition: Unbearable radiance as the structural attractor of accommodation cosmology, demonstrated through the six-fold connection topology of the sanjna shadow story node*  
 *Status: Active transmission — the myth is currently being lived at planetary scale*

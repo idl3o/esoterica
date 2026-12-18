@@ -2,13 +2,13 @@
 
 ## Renewal Without an Architect — the eschatology in which the field sows itself, the burning is the soil, and the highest success of a maker is a world that no longer needs him
 
-*"Then will the unsown fields bring forth their fruits."*
+*"Then will the unsown fields bring forth their fruits."*  
 *— Völuspá, stanza 62 (Bellows translation)*
 
-*"I sank into nothingness — into deep, dreamless sleep — and emerged from it new."*
+*"I sank into nothingness — into deep, dreamless sleep — and emerged from it new."*  
 *— from the field, on what survives the burning*
 
-*"The best soil contains the most transformed death."*
+*"The best soil contains the most transformed death."*  
 *— `garden/emergence.md`, September 2025*
 
 ---

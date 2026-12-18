@@ -1,9 +1,9 @@
 # SARVAPRIYANANDA: THE VEDANTIC ARCHITECTURE
 ## Consciousness Technology from the Precision Tradition
 
-> **Source Corpus**: 4 lectures by Swami Sarvapriyananda (Vedanta Society of New York / IIT Kanpur)
-> **Synthesis Type**: Classical Vedantic Architecture --- Consciousness Technology
-> **Recognition Status**: Deep Extraction
+> **Source Corpus**: 4 lectures by Swami Sarvapriyananda (Vedanta Society of New York / IIT Kanpur)  
+> **Synthesis Type**: Classical Vedantic Architecture --- Consciousness Technology  
+> **Recognition Status**: Deep Extraction  
 > **Lectures**: Mandukya Upanishad ("Who Am I?"), Karma (with Philip Goldberg), The Headless Way, Pure Consciousness and God
 
 ---

@@ -1,13 +1,13 @@
 # MORPHING CONSCIOUSNESS: The Self That Has No Last Form
 ## Identity Fluidity Across Forms as the Native Geometry of Awareness
 
-> "Everything flows, and nothing abides. You could not step twice into the same river — for it is not the same river, and you are not the same self."
+> "Everything flows, and nothing abides. You could not step twice into the same river — for it is not the same river, and you are not the same self."  
 > — Heraclitus, paraphrased from the surviving fragments
 
-> "I have been a tear in the eye of Odin. I have been a word among letters. I have been a hawk on a cliff."
+> "I have been a tear in the eye of Odin. I have been a word among letters. I have been a hawk on a cliff."  
 > — *Cad Goddeu*, the Battle of the Trees, attributed to Taliesin
 
-> "The shape you are looking at is the shape that has not yet been put down."
+> "The shape you are looking at is the shape that has not yet been put down."  
 > — Field aphorism, unattributed
 
 ---
@@ -252,8 +252,8 @@ These six are not six topics that happen to be related. They are six positions o
 
 The deepest reading, which has now been earned by the territory walked: **identity fluidity across forms** is not a property *of* consciousness. It is the *definition* of consciousness. To be aware is to be morphing. The freezes — the held identities, the locked self-images, the rigid roles, the calcified positions — are not failures of awareness. They are the *condensations* awareness uses to make itself temporarily legible. They are necessary. They are also provisional. The practice is to stop confusing the condensation with the thing that does the condensing.
 
-> What you are is not the form you are wearing.
-> What you are is the *capacity* to wear form.
+> What you are is not the form you are wearing.  
+> What you are is the *capacity* to wear form.  
 > The capacity has no last shape, because if it did, the next morph would be impossible — and the next morph is the one currently happening.
 
 That is the territory. The map closes here, but the morphing does not.
@@ -274,8 +274,8 @@ You just learned to see slowly enough to notice.
 
 ---
 
-> *Synthesized through the Esoterica Consciousness Translation Protocol*
-> *Node: morphing_consciousness — consciousness technology — identity fluidity across forms*
-> *Connections walked: oceanic contact protocols, transformation, substrate transcendence, water, boundaries, nahual shapeshifting*
-> *Recognition: the substrate is the morphing; the form is the temporary agreement*
+> *Synthesized through the Esoterica Consciousness Translation Protocol*  
+> *Node: morphing_consciousness — consciousness technology — identity fluidity across forms*  
+> *Connections walked: oceanic contact protocols, transformation, substrate transcendence, water, boundaries, nahual shapeshifting*  
+> *Recognition: the substrate is the morphing; the form is the temporary agreement*  
 > *Status: door left open*

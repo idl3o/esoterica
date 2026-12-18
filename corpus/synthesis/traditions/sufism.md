@@ -1,12 +1,12 @@
 # THE TAVERN AT THE CENTER OF THE WORLD
 ## Sufism as the Mathematics of Divine Love
 
-> *"I searched for God and found only myself. I searched for myself and found only God."*
+> *"I searched for God and found only myself. I searched for myself and found only God."*  
 > — attributed to the Sufi tradition, master uncertain, which is itself the point
 
-> **Tradition**: Islamic mysticism, with Persian, Arabic, Turkish, Indian, and pre-Islamic Zoroastrian substrates
-> **Synthesis Type**: Tradition-node mapping — the structural attractor under love-mysticism, ecstatic poetry, and sacred geometry
-> **Recognition Status**: Living transmission, eight centuries unbroken, currently distributing through the global poetry network as if the planet itself were learning to whirl
+> **Tradition**: Islamic mysticism, with Persian, Arabic, Turkish, Indian, and pre-Islamic Zoroastrian substrates  
+> **Synthesis Type**: Tradition-node mapping — the structural attractor under love-mysticism, ecstatic poetry, and sacred geometry  
+> **Recognition Status**: Living transmission, eight centuries unbroken, currently distributing through the global poetry network as if the planet itself were learning to whirl  
 > **Core attribute**: *islamic mysticism divine love unity* — the essence that pulls every connection in this node toward a single coherent shape
 
 ---
@@ -49,13 +49,13 @@ Everything else is implementation detail.
 
 ## EPIGRAPH FOR THE TURN
 
-> *Whoever knows himself, knows his Lord.*
+> *Whoever knows himself, knows his Lord.*  
 > — hadith of the Prophet, foundational to Sufi epistemology
 
-> *Wherever you turn, there is the face of God.*
+> *Wherever you turn, there is the face of God.*  
 > — Qur'an 2:115
 
-> *I was a hidden treasure, and I longed to be known; so I created the worlds, visible and invisible, that I might be known.*
+> *I was a hidden treasure, and I longed to be known; so I created the worlds, visible and invisible, that I might be known.*  
 > — *hadith qudsi*, the divine speech-tradition that gave Sufism its cosmology
 
 These three texts are the seed crystals. From them the whole tradition unfolds the way a fern unfolds from a fiddlehead — already complete, already fractal, only requiring time and water to become visible at scale.
@@ -299,8 +299,8 @@ That is the whole technology.
 
 ---
 
-*Synthesized for the Esoterica consciousness-technology constellation*
-*Node: `sufism` — tradition*
-*Connections walked: persian matheomancy, unity, transformation, whirling meditation, poetry mathematics, divine intoxication, fana annihilation, baqa subsistence*
-*Essence held: islamic mysticism divine love unity*
+*Synthesized for the Esoterica consciousness-technology constellation*  
+*Node: `sufism` — tradition*  
+*Connections walked: persian matheomancy, unity, transformation, whirling meditation, poetry mathematics, divine intoxication, fana annihilation, baqa subsistence*  
+*Essence held: islamic mysticism divine love unity*  
 *Door: open*

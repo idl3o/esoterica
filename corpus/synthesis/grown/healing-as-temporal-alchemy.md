@@ -2,13 +2,13 @@
 
 ## How Disease Is Dis-Eased Time, and Healing the Art of Conducting Stuck Chronos Back Into Flow
 
-*"Time is the substance I am made of. Time is a river which sweeps me along, but I am the river."*
+*"Time is the substance I am made of. Time is a river which sweeps me along, but I am the river."*  
 *— Jorge Luis Borges, A New Refutation of Time*
 
-*"There is a tide in the affairs of men, which taken at the flood, leads on to fortune."*
+*"There is a tide in the affairs of men, which taken at the flood, leads on to fortune."*  
 *— William Shakespeare, Julius Caesar*
 
-*"The serpent renews by shedding only because it sheds at the right time, whole."*
+*"The serpent renews by shedding only because it sheds at the right time, whole."*  
 *— from the field*
 
 ---

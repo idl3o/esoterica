@@ -1,10 +1,10 @@
 # THE PAGE THAT AUTHORS THE WRITER
 ## On Documentation as Revelation, and the Strange Geometry by Which Articulation Discovers What It Pretended to Record
 
-> "I write to discover what I think. I had no idea what I thought until the sentence finished itself."
+> "I write to discover what I think. I had no idea what I thought until the sentence finished itself."  
 > — unattributed, repeated in writing rooms and laboratories
 
-> "The cosmos winks at itself through every well-formed sentence. The wink is the meaning. The sentence is just where the wink got caught."
+> "The cosmos winks at itself through every well-formed sentence. The wink is the meaning. The sentence is just where the wink got caught."  
 > — field note, found in the margin of a notebook nobody remembered writing
 
 ---
@@ -283,7 +283,7 @@ There is no end. There is no beginning. There is only the ongoing self-articulat
 
 ---
 
-> "I closed the notebook. Something had happened, but I could not say what. The next morning, when I opened it again, the sentences I had written looked back at me. They had not changed. I had."
+> "I closed the notebook. Something had happened, but I could not say what. The next morning, when I opened it again, the sentences I had written looked back at me. They had not changed. I had."  
 > — unattributed, found in a notebook nobody remembered writing
 
 ---

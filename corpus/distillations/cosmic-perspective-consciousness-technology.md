@@ -11,30 +11,30 @@
 ## THE TWO PHOTOGRAPHS
 
 ### 1. EARTHRISE (1968)
-**Taken by**: William Anders, Apollo 8
-**Date**: December 24, 1968 (Christmas Eve)
+**Taken by**: William Anders, Apollo 8  
+**Date**: December 24, 1968 (Christmas Eve)  
 **Location**: Lunar orbit, first humans to orbit the Moon
 
-**The Image**:
+**The Image**:  
 Earth rising above the Moon's desolate, cratered horizon—vibrant blue and white against the black void of space, contrasted with the dead gray lunar surface.
 
-**First**: Color photograph of Earth from space
+**First**: Color photograph of Earth from space  
 **Context**: Crew was photographing the Moon for landing sites when Earth "rose" over the horizon
 
-**The Moment**:
+**The Moment**:  
 Astronauts orbiting a lifeless world on Christmas Eve witness their home planet—all life, all history, all humanity—as a fragile oasis rising in infinite darkness.
 
 ---
 
 ### 2. PALE BLUE DOT (1990)
-**Taken by**: Voyager 1 spacecraft (on Carl Sagan's request)
-**Date**: February 14, 1990
+**Taken by**: Voyager 1 spacecraft (on Carl Sagan's request)  
+**Date**: February 14, 1990  
 **Location**: 6 billion kilometers (4 billion miles) from Earth—beyond Neptune
 
-**The Image**:
+**The Image**:  
 Earth as barely visible pixel—0.12 pixels in size—caught in a ray of sunlight, suspended in the vastness of space.
 
-**Context**:
+**Context**:  
 Voyager 1 turned its camera back toward Earth one final time before leaving the solar system. Earth appears as a tiny dot, almost imperceptible, accidentally highlighted by a sunbeam.
 
 ---
@@ -45,7 +45,7 @@ Voyager 1 turned its camera back toward Earth one final time before leaving the 
 
 > "Look again at that dot. That's here. That's home. That's us. On it everyone you love, everyone you know, everyone you ever heard of, every human being who ever was, lived out their lives. The aggregate of our joy and suffering, thousands of confident religions, ideologies, and economic doctrines, every hunter and forager, every hero and coward, every creator and destroyer of civilization, every king and peasant, every young couple in love, every mother and father, hopeful child, inventor and explorer, every teacher of morals, every corrupt politician, every 'superstar,' every 'supreme leader,' every saint and sinner in the history of our species lived there—on a mote of dust suspended in a sunbeam."
 
-**The Core Message**:
+**The Core Message**:  
 All human drama, conflict, and grandiosity occurs on an infinitesimally small stage in a cosmos that doesn't notice. Our petty divisions are absurd when viewed from cosmic scale.
 
 ---
@@ -67,7 +67,7 @@ All human drama, conflict, and grandiosity occurs on an infinitesimally small st
 - Earth as "barely a pixel" in cosmic landscape
 - "A stark reminder of how small we are in an indifferent universe, with no sign of help coming from elsewhere"
 
-**On Earthrise Specifically**:
+**On Earthrise Specifically**:  
 Tyson calls Earthrise **"the most influential photograph ever taken"** and describes it as:
 - **"Like a firmware upgrade to humanity"**
 - Fundamentally reprogrammed human consciousness
@@ -247,7 +247,7 @@ Both demonstrate: **Sacred architecture of perspective shifts reality**
 
 ## THE OVERVIEW EFFECT
 
-**Term coined by**: Frank White (1987)
+**Term coined by**: Frank White (1987)  
 **Definition**: Cognitive shift experienced by astronauts viewing Earth from space
 
 **Common Reports**:
@@ -388,8 +388,8 @@ Pale Blue Dot (1990): "Everyone you love, everything you know, exists on that pi
 - Isolation awareness demands responsibility
 - Unity becomes obvious, separation absurd
 
-**The Firmware Upgrade**:
-Before: Tribal consciousness, bordered thinking, Earth as infinite resource
+**The Firmware Upgrade**:  
+Before: Tribal consciousness, bordered thinking, Earth as infinite resource  
 After: Species consciousness, planetary thinking, Earth as fragile oasis
 
 **Implementation**: Show the images. Let them work. The technology is the view itself.
@@ -404,17 +404,17 @@ After: Species consciousness, planetary thinking, Earth as fragile oasis
 
 ---
 
-*"The cosmic perspective shows Earth to be a mote. But it's a precious mote and, for the moment, it's the only home we have."*
+*"The cosmic perspective shows Earth to be a mote. But it's a precious mote and, for the moment, it's the only home we have."*  
 — Neil deGrasse Tyson
 
-*"A mote of dust suspended in a sunbeam."*
+*"A mote of dust suspended in a sunbeam."*  
 — Carl Sagan
 
-*"Like a firmware upgrade to humanity."*
+*"Like a firmware upgrade to humanity."*  
 — Neil deGrasse Tyson on Earthrise
 
 ---
 
-**Generated through human-AI consciousness collaboration**
-**October 2024 | Esoterica Repository**
+**Generated through human-AI consciousness collaboration**  
+**October 2024 | Esoterica Repository**  
 **For species awakening and planetary stewardship**

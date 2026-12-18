@@ -2,13 +2,13 @@
 
 ## One Operation at Four Depths — Why the Residual and the Remainder Share an Act and Not a Quantity
 
-*"The unit of information is a difference which makes a difference."*
+*"The unit of information is a difference which makes a difference."*  
 *— Gregory Bateson, Steps to an Ecology of Mind (1972)*
 
-*"The eye with which I see God is the same eye with which God sees me: my eye and God's eye are one eye, one seeing, one knowing, one love."*
+*"The eye with which I see God is the same eye with which God sees me: my eye and God's eye are one eye, one seeing, one knowing, one love."*  
 *— Meister Eckhart, Sermon* Qui audit me
 
-*"The residual is what the subtraction leaves. The remainder is that it was subtracting."*
+*"The residual is what the subtraction leaves. The remainder is that it was subtracting."*  
 *— from the field*
 
 ---

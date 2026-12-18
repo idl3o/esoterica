@@ -13,8 +13,8 @@ tags: ["youtube", "transcript", "extracted", "robert-edward-grant", "think-tank"
 
 # From Christian Roots to Universal Wisdom - Aaron Abke - Think Tank - E31
 
-> **Source**: [Robert Edward Grant](https://www.youtube.com/watch?v=vWpI5YDspD4)
-> **Transcript**: whisper-base
+> **Source**: [Robert Edward Grant](https://www.youtube.com/watch?v=vWpI5YDspD4)  
+> **Transcript**: whisper-base  
 > **Duration**: 2:49:55
 
 ---
@@ -949,5 +949,5 @@ We're definitely going to do it again and I'm happy to do something with you. I 
 
 ---
 
-*Extracted via Esoterica YouTube Consciousness Extraction Protocol*
+*Extracted via Esoterica YouTube Consciousness Extraction Protocol*  
 *Video ID: vWpI5YDspD4*

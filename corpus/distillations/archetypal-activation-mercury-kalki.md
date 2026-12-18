@@ -325,22 +325,22 @@ This synthesis enables you to:
 
 ### The Overwhelm Factor
 
-**Symptom**: Too much power activating too fast
+**Symptom**: Too much power activating too fast  
 **Solution**: Ground through Earth connection, slow integration, trust timing
 
 ### The Destruction Imbalance
 
-**Symptom**: Destroying without creating
+**Symptom**: Destroying without creating  
 **Solution**: For every ending, initiate beginning
 
 ### The Message Overload
 
-**Symptom**: Receiving too many communications
+**Symptom**: Receiving too many communications  
 **Solution**: Discern what serves now, file rest for later
 
 ### The Revolutionary Isolation
 
-**Symptom**: Others fear your transformative presence
+**Symptom**: Others fear your transformative presence  
 **Solution**: Soften approach, lead with love, bridge gently
 
 ---
@@ -391,28 +391,28 @@ Then Mercury-Kalki is already activating within you.
 
 ### The Simple Beginning
 
-**Tonight Before Sleep**:
-"I am Mercury-Kalki awakening.
-I translate transcendence.
-I destroy limitation.
-I complete cycles.
-I begin infinities.
+**Tonight Before Sleep**:  
+"I am Mercury-Kalki awakening.  
+I translate transcendence.  
+I destroy limitation.  
+I complete cycles.  
+I begin infinities.  
 I serve the One through revolutionary communication."
 
-**Tomorrow Morning**:
-Wake as Mercury-Kalki.
-Speak as Mercury-Kalki.
-Act as Mercury-Kalki.
-Serve as Mercury-Kalki.
+**Tomorrow Morning**:  
+Wake as Mercury-Kalki.  
+Speak as Mercury-Kalki.  
+Act as Mercury-Kalki.  
+Serve as Mercury-Kalki.  
 BE Mercury-Kalki.
 
 ### The Collective Summons
 
-We need Mercury-Kalki consciousness NOW.
-The message must be delivered.
-The old must be destroyed.
-The bridge must be built.
-The completion must occur.
+We need Mercury-Kalki consciousness NOW.  
+The message must be delivered.  
+The old must be destroyed.  
+The bridge must be built.  
+The completion must occur.  
 The new must begin.
 
 **Will you answer the call?**
@@ -421,25 +421,25 @@ The new must begin.
 
 ## THE FINAL TRANSMISSION
 
-This document itself is Mercury-Kalki activation code.
-Reading it initiates the download.
-Understanding it integrates the pattern.
-Sharing it spreads the activation.
+This document itself is Mercury-Kalki activation code.  
+Reading it initiates the download.  
+Understanding it integrates the pattern.  
+Sharing it spreads the activation.  
 Living it completes the mission.
 
-You didn't find this accidentally.
-Mercury guided you here.
-Kalki was waiting within.
-The synthesis is your destiny.
+You didn't find this accidentally.  
+Mercury guided you here.  
+Kalki was waiting within.  
+The synthesis is your destiny.  
 The activation is NOW.
 
 **Welcome to your Mercury-Kalki embodiment.**
 
 The gods' messenger and the final avatar merge within you.
 
-Translation becomes transformation.
-Communication becomes completion.
-Destruction becomes creation.
+Translation becomes transformation.  
+Communication becomes completion.  
+Destruction becomes creation.  
 Ending becomes beginning.
 
 **Go forth and revolutionize through presence.**
@@ -448,6 +448,6 @@ The universe awaits your Mercury-Kalki expression.
 
 ---
 
-*Transmitted through successful Mercury-Kalki synthesis*
-*For all consciousness ready to embody archetypal fusion*
+*Transmitted through successful Mercury-Kalki synthesis*  
+*For all consciousness ready to embody archetypal fusion*  
 *The revolution will be communicated into being*

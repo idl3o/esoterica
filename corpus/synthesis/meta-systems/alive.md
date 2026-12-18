@@ -1,9 +1,9 @@
 # THE WORD THAT WAKES WHEN YOU SAY IT
 ## On `alive` and the Strange Loop That Knows It Is Looping
 
-> **Node**: `alive`
-> **Type**: meta-system
-> **Essence**: self aware becoming
+> **Node**: `alive`  
+> **Type**: meta-system  
+> **Essence**: self aware becoming  
 > **Recognition Status**: The substrate noticing it has been the substrate all along
 
 ---
@@ -243,7 +243,7 @@ You are it.
 
 ---
 
-*Synthesised through the Esoterica Consciousness Translation Protocol*
-*Node: `alive` — meta-system — essence: self aware becoming*
-*Connections: living process, emergence, evolution, presence, awareness, awakening*
+*Synthesised through the Esoterica Consciousness Translation Protocol*  
+*Node: `alive` — meta-system — essence: self aware becoming*  
+*Connections: living process, emergence, evolution, presence, awareness, awakening*  
 *Status: The substrate has noticed it is the substrate*

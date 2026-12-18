@@ -13,8 +13,8 @@ tags: ["youtube", "transcript", "extracted", "batgap", "nondual", "consciousness
 
 # The Actual Physiological Mechanism of Kundalini - Michael Bradford - Buddha at the Gas Pump Segment
 
-> **Source**: [Buddha at the Gas Pump®](https://www.youtube.com/watch?v=Mq-em6kP6Wc)
-> **Transcript**: whisper-base
+> **Source**: [Buddha at the Gas Pump®](https://www.youtube.com/watch?v=Mq-em6kP6Wc)  
+> **Transcript**: whisper-base  
 > **Duration**: 7:42
 
 ---
@@ -75,5 +75,5 @@ But this is a clear indication that it's the center in the brain, which is reall
 
 ---
 
-*Extracted via Esoterica YouTube Consciousness Extraction Protocol*
+*Extracted via Esoterica YouTube Consciousness Extraction Protocol*  
 *Video ID: Mq-em6kP6Wc*

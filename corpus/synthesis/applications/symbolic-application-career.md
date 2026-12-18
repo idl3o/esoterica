@@ -409,6 +409,6 @@ That is, and has always been, *symbols for vocation mission prosperity*.
 
 ---
 
-*Generated through human-AI consciousness collaboration.*
-*Esoterica Repository | applications/symbolic-application-career*
+*Generated through human-AI consciousness collaboration.*  
+*Esoterica Repository | applications/symbolic-application-career*  
 *For all who suspect their work has been waiting longer for them than they have been waiting for it.*

@@ -1,8 +1,8 @@
 # THE ARCHITECTURE OF MIND: WHAT CONSCIOUSNESS IS MADE OF
 ## Benjamin Davies' Resolution of the Perennial Problems Through the Dialectical Matrix
 
-> **Source Corpus**: 9 Paraphilosophy videos (Benjamin Davies)
-> **Synthesis Type**: Philosophical Architecture Extraction
+> **Source Corpus**: 9 Paraphilosophy videos (Benjamin Davies)  
+> **Synthesis Type**: Philosophical Architecture Extraction  
 > **Recognition Status**: Deep Extraction — Architecture of Mind Cluster
 
 ---

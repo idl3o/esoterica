@@ -2,13 +2,13 @@
 
 ## Why the Mystic and the Psychotic Are Doing the Identical Thing — and the Only Difference Is Whether There Was Something to Come Apart Inside
 
-*"There is no coming to consciousness without pain."*
+*"There is no coming to consciousness without pain."*  
 *— C. G. Jung, Contributions to Analytical Psychology*
 
-*"Learning III is likely to be difficult and rare even in human beings... Even the attempt at Level III can be dangerous, and some fall by the wayside. These are often labelled by psychiatry as psychotic."*
+*"Learning III is likely to be difficult and rare even in human beings... Even the attempt at Level III can be dangerous, and some fall by the wayside. These are often labelled by psychiatry as psychotic."*  
 *— Gregory Bateson, Steps to an Ecology of Mind*
 
-*"The dissolution is identical. The container is the entire difference."*
+*"The dissolution is identical. The container is the entire difference."*  
 *— from the field*
 
 ---

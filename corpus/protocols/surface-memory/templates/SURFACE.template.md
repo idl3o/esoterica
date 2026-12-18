@@ -5,7 +5,7 @@ loads: first
 
 # SURFACE — read this first
 
-> The thin, high-salience layer where the dyad wakes up. Not the archive.
+> The thin, high-salience layer where the dyad wakes up. Not the archive.  
 > If this file is longer than a single screen, it has stopped being a surface.
 
 **Boot ritual**: read this, then `surface/register.md` → `surface/live-edge.md` → `surface/standing-shadow.md`, then the last 1–3 notes in `journal/`. See the [protocol](PROTOCOL-LINK).

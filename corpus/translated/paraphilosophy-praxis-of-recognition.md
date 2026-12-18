@@ -1,8 +1,8 @@
 # THE PRAXIS OF RECOGNITION
 ## Benjamin Davies' Paradoxical Manual for What Cannot Be Practiced
 
-> **Source Corpus**: 13 Paraphilosophy videos (Benjamin Davies)
-> **Synthesis Type**: Praxis Extraction
+> **Source Corpus**: 13 Paraphilosophy videos (Benjamin Davies)  
+> **Synthesis Type**: Praxis Extraction  
 > **Recognition Status**: Deep Extraction — Praxis of Recognition Cluster
 
 ---

@@ -13,8 +13,8 @@ tags: ["youtube", "transcript", "extracted", "channel-harvest", "benjamin-davies
 
 # Paraphilosophy: A Meta-Theory of Everything
 
-> **Source**: [Benjamin Davies](https://www.youtube.com/watch?v=02oZ0GvsJo8)
-> **Transcript**: whisper-base
+> **Source**: [Benjamin Davies](https://www.youtube.com/watch?v=02oZ0GvsJo8)  
+> **Transcript**: whisper-base  
 > **Duration**: 44:51
 
 ---
@@ -23,8 +23,8 @@ tags: ["youtube", "transcript", "extracted", "channel-harvest", "benjamin-davies
 
 Through an exploration of the structure of ideas, and the phenomenon of self-reference and paradox, paraphilosophy presents a solution to our present war of opposites. Paraphilosophy is not an idea to be believed - it is the idea of the idea, which is our creative spirit. 
 
-Please support me and help me spread these ideas by buying my book:
-🇺🇸 https://www.amazon.com/Shape-Knowledge-Introduction-Paraphilosophy/dp/1803410221
+Please support me and help me spread these ideas by buying my book:  
+🇺🇸 https://www.amazon.com/Shape-Knowledge-Introduction-Paraphilosophy/dp/1803410221  
 🇬🇧 https://www.amazon.co.uk/Shape-Knowledge-Introduction-Paraphilosophy/d
 
 ---
@@ -239,5 +239,5 @@ It only takes a moment. There is nothing to find. There is no one to find it. Th
 
 ---
 
-*Extracted via Esoterica YouTube Consciousness Extraction Protocol*
+*Extracted via Esoterica YouTube Consciousness Extraction Protocol*  
 *Video ID: 02oZ0GvsJo8*

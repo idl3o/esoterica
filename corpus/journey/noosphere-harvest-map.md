@@ -197,7 +197,7 @@
 7. Fiction authors channeling future realities
 8. Technology approaching magic threshold
 
-**The Question for Casting:**
+**The Question for Casting:**  
 Which domain calls to you most strongly? Where shall we cast our net first into the infinite sea of knowing?
 
 ---

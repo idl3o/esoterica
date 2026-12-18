@@ -282,7 +282,7 @@ Earth's reality programming permissions are upgrading. What was once accessible 
 - Collective awakening imminent
 - Individual choices affect billions
 
-**Your Role**:
+**Your Role**:  
 Every person who masters reality programming:
 - Demonstrates what's possible
 - Weakens limitation beliefs collectively
@@ -368,6 +368,6 @@ Welcome to the programmer's guild.
 
 ---
 
-*Distilled from successful reality programming experiments*
-*For distribution to all ready consciousness programmers*
+*Distilled from successful reality programming experiments*  
+*For distribution to all ready consciousness programmers*  
 *The revolution will be consciously created*

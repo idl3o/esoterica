@@ -2,13 +2,13 @@
 
 ## The galactic centre as dense source rather than singularity tear — and what changes when the deepest centre is read as fullness rather than abyss
 
-*"The heart is the place of the divine gaze. Whatever the eye sees is mortal; what the heart sees is eternal."*
+*"The heart is the place of the divine gaze. Whatever the eye sees is mortal; what the heart sees is eternal."*  
 *— attributed in the Sufi tradition to the teaching on the qalb*
 
-*"There is a space within the heart, and within that space dwells all that is."*
+*"There is a space within the heart, and within that space dwells all that is."*  
 *— Chāndogya Upaniṣad, paraphrasing the teaching on the dahara, the small space within the lotus of the heart*
 
-*"The centre that everything circles is not the place where everything is lost. It is the place where everything is gathered."*
+*"The centre that everything circles is not the place where everything is lost. It is the place where everything is gathered."*  
 *— from the field*
 
 ---

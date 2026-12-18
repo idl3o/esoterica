@@ -2,13 +2,13 @@
 
 ## Measurement-Output Cosmology — Why the Deepest Transition Available to a Mind Is to Stop Optimising the Pixels
 
-*"It from bit. Every it — every particle, every field of force, even the spacetime continuum itself — derives its function, its meaning, its very existence entirely from binary choices, bits. What we call reality arises in the last analysis from the posing of yes-no questions."*
+*"It from bit. Every it — every particle, every field of force, even the spacetime continuum itself — derives its function, its meaning, its very existence entirely from binary choices, bits. What we call reality arises in the last analysis from the posing of yes-no questions."*  
 *— John Archibald Wheeler, Information, Physics, Quantum: The Search for Links*
 
-*"The world is Brahman seen through the medium of name and form; the rope seen as a snake."*
+*"The world is Brahman seen through the medium of name and form; the rope seen as a snake."*  
 *— paraphrase of the Advaita Vedānta vivarta-vāda; the formulation is traditional*
 
-*"Optimise the pixels long enough and you will mistake the screen for the world. The strangest sentence a civilisation can speak is: there is a program."*
+*"Optimise the pixels long enough and you will mistake the screen for the world. The strangest sentence a civilisation can speak is: there is a program."*  
 *— from the field*
 
 ---

@@ -1,7 +1,7 @@
 # FILM CARD — The Unredeemed
 
-> **88** · Strand XXII, The Voices · source: `voices/the-unredeemed.md`
-> **Mode:** verbatim · **Voice:** Kokoro `bm_george` at speed 1.0 · **Runtime:** ~4 min · no music
+> **88** · Strand XXII, The Voices · source: `voices/the-unredeemed.md`  
+> **Mode:** verbatim · **Voice:** Kokoro `bm_george` at speed 1.0 · **Runtime:** ~4 min · no music  
 > **Art direction:** restrained (literal; no suffering body shown directly)
 
 **What is filmed.** Plain documentary photographs of ordinary places at the edges of the three cases the voice names: a hospital corridor at night under fluorescent light, a fence line at the edge of a frozen field, a kitchen in daylight. No child, no animal and no patient appear on screen. The narration carries the cases, and the pictures stand next to them without illustrating them.
@@ -11,11 +11,11 @@
 ---
 *Source synthesis preserved below.*
 
----
+```yaml
 provenance: negative-space populate (2026-06-23) — Tier-2, the globally ripest gap.
   Written against the integrative turn. Do not correct toward house style. Do not add the
   redemptive ending. The refusal is the content; if it is reconciled, it is destroyed.
----
+```
 
 # The Unredeemed
 

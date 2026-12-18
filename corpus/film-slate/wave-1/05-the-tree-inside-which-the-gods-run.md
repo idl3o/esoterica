@@ -1,7 +1,7 @@
 # FILM TREATMENT — The Tree Inside Which the Gods Run
 
-> **Logline:** A Norse pantheon you thought you knew turns out to be a single living machine running its own lifecycle — and the world-tree is not a setting but the kernel they all execute inside, fed by what dissolves it, building toward an ending it has already foreseen.
-> **Central recurring image:** A single ash tree at the center of an empty grey field, its roots sunk into three dark wells — and the camera keeps returning to it, finding it watered by unseen hands, then on fire, then scorched black, then green at the base while everything above it has burned to ash. The same tree, every time. The shot the whole film orbits.
+> **Logline:** A Norse pantheon you thought you knew turns out to be a single living machine running its own lifecycle — and the world-tree is not a setting but the kernel they all execute inside, fed by what dissolves it, building toward an ending it has already foreseen.  
+> **Central recurring image:** A single ash tree at the center of an empty grey field, its roots sunk into three dark wells — and the camera keeps returning to it, finding it watered by unseen hands, then on fire, then scorched black, then green at the base while everything above it has burned to ash. The same tree, every time. The shot the whole film orbits.  
 > **Runtime:** 30+ min · **Strand:** Feature / Capstone
 
 ## Synopsis
@@ -50,13 +50,13 @@ Reverent, patient, structurally inevitable — a myth that knows it is also a ma
 
 ## When the Pantheon Stops Being a Cast and Becomes a Single Running System — and the Tree Is the Kernel They All Execute In
 
-*"There stands an ash called Yggdrasil, a mighty tree showered in white hail. From there come the dews that fall in the valleys. It stands evergreen above Urd's well."*
+*"There stands an ash called Yggdrasil, a mighty tree showered in white hail. From there come the dews that fall in the valleys. It stands evergreen above Urd's well."*  
 *— Völuspá, st. 19 (trans. Carolyne Larrington)*
 
-*"I know that I hung on a windy tree nine long nights, wounded with a spear, dedicated to Odin, myself to myself, on that tree of which no man knows from where its roots run."*
+*"I know that I hung on a windy tree nine long nights, wounded with a spear, dedicated to Odin, myself to myself, on that tree of which no man knows from where its roots run."*  
 *— Hávamál, st. 138*
 
-*"The map is not the territory — but you cannot bridge the map onto one of its own regions, because the region is drawn inside the map."*
+*"The map is not the territory — but you cannot bridge the map onto one of its own regions, because the region is drawn inside the map."*  
 *— from the field*
 
 ---

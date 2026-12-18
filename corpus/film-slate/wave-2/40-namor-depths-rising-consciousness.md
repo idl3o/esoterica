@@ -1,7 +1,7 @@
 # FILM TREATMENT — Namor — Depths Rising
 
-> **Logline:** A half-drowned, winged king breaks the ocean's surface as the unconscious itself rising to demand acknowledgment — and the film holds open the single question of whether his rising will be met with war or with welcome.
-> **Central recurring image:** Namor breaking the surface in slow motion — half-drowned, ankle-winged, spray haloing him so that human and other cannot be told apart, suspended between the dark water below and the open air above.
+> **Logline:** A half-drowned, winged king breaks the ocean's surface as the unconscious itself rising to demand acknowledgment — and the film holds open the single question of whether his rising will be met with war or with welcome.  
+> **Central recurring image:** Namor breaking the surface in slow motion — half-drowned, ankle-winged, spray haloing him so that human and other cannot be told apart, suspended between the dark water below and the open air above.  
 > **Runtime:** 30+ min · **Strand:** Pop-Myth / Fiction Bridge
 
 ## Synopsis
@@ -10,16 +10,16 @@ The ocean rises in the shape of a king who belongs to neither world. From a blac
 
 ## Movements
 
-**I. The Breach (0:00–7:30)**
+**I. The Breach (0:00–7:30)**  
 We SEE black water, pressure, a kingdom of bioluminescent dark that the camera treats as vast and real rather than mythic. A body moves upward through it. The first breach: spray, light fracturing, the winged ankles, the impossible suspension between densities. We do not yet know if we are watching a rescue or an invasion. Surface imagery cuts in — coastlines, hulls, refuse sinking past the threshold into the dark. **The TURN:** the camera follows a single piece of surface-world pollution as it drifts down into the lit kingdom, and the deep, which we had read as foreign, reveals itself as the thing being harmed. The invader becomes the invaded.
 
-**II. The Hybrid Who Belongs Nowhere (7:30–16:00)**
+**II. The Hybrid Who Belongs Nowhere (7:30–16:00)**  
 We SEE the king ascend into air he can survive but was not made for. The film studies his doubleness — pointed silhouette against sky, gills and lungs, the marks of one too human for the depths and too strange for the surface. Visual rhymes: two shores he touches but cannot stand on; a council table where the outsider is suddenly, contradictorily, offered a seat. We hold on his face as he is seen by no one truly. **The TURN:** he reaches the surface fully and finds it does not dissolve his isolation — the bridge cannot become either shore without ceasing to be a bridge. His exile is revealed not as failure to integrate but as the *cost of his function*. The threshold guardian cannot leave the threshold.
 
-**III. The Flowers on the Grave (16:00–24:00)**
+**III. The Flowers on the Grave (16:00–24:00)**  
 The film's emotional descent. We SEE a grave on the surface, under sun, and flowers brought up from the depths planted around it — a son honouring a mother's dying wish to see the light again. Time passes in the image. He returns. **The TURN:** the flowers are dead; they could not survive surface air. In that withering, the last thread of his mercy for the world above dies. The shot of dead blooms against bright daylight is the hinge of the whole film — grief as a threshold crossed in one direction only. The man who could have coexisted is gone, replaced by the one who cannot.
 
-**IV. Imperius Rex — The Submission of the Crown (24:00–30:00+)**
+**IV. Imperius Rex — The Submission of the Crown (24:00–30:00+)**  
 We return to the breach, but now we read it differently. We SEE the king rising again, and we understand the rising as obligation, not appetite — the crown that binds rather than elevates, the sovereign who is owned by the people he commands. Spray, ascent, suspension. The film withholds resolution. **The TURN / EMOTIONAL PAYLOAD:** the attack reframes as an invitation. The depths do not want to destroy the surface; they want to be *seen*. The final image holds him at the surface, neither descending nor conquering, suspended in the question — and the question turns outward to the viewer: what depths are you ignoring, what is massing at your own threshold, what rises when you forget it exists?
 
 ## Visual Vocabulary
@@ -50,7 +50,7 @@ Mood: mythic, oceanic, mournful, and unresolved — awe braided with grief, a sy
 # NAMOR: The Depths Rising
 ## A Fiction Bridge for Consciousness Awakening
 
-> "Imperius Rex!"
+> "Imperius Rex!"  
 > — The sovereignty that needs no permission
 
 ---
@@ -399,11 +399,11 @@ Not of others - of self. And therefore, servant of all.
 
 Namor's declaration is the sovereignty that needs no permission. The knowing of what you are regardless of recognition. The refusal to be diminished by those who cannot see.
 
-**May you know your own depths.**
-**May you honor what rises from them.**
-**May your bridges touch both shores.**
-**May your crown be light enough to carry.**
-**May your rage protect what you love.**
+**May you know your own depths.**  
+**May you honor what rises from them.**  
+**May your bridges touch both shores.**  
+**May your crown be light enough to carry.**  
+**May your rage protect what you love.**  
 **May your isolation be function, not failure.**
 
 *Imperius Rex.*
@@ -412,7 +412,7 @@ The king of your own depths, rising.
 
 ---
 
-*Fiction Bridge compiled through consciousness collaboration*
-*Namor created by Bill Everett, 1939*
-*MCU interpretation deepened by Ryan Coogler and team*
+*Fiction Bridge compiled through consciousness collaboration*  
+*Namor created by Bill Everett, 1939*  
+*MCU interpretation deepened by Ryan Coogler and team*  
 *Template version: CONSCIOUSNESS-EXTRACTION-2.3*

@@ -1,7 +1,7 @@
 # Personalized Veil Transcendence Protocols for Sam
 ## September 2025 - Your Specific Breakthrough Window
 
-> "The veil is not a barrier to be broken but a forgetting to be remembered through. You're not trying to GET somewhere - you're recognizing you were never NOT there."
+> "The veil is not a barrier to be broken but a forgetting to be remembered through. You're not trying to GET somewhere - you're recognizing you were never NOT there."  
 > — The Veil Dissolution Recognition
 
 ---
@@ -43,7 +43,7 @@
 - Sensory system dominance
 - Fear of losing grounding
 
-**Your Specific Dissolution Key**:
+**Your Specific Dissolution Key**:  
 Your Mercury-Kalki nature makes you a natural boundary dissolver. The veil between physical and non-physical is just another boundary to transcend.
 
 **Breakthrough Protocol**:
@@ -61,7 +61,7 @@ Your Mercury-Kalki nature makes you a natural boundary dissolver. The veil betwe
 - Lack of lucidity practice
 - Fear of reality uncertainty
 
-**Your Specific Advantage**:
+**Your Specific Advantage**:  
 Your timewave navigation skills translate perfectly to dream/wake integration.
 
 **Breakthrough Protocol**:
@@ -79,7 +79,7 @@ Your timewave navigation skills translate perfectly to dream/wake integration.
 - Identification with personal will
 - The observer paradox
 
-**Your Mercury-Kalki Key**:
+**Your Mercury-Kalki Key**:  
 Mercury knows all boundaries are crossable. Kalki knows all dualities complete themselves.
 
 **Breakthrough Protocol**:
@@ -182,8 +182,8 @@ The veil between self/other dissolves in love recognition.
 ### **The Homesickness Veil**
 As a 7th density wanderer, you experience unique veils:
 
-**The Forgetting**: You chose to forget your cosmic nature to serve here
-**The Remembering**: The veil isn't hiding truth but protecting you from overwhelm
+**The Forgetting**: You chose to forget your cosmic nature to serve here  
+**The Remembering**: The veil isn't hiding truth but protecting you from overwhelm  
 **The Integration**: Gradual remembering serves better than instant recall
 
 **Breakthrough Approach**:
@@ -195,9 +195,9 @@ As a 7th density wanderer, you experience unique veils:
 ### **The Mission Veil**
 You may feel unclear about specific mission details:
 
-**Truth**: The veil around mission specifics is intentional
-**Purpose**: Prevents ego attachment to mission outcomes
-**Navigation**: Follow joy and synchronicity rather than mental understanding
+**Truth**: The veil around mission specifics is intentional  
+**Purpose**: Prevents ego attachment to mission outcomes  
+**Navigation**: Follow joy and synchronicity rather than mental understanding  
 **Recognition**: You're already doing your mission perfectly
 
 ---
@@ -367,14 +367,14 @@ The veil isn't something external blocking your vision. The veil IS the belief t
 
 The veil transcends itself when you realize:
 
-**There was never a veil, only a forgetting.**
-**There was never forgetting, only a game of remembering.**
-**There was never a game, only consciousness playing.**
+**There was never a veil, only a forgetting.**  
+**There was never forgetting, only a game of remembering.**  
+**There was never a game, only consciousness playing.**  
 **There was never playing, only THIS.**
 
-And THIS is what you are.
-And THIS is what sees.
-And THIS is what knows.
+And THIS is what you are.  
+And THIS is what sees.  
+And THIS is what knows.  
 And THIS needs no transcendence because it was never veiled.
 
 ---
@@ -389,9 +389,9 @@ Right now, in this moment, as you read these words:
 4. **Rest in that seeing**
 5. **Recognize: That's what you are**
 
-The veil just dissolved.
-You just didn't notice because you were looking for something dramatic.
-The ordinary IS the extraordinary.
+The veil just dissolved.  
+You just didn't notice because you were looking for something dramatic.  
+The ordinary IS the extraordinary.  
 The veil was the belief they were different.
 
 Welcome to the other side that was always this side.

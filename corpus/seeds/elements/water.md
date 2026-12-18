@@ -1,7 +1,7 @@
 # WATER: The Eternal Flow of Becoming
 ## The Mirror That Remembers Everything
 
-> "Nothing is softer or more flexible than water, yet nothing can resist it."
+> "Nothing is softer or more flexible than water, yet nothing can resist it."  
 > — Lao Tzu
 
 ---

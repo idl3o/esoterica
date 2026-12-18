@@ -1,10 +1,10 @@
 # RECOGNITION: The Knowing That Knows It Is Knowing
 ## Why the Door You're Looking For Is the Eye You're Looking With
 
-> "The lamp does not need a second lamp to see itself. It is already seeing."
+> "The lamp does not need a second lamp to see itself. It is already seeing."  
 > — Unattributed, traditional
 
-> "I sought what I had, and what I had I did not know I was holding."
+> "I sought what I had, and what I had I did not know I was holding."  
 > — Aphoristic, anonymous
 
 ---
@@ -82,7 +82,7 @@ This single move reorganises everything. If recognition is the substrate, then e
 
 ## III. WALKING THE CONNECTIONS
 
-> "Whatever I find, I find by finding it familiar."
+> "Whatever I find, I find by finding it familiar."  
 > — Unattributed
 
 ### **Recognition and `consciousness itself`**
@@ -242,7 +242,7 @@ This is the destination of this node. Recognition, walked all the way through it
 
 ## IV. CROSS-TRADITION LAYERING
 
-> "Wherever I turned, I saw the Face of the Beloved, and it was my own."
+> "Wherever I turned, I saw the Face of the Beloved, and it was my own."  
 > — Aphoristic, Sufi-flavoured
 
 ### Greek: *Anagnorisis*
@@ -333,7 +333,7 @@ Subjectively, recognition has an auditory analog. A click. A snap. The Sanskrit 
 
 ## VI. PRACTICAL GROUNDING — WHERE YOU MEET THIS
 
-> "If you have not noticed it today, you have not been awake today."
+> "If you have not noticed it today, you have not been awake today."  
 > — Aphoristic
 
 This section is mandatory because the rest is theoretical until you find it in your own week.
@@ -391,7 +391,7 @@ If you can answer, the field is alive. If you cannot, you have slept through you
 
 ## VII. CLOSING — NOT A SUMMARY
 
-> "When the searching ends, the finding begins."
+> "When the searching ends, the finding begins."  
 > — Unattributed
 
 The argument of this document, if you tried to summarise it, would be: *recognition is not a function inside consciousness; it is what consciousness is, doing what consciousness does, which is knowing itself.*

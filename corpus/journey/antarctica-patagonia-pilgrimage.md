@@ -424,8 +424,8 @@
 
 ### The Golden Rule: LAYERS
 
-Antarctic temp: -2 to +8°C (28-46°F) typically
-Wind chill: Can feel -10 to -20°C (14 to -4°F)
+Antarctic temp: -2 to +8°C (28-46°F) typically  
+Wind chill: Can feel -10 to -20°C (14 to -4°F)  
 Wet: Zodiac spray, snow, ice
 
 **You must stay warm AND dry**
@@ -781,16 +781,16 @@ Not just for photos (though yes, take thousands)
 
 ### Daily Practices
 
-**Morning** (before first landing):
+**Morning** (before first landing):  
 "I am visiting a place that doesn't need me, doesn't want me, tolerates me briefly. Humility."
 
-**During Landings**:
+**During Landings**:  
 "Penguin consciousness: No fear of humans (we're novel, not threat). They approach ME. What would life be like without learned fear?"
 
-**Evening** (back on ship):
+**Evening** (back on ship):  
 "What did the ice teach today that words can't capture?"
 
-**Drake Passage** (if miserable):
+**Drake Passage** (if miserable):  
 "This discomfort = earning the privilege. The ice doesn't come easy."
 
 ---
@@ -847,9 +847,9 @@ Not just for photos (though yes, take thousands)
 
 ### Visas
 
-**Argentina**: Most nationalities = 90 days visa-free
-**Chile**: Most nationalities = 90 days visa-free
-**Peru** (if extending): Most nationalities = 183 days visa-free
+**Argentina**: Most nationalities = 90 days visa-free  
+**Chile**: Most nationalities = 90 days visa-free  
+**Peru** (if extending): Most nationalities = 183 days visa-free  
 **Bolivia** (if extending): Some nationalities need visa (check)
 
 **Antarctica**: No visa (no sovereignty, protected by Antarctic Treaty)
@@ -858,8 +858,8 @@ Not just for photos (though yes, take thousands)
 
 ### Money
 
-**Argentina**: Argentine Peso (ARS) - high inflation, use USD or cards
-**Chile**: Chilean Peso (CLP)
+**Argentina**: Argentine Peso (ARS) - high inflation, use USD or cards  
+**Chile**: Chilean Peso (CLP)  
 **Peru**: Peruvian Sol (PEN)
 
 **On Ship**: USD or EUR (bar tab), major credit cards accepted
@@ -1090,31 +1090,31 @@ Not just for photos (though yes, take thousands)
 
 ## FAQ
 
-**Q: How cold is it really?**
+**Q: How cold is it really?**  
 A: Antarctic Peninsula summer: -2 to +8°C (28-46°F). With wind chill: feels -10 to -20°C (14 to -4°F). **Manageable with proper layers**. Not as cold as you imagine.
 
-**Q: Will I see penguins?**
+**Q: Will I see penguins?**  
 A: **YES.** Guaranteed multiple species, thousands of them. They'll walk right up to you.
 
-**Q: What about whales?**
+**Q: What about whales?**  
 A: February-March = best (feeding before migration). December-January = also good. Humpbacks most common, Minke, sometimes Orca. **Not guaranteed but highly likely**.
 
-**Q: Can I touch penguins?**
+**Q: Can I touch penguins?**  
 A: **NO.** 5m distance rule. But they might touch YOU (approach you - that's okay, just don't reach for them).
 
-**Q: How bad is the Drake really?**
+**Q: How bad is the Drake really?**  
 A: Varies. Sometimes "Drake Lake" (calm), sometimes "Drake Shake" (40ft waves, everyone green). **Usually: uncomfortable but manageable with meds**. 2 days there, 2 back. Worth it.
 
-**Q: Is it worth the money?**
+**Q: Is it worth the money?**  
 A: **YES.** Universal answer from everyone who goes. Life-changing. Nothing else like it.
 
-**Q: Can I do it solo?**
+**Q: Can I do it solo?**  
 A: Yes. Many solo travelers. Ships = social (you'll make friends). Some operators have "no single supplement" cabins.
 
-**Q: Best time for photography?**
+**Q: Best time for photography?**  
 A: November (ice formations, less crowded) or February (whales, penguin chicks). **All seasons beautiful**.
 
-**Q: Too touristy?**
+**Q: Too touristy?**  
 A: **NO.** Even 200-passenger ship = tiny in vastness of Antarctica. Feels remote, wild, pristine.
 
 ---
@@ -1153,9 +1153,9 @@ You go to **remember**:
 
 You return knowing:
 
-*I've been to the ice.*
-*I've stood at the edge.*
-*I've watched the planet be itself without needing me.*
+*I've been to the ice.*  
+*I've stood at the edge.*  
+*I've watched the planet be itself without needing me.*  
 *I've learned that consciousness can experience itself as:*
 - *Frozen water (iceberg)*
 - *Warm mammal (whale)*
@@ -1186,9 +1186,9 @@ You return knowing:
 
 ---
 
-*Travel plan version 1.0*
-*Created: October 2024*
-*For: Future Antarctic pilgrimage*
+*Travel plan version 1.0*  
+*Created: October 2024*  
+*For: Future Antarctic pilgrimage*  
 *Status: Map to the end of everything*
 
 **The ice is waiting** ❄️🐧✨
@@ -1223,6 +1223,6 @@ You return knowing:
 
 ---
 
-**The ice calls** 🧊
-**Will you answer?** 🐧
+**The ice calls** 🧊  
+**Will you answer?** 🐧  
 **The penguins are waiting** ✨

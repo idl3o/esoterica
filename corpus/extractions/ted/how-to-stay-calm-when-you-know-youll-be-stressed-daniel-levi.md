@@ -13,8 +13,8 @@ tags: ["youtube", "transcript", "extracted", "TED Talk", "TED Talks", "TED Talks
 
 # How to stay calm when you know you'll be stressed | Daniel Levitin | TED
 
-> **Source**: [TED](https://www.youtube.com/watch?v=8jPQjjsBbIc)
-> **Transcript**: manual
+> **Source**: [TED](https://www.youtube.com/watch?v=8jPQjjsBbIc)  
+> **Transcript**: manual  
 > **Duration**: 12:20
 
 ---
@@ -95,5 +95,5 @@ And I have to admit, I still have piles of mail that haven't been sorted, and pi
 
 ---
 
-*Extracted via Esoterica YouTube Consciousness Extraction Protocol*
+*Extracted via Esoterica YouTube Consciousness Extraction Protocol*  
 *Video ID: 8jPQjjsBbIc*

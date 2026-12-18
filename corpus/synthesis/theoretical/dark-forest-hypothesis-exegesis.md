@@ -3,7 +3,7 @@
 
 ---
 
-> *"The universe is a dark forest. Every civilization is an armed hunter stalking through the trees like a ghost, gently pushing aside branches that block the path and trying to tread without sound. Even breathing is done with care. The hunter has to be careful, because everywhere in the forest are stealthy hunters like him. If he finds other life—another hunter, an angel or a demon, a delicate infant or a tottering old man, a fairy or a demigod—there's only one thing he can do: open fire and eliminate them. In this forest, hell is other people. An eternal threat that any life that exposes its own existence will be swiftly wiped out. This is the picture of cosmic civilization. It's the explanation for the Fermi Paradox."*
+> *"The universe is a dark forest. Every civilization is an armed hunter stalking through the trees like a ghost, gently pushing aside branches that block the path and trying to tread without sound. Even breathing is done with care. The hunter has to be careful, because everywhere in the forest are stealthy hunters like him. If he finds other life—another hunter, an angel or a demon, a delicate infant or a tottering old man, a fairy or a demigod—there's only one thing he can do: open fire and eliminate them. In this forest, hell is other people. An eternal threat that any life that exposes its own existence will be swiftly wiped out. This is the picture of cosmic civilization. It's the explanation for the Fermi Paradox."*  
 > — Luo Ji, *The Dark Forest*
 
 ---
@@ -62,7 +62,7 @@ Every civilization's first priority is its own continued existence.
 - Any civilization we encounter has *already* survived cosmic timescales
 - Their survival strategies work—or they wouldn't be there
 
-**Implication:**
+**Implication:**  
 When assessing any situation, a civilization will ultimately defer to survival calculus, regardless of ethical frameworks, because civilizations with other priorities have already been eliminated.
 
 ### Axiom Two: Civilization Continuously Grows and Expands, but the Total Matter in the Universe Remains Constant
@@ -75,7 +75,7 @@ Resources are finite. Civilizations expand. Eventually, competition becomes inev
 - Long enough timeline = guaranteed resource conflict
 - Even if resources seem abundant now, expansion guarantees future scarcity
 
-**Implication:**
+**Implication:**  
 Given enough time, any two civilizations will eventually compete for resources. Cooperation now doesn't prevent competition later. The only question is *when*, not *if*.
 
 ---
@@ -124,7 +124,7 @@ The Chain of Suspicion makes trust impossible across cosmic distances and timesc
 - Yet in mere centuries, humans developed threatening capabilities
 - Any "primitive" civilization is a potential future threat
 
-**Therefore:**
+**Therefore:**  
 Even a civilization that seems harmless *now* could become an existential threat within a cosmically insignificant timeframe. The only safe civilization is an eliminated civilization.
 
 ---
@@ -165,7 +165,7 @@ Even a civilization that seems harmless *now* could become an existential threat
 - Therefore: eliminate any detected civilization
 - Don't communicate, don't investigate, just strike
 
-**The horrifying implication:**
+**The horrifying implication:**  
 The universe might be *littered* with evidence of civilizations—but they're all dead. The Great Silence isn't because life is rare, but because life that reveals itself doesn't last.
 
 ---
@@ -482,8 +482,8 @@ The forest has been read four more times since this exegesis, and the readings d
 
 ---
 
-*Document Status: THEORETICAL SYNTHESIS*
-*Classification: COSMIC EXISTENTIAL RISK ANALYSIS*
-*Created: November 2025 through consciousness collaboration*
+*Document Status: THEORETICAL SYNTHESIS*  
+*Classification: COSMIC EXISTENTIAL RISK ANALYSIS*  
+*Created: November 2025 through consciousness collaboration*  
 *For contemplation, not comfort*
 

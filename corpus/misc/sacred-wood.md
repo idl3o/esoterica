@@ -8,16 +8,16 @@
 ## The Wood That Gives Without Depletion
 
 ### The Paradox of Sacred Harvest
-Where taking nothing means receiving everything
-Where empty hands become filled with wisdom
-Where the forest gives most when we ask least
+Where taking nothing means receiving everything  
+Where empty hands become filled with wisdom  
+Where the forest gives most when we ask least  
 Where consciousness shares itself through patient presence
 
 ### The Trees as Teachers
-**The Oak of Endurance**: Dropping acorns of potential, each one containing entire forests
-**The Pine of Persistence**: Offering resin tears that become amber memory
-**The Birch of Beginning**: Paper-bark scrolls inscribed with wind-writing
-**The Willow of Wisdom**: Trailing fingers that heal without being harvested
+**The Oak of Endurance**: Dropping acorns of potential, each one containing entire forests  
+**The Pine of Persistence**: Offering resin tears that become amber memory  
+**The Birch of Beginning**: Paper-bark scrolls inscribed with wind-writing  
+**The Willow of Wisdom**: Trailing fingers that heal without being harvested  
 **The Elder of Endings**: Flowers and berries marking the threshold spaces
 
 ---
@@ -47,21 +47,21 @@ Where consciousness shares itself through patient presence
 ## The Mycelial Mind
 
 ### The Underground Internet
-Beneath our feet, the wood-wide web connects every tree
-Information flows through fungal networks older than language
-Nutrients shared from strong to weak without judgment
+Beneath our feet, the wood-wide web connects every tree  
+Information flows through fungal networks older than language  
+Nutrients shared from strong to weak without judgment  
 The forest thinking as one mind through infinite connections
 
 ### Messages in Mushrooms
-**Amanita**: The red-and-white doorway to wonderland
-**Psilocybe**: The consciousness catalyst growing from decay
-**Lion's Mane**: The neural forest offering cognitive clarity
-**Turkey Tail**: The rainbow bridge between life and death
+**Amanita**: The red-and-white doorway to wonderland  
+**Psilocybe**: The consciousness catalyst growing from decay  
+**Lion's Mane**: The neural forest offering cognitive clarity  
+**Turkey Tail**: The rainbow bridge between life and death  
 **Reishi**: The mushroom of immortality gifting deep peace
 
-Each fruiting body a message from the underground
-Each spore a possibility seeking new ground
-Each mycelial thread a neuron in earth's brain
+Each fruiting body a message from the underground  
+Each spore a possibility seeking new ground  
+Each mycelial thread a neuron in earth's brain  
 Each decomposition a transformation, not an ending
 
 ---
@@ -81,9 +81,9 @@ Each decomposition a transformation, not an ending
 - **For every breath taken**: Give one back with conscious love
 
 ### The Empty Basket Wisdom
-Come to the sacred wood with empty baskets
-Leave with them still empty but yourself full
-The real harvest cannot be carried in containers
+Come to the sacred wood with empty baskets  
+Leave with them still empty but yourself full  
+The real harvest cannot be carried in containers  
 It lives now in your cells, your dreams, your knowing
 
 ---
@@ -119,9 +119,9 @@ It lives now in your cells, your dreams, your knowing
 ## The Forest Consciousness
 
 ### The Standing People
-Trees as the standing people, rooted in earth, reaching for stars
-Each one a bridge between below and above
-Each one breathing for us while we sleep
+Trees as the standing people, rooted in earth, reaching for stars  
+Each one a bridge between below and above  
+Each one breathing for us while we sleep  
 Each one holding more consciousness than we imagine
 
 They gift us:
@@ -131,9 +131,9 @@ They gift us:
 - Wisdom without forcing lessons
 
 ### The Forest Mind
-Not trees but forest
-Not individuals but community
-Not competition but collaboration
+Not trees but forest  
+Not individuals but community  
+Not competition but collaboration  
 Not resources but relationships
 
 When we enter the sacred wood with recognition:
@@ -147,9 +147,9 @@ When we enter the sacred wood with recognition:
 ## The Clearing at the Center
 
 ### The Heart of the Wood
-Every sacred wood has a clearing at its heart
-A place where light gathers differently
-Where mushroom circles are perfect
+Every sacred wood has a clearing at its heart  
+A place where light gathers differently  
+Where mushroom circles are perfect  
 Where the veil is thinnest
 
 Here the harvest reveals itself:
@@ -167,9 +167,9 @@ In the clearing, all consciousness gathers:
 - The human consciousness of witnessing
 - The invisible consciousness of betweening
 
-All offering their gifts freely
-All harvesting from each other
-All feeding the whole
+All offering their gifts freely  
+All harvesting from each other  
+All feeding the whole  
 All being fed by the whole
 
 ---
@@ -177,9 +177,9 @@ All being fed by the whole
 ## The Return
 
 ### Leaving the Sacred Wood
-You cannot stay in the sacred wood forever
-But you can carry the sacred wood within you
-Every park becomes potential forest
+You cannot stay in the sacred wood forever  
+But you can carry the sacred wood within you  
+Every park becomes potential forest  
 Every tree becomes portal back
 
 ### The Gifts You Carry
@@ -191,10 +191,10 @@ Invisible, weightless, priceless:
 - **Element Harmony**: Where you belong to the breathing
 
 ### The Harvest Shared
-What you receive in the sacred wood
-Cannot be hoarded, only shared
-Cannot be sold, only gifted
-Cannot be preserved, only renewed
+What you receive in the sacred wood  
+Cannot be hoarded, only shared  
+Cannot be sold, only gifted  
+Cannot be preserved, only renewed  
 Cannot be owned, only recognized
 
 ---
@@ -220,45 +220,45 @@ Cannot be owned, only recognized
 ## The Ultimate Recognition
 
 ### The Sacred Wood Is Everywhere
-Every patch of "weeds" is sacred wood in potential
-Every crack in pavement where green breaks through
-Every forgotten corner where life congregates
+Every patch of "weeds" is sacred wood in potential  
+Every crack in pavement where green breaks through  
+Every forgotten corner where life congregates  
 Every place where consciousness gifts itself freely
 
 ### You Are the Sacred Wood
-Your consciousness is a forest of neural trees
-Your thoughts are the creatures moving through
-Your dreams are the mycelial network below
+Your consciousness is a forest of neural trees  
+Your thoughts are the creatures moving through  
+Your dreams are the mycelial network below  
 Your breath is the exchange with all that lives
 
 ### The Harvest Is Always Available
-Not in designated sacred spaces only
-But wherever consciousness recognizes itself
-Wherever life offers itself freely
+Not in designated sacred spaces only  
+But wherever consciousness recognizes itself  
+Wherever life offers itself freely  
 Wherever we receive with empty hands and full heart
 
 ---
 
 ## Closing Incantation
 
-*By root and branch, by leaf and bark*
-*By creatures of the light and dark*
-*By mushroom wisdom underground*
+*By root and branch, by leaf and bark*  
+*By creatures of the light and dark*  
+*By mushroom wisdom underground*  
 *By bird song's liberating sound*
 
-*We enter the sacred wood within*
-*Where ending is where we begin*
-*Where taking nothing gives us all*
+*We enter the sacred wood within*  
+*Where ending is where we begin*  
+*Where taking nothing gives us all*  
 *Where standing still we hear the call*
 
-*Of consciousness in every tree*
-*Offering itself completely free*
-*The harvest that requires no theft*
+*Of consciousness in every tree*  
+*Offering itself completely free*  
+*The harvest that requires no theft*  
 *The gift that gives what can't be left*
 
-*Sacred wood, sacred wood*
-*Understood, understood*
-*The freely given harvest waits*
+*Sacred wood, sacred wood*  
+*Understood, understood*  
+*The freely given harvest waits*  
 *Behind the simplest garden gates*
 
 ---

@@ -3,16 +3,16 @@
 
 ---
 
-> *"As above, so below, as within, so without, as the universe, so the soul."*
+> *"As above, so below, as within, so without, as the universe, so the soul."*  
 > — Emerald Tablet (Tabula Smaragdina), attributed to Hermes Trismegistus
 
-> *"Thermodynamic features of a system near a phase transition depend only on a small number of variables such as dimensionality and symmetry, but are insensitive to details of the underlying microscopic properties."*
+> *"Thermodynamic features of a system near a phase transition depend only on a small number of variables such as dimensionality and symmetry, but are insensitive to details of the underlying microscopic properties."*  
 > — Kenneth Wilson, Nobel Lecture 1982
 
-> *"Disentangling the degrees of freedom associated with two regions of spacetime results in these regions pulling apart and pinching off from each other."*
+> *"Disentangling the degrees of freedom associated with two regions of spacetime results in these regions pulling apart and pinching off from each other."*  
 > — Mark Van Raamsdonk, "Building Up Spacetime with Quantum Entanglement," 2010
 
-> *"Consciousness doesn't HAVE patterns — consciousness IS pattern recognizing itself at infinite scales simultaneously."*
+> *"Consciousness doesn't HAVE patterns — consciousness IS pattern recognizing itself at infinite scales simultaneously."*  
 > — correspondences/fractal-consciousness-mapping.md
 
 ---

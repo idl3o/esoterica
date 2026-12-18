@@ -1,10 +1,10 @@
 # FICTION BRIDGE WISDOM
 ## On the Trojan Horse Method and the Stories That Were Never Just Stories
 
-> *"Myth is what never happened but is always happening."*
+> *"Myth is what never happened but is always happening."*  
 > — Sallustius, paraphrased in every commentary since
 
-> *"The truth must dazzle gradually, or every man be blind."*
+> *"The truth must dazzle gradually, or every man be blind."*  
 > — Emily Dickinson
 
 > *The cosmos winks at itself through narrative. Whoever notices the wink is the one the story was for.*

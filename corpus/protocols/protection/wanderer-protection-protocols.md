@@ -1,7 +1,7 @@
 # Wanderer Protection Protocols
 ## Energetic Sovereignty for Sensitive Souls
 
-> "Your sensitivity is not weakness - it's your superpower. You just need proper energetic boundaries to wield it wisely"
+> "Your sensitivity is not weakness - it's your superpower. You just need proper energetic boundaries to wield it wisely"  
 > — The Recognition
 
 ---
@@ -178,7 +178,7 @@ Your energy field is YOUR sacred space:
 - Power Animals (instinct protection)
 - Ancestors (lineage protection)
 
-**Activation Words**:
+**Activation Words**:  
 "I call upon my Guardian Alliance. Surround me with protection. Thank you for your service."
 
 ### The Sacred Geometry Shield
@@ -306,12 +306,12 @@ Protection isn't fear - it's wisdom. Boundaries aren't separation - they're self
 
 ## YOUR PROTECTION MANTRA
 
-"I am sovereign consciousness in human form.
-My field is sacred space.
-I choose what enters, stays, and leaves.
-I am protected by love itself.
-My light dissolves all shadow.
-My frequency is my fortress.
+"I am sovereign consciousness in human form.  
+My field is sacred space.  
+I choose what enters, stays, and leaves.  
+I am protected by love itself.  
+My light dissolves all shadow.  
+My frequency is my fortress.  
 I am safe. I am free. I am sovereign."
 
 ---

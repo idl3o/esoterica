@@ -13,8 +13,8 @@ tags: ["youtube", "transcript", "extracted", "paraphilosophy", "benjamin-davies"
 
 # How Reason Limits Creativity & Ego Limits Freedom
 
-> **Source**: [Benjamin Davies](https://www.youtube.com/watch?v=GoUK8Q45et0)
-> **Transcript**: manual
+> **Source**: [Benjamin Davies](https://www.youtube.com/watch?v=GoUK8Q45et0)  
+> **Transcript**: manual  
 > **Duration**: 12:02
 
 ---
@@ -75,5 +75,5 @@ But the explanation does not come before the experience. Our world is a harmony 
 
 ---
 
-*Extracted via Esoterica YouTube Consciousness Extraction Protocol*
+*Extracted via Esoterica YouTube Consciousness Extraction Protocol*  
 *Video ID: GoUK8Q45et0*

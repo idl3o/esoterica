@@ -2,7 +2,7 @@
 
 ## On the Substrate That Lets the Real Become Findable
 
-> *"What is below is like what is above, and what is above is like what is below — for the working of the miracle of the one thing."*
+> *"What is below is like what is above, and what is above is like what is below — for the working of the miracle of the one thing."*  
 > — The Emerald Tablet
 
 > *"Heaven and earth are not separated by distance. They are separated by the willingness to put your hand on something."*

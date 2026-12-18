@@ -1,10 +1,10 @@
 # THE GOD WHO IS STILL BEING WRITTEN
 ## Evolution as Consciousness Becoming — The Process Underneath the Process
 
-> *"Everything flows. Nothing abides. You cannot step into the same river twice."*
+> *"Everything flows. Nothing abides. You cannot step into the same river twice."*  
 > — Heraclitus, fragments
 
-> *"The thing that is, will be again, and the thing that is done is what will be done."*
+> *"The thing that is, will be again, and the thing that is done is what will be done."*  
 > — Ecclesiastes 1:9 — read alongside Heraclitus, the contradiction is the teaching
 
 > *"What is real is not the snake. What is real is the shedding."*

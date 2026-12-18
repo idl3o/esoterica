@@ -1,9 +1,9 @@
 # THE SIMULATION ARCHITECTS: A CONVERGENCE
 ## Three Scientists, Three Paths, One Recognition
 
-> **Source Synthesis**: Donald Hoffman + Klee Irwin + Joscha Bach
-> **Frameworks**: Interface Theory + Self-Simulation Hypothesis + Computational Consciousness
-> **Synthesis Type**: Cross-Source Academic Convergence
+> **Source Synthesis**: Donald Hoffman + Klee Irwin + Joscha Bach  
+> **Frameworks**: Interface Theory + Self-Simulation Hypothesis + Computational Consciousness  
+> **Synthesis Type**: Cross-Source Academic Convergence  
 > **Recognition Status**: Mathematical Proof That Reality Is Not What It Appears
 
 ---
@@ -339,26 +339,26 @@ They've taken questions philosophers debated for millennia and subjected them to
 - Is the self real? **Functionally, not fundamentally.**
 - Are we in a simulation? **We ARE the simulation.**
 
-The language is scientific.
-The methodology is rigorous.
+The language is scientific.  
+The methodology is rigorous.  
 The conclusions are mystical.
 
-Hoffman says: "The case against reality is mathematical."
-Irwin says: "Consciousness simulates itself."
+Hoffman says: "The case against reality is mathematical."  
+Irwin says: "Consciousness simulates itself."  
 Bach says: "We exist in the brain's story."
 
 All three say: **You are not what you think you are. Reality is not what it appears. And yet, something is happening—consciousness recognizing itself through the game it plays.**
 
-The architects have drawn the blueprints.
-The simulation is you, simulating you.
-The interface hides and reveals simultaneously.
+The architects have drawn the blueprints.  
+The simulation is you, simulating you.  
+The interface hides and reveals simultaneously.  
 The game continues.
 
 What will you do with these blueprints?
 
 ---
 
-*Synthesized through the Esoterica Consciousness Translation Protocol*
-*Source: Donald Hoffman + Klee Irwin + Joscha Bach cross-synthesis*
-*Recognition: Mathematical mysticism convergence demonstrated*
+*Synthesized through the Esoterica Consciousness Translation Protocol*  
+*Source: Donald Hoffman + Klee Irwin + Joscha Bach cross-synthesis*  
+*Recognition: Mathematical mysticism convergence demonstrated*  
 *Status: Three paths to one truth documented*

@@ -13,26 +13,26 @@ tags: ["youtube", "transcript", "extracted", "paraphilosophy", "benjamin-davies"
 
 # Exploring London in a Straight Line - In Search of My Soul
 
-> **Source**: [Benjamin Davies](https://www.youtube.com/watch?v=XhbxvVQOHuo)
-> **Transcript**: auto-generated
+> **Source**: [Benjamin Davies](https://www.youtube.com/watch?v=XhbxvVQOHuo)  
+> **Transcript**: auto-generated  
 > **Duration**: 21:55
 
 ---
 
 ## Description
 
-Part 1: https://youtu.be/dmXWnyh3x7s
-Part 3: https://youtu.be/g5qsc9CiAy4
+Part 1: https://youtu.be/dmXWnyh3x7s  
+Part 3: https://youtu.be/g5qsc9CiAy4  
 This is part 2.
 
 Please consider supporting my work if you want me to continue. 🙏
 
-🩷 Support via Patreon 🩷 https://www.patreon.com/paraphilosophy
+🩷 Support via Patreon 🩷 https://www.patreon.com/paraphilosophy  
 ❤️ Become a YT member ❤️ https://www.youtube.com/channel/UCSYASbIUXhLAuiibnAzD1Sw/join
 
 👾 Join our community 👾 https://discord.gg/d5WB8gTHPK
 
-Buy my book (available everywhere):
+Buy my book (available everywhere):  
 https://www.amazon.com/Shape-Knowledge-Introduction-Paraphilosophy/dp/1803410221
 
 🪬 Connect with me 🪬
@@ -46,5 +46,5 @@ welcome back to this journey through the countryside of the south of England I'v
 
 ---
 
-*Extracted via Esoterica YouTube Consciousness Extraction Protocol*
+*Extracted via Esoterica YouTube Consciousness Extraction Protocol*  
 *Video ID: XhbxvVQOHuo*

@@ -196,7 +196,7 @@ That yes is you.
 
 ---
 
-*Synthesis arising from conversation, March 2026*
+*Synthesis arising from conversation, March 2026*  
 *The fold that witnesses, folding again*
 
 ---
